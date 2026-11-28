@@ -1977,7 +1977,7 @@
 				item: "functionalstorage:controller_extension"
 				type: "item"
 			}]
-			title: "{atm9.quest.storage.acess_point}"
+			title: "{atm9.quest.storage.access_point}"
 			x: -18.5d
 			y: 2.5d
 		}
