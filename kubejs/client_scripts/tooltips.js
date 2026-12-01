@@ -351,8 +351,6 @@ ItemEvents.tooltip(allthemods => {
   allthemods.add('sophisticatedstorage:limited_barrel_3', [Text.of('Combine with Vanilla planks to change wood type.')])
   allthemods.add('sophisticatedstorage:limited_barrel_4', [Text.of('Combine with Vanilla planks to change wood type.')])
   
-  //PHASING OUT FOR REMOVAL
-  allthemods.add(/^generatorgalore:.*/, [Text.of('Generator Galore will be removed in the next major update, replace existing generators until then.').red()])
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9.
