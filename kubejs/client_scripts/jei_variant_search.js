@@ -1,66 +1,12 @@
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
-const $SearchableGene = Java.loadClass('cy.jdkdigital.productivebees.common.item.Gene');
-const $SearchableHoneyTreat = Java.loadClass('cy.jdkdigital.productivebees.common.item.HoneyTreat');
-const $SearchableBeeAttributes = Java.loadClass('cy.jdkdigital.productivebees.util.BeeAttributes');
-const $SearchableBeeFactory = Java.loadClass('cy.jdkdigital.productivebees.compat.jei.ingredients.BeeIngredientFactory');
-const $SearchableBee = Java.loadClass('cy.jdkdigital.productivebees.common.entity.bee.ProductiveBee');
 const $SearchableGTRecipe = Java.loadClass('com.gregtechceu.gtceu.api.recipe.GTRecipe');
 const $SearchableItemCapability = Java.loadClass('com.gregtechceu.gtceu.api.capability.recipe.ItemRecipeCapability');
-
-function jeiGeneVariant(tag) {
-    if (!tag) return '';
-    const attribute = tag.getString('productivebees_gene_attribute');
-    return attribute ? `${attribute}=${tag.getInt('productivebees_gene_value')}` : '';
-}
-
-JEIEvents.subtypes(event => {
-    event.registerInterpreter(Item.of('productivebees:gene').item, stack => jeiGeneVariant(stack.nbt));
-    event.registerInterpreter(Item.of('productivebees:honey_treat').item, stack => {
-        if (!$SearchableHoneyTreat.hasGene(stack)) return '';
-
-        // The order and purity of the genes do not change which traits are present.
-        const variants = new Set();
-        $SearchableHoneyTreat.getGenes(stack).forEach(gene => {
-            const variant = jeiGeneVariant(gene.getCompound('tag'));
-            if (variant) variants.add(variant);
-        });
-        return Array.from(variants).sort().join('|');
-    });
-});
 
 function searchableJeiStack(stack, variantName) {
     return stack.copy().withCount(1).withName(Text.of(stack.getHoverName()).append(' · ').append(variantName));
 }
-
-function addSearchableBeeVariants(event) {
-    const species = new Set();
-    $SearchableBeeFactory.getOrCreateList().values().forEach(bee => {
-        const id = String(bee.getBeeType());
-        if (species.has(id)) return;
-        species.add(id);
-
-        const name = bee.isConfigurable()
-            ? Text.translate('entity.productivebees.' + $SearchableBee.getBeeName(id) + '_bee')
-            : bee.getBeeEntity().getDescription();
-        event.add(searchableJeiStack($SearchableGene.getStack(id, 100), name));
-        event.add(searchableJeiStack($SearchableHoneyTreat.getTypeStack(id, 100), name));
-    });
-
-    $SearchableBeeAttributes.map.forEach((id, attribute) => {
-        $SearchableBeeAttributes.keyMap.get(attribute).forEach((value, translation) => {
-            const gene = $SearchableGene.getStack(id, value, 1, 100);
-            const treat = Item.of('productivebees:honey_treat');
-            $SearchableHoneyTreat.addGene(treat, gene);
-            const trait = Text.translate(translation);
-            event.add(searchableJeiStack(gene, trait));
-            event.add(searchableJeiStack(treat, trait));
-        });
-    });
-}
-
-JEIEvents.addItems(addSearchableBeeVariants);
 
 function addSearchableGTVariants(event) {
     const bacteriaIds = [
