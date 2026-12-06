@@ -658,7 +658,6 @@
     "tooltip.atm9e.circuit.universal": "%s 级通用电路",
     "tooltip.atm9e.circuit.voltage_coil": "%s 级电压线圈",
     "tooltip.atm9e.creative_energy_cube.energize": "需要充能激活",
-    "tooltip.atm9e.generatorgalore_removal": "Generator Galore 将在下次大版本更新中移除，请尽早更换现有发电机。",
     "tooltip.atm9e.golden_egg": "由营养鸡饲料制成",
     "tooltip.atm9e.gt_circuit.advanced_integrated_circuit": "你的第一个 HV 级电路。",
     "tooltip.atm9e.gt_circuit.basic_electronic_circuit": "你的第一个 LV 级电路。",

@@ -1,17 +1,14 @@
-{
+﻿{
   "fmlloader-1.20.1-47.4.10.jar (modloader)": {
     "jarName": "fmlloader-1.20.1-47.4.10.jar (modloader)",
     "modId": "forge",
     "name": "forge",
     "version": "fmlloader-1.20.1-47.4.10.jar"
   },
-  "[Forge] justdirethings-1.1.11.jar": {
-    "jarName": "[Forge] justdirethings-1.1.11.jar",
-    "modId": "justdirethings",
-    "name": "Just Dire Things",
-    "version": "1.1.11",
-    "curseForgeHash": 3921026415,
-    "modrinthHash": "75a2399c213c5ad82881c61ef3ea631bdc4159cf"
+  "!mixinbooter-12.6.jar": {
+    "jarName": "!mixinbooter-12.6.jar",
+    "curseForgeHash": 3791867152,
+    "modrinthHash": "8cf84bcb0ad97038632af3e14fbd9d14f510eb05"
   },
   "Ad-Astra-Giselle-Addon-forge-1.20.1-6.27.jar": {
     "jarName": "Ad-Astra-Giselle-Addon-forge-1.20.1-6.27.jar",
@@ -60,6 +57,14 @@
     "version": "1.6.0.6",
     "curseForgeHash": 2264534518,
     "modrinthHash": "d4aba356b0bc53757973146ec163b8d6410af852"
+  },
+  "AE2-TangibleBookmarks-1.20.1-15.1.0.jar": {
+    "jarName": "AE2-TangibleBookmarks-1.20.1-15.1.0.jar",
+    "modId": "ae2tb",
+    "name": "AE2 Tangible Bookmarks",
+    "version": "15.1.0",
+    "curseForgeHash": 2846090126,
+    "modrinthHash": "5c9331872a220448bb602da6bd72bedd511358e7"
   },
   "ae2ct-1.20.1-1.1.1.jar": {
     "jarName": "ae2ct-1.20.1-1.1.1.jar",
@@ -133,13 +138,13 @@
     "curseForgeHash": 2658997959,
     "modrinthHash": "f7800ebdf666f763f78e49d60d2e83f18fec7666"
   },
-  "alltheleaks-1.1.5-1.20.1-forge.jar": {
-    "jarName": "alltheleaks-1.1.5-1.20.1-forge.jar",
+  "alltheleaks-1.1.6-1.20.1-forge.jar": {
+    "jarName": "alltheleaks-1.1.6-1.20.1-forge.jar",
     "modId": "alltheleaks",
     "name": "All The Leaks",
-    "version": "1.1.5+1.20.1-forge",
-    "curseForgeHash": 3160170455,
-    "modrinthHash": "97cbda479edec6cb12a256f53635a73d182e1433"
+    "version": "1.1.6+1.20.1-forge",
+    "curseForgeHash": 4182339487,
+    "modrinthHash": "e61dfd54696a2feaa836c14cb4f523b5d227d3d1"
   },
   "allthemodium-1.20.1-47.1.25-2.5.8.jar": {
     "jarName": "allthemodium-1.20.1-47.1.25-2.5.8.jar",
@@ -229,13 +234,13 @@
     "curseForgeHash": 3642703755,
     "modrinthHash": "8b37889d94b6c1ae5cd31ddde379a1c323c3c501"
   },
-  "appliede-0.14.3-fix.jar": {
-    "jarName": "appliede-0.14.3-fix.jar",
+  "appliede-0.14.3-fix2.jar": {
+    "jarName": "appliede-0.14.3-fix2.jar",
     "modId": "appliede",
     "name": "AppliedE",
-    "version": "0.14.3-fix",
-    "curseForgeHash": 3992550768,
-    "modrinthHash": "b8e6cb77551ed6da72cf39e950617f709d16ec66"
+    "version": "0.14.3-fix2",
+    "curseForgeHash": 2294935861,
+    "modrinthHash": "598361f3987139ddfdd950ae4ff713b42aa0f7ce"
   },
   "appliedenergistics2-forge-15.4.12.jar": {
     "jarName": "appliedenergistics2-forge-15.4.12.jar",
@@ -245,13 +250,13 @@
     "curseForgeHash": 213803591,
     "modrinthHash": "4e81984691e35c729880a11f72deb52dcc74d41f"
   },
-  "AppliedFlux-1.20-1.3.7-forge.jar": {
-    "jarName": "AppliedFlux-1.20-1.3.7-forge.jar",
+  "AppliedFlux-1.20-1.4.0-forge.jar": {
+    "jarName": "AppliedFlux-1.20-1.4.0-forge.jar",
     "modId": "appflux",
     "name": "AppliedFlux",
-    "version": "1.20-1.3.7-forge",
-    "curseForgeHash": 3960101397,
-    "modrinthHash": "806d240997d5bb90099e2b501d1b2d41d0963abf"
+    "version": "1.20-1.4.0-forge",
+    "curseForgeHash": 2684939008,
+    "modrinthHash": "8f6bcb6b033a659263bd96511d35235951b1134a"
   },
   "Aquaculture-1.20.1-2.5.7.jar": {
     "jarName": "Aquaculture-1.20.1-2.5.7.jar",
@@ -309,13 +314,13 @@
     "curseForgeHash": 3147537475,
     "modrinthHash": "0866c840609d8872e84a4d52bbb2542699e88755"
   },
-  "artifacts-forge-9.5.19.jar": {
-    "jarName": "artifacts-forge-9.5.19.jar",
+  "artifacts-forge-9.5.20.jar": {
+    "jarName": "artifacts-forge-9.5.20.jar",
     "modId": "artifacts",
     "name": "Artifacts",
-    "version": "9.5.19",
-    "curseForgeHash": 530214686,
-    "modrinthHash": "91ab6fc2cc208550f7fc37c43e42eba81eff318e"
+    "version": "9.5.20",
+    "curseForgeHash": 1409549496,
+    "modrinthHash": "b4c61542d49b300b76141a3645dbc472aaa092a2"
   },
   "athena-forge-1.20.1-3.1.2.jar": {
     "jarName": "athena-forge-1.20.1-3.1.2.jar",
@@ -364,6 +369,14 @@
     "version": "0.6.0.73",
     "curseForgeHash": 1668295830,
     "modrinthHash": "a62ed641fe95d9fea041dea8689f5a037aece597"
+  },
+  "betterblockz-0.2.10-1.20.1-forge.jar": {
+    "jarName": "betterblockz-0.2.10-1.20.1-forge.jar",
+    "modId": "betterblockz",
+    "name": "BetterBlockZ",
+    "version": "0.2.10-1.20.1-forge",
+    "curseForgeHash": 1672249295,
+    "modrinthHash": "dea84dc0f2f4aa2b7fcd2a0accb52fa651c09239"
   },
   "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar": {
     "jarName": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
@@ -533,6 +546,14 @@
     "curseForgeHash": 3041669468,
     "modrinthHash": "6f7c0056fece31bf393df450d79482810ed444af"
   },
+  "collapsible_groups-forge-1.20.1-2.0.0-beta6.jar": {
+    "jarName": "collapsible_groups-forge-1.20.1-2.0.0-beta6.jar",
+    "modId": "collapsible_groups",
+    "name": "Collapsible Groups",
+    "version": "2.0.0-beta6",
+    "curseForgeHash": 4162072925,
+    "modrinthHash": "4117e16efed76f70cd149b090711a8fa0c30e15c"
+  },
   "colorfulhearts-forge-1.20.1-4.3.16.jar": {
     "jarName": "colorfulhearts-forge-1.20.1-4.3.16.jar",
     "modId": "colorfulhearts",
@@ -597,13 +618,29 @@
     "curseForgeHash": 2144346557,
     "modrinthHash": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd"
   },
-  "cookingforblockheads-forge-1.20.1-16.0.15.jar": {
-    "jarName": "cookingforblockheads-forge-1.20.1-16.0.15.jar",
+  "cookingforblockheads-forge-1.20.1-16.0.16.jar": {
+    "jarName": "cookingforblockheads-forge-1.20.1-16.0.16.jar",
     "modId": "cookingforblockheads",
     "name": "CookingForBlockheads",
-    "version": "16.0.15",
-    "curseForgeHash": 413349201,
-    "modrinthHash": "fb53bdb2f667f6289ccd97e807a7fbb7ad93c733"
+    "version": "16.0.16",
+    "curseForgeHash": 893248400,
+    "modrinthHash": "bec451505c1173cccb6dcd648d8ccf53d72a95cf"
+  },
+  "copycats-3.0.10+mc.1.20.1-forge.jar": {
+    "jarName": "copycats-3.0.10+mc.1.20.1-forge.jar",
+    "modId": "copycats",
+    "name": "Create: Copycats+",
+    "version": "3.0.10+mc.1.20.1-forge",
+    "curseForgeHash": 4133009662,
+    "modrinthHash": "939d4ca4ac42b93c05a5fb92e629fb8cff060dc9"
+  },
+  "coroutil-forge-1.20.1-1.3.7.jar": {
+    "jarName": "coroutil-forge-1.20.1-1.3.7.jar",
+    "modId": "coroutil",
+    "name": "CoroUtil",
+    "version": "1.20.1-1.3.7",
+    "curseForgeHash": 1380297823,
+    "modrinthHash": "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0"
   },
   "cosmeticarmorreworked-1.20.1-v1a.jar": {
     "jarName": "cosmeticarmorreworked-1.20.1-v1a.jar",
@@ -708,13 +745,13 @@
     "curseForgeHash": 1288931317,
     "modrinthHash": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480"
   },
-  "CyclopsCore-1.20.1-1.22.4.jar": {
-    "jarName": "CyclopsCore-1.20.1-1.22.4.jar",
+  "CyclopsCore-1.20.1-1.22.5.jar": {
+    "jarName": "CyclopsCore-1.20.1-1.22.5.jar",
     "modId": "cyclopscore",
     "name": "Cyclops Core",
-    "version": "1.22.4",
-    "curseForgeHash": 2572336716,
-    "modrinthHash": "50d1c3c139519014e4b93dcef7b9a8f5940c1216"
+    "version": "1.22.5",
+    "curseForgeHash": 829902242,
+    "modrinthHash": "cc9bc5abc9d9a65228a0462577f529ea1d6664a6"
   },
   "DarkModeEverywhere-1.20.1-1.2.5.jar": {
     "jarName": "DarkModeEverywhere-1.20.1-1.2.5.jar",
@@ -740,21 +777,21 @@
     "curseForgeHash": 4225744846,
     "modrinthHash": "12f95fa85c62123140d1962702a97a3bb746bbf5"
   },
-  "deepresonance-1.20-5.0.6.jar": {
-    "jarName": "deepresonance-1.20-5.0.6.jar",
+  "deepresonance-1.20-5.0.8.jar": {
+    "jarName": "deepresonance-1.20-5.0.8.jar",
     "modId": "deepresonance",
     "name": "DeepResonance",
-    "version": "1.20-5.0.6",
-    "curseForgeHash": 4181991785,
-    "modrinthHash": "46e5475e89c8af2fed8331f92d9b19003fe712c6"
+    "version": "1.20-5.0.8",
+    "curseForgeHash": 3252629037,
+    "modrinthHash": "65868f5888bbe7c06b835381761c68a69650280b"
   },
-  "DefaultSettings-1.20.x-4.0.7-Forge.jar": {
-    "jarName": "DefaultSettings-1.20.x-4.0.7-Forge.jar",
-    "modId": "defaultsettings",
-    "name": "DefaultSettings",
-    "version": "4.0.7",
-    "curseForgeHash": 2790675678,
-    "modrinthHash": "787645dd7602ca80face4180d6a3826f8e057a54"
+  "defaultoptions-forge-1.20.1-18.0.5.jar": {
+    "jarName": "defaultoptions-forge-1.20.1-18.0.5.jar",
+    "modId": "defaultoptions",
+    "name": "Default Options",
+    "version": "18.0.5",
+    "curseForgeHash": 4092597210,
+    "modrinthHash": "dddab6a5ff092b4535e9fdfb01e1e011afb90e57"
   },
   "Ding-1.20.1-Forge-1.5.0.jar": {
     "jarName": "Ding-1.20.1-Forge-1.5.0.jar",
@@ -820,13 +857,13 @@
     "curseForgeHash": 256049888,
     "modrinthHash": "602f902ee05e33fd4204f2566949d9f7185406a5"
   },
-  "elevatorid-1.20.1-1.9.1-forge.jar": {
-    "jarName": "elevatorid-1.20.1-1.9.1-forge.jar",
+  "elevatorid-1.20.1-1.9.2-forge.jar": {
+    "jarName": "elevatorid-1.20.1-1.9.2-forge.jar",
     "modId": "elevatorid",
     "name": "Elevator Mod",
-    "version": "1.20.1-1.9.1-forge",
-    "curseForgeHash": 445403790,
-    "modrinthHash": "9117fbb20ce0b3b9abd25e19b3d5987a53be30c9"
+    "version": "1.20.1-1.9.2-forge",
+    "curseForgeHash": 3218159551,
+    "modrinthHash": "5d7a852c1cd78ad1559c64137ac067961ebfa711"
   },
   "elytraslot-forge-6.4.4+1.20.1.jar": {
     "jarName": "elytraslot-forge-6.4.4+1.20.1.jar",
@@ -892,13 +929,29 @@
     "curseForgeHash": 2048846017,
     "modrinthHash": "56c96a8fbe70c601cba19acaea58f4cb325887c9"
   },
-  "entityculling-forge-1.11.3-mc1.20.1.jar": {
-    "jarName": "entityculling-forge-1.11.3-mc1.20.1.jar",
+  "entityculling-forge-1.12.2-mc1.20.1.jar": {
+    "jarName": "entityculling-forge-1.12.2-mc1.20.1.jar",
     "modId": "entityculling",
     "name": "EntityCulling",
-    "version": "1.11.3",
-    "curseForgeHash": 216250924,
-    "modrinthHash": "d3c513e88ef9f5cdd7e27d17d923d4dca69c6d55"
+    "version": "1.12.2",
+    "curseForgeHash": 1669474373,
+    "modrinthHash": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9"
+  },
+  "envirocore-neoforge-1.20.1-3.2.1.jar": {
+    "jarName": "envirocore-neoforge-1.20.1-3.2.1.jar",
+    "modId": "envirocore",
+    "name": "Environmental Core",
+    "version": "3.2.1",
+    "curseForgeHash": 1352117323,
+    "modrinthHash": "2b70d679dcec3cd2f70b54d2bdff725d4d64e31f"
+  },
+  "envirotech-neoforge-1.20.1-3.3.1.jar": {
+    "jarName": "envirotech-neoforge-1.20.1-3.3.1.jar",
+    "modId": "envirotech",
+    "name": "Environmental Tech",
+    "version": "3.3.1",
+    "curseForgeHash": 660919848,
+    "modrinthHash": "c48fa0ed8d001741e924cc71806be9cb0970f424"
   },
   "EpheroLib-1.20.1-FORGE-1.2.0.jar": {
     "jarName": "EpheroLib-1.20.1-FORGE-1.2.0.jar",
@@ -908,21 +961,21 @@
     "curseForgeHash": 1652112087,
     "modrinthHash": "1eca21b906d38321bf60919dd3b12d160e5e6935"
   },
-  "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar": {
-    "jarName": "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar",
+  "EuphoriaPatcher-1.11.2-r5.10-forge.jar": {
+    "jarName": "EuphoriaPatcher-1.11.2-r5.10-forge.jar",
     "modId": "euphoria_patcher",
     "name": "Euphoria Patcher",
-    "version": "1.10.5-r5.9.3-forge",
-    "curseForgeHash": 1271676245,
-    "modrinthHash": "66c44811b2972871aa6855b89c45e05d509efed9"
+    "version": "1.11.2-r5.10-forge",
+    "curseForgeHash": 2123199864,
+    "modrinthHash": "72d8b68374f102859f3188cbebe7bb3d283cdccc"
   },
-  "EvilCraft-1.20.1-1.3.5.jar": {
-    "jarName": "EvilCraft-1.20.1-1.3.5.jar",
+  "EvilCraft-1.20.1-1.3.7.jar": {
+    "jarName": "EvilCraft-1.20.1-1.3.7.jar",
     "modId": "evilcraft",
     "name": "EvilCraft",
-    "version": "1.3.5",
-    "curseForgeHash": 4015277210,
-    "modrinthHash": "64b4ad34896428912952aa9f70f586bafcff3240"
+    "version": "1.3.7",
+    "curseForgeHash": 3042780208,
+    "modrinthHash": "76495d23ede6eb225ad3b140a2cc3f3e3a99681b"
   },
   "Exchangers-1.20.1-3.5.1.jar": {
     "jarName": "Exchangers-1.20.1-3.5.1.jar",
@@ -1076,6 +1129,14 @@
     "curseForgeHash": 3249909183,
     "modrinthHash": "7fcd32221a5a000e28a4522fa219211d7ca69c58"
   },
+  "Forge-justdirethings-1.2.0.jar": {
+    "jarName": "Forge-justdirethings-1.2.0.jar",
+    "modId": "justdirethings",
+    "name": "Just Dire Things",
+    "version": "1.2.0",
+    "curseForgeHash": 2863312852,
+    "modrinthHash": "6d735705c39f3dffaf21b5ab05e5b54e1da89274"
+  },
   "FramedBlocks-9.4.3.jar": {
     "jarName": "FramedBlocks-9.4.3.jar",
     "modId": "framedblocks",
@@ -1180,13 +1241,13 @@
     "curseForgeHash": 505703889,
     "modrinthHash": "ed2158bade0615c90d50474e2cbf0b32b5eeee61"
   },
-  "geckolib-forge-1.20.1-4.8.4.jar": {
-    "jarName": "geckolib-forge-1.20.1-4.8.4.jar",
+  "geckolib-forge-1.20.1-4.8.6.jar": {
+    "jarName": "geckolib-forge-1.20.1-4.8.6.jar",
     "modId": "geckolib",
     "name": "GeckoLib 4",
-    "version": "4.8.4",
-    "curseForgeHash": 3690314662,
-    "modrinthHash": "81982cc287f80ffabb2fd36d22cc95e4255c739d"
+    "version": "4.8.6",
+    "curseForgeHash": 3667957157,
+    "modrinthHash": "ca68c29d37e658d25e4281194b2b94d980268d89"
   },
   "gendustry-1.20.1-1.0.5.jar": {
     "jarName": "gendustry-1.20.1-1.0.5.jar",
@@ -1228,6 +1289,14 @@
     "curseForgeHash": 1634076108,
     "modrinthHash": "60016ea5af55d6ee18e7ab8dcf18825b1867ace2"
   },
+  "gregtechterminals-6.8.5-fix.jar": {
+    "jarName": "gregtechterminals-6.8.5-fix.jar",
+    "modId": "gtceuterminal",
+    "name": "Gregtech Terminals",
+    "version": "6.8.5-fix",
+    "curseForgeHash": 2918179724,
+    "modrinthHash": "50008666d4841d028b5e7104b3d0c8b559468c5e"
+  },
   "gtceu-1.20.1-7.5.3.jar": {
     "jarName": "gtceu-1.20.1-7.5.3.jar",
     "modId": "gtceu",
@@ -1236,21 +1305,13 @@
     "curseForgeHash": 1086363583,
     "modrinthHash": "2e9de016b74826d43f0d4e619a755e8ec0253784"
   },
-  "gtextras-0.21.4.jar": {
-    "jarName": "gtextras-0.21.4.jar",
+  "gtextras-0.45.jar": {
+    "jarName": "gtextras-0.45.jar",
     "modId": "gtextras",
     "name": "GT Extras",
-    "version": "0.21.4",
-    "curseForgeHash": 1563467559,
-    "modrinthHash": "189a40af738a907fee41a2d67bfd319e38a117cf"
-  },
-  "gtpipezcompat-1.20.1-1.0.0.jar": {
-    "jarName": "gtpipezcompat-1.20.1-1.0.0.jar",
-    "modId": "gtpipezcompat",
-    "name": "GT Pipez Compat",
-    "version": "1.0.0",
-    "curseForgeHash": 375947884,
-    "modrinthHash": "a7465d9a6a83ec4c714afdda44ba711a294fef6a"
+    "version": "0.45",
+    "curseForgeHash": 477817856,
+    "modrinthHash": "a5266f0b39b6abea5f4093ecc6517ce7498ebf98"
   },
   "gtworldgenlayers-1.0.0.jar": {
     "jarName": "gtworldgenlayers-1.0.0.jar",
@@ -1284,6 +1345,14 @@
     "curseForgeHash": 2014410536,
     "modrinthHash": "8cd108a78702b271ed62559286f7d7d4b3980e03"
   },
+  "handytoolbox-forge-1.20.1-1.0.1.jar": {
+    "jarName": "handytoolbox-forge-1.20.1-1.0.1.jar",
+    "modId": "handytoolbox",
+    "name": "Handy Toolbox",
+    "version": "1.0.1",
+    "curseForgeHash": 142005268,
+    "modrinthHash": "e51bb58d0ca95845ebb9db3010da7a8244f7faad"
+  },
   "HostileNeuralNetworks-1.20.1-5.3.3.jar": {
     "jarName": "HostileNeuralNetworks-1.20.1-5.3.3.jar",
     "modId": "hostilenetworks",
@@ -1308,13 +1377,13 @@
     "curseForgeHash": 2883883786,
     "modrinthHash": "6e7f110cb4ef9c22bf557cd54248546548d56c66"
   },
-  "ImmersiveConvergence-1.20.1-1.0.0-b96-release.jar": {
-    "jarName": "ImmersiveConvergence-1.20.1-1.0.0-b96-release.jar",
+  "ImmersiveConvergence-1.20.1-1.0.0-b100-release.jar": {
+    "jarName": "ImmersiveConvergence-1.20.1-1.0.0-b100-release.jar",
     "modId": "immersiveconvergence",
     "name": "Immersive Convergence",
-    "version": "1.0.0-b96-release",
-    "curseForgeHash": 1026227438,
-    "modrinthHash": "1a8a850ba46ee18ef78b9d73dba63ad3a922f85e"
+    "version": "1.0.0-b100-release",
+    "curseForgeHash": 221884450,
+    "modrinthHash": "956ecfea430d17b24cb5f045d0498269e3fa727d"
   },
   "ImmersiveEngineering-1.20.1-10.2.0-183.jar": {
     "jarName": "ImmersiveEngineering-1.20.1-10.2.0-183.jar",
@@ -1324,13 +1393,13 @@
     "curseForgeHash": 1984535685,
     "modrinthHash": "b6e403e0e5be1802268be366ad1a7791f07fb793"
   },
-  "immersivefixes-1.8.0.jar": {
-    "jarName": "immersivefixes-1.8.0.jar",
+  "immersivefixes-1.9.0.jar": {
+    "jarName": "immersivefixes-1.9.0.jar",
     "modId": "immersivefixes",
     "name": "ImmersiveFixes",
-    "version": "1.8.0",
-    "curseForgeHash": 2202588078,
-    "modrinthHash": "888945a73572b9d92d128256d6adaabcb6a03f6c"
+    "version": "1.9.0",
+    "curseForgeHash": 390224681,
+    "modrinthHash": "87e9f0c36435023b8f8b7a3c4d0862c3c977cd53"
   },
   "ImmersivePetroleum-1.20.1-4.3.1-36b.jar": {
     "jarName": "ImmersivePetroleum-1.20.1-4.3.1-36b.jar",
@@ -1348,29 +1417,29 @@
     "curseForgeHash": 2520059299,
     "modrinthHash": "2df8bbdbfa832ae1069e5173e58d3f2e0877d854"
   },
-  "IntegratedCrafting-1.20.1-1.4.10.jar": {
-    "jarName": "IntegratedCrafting-1.20.1-1.4.10.jar",
+  "IntegratedCrafting-1.20.1-1.4.11.jar": {
+    "jarName": "IntegratedCrafting-1.20.1-1.4.11.jar",
     "modId": "integratedcrafting",
     "name": "IntegratedCrafting",
-    "version": "1.4.10",
-    "curseForgeHash": 2891225373,
-    "modrinthHash": "8c9864885b2a9ec00a4090c18508173b0e17e459"
+    "version": "1.4.11",
+    "curseForgeHash": 2570610268,
+    "modrinthHash": "818508e806e1cc4ed641f0fc49c572958ed23a05"
   },
-  "IntegratedDynamics-1.20.1-1.31.4.jar": {
-    "jarName": "IntegratedDynamics-1.20.1-1.31.4.jar",
+  "IntegratedDynamics-1.20.1-1.31.5.jar": {
+    "jarName": "IntegratedDynamics-1.20.1-1.31.5.jar",
     "modId": "integrateddynamics",
     "name": "IntegratedDynamics",
-    "version": "1.31.4",
-    "curseForgeHash": 374919067,
-    "modrinthHash": "dc30d83c89aeb2d72b212af220f1ad9505d8d3ff"
+    "version": "1.31.5",
+    "curseForgeHash": 400968217,
+    "modrinthHash": "7f336ec627ee6d13ab1b943a16a07ae2bc9d3091"
   },
-  "IntegratedTerminals-1.20.1-1.7.0.jar": {
-    "jarName": "IntegratedTerminals-1.20.1-1.7.0.jar",
+  "IntegratedTerminals-1.20.1-1.7.2.jar": {
+    "jarName": "IntegratedTerminals-1.20.1-1.7.2.jar",
     "modId": "integratedterminals",
     "name": "IntegratedTerminals",
-    "version": "1.7.0",
-    "curseForgeHash": 4075737789,
-    "modrinthHash": "fd831032380497fdb865a72b618d7f28bc631f0b"
+    "version": "1.7.2",
+    "curseForgeHash": 588059690,
+    "modrinthHash": "6ae57f73c91c209acf8176e5b412d833e094f1dc"
   },
   "IntegratedTunnels-1.20.1-1.10.1.jar": {
     "jarName": "IntegratedTunnels-1.20.1-1.10.1.jar",
@@ -1412,21 +1481,21 @@
     "curseForgeHash": 633801556,
     "modrinthHash": "b1fdcfdd48ac4519ea95cb3b8dbaacc5cf819b20"
   },
-  "irons_lib-1.20.1-2.3.0.jar": {
-    "jarName": "irons_lib-1.20.1-2.3.0.jar",
+  "irons_lib-1.20.1-2.4.0.jar": {
+    "jarName": "irons_lib-1.20.1-2.4.0.jar",
     "modId": "irons_lib",
     "name": "Iron\u0027s Lib",
-    "version": "1.20.1-2.3.0",
-    "curseForgeHash": 2778724687,
-    "modrinthHash": "3a6fecda42c8469580ee82d80c0bedcec775a150"
+    "version": "1.20.1-2.4.0",
+    "curseForgeHash": 4083913840,
+    "modrinthHash": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0"
   },
-  "irons_spellbooks-1.20.1-3.16.3.jar": {
-    "jarName": "irons_spellbooks-1.20.1-3.16.3.jar",
+  "irons_spellbooks-1.20.1-3.16.4.jar": {
+    "jarName": "irons_spellbooks-1.20.1-3.16.4.jar",
     "modId": "irons_spellbooks",
     "name": "Iron\u0027s Spells \u0027n Spellbooks",
-    "version": "1.20.1-3.16.3",
-    "curseForgeHash": 4104012336,
-    "modrinthHash": "726345aa215756bd30b7cf8c338c9ae6bbc59799"
+    "version": "1.20.1-3.16.4",
+    "curseForgeHash": 4080368873,
+    "modrinthHash": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed"
   },
   "item-filters-forge-2001.1.0-build.59.jar": {
     "jarName": "item-filters-forge-2001.1.0-build.59.jar",
@@ -1465,21 +1534,21 @@
     "curseForgeHash": 1522058742,
     "modrinthHash": "9fd902aa2fd1e42fcb04fed1cfe7f6bf1a2e4bea"
   },
-  "jei-1.20.1-forge-15.59.0.210.jar": {
-    "jarName": "jei-1.20.1-forge-15.59.0.210.jar",
+  "jei-1.20.1-forge-15.75.0.244.jar": {
+    "jarName": "jei-1.20.1-forge-15.75.0.244.jar",
     "modId": "jei",
     "name": "Just Enough Items",
-    "version": "15.59.0.210",
-    "curseForgeHash": 2298786945,
-    "modrinthHash": "3bbb49d85ee2f6a236f279816a62f0501d032db3"
+    "version": "15.75.0.244",
+    "curseForgeHash": 3653987096,
+    "modrinthHash": "b937806f542099faf1b8df9b88ab425158a55183"
   },
-  "jei_plus_plus-1.0.9a-1.20.1.jar": {
-    "jarName": "jei_plus_plus-1.0.9a-1.20.1.jar",
-    "modId": "jei_plus_plus",
-    "name": "JEI++",
-    "version": "1.0.9a-1.20.1",
-    "curseForgeHash": 3363913851,
-    "modrinthHash": "37ee20f71ee160e0e09b754ba57c0cfa39545a29"
+  "jeifast-forge-1.20.1-1.0.1.jar": {
+    "jarName": "jeifast-forge-1.20.1-1.0.1.jar",
+    "modId": "jeifast",
+    "name": "JEI Fast Start",
+    "version": "1.0.1",
+    "curseForgeHash": 241768427,
+    "modrinthHash": "9559cfebcedde55a6dd383313d297ac2534d96c9"
   },
   "jmi-forge-1.20.1-0.14-48.jar": {
     "jarName": "jmi-forge-1.20.1-0.14-48.jar",
@@ -1553,10 +1622,10 @@
     "curseForgeHash": 3537653842,
     "modrinthHash": "2019d821bed9071daabed43979433a5473ceee49"
   },
-  "kotlinforforge-4.12.0-all.jar": {
-    "jarName": "kotlinforforge-4.12.0-all.jar",
-    "curseForgeHash": 2392977662,
-    "modrinthHash": "962fdb760409d6d71cbf079235f1ca94e3863a22"
+  "kotlinforforge-4.13.0-all.jar": {
+    "jarName": "kotlinforforge-4.13.0-all.jar",
+    "curseForgeHash": 3906149789,
+    "modrinthHash": "f751c96d858698ddf944cdf45badd0065ddf7e8d"
   },
   "kubejs-forge-2001.6.5-build.26.jar": {
     "jarName": "kubejs-forge-2001.6.5-build.26.jar",
@@ -1630,21 +1699,21 @@
     "curseForgeHash": 3278335348,
     "modrinthHash": "72939caf824d582106b6e06e12efb7bcf35bcd64"
   },
-  "mcjtylib-1.20-8.0.9.jar": {
-    "jarName": "mcjtylib-1.20-8.0.9.jar",
+  "mcjtylib-1.20-8.0.12.jar": {
+    "jarName": "mcjtylib-1.20-8.0.12.jar",
     "modId": "mcjtylib",
     "name": "McJtyLib",
-    "version": "1.20-8.0.9",
-    "curseForgeHash": 3456636743,
-    "modrinthHash": "0bc2e4ed0c4f8a6b4711c5315176e15b147084c2"
+    "version": "1.20-8.0.12",
+    "curseForgeHash": 27557267,
+    "modrinthHash": "b1348111c7f5d9a32c445d67cbea981cd49bbe34"
   },
-  "MCT-ImmersiveTechnology-1.20.1-2.1.0-b7445-release.jar": {
-    "jarName": "MCT-ImmersiveTechnology-1.20.1-2.1.0-b7445-release.jar",
+  "MCT-ImmersiveTechnology-1.20.1-2.1.0-b7457-release.jar": {
+    "jarName": "MCT-ImmersiveTechnology-1.20.1-2.1.0-b7457-release.jar",
     "modId": "immersivetechnology",
     "name": "Immersive Technology",
-    "version": "2.1.0-b7445-release",
-    "curseForgeHash": 1583103774,
-    "modrinthHash": "5f406c494a0d1b376d60d942a50ec38dd31f2337"
+    "version": "2.1.0-b7457-release",
+    "curseForgeHash": 2603827610,
+    "modrinthHash": "2a4de3df3f9fb7006c0c405c7a110c29c3e38db8"
   },
   "Measurements-forge-1.20.1-2.0.1.jar": {
     "jarName": "Measurements-forge-1.20.1-2.0.1.jar",
@@ -1726,6 +1795,14 @@
     "curseForgeHash": 1933232443,
     "modrinthHash": "ae47625db6e72241a4a3791dfdd5bcd5cf2dc05c"
   },
+  "mezz_config-1.20.1-forge-0.7.1.jar": {
+    "jarName": "mezz_config-1.20.1-forge-0.7.1.jar",
+    "modId": "mezz_config",
+    "name": "MezzConfig",
+    "version": "0.7.1",
+    "curseForgeHash": 2253492951,
+    "modrinthHash": "10e5446b633bd264e5e61de8e115f6dac4d8062d"
+  },
   "mifa-forge-1.20.x-1.1.1.jar": {
     "jarName": "mifa-forge-1.20.x-1.1.1.jar",
     "modId": "mifa",
@@ -1774,13 +1851,13 @@
     "curseForgeHash": 3993116548,
     "modrinthHash": "5bdda0781bf9dfb5f992a7aa2bee64d5d3fe0b84"
   },
-  "modernfix-forge-5.27.91+mc1.20.1.jar": {
-    "jarName": "modernfix-forge-5.27.91+mc1.20.1.jar",
+  "modernfix-forge-5.28.9-mc1.20.1.jar": {
+    "jarName": "modernfix-forge-5.28.9-mc1.20.1.jar",
     "modId": "modernfix",
     "name": "ModernFix",
-    "version": "5.27.91+mc1.20.1",
-    "curseForgeHash": 23412440,
-    "modrinthHash": "195d53d299a93c418c90b672c2640b4e41623f96"
+    "version": "5.28.9+mc1.20.1",
+    "curseForgeHash": 3549882755,
+    "modrinthHash": "3bc9424f39067142bea6852c33cd6e88d8e9adf9"
   },
   "modonomicon-1.20.1-forge-1.79.3.jar": {
     "jarName": "modonomicon-1.20.1-forge-1.79.3.jar",
@@ -1821,6 +1898,14 @@
     "version": "2.25.1",
     "curseForgeHash": 3001740257,
     "modrinthHash": "d751153e722a4e014691c83f39f5b07c6ec5333c"
+  },
+  "Myotus-1.20.1-15.1.1.jar": {
+    "jarName": "Myotus-1.20.1-15.1.1.jar",
+    "modId": "myotus",
+    "name": "Myotus",
+    "version": "15.1.1",
+    "curseForgeHash": 638417698,
+    "modrinthHash": "f24907856523397b4294169bfb3a63139c70fe2d"
   },
   "MysticalAgradditions-1.20.1-7.0.12.jar": {
     "jarName": "MysticalAgradditions-1.20.1-7.0.12.jar",
@@ -1877,6 +1962,14 @@
     "version": "1.20.1-1.12.0-forge",
     "curseForgeHash": 2331946843,
     "modrinthHash": "a8589de59cdd8fed9c29610e624063a2990e422b"
+  },
+  "neiaddon-forge-1.20.1-1.4.0.jar": {
+    "jarName": "neiaddon-forge-1.20.1-1.4.0.jar",
+    "modId": "neiaddon",
+    "name": "NEI Features for JEI",
+    "version": "1.4.0",
+    "curseForgeHash": 3158608508,
+    "modrinthHash": "133b4abb081620ed0e6e51748eca9ddbe602771d"
   },
   "netherportalfix-forge-1.20-13.0.1.jar": {
     "jarName": "netherportalfix-forge-1.20-13.0.1.jar",
@@ -2198,13 +2291,13 @@
     "curseForgeHash": 3839877584,
     "modrinthHash": "8d008954747ad6633b85f3ccfa0523807a400e8b"
   },
-  "reliquary-1.20.1-2.0.68.1594.jar": {
-    "jarName": "reliquary-1.20.1-2.0.68.1594.jar",
+  "reliquary-1.20.1-2.0.69.1603.jar": {
+    "jarName": "reliquary-1.20.1-2.0.69.1603.jar",
     "modId": "reliquary",
     "name": "Reliquary",
-    "version": "2.0.68.1594",
-    "curseForgeHash": 284413439,
-    "modrinthHash": "5e662a4151bfaefe191938ca0d92235dfebb8259"
+    "version": "2.0.69.1603",
+    "curseForgeHash": 3801781439,
+    "modrinthHash": "df5669872a58d06efce6ca639dd95c62d6b8b858"
   },
   "resourcefulconfig-forge-1.20.1-2.1.3.jar": {
     "jarName": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
@@ -2222,53 +2315,53 @@
     "curseForgeHash": 4227743239,
     "modrinthHash": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa"
   },
-  "rftoolsbase-1.20-5.0.7.jar": {
-    "jarName": "rftoolsbase-1.20-5.0.7.jar",
+  "rftoolsbase-1.20-5.0.8.jar": {
+    "jarName": "rftoolsbase-1.20-5.0.8.jar",
     "modId": "rftoolsbase",
     "name": "RFToolsBase",
-    "version": "1.20-5.0.7",
-    "curseForgeHash": 1182168522,
-    "modrinthHash": "57e1474cb437337ec78e8cbfd6c10fb6cfc9c829"
+    "version": "1.20-5.0.8",
+    "curseForgeHash": 4251147696,
+    "modrinthHash": "897e1641d7626bd597faadfa14cf0228514d0106"
   },
-  "rftoolsbuilder-1.20-6.0.11.jar": {
-    "jarName": "rftoolsbuilder-1.20-6.0.11.jar",
+  "rftoolsbuilder-1.20-6.0.13.jar": {
+    "jarName": "rftoolsbuilder-1.20-6.0.13.jar",
     "modId": "rftoolsbuilder",
     "name": "RFToolsBuilder",
-    "version": "1.20-6.0.11",
-    "curseForgeHash": 1394102068,
-    "modrinthHash": "e005940d8852356c976f697d3403059b1674b335"
+    "version": "1.20-6.0.13",
+    "curseForgeHash": 3295582500,
+    "modrinthHash": "8ac20a91bd5f78e612f227c67205194e3499d181"
   },
-  "rftoolscontrol-1.20-7.0.4.jar": {
-    "jarName": "rftoolscontrol-1.20-7.0.4.jar",
+  "rftoolscontrol-1.20-7.0.6.jar": {
+    "jarName": "rftoolscontrol-1.20-7.0.6.jar",
     "modId": "rftoolscontrol",
     "name": "RFToolsControl",
-    "version": "1.20-7.0.4",
-    "curseForgeHash": 2151501481,
-    "modrinthHash": "d8f53620b7fefcbbc2577894aff01c50a5a36cd2"
+    "version": "1.20-7.0.6",
+    "curseForgeHash": 1099884088,
+    "modrinthHash": "b2d79765b59ccacb17e9135e8045541e53ad4986"
   },
-  "rftoolspower-1.20-6.0.3.jar": {
-    "jarName": "rftoolspower-1.20-6.0.3.jar",
+  "rftoolspower-1.20-6.0.6.jar": {
+    "jarName": "rftoolspower-1.20-6.0.6.jar",
     "modId": "rftoolspower",
     "name": "RFToolsPower",
-    "version": "1.20-6.0.3",
-    "curseForgeHash": 2593320309,
-    "modrinthHash": "2765d97a2786a657af396aadff7d70e1883a5b23"
+    "version": "1.20-6.0.6",
+    "curseForgeHash": 1685899277,
+    "modrinthHash": "7173cd1449508502e902687bc589db8f42367463"
   },
-  "rftoolsstorage-1.20-5.0.4.jar": {
-    "jarName": "rftoolsstorage-1.20-5.0.4.jar",
+  "rftoolsstorage-1.20-5.0.6.jar": {
+    "jarName": "rftoolsstorage-1.20-5.0.6.jar",
     "modId": "rftoolsstorage",
     "name": "RFToolsStorage",
-    "version": "1.20-5.0.4",
-    "curseForgeHash": 2326363414,
-    "modrinthHash": "31e849a02e0ef567a8907c7633b9aff6e96b4864"
+    "version": "1.20-5.0.6",
+    "curseForgeHash": 1453268321,
+    "modrinthHash": "cb6902017100d69c500c4fb7b50f5c25d23287a3"
   },
-  "rftoolsutility-1.20-6.0.7.jar": {
-    "jarName": "rftoolsutility-1.20-6.0.7.jar",
+  "rftoolsutility-1.20-6.0.10.jar": {
+    "jarName": "rftoolsutility-1.20-6.0.10.jar",
     "modId": "rftoolsutility",
     "name": "RFToolsUtility",
-    "version": "1.20-6.0.7",
-    "curseForgeHash": 2250231456,
-    "modrinthHash": "b7457e76fb853ed95fc4df9ad232d2e8ccb560c1"
+    "version": "1.20-6.0.10",
+    "curseForgeHash": 2032458070,
+    "modrinthHash": "dacbf3006425dde804f9d591996b6e9dcaac2065"
   },
   "rhino-forge-2001.2.3-build.10.jar": {
     "jarName": "rhino-forge-2001.2.3-build.10.jar",
@@ -2403,13 +2496,13 @@
     "curseForgeHash": 3477473770,
     "modrinthHash": "f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0"
   },
-  "sophisticatedbackpacks-1.20.1-3.26.20.2248.jar": {
-    "jarName": "sophisticatedbackpacks-1.20.1-3.26.20.2248.jar",
+  "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar": {
+    "jarName": "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
     "modId": "sophisticatedbackpacks",
     "name": "Sophisticated Backpacks",
-    "version": "3.26.20.2248",
-    "curseForgeHash": 2314152486,
-    "modrinthHash": "09f0e3093ab5fcc0f2f7b0e962c2b80c01003f59"
+    "version": "3.26.22.2264",
+    "curseForgeHash": 4197137851,
+    "modrinthHash": "0942539932930b2f3ccf2e42cdbe5aad6dd1a7fd"
   },
   "sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193.jar": {
     "jarName": "sophisticatedbackpackscreateintegration-1.20.1-0.1.13.193.jar",
@@ -2419,29 +2512,29 @@
     "curseForgeHash": 4107514048,
     "modrinthHash": "e3ea1cefc51fe66d8225a3d2e3d3a97986b3359d"
   },
-  "sophisticatedcore-1.20.1-1.5.30.2465.jar": {
-    "jarName": "sophisticatedcore-1.20.1-1.5.30.2465.jar",
+  "sophisticatedcore-1.20.1-1.5.42.2509.jar": {
+    "jarName": "sophisticatedcore-1.20.1-1.5.42.2509.jar",
     "modId": "sophisticatedcore",
     "name": "Sophisticated Core",
-    "version": "1.5.30.2465",
-    "curseForgeHash": 2123891675,
-    "modrinthHash": "a0fcc390565dd31c7cca958f73e81e79d22a3c5a"
+    "version": "1.5.42.2509",
+    "curseForgeHash": 1354501311,
+    "modrinthHash": "9e7eff323116c0fe976f929a0397a7836cb50120"
   },
-  "sophisticatedstorage-1.20.1-1.5.15.2220.jar": {
-    "jarName": "sophisticatedstorage-1.20.1-1.5.15.2220.jar",
+  "sophisticatedstorage-1.20.1-1.5.25.2254.jar": {
+    "jarName": "sophisticatedstorage-1.20.1-1.5.25.2254.jar",
     "modId": "sophisticatedstorage",
     "name": "Sophisticated Storage",
-    "version": "1.5.15.2220",
-    "curseForgeHash": 2133337487,
-    "modrinthHash": "d592e3282234da7b6ab73cc0b12f1e0eda2da067"
+    "version": "1.5.25.2254",
+    "curseForgeHash": 3701631843,
+    "modrinthHash": "7694304a5d3659e4c4491f37aba5b21968db0464"
   },
-  "sophisticatedstoragecreateintegration-1.20.1-0.1.26.245.jar": {
-    "jarName": "sophisticatedstoragecreateintegration-1.20.1-0.1.26.245.jar",
+  "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar": {
+    "jarName": "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar",
     "modId": "sophisticatedstoragecreateintegration",
     "name": "Sophisticated Storage Create Integration",
-    "version": "0.1.26.245",
-    "curseForgeHash": 1507250507,
-    "modrinthHash": "13957c204ebe5e841a62b6b0dbe53debd69e8e93"
+    "version": "0.1.29.261",
+    "curseForgeHash": 1437259887,
+    "modrinthHash": "91716fd5db74ad79c646379fabf9c3cfc55993f3"
   },
   "soulplied_energistics_backport_forge_1.20.1-1.20.1-1.0.4.jar": {
     "jarName": "soulplied_energistics_backport_forge_1.20.1-1.20.1-1.0.4.jar",
@@ -2483,21 +2576,21 @@
     "curseForgeHash": 3016368264,
     "modrinthHash": "f80f9eed728966adcfbcc848633e789645057281"
   },
-  "supermartijn642corelib-1.1.26a-forge-mc1.20.1.jar": {
-    "jarName": "supermartijn642corelib-1.1.26a-forge-mc1.20.1.jar",
+  "supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar": {
+    "jarName": "supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar",
     "modId": "supermartijn642corelib",
     "name": "SuperMartijn642\u0027s Core Lib",
-    "version": "1.1.26+a",
-    "curseForgeHash": 2065580327,
-    "modrinthHash": "60137bb03fe7dec06dad5ad88d729e993c619df4"
+    "version": "1.1.26+b",
+    "curseForgeHash": 845782384,
+    "modrinthHash": "eaf6aab4c1168d3ed93f182c2974b0ac08e3f789"
   },
-  "supplementaries-1.20-3.1.44-forge.jar": {
-    "jarName": "supplementaries-1.20-3.1.44-forge.jar",
+  "supplementaries-1.20-3.1.45-forge.jar": {
+    "jarName": "supplementaries-1.20-3.1.45-forge.jar",
     "modId": "supplementaries",
     "name": "Supplementaries",
-    "version": "1.20-3.1.44",
-    "curseForgeHash": 3476983534,
-    "modrinthHash": "01e9bd4c264c6e04c7613095438bf0eee657b16f"
+    "version": "1.20-3.1.45",
+    "curseForgeHash": 29666819,
+    "modrinthHash": "cca362c149570e3926aac82be199d66aaf94928a"
   },
   "TConstruct-1.20.1-3.12.1.231.jar": {
     "jarName": "TConstruct-1.20.1-3.12.1.231.jar",
@@ -2675,13 +2768,13 @@
     "curseForgeHash": 3512681919,
     "modrinthHash": "cb05a6adb2089d9e63f52ea7e98c12eaf28d564c"
   },
-  "UtilitiX-1.20.1-0.8.28.jar": {
-    "jarName": "UtilitiX-1.20.1-0.8.28.jar",
+  "UtilitiX-1.20.1-0.8.29.jar": {
+    "jarName": "UtilitiX-1.20.1-0.8.29.jar",
     "modId": "utilitix",
     "name": "UtilitiX",
-    "version": "1.20.1-0.8.28",
-    "curseForgeHash": 2618170169,
-    "modrinthHash": "523f9a5daef36da74d28426109bcf2a1be47cf5e"
+    "version": "1.20.1-0.8.29",
+    "curseForgeHash": 675074913,
+    "modrinthHash": "13b622506185fd3c1eb23a555f881da58b67a2ac"
   },
   "valhelsia_core-forge-1.20.1-1.1.2.jar": {
     "jarName": "valhelsia_core-forge-1.20.1-1.1.2.jar",
@@ -2690,6 +2783,14 @@
     "version": "1.1.2",
     "curseForgeHash": 3501322756,
     "modrinthHash": "5e88feef805d15ffbe3c0918f53d6ed213a7dc6a"
+  },
+  "valkyrielib-neoforge-1.20.1-3.2.1.jar": {
+    "jarName": "valkyrielib-neoforge-1.20.1-3.2.1.jar",
+    "modId": "valkyrielib",
+    "name": "ValkyrieLib",
+    "version": "3.2.1",
+    "curseForgeHash": 355923914,
+    "modrinthHash": "fa00d8ec1f9aa2dc820fefe675f02ade6419ff3f"
   },
   "villagertools-1.20.1-1.0.3.jar": {
     "jarName": "villagertools-1.20.1-1.0.3.jar",
@@ -2706,6 +2807,14 @@
     "version": "3.0.1",
     "curseForgeHash": 500601815,
     "modrinthHash": "2b5b4e5e366c38f961e931f12b66d328b560e66f"
+  },
+  "watut-forge-1.20.1-1.2.3.jar": {
+    "jarName": "watut-forge-1.20.1-1.2.3.jar",
+    "modId": "watut",
+    "name": "What Are They Up To",
+    "version": "1.20.1-1.2.3",
+    "curseForgeHash": 3519258904,
+    "modrinthHash": "d376debf1f96f37dbedf56919baeb7da2dcef9ab"
   },
   "waystones-forge-1.20.1-14.1.21.jar": {
     "jarName": "waystones-forge-1.20.1-14.1.21.jar",
@@ -2731,13 +2840,13 @@
     "curseForgeHash": 2736596712,
     "modrinthHash": "e5c31395e10d9e858ca1fde42d35113945bfb658"
   },
-  "xnet-1.20-6.1.7.jar": {
-    "jarName": "xnet-1.20-6.1.7.jar",
+  "xnet-1.20-6.1.9.jar": {
+    "jarName": "xnet-1.20-6.1.9.jar",
     "modId": "xnet",
     "name": "XNet",
-    "version": "1.20-6.1.7",
-    "curseForgeHash": 576011508,
-    "modrinthHash": "588bf894199e7573af3f7258e1582774fa0cc8f4"
+    "version": "1.20-6.1.9",
+    "curseForgeHash": 2624515755,
+    "modrinthHash": "f59b5287d0ad67cf019f202ec079bffc5a1316c5"
   },
   "xnetgases-1.20.1-5.1.4.jar": {
     "jarName": "xnetgases-1.20.1-5.1.4.jar",
@@ -2762,5 +2871,8 @@
     "version": "1.20.1-2.1.48",
     "curseForgeHash": 1259600739,
     "modrinthHash": "d60df80acecc27e20401065a252773f86b08e9de"
+  },
+  "GTCEuM Indicators-1.1.0b.zip (resourcepack)": {
+    "jarName": "GTCEuM Indicators-1.1.0b.zip (resourcepack)"
   }
 }

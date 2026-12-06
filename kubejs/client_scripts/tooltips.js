@@ -352,8 +352,6 @@ ItemEvents.tooltip(allthemods => {
   allthemods.add('sophisticatedstorage:limited_barrel_3', [Text.translate('tooltip.atm9e.sophisticatedstorage.wood_change')])
   allthemods.add('sophisticatedstorage:limited_barrel_4', [Text.translate('tooltip.atm9e.sophisticatedstorage.wood_change')])
   
-  //PHASING OUT FOR REMOVAL
-  allthemods.add(/^generatorgalore:.*/, [Text.translate('tooltip.atm9e.generatorgalore_removal').red()])
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9.

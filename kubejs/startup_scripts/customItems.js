@@ -269,7 +269,7 @@ StartupEvents.registry('item', allthemods => {
     allthemods.create('gtceu:thorium_quad')
         .displayName('Quad Thorium Fuel Cell')
         //.rarity('RARE')
-        .tooltip(Text.translate('item.gtceu.thorium_quad.tooltip'))    
+        .tooltip(Text.translate('item.gtceu.thorium_quad.tooltip'))
 
     allthemods.create('gtceu:thorium_berkelium_single')
         .displayName('Single Thorium Berkelium Fuel Cell')

@@ -658,7 +658,6 @@
     "tooltip.atm9e.circuit.universal": "%s-Tier Universal Circuit",
     "tooltip.atm9e.circuit.voltage_coil": "%s-Tier Voltage Coil",
     "tooltip.atm9e.creative_energy_cube.energize": "Needs to be Energized",
-    "tooltip.atm9e.generatorgalore_removal": "Generator Galore will be removed in the next major update, replace existing generators until then.",
     "tooltip.atm9e.golden_egg": "Created from Nutritious Chicken Feed",
     "tooltip.atm9e.gt_circuit.advanced_integrated_circuit": "Your first HV circuit.",
     "tooltip.atm9e.gt_circuit.basic_electronic_circuit": "Your first LV circuit.",
