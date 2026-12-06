@@ -2452,7 +2452,7 @@ const materials = [
     new MaterialDef('beryllium_copper').ingot().fluid().color(0xC27A4E).iconSet('METALLIC').formula('Cu6Be').components('6x copper, 1x beryllium').noSmelting().materialsBasic()
         .blast({ temp: COIL_TEMPS.NICHROME, eut: EV, duration: 800 }),
 
-    new MaterialDef('bismuth_gold').ingot().fluid().color(0xE6BC86).iconSet('SHINY').formula('Au3Bi').components('3x gold, 1x bismuth').noSmelting()
+    new MaterialDef('bismuth_gold').ingot().fluid().color(0xE6BC86).iconSet('SHINY').formula('Au3Bi').components('3x gold, 1x bismuth')
         .blast({ temp: COIL_TEMPS.KANTHAL, eut: HV, duration: 600 }),
 
     new MaterialDef('dry_ice').dust().color(0xD3E6EF).iconSet('DULL').formula('CO2').components('1x carbon, 2x oxygen').noDecomp()

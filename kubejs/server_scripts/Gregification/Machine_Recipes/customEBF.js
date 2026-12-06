@@ -102,13 +102,6 @@ ServerEvents.recipes(allthemods => {
 
     addEBF('2x #forge:dusts/indium_hydroxide', null, '1x gtceu:indium_iii_oxide_dust', 'gtceu:steam 3000', COIL_TEMPS.HSS_G, 300, IV, 1, 'indium_oxide_calcination');
 
-    allthemods.recipes.gtceu.electric_blast_furnace('gregification:smelting/bismuth_gold')
-        .itemInputs('#forge:dusts/bismuth_gold')
-        .outputFluids('gtceu:bismuth_gold 144')
-        .duration(600)
-        .blastFurnaceTemp(COIL_TEMPS.KANTHAL)
-        .EUt(HV);
-
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:smelting/allthemodium_ingot')
         .notConsumable('forbidden_arcanus:artisan_relic')
         .itemInputs('#forge:dusts/allthemodium')
