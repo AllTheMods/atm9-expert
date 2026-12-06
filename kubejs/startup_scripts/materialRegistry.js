@@ -2446,10 +2446,10 @@ const materials = [
 
     new MaterialDef('titanium_gold').dust().color(0xCDB36B).iconSet('SHINY').formula('Ti3Au').components('3x titanium, 1x gold'),
 
-    new MaterialDef('vitallium').ingot().fluid().color(0x8F9CB0).iconSet('SHINY').formula('Co5Cr2Mo').components('5x cobalt, 2x chromium, 1x molybdenum').noSmelting().materialsBasic()
+    new MaterialDef('vitallium').ingot().fluid().color(0x8F9CB0).iconSet('SHINY').formula('Co5Cr2Mo').components('5x cobalt, 2x chromium, 1x molybdenum').materialsBasic()
         .blast({ temp: COIL_TEMPS.HSS_G, eut: IV, duration: 1600 }),
 
-    new MaterialDef('beryllium_copper').ingot().fluid().color(0xC27A4E).iconSet('METALLIC').formula('Cu6Be').components('6x copper, 1x beryllium').noSmelting().materialsBasic()
+    new MaterialDef('beryllium_copper').ingot().fluid().color(0xC27A4E).iconSet('METALLIC').formula('Cu6Be').components('6x copper, 1x beryllium').materialsBasic()
         .blast({ temp: COIL_TEMPS.NICHROME, eut: EV, duration: 800 }),
 
     new MaterialDef('bismuth_gold').ingot().fluid().color(0xE6BC86).iconSet('SHINY').formula('Au3Bi').components('3x gold, 1x bismuth')
