@@ -70,12 +70,15 @@ ServerEvents.recipes(allthemods => {
         .duration(duration)
         .EUt(eut);
     */
+    /*
     allthemods.recipes.gtceu.electrolyzer('gregification:mixed_gem/calcium_electrolysis')
-        .itemInputs('4x #forge:dusts/calcium_chloride')
-        .itemOutputs('2x gtceu:calcium_dust')
-        .outputFluids('gtceu:chlorine 4000')
+        .itemInputs('3x #forge:dusts/calcium_chloride')
+        .itemOutputs('gtceu:calcium_dust')
+        .outputFluids('gtceu:chlorine 2000')
+        .circuit(3)
         .duration(duration)
         .EUt(eut);
+    */
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

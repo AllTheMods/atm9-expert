@@ -18,6 +18,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids(['#forge:sulfur_dioxide 8000', '#forge:oxygen 8000', '#forge:hydrogen_peroxide 4000'])
         .outputFluids('gtceu:peroxodisulfuric_acid 4000')
         .duration(Duration)
+        .circuit(7)
         .EUt(EUMoon);
 
     //indium

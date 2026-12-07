@@ -541,6 +541,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:sulfuric_acid 6000')
         .itemOutputs('4x gtceu:indium_hydroxide_dust', '6x gtceu:sodium_sulfate_dust')
         .outputFluids('gtceu:hydrogen 12000')
+        .circuit(11)
         .duration(400)
         .EUt(IV);
         

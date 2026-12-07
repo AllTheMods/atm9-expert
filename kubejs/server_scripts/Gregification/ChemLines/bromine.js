@@ -55,13 +55,10 @@ ServerEvents.recipes(allthemods => {
         .duration(durationComplex)
         .EUt(EUComplex);
 
-    allthemods.recipes.gtceu.distillation_tower('gregification:sea_brine/steam_distill')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:sea_brine/steam_distill')
         .inputFluids('#forge:crude_bromine_solution 12000', '#forge:steam 6000')
         .itemOutputs('2x gtceu:salt_dust')
-        .outputFluids(
-            'gtceu:bromine 4000',
-            'gtceu:hydrochloric_acid 8000'
-        )
+        .outputFluids('gtceu:bromine 4000', 'gtceu:hydrochloric_acid 8000')
         .duration(durationComplex)
         .EUt(EUComplex);
 });
