@@ -95,6 +95,18 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove(rodRemoval);
 
 
+    let tinkerRemovals = [];
+    let tinkerMats = ['allthemodium', 'vibranium', 'unobtainium'];
+    let tinkerItem = ['pick', 'axe', 'shovel', 'hoe', 'sword', 'helmet', 'chestplate', 'leggings', 'boots'];
+    tinkerMats.forEach(function (mat) {
+        tinkerItem.forEach(function (item) {
+            tinkerRemovals.push(`allthemodium:smeltery/melting/salvage/${mat}/${mat}_from_${item}`);
+        });
+    });
+    allthemods.remove(tinkerRemovals);
+    
+    
+
     const colors = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black'];
     colors.forEach(function (color) {
         removeColored.push(`botanypots:botanypots/crafting/${color}_terracotta_botany_pot`);
@@ -196,7 +208,34 @@ ServerEvents.recipes(allthemods => {
     ]
 
     const moreRemovals = [
-        'pneumaticcraft:pressure_gauge',
+        'mekanism:processing/osmium/ingot/from_ore_smelting',
+        'create:smelting/osmium_ingot_from_crushed',
+        'mekanism:processing/osmium/ingot/from_raw_smelting',
+        'create:smelting/ingot_osmium_compat_mekanism',
+
+        'create:blasting/ingot_osmium_compat_mekanism',
+        'mekanism:processing/osmium/ingot/from_dust_blasting',
+        'create:blasting/osmium_ingot_from_crushed',
+        'mekanism:processing/osmium/ingot/from_raw_blasting',
+        'alltheores:osmium_ingot_from_ore_blasting',
+
+        'enderio:smelting/mekanism/processing/osmium/ingot/from_ore_smelting',
+        'enderio:smelting/mekanism/processing/osmium/ingot/from_raw_smelting',
+        'enderio:smelting/create/smelting/ingot_osmium_compat_mekanism',
+
+        'alltheores:mek_processing/iridium/ingot/from_dust_blasting',
+        'alltheores:iridium_ingot_from_ore_blasting',
+        'alltheores:iridium_ingot_from_raw_blasting',
+
+        'alltheores:iridium_ingot_from_raw',
+        'alltheores:iridium_ingot_from_dust',
+        'alltheores:iridium_ingot_from_ore',
+
+        'enderio:smelting/alltheores/iridium_ingot_from_raw',
+        'enderio:smelting/alltheores/iridium_ingot_from_ore',
+        'enderio:smelting/alltheores/iridium_ingot_from_dust',
+
+        'pneumaticcraft:pressure_gauge', 'tombstone:book_of_recycling',
         'mekanism:antiprotonic_nucleosynthesizer', 'mekanism:pigment_extractor', 'mekanism:resistive_heater', 'mekanism:control_circuit/basic',        
         'mekanism:processing/refined_obsidian/dust/from_obsidian_dust', 'mekanism:control_circuit/advanced', 'mekanism:control_circuit/elite', 'mekanism:control_circuit/ultimate',
         'mekanism:metallurgic_infusing/alloy/infused', 'mekanism:metallurgic_infusing/alloy/reinforced', 'mekanism:metallurgic_infusing/alloy/atomic',

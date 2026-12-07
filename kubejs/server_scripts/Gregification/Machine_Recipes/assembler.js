@@ -565,7 +565,8 @@ ServerEvents.recipes(allthemods => {
         null,
         "quarryplus:flex_marker",
         EV,
-        600
+        600,
+        8
     );
 
     //placer
