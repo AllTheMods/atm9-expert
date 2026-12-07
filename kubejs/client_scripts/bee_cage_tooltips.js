@@ -41,7 +41,7 @@ ItemEvents.tooltip(event => {
                 return;
             }
 
-            text.set(0, Text.empty().append(cageName).append(' (').append(beeName).append(')').withStyle(title.getStyle()));
+            text.set(0, Text.empty().append(cageName).append(' (').append(beeName).append(')').setStyle(title.getStyle()));
         });
     });
 });
