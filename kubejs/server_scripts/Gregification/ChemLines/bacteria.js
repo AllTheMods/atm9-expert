@@ -20,7 +20,7 @@ ServerEvents.recipes(allthemods => {
         },*/
 
     const bacteriaChainStrains = [
-        { nbt: 'PichiaPastoris', name: 'Pichia Pastoris', parent: 'Escherichia coli' },
+        { nbt: 'PichiaPastoris', name: 'Pichia Pastoris', sampleName: 'Pichia pastoris', parent: 'Escherichia coli' },
         { nbt: 'ApisSymbiont', name: 'Apis Symbiont', parent: 'Mycorrhizal Symbiont Strain' },
         { nbt: 'Saccharomyces', name: 'Saccharomyces cerevisiae', parent: '' },
         { nbt: 'Methanogenesis', name: 'Methanogenesis Dominus', parent: 'Saccharomyces cerevisiae' },
@@ -45,7 +45,7 @@ ServerEvents.recipes(allthemods => {
         const nbtTag = `{bacteriaSpecies:"${strain.nbt}"}`;
 
         return {
-            base: Item.of('gtceu:bacteria_gene_sample', `{bacteriaSpecies:"${strain.nbt}",speciesName:"${strain.name}",parentName:"${strain.parent}",parent2Name:""}`).strongNBT(),
+            base: Item.of('gtceu:bacteria_gene_sample', `{bacteriaSpecies:"${strain.nbt}",speciesName:"${strain.sampleName || strain.name}",parentName:"${strain.parent}",parent2Name:""}`).strongNBT(),
 
             seedCulture: Item.of('gtceu:bacteria_seed_dust', nbtTag)
                 .withName(Text.of(`${strain.name} Seed Culture`).green()).strongNBT(),
