@@ -17,7 +17,7 @@ ServerEvents.recipes(allthemods => {
     };
 
     
-    const react = (name, inputs, gas, gasAmount, count, eut, duration, id, program) => {
+    const react = (name, inputs, gas, gasAmount, count, eut, duration, program, id) => {
         let r = allthemods.recipes.gtceu.large_chemical_reactor(id || `gregification:reacting/${name}`)
             .itemInputs(dusts(inputs))
             .inputFluids(`#forge:${gas} ${gasAmount}`)
@@ -33,7 +33,7 @@ ServerEvents.recipes(allthemods => {
     mix('bismuth_antimony_telluride', { bismuth: 1, antimony: 1, tellurium: 3 }, 5, IV, 200);
     mix('tungsten_diselenide', { tungsten: 1, selenium: 2 }, 3, IV, 200);
     mix('indium_selenide', { indium: 1, selenium: 1 }, 2, EV, 200);
-    mix('cadmium_zinc_telluride', { cadmium: 1, zinc: 1, tellurium: 2 }, 4, LuV, 200);
+    mix('cadmium_zinc_telluride', { cadmium: 1, zinc: 1, tellurium: 2 }, 4, LuV, 200, 2);
     mix('zirconium_diboride', { zirconium: 1, boron: 2 }, 3, IV, 200);
     mix('cobalt_iron_boride', { cobalt: 1, iron: 1, boron: 1 }, 3, IV, 200);
     mix('chromium_disilicide', { chromium: 1, silicon: 2 }, 3, EV, 200);
@@ -48,16 +48,16 @@ ServerEvents.recipes(allthemods => {
     
     react('magnesium_oxide', { magnesium: 1 }, 'oxygen', 1000, 2, EV, 100);
     react('vanadium_dioxide', { vanadium: 1 }, 'oxygen', 2000, 3, EV, 200);
-    react('zirconium_dioxide', { zirconium: 1 }, 'oxygen', 2000, 3, EV, 200);
+    react('zirconium_dioxide', { zirconium: 1 }, 'oxygen', 2000, 3, EV, 200, 3);
     react('ruthenium_dioxide', { ruthenium: 1 }, 'oxygen', 2000, 3, IV, 200);
-    react('iridium_dioxide', { iridium: 1 }, 'oxygen', 2000, 3, IV, 200, 'gregification:pgm/iridium_oxidize');
-    react('aluminium_nitride', { aluminium: 1 }, 'nitrogen', 1000, 2, EV, 200);
+    //react('iridium_dioxide', { iridium: 1 }, 'oxygen', 2000, 3, IV, 200, null, 'gregification:pgm/iridium_oxidize');
+    react('aluminium_nitride', { aluminium: 1 }, 'nitrogen', 1000, 2, EV, 200, 1);
     react('titanium_nitride', { titanium: 1 }, 'nitrogen', 1000, 2, EV, 200);
-    react('gallium_nitride', { gallium: 1 }, 'nitrogen', 1000, 2, IV, 200);
+    react('gallium_nitride', { gallium: 1 }, 'nitrogen', 1000, 2, IV, 200,1 );
     react('lithium_niobate', { lithium: 1, niobium: 1 }, 'oxygen', 3000, 5, IV, 300);
-    react('zirconium_titanate', { zirconium: 1, titanium: 1 }, 'oxygen', 4000, 6, IV, 300);
+    react('zirconium_titanate', { zirconium: 1, titanium: 1 }, 'oxygen', 4000, 6, IV, 300, 1);
     react('barium_titanate', { barium: 1, titanium: 1 }, 'oxygen', 3000, 5, IV, 300);
-    react('gadolinium_zirconate', { gadolinium: 2, zirconium: 2 }, 'oxygen', 7000, 11, LuV, 400);
+    react('gadolinium_zirconate', { gadolinium: 2, zirconium: 2 }, 'oxygen', 7000, 11, LuV, 400, 2);
     react('gadolinium_oxysulfide', { gadolinium: 2, sulfur: 1 }, 'oxygen', 2000, 5, LuV, 300);
     react('gadolinium_iron_garnet', { gadolinium: 3, iron: 5 }, 'oxygen', 12000, 20, LuV, 500);
     react('gadolinium_gallium_garnet', { gadolinium: 3, gallium: 5 }, 'oxygen', 12000, 20, LuV, 500);
@@ -82,7 +82,7 @@ ServerEvents.recipes(allthemods => {
 
     // ---------- SoC dusts (register indium_gallium_arsenide and aluminium_gallium_nitride first) ----------
     mix('indium_gallium_arsenide', { indium: 1, gallium: 1, arsenic: 2 }, 4, LuV, 200);
-    react('aluminium_gallium_nitride', { aluminium: 1, gallium: 1 }, 'nitrogen', 2000, 4, LuV, 200);
+    react('aluminium_gallium_nitride', { aluminium: 1, gallium: 1 }, 'nitrogen', 2000, 4, LuV, 200, 2);
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

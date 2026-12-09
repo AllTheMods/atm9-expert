@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "features": [
+    "kubejs:moon_aeronos_patch",
+    "kubejs:moon_strophar_patch"
+  ],
+  "step": "vegetal_decoration"
+}

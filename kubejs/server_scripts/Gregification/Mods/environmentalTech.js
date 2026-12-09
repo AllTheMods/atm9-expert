@@ -189,6 +189,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.assembler('gregification:envirotech/structure_panel')
         .itemInputs([structural, '4x #forge:plates/compressed_iron', '4x #forge:screws/manasteel'])
         .itemOutputs('envirocore:structure_panel')
+        .circuit(6)
         .duration(600)
         .EUt(LV)
 
@@ -210,6 +211,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs([structural, 'gtceu:lv_output_bus', '6x #forge:plates/compressed_iron', '4x #forge:screws/manasteel'])
         .inputFluids(solder)
         .itemOutputs('envirocore:item_output')
+        .circuit(2)
         .duration(600)
         .EUt(LV)
 

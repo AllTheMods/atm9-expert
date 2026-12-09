@@ -56,6 +56,15 @@ ServerEvents.recipes(allthemods => {
         1
     );
 
+    addPC(
+        '#forge:hot_ingots/signalum',
+        'alltheores:signalum_ingot',
+        null,
+        null,
+        1,
+        1
+    );
+
     //compressed iron block
     addPC(
         '4x #forge:storage_blocks/iron',

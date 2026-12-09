@@ -80,7 +80,8 @@ ServerEvents.recipes(allthemods => {
         'gtceu:soldering_alloy 144',
         'gtceu:network_casing',
         MV, // MV Voltage
-        600  // 30 Seconds
+        600,  // 30 Seconds
+        null,8
     );
 		
 	//ae2 controller

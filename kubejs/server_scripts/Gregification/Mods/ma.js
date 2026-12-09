@@ -194,7 +194,8 @@ ServerEvents.recipes(allthemods => {
         }
     )
 
-    let  Clostridium = Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"Clostridium"}').strongNBT();
+    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
+    let  Clostridium = colonyIn('Clostridium');
 
     allthemods.recipes.gtceu.mixer(`allthemods:gregification/assembler/red_fertilizer_x4`)
         .itemInputs(Clostridium, '#forge:dusts/phosphorus_pentoxide', '#forge:dusts/calcium_nitrate', '#forge:dusts/thallium_sulfate', '#forge:dusts/potassium_carbonate')

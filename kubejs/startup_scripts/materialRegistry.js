@@ -2272,7 +2272,7 @@ const materials = [
     new MaterialDef('neodymium_dysprosium_dopant').dust().color(0x9C8A62).iconSet('METALLIC').components('3x neodymium, 1x dysprosium').formula('Nd3Dy').noDecomp(),
     new MaterialDef('neodymium_terbium_dysprosium_dopant').dust().color(0x7E8F7A).iconSet('METALLIC').components('2x neodymium, 1x terbium, 1x dysprosium').formula('Nd2TbDy').noDecomp(),
     new MaterialDef('neodymium_rare_earth_dopant').dust().color(0xA48C7E).iconSet('METALLIC').components('2x neodymium, 1x praseodymium, 1x promethium, 1x terbium, 1x dysprosium').formula('Nd2PrPmTbDy').noDecomp(),
-    new MaterialDef('artificial_cerebrospinal_fluid').fluid().color(0xA8D8E8).iconSet(GTMaterialIconSet.FLUID).formula('Na2KCaMgC6H28O12').components('2x sodium, 1x potassium, 1x calcium, 1x magnesium, 2x glycerol, 6x distilled_water'),
+    new MaterialDef('artificial_cerebrospinal_fluid').fluid().color(0xA8D8E8).iconSet(GTMaterialIconSet.FLUID).formula('2Na2KCaMgC6H28O12').components('2x sodium, 2x potassium, 1x calcium, 1x magnesium, 2x glycerol, 6x distilled_water').noDecomp(),
 
     new MaterialDef('bacteria_seed').dust().color(0xFFFFFF).iconSet('bacteria_seed')
         .unify({ dustTiny: true, dustSmall: true }),
