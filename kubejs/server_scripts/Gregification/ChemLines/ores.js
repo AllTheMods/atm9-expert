@@ -315,6 +315,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('2x gtceu:tantalum_pentachloride_dust')
         .outputFluids(['gtceu:niobium_pentachloride 2000', 'gtceu:glycerol 3000'])
         .duration(Duration)
+        .circuit(2)
         .EUt(EUMoon);
     
     //microlite
@@ -362,6 +363,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('2x gtceu:niobium_dust')
         .outputFluids('gtceu:carbon_monoxide 5000')
         .duration(Duration)
+        .circuit(1)
         .EUt(EUMoon);
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:yttrium_oxide_processing')

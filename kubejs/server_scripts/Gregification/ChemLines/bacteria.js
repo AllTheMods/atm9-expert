@@ -20,7 +20,7 @@ ServerEvents.recipes(allthemods => {
         },*/
 
     const bacteriaChainStrains = [
-        { nbt: 'PichiaPastoris', name: 'Pichia Pastoris', parent: 'Escherichia coli' },
+        { nbt: 'PichiaPastoris', name: 'Pichia pastoris', parent: 'Escherichia coli' },
         { nbt: 'ApisSymbiont', name: 'Apis Symbiont', parent: 'Mycorrhizal Symbiont Strain' },
         { nbt: 'Saccharomyces', name: 'Saccharomyces cerevisiae', parent: '' },
         { nbt: 'Methanogenesis', name: 'Methanogenesis Dominus', parent: 'Saccharomyces cerevisiae' },
@@ -67,6 +67,11 @@ ServerEvents.recipes(allthemods => {
         };
     };
 
+    const colonyOf = (nbt) => bacteriaStageItems(bacteriaChainStrains.find(s => s.nbt === nbt)).colony;
+
+    const speciesIn = (id, nbt) => Item.of(id, `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(1);
+    const colonyIn = (nbt, n) => speciesIn('gtceu:bacteria_colony_dust', nbt).withCount(n || 1);
+
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/slime_slurry`)
         .itemInputs('32x #forge:dusts/green_slime', '32x #forge:dusts/blue_slime')
         .inputFluids('minecraft:water 16000')
@@ -80,7 +85,7 @@ ServerEvents.recipes(allthemods => {
         let strainName = strain.nbt.toLowerCase();
         // Step 1: Bacterial Vat
         allthemods.recipes.gtceu.bacterial_vat(`gregification:bacteria/${strainName}_seed_culture`)
-            .itemInputs(pichia.base)
+            .itemInputs(speciesIn('gtceu:bacteria_gene_sample', strain.nbt))
             .inputFluids('#forge:rotten_flesh 1000', '#forge:water_stage_1 250')
             .itemOutputs(pichia.seedCulture)
             .duration(DUR)
@@ -89,7 +94,7 @@ ServerEvents.recipes(allthemods => {
 
         // Step 2: Bacterial Growth Chamber
         allthemods.recipes.gtceu.bacterial_growth_chamber(`gregification:bacteria/${strainName}_cultivated`)
-            .itemInputs(pichia.seedCulture)
+            .itemInputs(speciesIn('gtceu:bacteria_seed_dust', strain.nbt))
             .inputFluids('#forge:biomass 1000', '#forge:water_stage_2 250') // TODO: confirm real biomass fluid/item id
             .itemOutputs(pichia.cultivatedBacteria)
             .duration(DUR)
@@ -98,7 +103,7 @@ ServerEvents.recipes(allthemods => {
 
         // Step 3: Chemical Reactor
         allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/${strainName}_vegetative`)
-            .itemInputs(pichia.cultivatedBacteria)
+            .itemInputs(speciesIn('gtceu:bacteria_cultivated_dust', strain.nbt))
             .inputFluids('#forge:glycerol 1000', '#forge:water_stage_3 250')
             .itemOutputs(pichia.vegetativeCulture)
             .duration(DUR)
@@ -106,7 +111,7 @@ ServerEvents.recipes(allthemods => {
 
         // Step 4: Mixer
         allthemods.recipes.gtceu.mixer(`gregification:bacteria/${strainName}_matrix`)
-            .itemInputs(pichia.vegetativeCulture, '#forge:dusts/agar') // TODO: confirm real agar id
+            .itemInputs(speciesIn('gtceu:bacteria_vegetative_dust', strain.nbt), '#forge:dusts/agar') // TODO: confirm real agar id
             .inputFluids('#forge:water_stage_4 250')
             .itemOutputs(pichia.bacterialMatrix)
             .duration(DUR)
@@ -114,7 +119,7 @@ ServerEvents.recipes(allthemods => {
 
         // Step 5: Chemical Reactor
         allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/${strainName}_mutated`)
-            .itemInputs(pichia.bacterialMatrix, '#forge:dusts/protactinium')
+            .itemInputs(speciesIn('gtceu:bacteria_matrix_dust', strain.nbt), '#forge:dusts/protactinium')
             .inputFluids('#forge:mutation_fluid 100', '#forge:water_stage_5 250')
             .itemOutputs(pichia.mutatedBacterium)
             .duration(DUR)
@@ -122,7 +127,7 @@ ServerEvents.recipes(allthemods => {
 
         //alternate
         allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/${strainName}_mutated_slime`)
-            .itemInputs(pichia.bacterialMatrix, '#forge:dusts/protactinium')
+            .itemInputs(speciesIn('gtceu:bacteria_matrix_dust', strain.nbt), '#forge:dusts/protactinium')
             .inputFluids('#forge:mutation_fluid 100', 'gtceu:slime_slurry 250')
             .itemOutputs(pichia.mutatedBacterium)
             .duration(DUR)
@@ -130,7 +135,7 @@ ServerEvents.recipes(allthemods => {
 
         // Step 6: Large Chemical Reactor
         allthemods.recipes.gtceu.large_chemical_reactor(`gregification:bacteria/${strainName}_colony`)
-            .itemInputs(pichia.mutatedBacterium)
+            .itemInputs(speciesIn('gtceu:bacteria_mutated_dust', strain.nbt))
             .inputFluids('#forge:growth_medium 250')
             .itemOutputs(pichia.colony)
             .duration(DUR)
@@ -145,11 +150,11 @@ ServerEvents.recipes(allthemods => {
         .duration(DUR)
         .EUt(LUV);
 
-    let inputStrain = Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"ApisSymbiont"}').strongNBT();
+    let inputStrain = colonyIn('ApisSymbiont');
     allthemods.recipes.gtceu.mixer(`gregification:bacteria/substrate`)
         .itemInputs(inputStrain, '#forge:dusts/treated_wood')
         .inputFluids('#forge:sugar_water 1000')
-        .itemOutputs('#forge:dusts/bio_organic_pulp')
+        .itemOutputs('gtceu:bio_organic_pulp_dust')
         .duration(DUR)
         .EUt(LUV);
 
@@ -234,14 +239,14 @@ ServerEvents.recipes(allthemods => {
         .EUt(LUV);
 
     allthemods.recipes.gtceu.chemical_reactor(`gregification:chemical_reactor/bio_organic_nanocomposite`)
-        .itemInputs('#forge:dusts/potassium_calcium_orthosilicate', Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"Rhizobacterium"}').strongNBT())
+        .itemInputs('#forge:dusts/potassium_calcium_orthosilicate', colonyIn('Rhizobacterium'))
         .inputFluids('#forge:osmium 144')
         .itemOutputs('gtceu:bio_organic_nanocomposite_dust')
         .duration(200)
         .EUt(IV);
 
-    allthemods.recipes.gtceu.large_chemical_reactor(`gregification:chemical_reactor/bio_organic_nanocomposite`)
-        .itemInputs('#forge:dusts/phenylalanine', Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"CaulobacterCrescentus"}').strongNBT())
+    allthemods.recipes.gtceu.large_chemical_reactor(`gregification:large_chemical_reactor/bio_organic_nanocomposite`)
+        .itemInputs('#forge:dusts/phenylalanine', colonyIn('CaulobacterCrescentus'))
         .inputFluids('#forge:phenolic_resin 1440')
         .outputFluids('gtceu:organic_polymer 1440')
         .duration(300)
@@ -262,7 +267,7 @@ ServerEvents.recipes(allthemods => {
         else {
             baseFuel = `#forge:rocket_fuel_stage_${index}`;
         }
-        let fuelStrain = Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${rocket.nbt}"}`).strongNBT();
+        let fuelStrain = colonyIn(rocket.nbt);
         allthemods.recipes.gtceu.chemical_reactor(`gregification:chemical_reactor/rocket_fuel_stage_${index + 1}`)
             .itemInputs(fuelStrain, rocket.catalyst)
             .inputFluids(`${baseFuel} 1000`)
@@ -272,7 +277,7 @@ ServerEvents.recipes(allthemods => {
     });
 
     
-    let desulfovibrioStrain = Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"Desulfovibrio"}').strongNBT();
+    let desulfovibrioStrain = colonyIn('Desulfovibrio');
 
     allthemods.recipes.gtceu.centrifuge('bacteria/process/spent_nuclear_waste')
         .itemInputs(desulfovibrioStrain)
@@ -284,27 +289,27 @@ ServerEvents.recipes(allthemods => {
         .EUt(LuV);
     
     allthemods.recipes.gtceu.large_chemical_reactor(`gregification:bacteria/living_gaia_plate`)
-        .itemInputs('#forge:double_plates/gaia', Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"Cyanobacterium"}').strongNBT())
+        .itemInputs('#forge:double_plates/gaia', colonyIn('Cyanobacterium'))
         .itemOutputs('gtceu:living_gaia_plate')
         .duration(300)
         .EUt(LuV);
     
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/slime_waste_water_treatment`)
-        .itemInputs(Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"Dehalococcoides"}').strongNBT())
+        .itemInputs(colonyIn('Dehalococcoides'))
         .inputFluids('#forge:water_stage_4 50', '#forge:slime_waste_water 15950')
         .outputFluids('gtceu:water_stage_5 400')
         .duration(200)
         .EUt(IV);
 
     allthemods.recipes.gtceu.large_chemical_reactor(`gregification:bacteria/bacterial_cake_mana`)
-        .itemInputs('minecraft:cake', Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"Rhodoferax"}').strongNBT())
+        .itemInputs('minecraft:cake', colonyIn('Rhodoferax'))
         .inputFluids('#forge:sugar_water 4000', '#forge:glycerol 1000', '#forge:honey 4000')
         .outputFluids('gtceu:mana_essence 432000')
         .duration(600)
         .EUt(LuV);
 
     allthemods.recipes.gtceu.large_chemical_reactor(`gregification:bacteria/bacterial_crude_oil`)
-        .itemInputs('12x #forge:dusts/bone_char', Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"AreoMycorrhizalOstrum"}').strongNBT())
+        .itemInputs('12x #forge:dusts/bone_char', colonyIn('AreoMycorrhizalOstrum'))
         .inputFluids('#forge:biomass 64000', '#forge:hydrogen 64000')
         .outputFluids('gtceu:oil 64000')
         .duration(1200).EUt(IV);

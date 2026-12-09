@@ -48,6 +48,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
                 .or(Predicates.abilities(GTX.BLOOD_OUTPUT).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(1))
                 .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(GTX.ORB_HOLDER).setMaxGlobalLimited(1))
             )
             .where('#', Predicates.air())
             .build()

@@ -63,11 +63,12 @@ ServerEvents.recipes(allthemods => {
         .duration(200).EUt(GermaniumEUComplex);
 
     // Step 4: Hydrogen Reduction
-    allthemods.recipes.gtceu.large_chemical_reactor('gregification:germanium_reduction')
+    allthemods.recipes.gtceu.electric_blast_furnace('gregification:germanium_reduction')
         .itemInputs('#forge:dusts/germanium_dioxide', '2x #forge:dusts/sodium')
         .inputFluids('#forge:hydrogen 2000')
-        .itemOutputs('gtceu:germanium_dust', '2x gtceu:sodium_hydroxide_dust')
-        .duration(200).EUt(GermaniumEUComplex);
+        .itemOutputs('gtceu:germanium_ingot', '2x gtceu:sodium_hydroxide_dust')
+        .blastFurnaceTemp(7200)
+        .duration(800).EUt(GermaniumEUComplex);
     
         // Electrolyze the Sodium Sulfate from the Germanium line to recover acid and base
         allthemods.recipes.gtceu.electrolyzer('gregification:sodium_sulfate_recovery')

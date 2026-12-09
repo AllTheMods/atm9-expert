@@ -7,10 +7,13 @@ ServerEvents.recipes(allthemods => {
     const laylineDuration = 1200;
     const laylineEut = IV;
 
+    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
+    const acidoColony = colonyIn('AcidithiobacillusFerrooxidans');
+
     const laylineOres = [
-        { bacteria: Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"AcidithiobacillusFerrooxidans"}').strongNBT(), ore: 'alltheores:raw_uranium', amount: 128, consumeChance: 10, circuit: 1 },        
-        { bacteria: Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"AcidithiobacillusFerrooxidans"}').strongNBT(), ore: 'gtceu:raw_thorium', amount: 128, consumeChance: 20, circuit: 2 },
-        { bacteria: Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"AcidithiobacillusFerrooxidans"}').strongNBT(), ore: 'gtceu:raw_radio_thoric_phosphate', amount: 128, consumeChance: 30, circuit: 3 },
+        { bacteria: acidoColony, ore: 'alltheores:raw_uranium', amount: 128, consumeChance: 10, circuit: 1 },        
+        { bacteria: acidoColony, ore: 'gtceu:raw_thorium', amount: 128, consumeChance: 20, circuit: 2 },
+        { bacteria: acidoColony, ore: 'gtceu:raw_radio_thoric_phosphate', amount: 128, consumeChance: 30, circuit: 3 },
     ];
 
     const addLaylineOre = (row) => {

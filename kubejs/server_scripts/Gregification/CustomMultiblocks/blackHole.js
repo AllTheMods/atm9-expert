@@ -95,7 +95,8 @@ ServerEvents.recipes(allthemods => {
         blackHole(['#forge:singularities/core', `4000x #forge:ingots/${singularity}`], null, `gtceu:${singularity}_singularity`, null, ZPM, compressionDuration, `${singularity}_singularity`);
     });
 
-    const cuproColony = Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"CuproSymbiont"}').strongNBT();
+    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
+    const cuproColony = colonyIn('CuproSymbiont');
     blackHole(
         [
             'allthetweaks:mini_exit',

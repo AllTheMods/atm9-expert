@@ -208,8 +208,9 @@ ServerEvents.recipes(allthemods => {
     ]
 
     const moreRemovals = [
+        'gtceu:assembly_line/energy_hatch_uhv',
         'mekanism:processing/osmium/ingot/from_ore_smelting',
-        'create:smelting/osmium_ingot_from_crushed',
+        'create:smelting/osmium_ingot_from_crushed',        
         'mekanism:processing/osmium/ingot/from_raw_smelting',
         'create:smelting/ingot_osmium_compat_mekanism',
 
@@ -244,8 +245,8 @@ ServerEvents.recipes(allthemods => {
         'mekanism:infusion_conversion/refined_obsidian/from_dust', 'mekanism:infusion_conversion/refined_obsidian/from_enriched', 'mekanism:enriching/enriched/refined_obsidian',
         'irons_spellbooks:alchemist_cauldron/brew_uncommon_ink', 'productivebees:honey_treat_from_block',
         'irons_spellbooks:alchemist_cauldron/brew_rare_ink', 'productivebees:honey_treat',
-        'irons_spellbooks:alchemist_cauldron/brew_epic_ink', 'productivebees:honey_treat_gene',
-        'irons_spellbooks:alchemist_cauldron/brew_legendary_ink', 'productivebees:honey_treat_from_block',
+        'irons_spellbooks:alchemist_cauldron/brew_epic_ink', 'gtceu:extractor/extract_germanium_dust',
+        'irons_spellbooks:alchemist_cauldron/brew_legendary_ink', 
         'gtceu:fluid_solidifier/solidify_pink_slime_to_ingot', 'productivebees:bottler/honey_treat',
         'allthemodium:smeltery/melting/allthemodium_from_ore', 'allthemodium:smeltery/melting/vibranium_from_ore', 'allthemodium:smeltery/melting/unobtainium_from_ore',
         'tconstruct:common/glass/vanilla/beacon', 'mekanism:storage_blocks/salt', 'thermal:compat/mekanism/press_mek_salt_packing',

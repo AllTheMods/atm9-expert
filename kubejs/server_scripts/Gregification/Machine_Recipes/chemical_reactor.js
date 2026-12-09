@@ -331,9 +331,10 @@ ServerEvents.recipes(allthemods => {
         .duration(200)
         .EUt(LuV);
 
+        
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:chemical_reactor/artificial_cerebrospinal_fluid')
-        .itemInputs('2x #forge:dusts/sodium', '#forge:dusts/potassium', '#forge:dusts/calcium', '#forge:dusts/magnesium')
-        .inputFluids('#forge:distilled_water 6000', '#forge:glycerol 2000')
+        .itemInputs('#forge:dusts/calcium', '#forge:dusts/magnesium')
+        .inputFluids('#forge:distilled_water 6000', '#forge:glycerol 2000', '#forge:sodium_potassium 2000')
         .outputFluids('gtceu:artificial_cerebrospinal_fluid 1000')
         .circuit(7)
         .duration(200)

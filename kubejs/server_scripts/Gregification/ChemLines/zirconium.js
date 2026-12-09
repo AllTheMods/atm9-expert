@@ -53,6 +53,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('2x gtceu:gypsum_dust')
         .outputFluids('gtceu:hydrofluoric_acid 4000')
         .duration(400)
+        .circuit(2)
         .EUt(zEU2);
 
     // Recipe 6: Potassium Recovery
