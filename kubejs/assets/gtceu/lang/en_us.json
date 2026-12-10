@@ -1336,5 +1336,17 @@
     "material.gtceu.infused_diamond": "Infused Diamond",
     "material.gtceu.praseodymium_nitinol_alloy": "Praseodymium Nitinol Alloy",
     "material.gtceu.infused_obsidian": "Infused Obsidian",
-    "item.gtceu.meteor_catalyst": "Meteor Catalyst"
+    "item.gtceu.meteor_catalyst": "Meteor Catalyst",
+    "material.gtceu.inferium": "Inferium",
+    "material.gtceu.prosperity": "Prosperity",
+    "material.gtceu.tertium": "Tertium",
+    "material.gtceu.imperium": "Imperium",
+    "material.gtceu.prudentium": "Prudentium",
+    "material.gtceu.soulium": "Soulium",
+    "material.gtceu.supremium": "Supremium",
+    "material.gtceu.awakened_supremium": "Awakened Supremium",
+    "material.gtceu.insanium": "Insanium",
+    "material.gtceu.divinium": "Divinium",
+    "material.gtceu.etherium": "Etherium",
+    "material.gtceu.extremium": "Extremium"
 }

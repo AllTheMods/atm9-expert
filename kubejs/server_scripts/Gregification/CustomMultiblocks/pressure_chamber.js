@@ -186,7 +186,7 @@ ServerEvents.recipes(allthemods => {
         '8x pneumaticcraft:transistor',
         null,
         null,
-        2
+        0
     );
 
     //capacitor
@@ -195,7 +195,7 @@ ServerEvents.recipes(allthemods => {
         '8x pneumaticcraft:capacitor',
         null,
         null,
-        2
+        0
     );
 
     //pulsating black hole

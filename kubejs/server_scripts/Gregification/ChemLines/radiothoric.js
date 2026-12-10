@@ -34,21 +34,21 @@ ServerEvents.recipes(allthemods => {
 
         // 1. DECOMPOSE THE 3 ACTETATES INTO DILUTED ACETIC ACID
     // Radium Acetate -> Diluted Acetic Acid + Radium Dust
-    allthemods.recipes.gtceu.centrifuge('gregification:decompose_radium_acetate')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:decompose_radium_acetate')
         .inputFluids('#forge:radium_acetate 3000', '#forge:oxygen 3000')
         .outputFluids('gtceu:diluted_acetic_acid 3000', 'gtceu:carbon_monoxide 6000')
         .itemOutputs('3x gtceu:radium_dust')
         .duration(200).EUt(RadioEUComplex);        
 
     // Astatine Acetate -> Diluted Acetic Acid + Astatine Dust
-    allthemods.recipes.gtceu.centrifuge('gregification:decompose_astatine_acetate')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:decompose_astatine_acetate')
         .inputFluids('#forge:astatine_acetate 3000', '#forge:oxygen 3000')
         .outputFluids('gtceu:diluted_acetic_acid 3000', 'gtceu:carbon_monoxide 6000')
         .itemOutputs('3x gtceu:astatine_dust')
         .duration(200).EUt(RadioEUComplex);
 
     // Francium Acetate -> Diluted Acetic Acid + Francium Dust
-    allthemods.recipes.gtceu.centrifuge('gregification:decompose_francium_acetate')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:decompose_francium_acetate')
         .inputFluids('#forge:francium_acetate 3000', '#forge:oxygen 3000')
         .outputFluids('gtceu:diluted_acetic_acid 3000', 'gtceu:carbon_monoxide 6000')
         .itemOutputs('3x gtceu:francium_dust')

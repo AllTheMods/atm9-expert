@@ -303,10 +303,10 @@ ServerEvents.recipes(allthemods => {
         { name: 'industrialforegoing:enchantment_extractor', components: ['frame', '2x robot', '4x gear', 'conveyor', 'piston'], other:['gtceu:stainless_steel_crate'], tier: 'iv' },
         { name: 'industrialforegoing:enchantment_factory', components: ['frame', '2x robot', '4x gear', '2x piston'], other: ['2x #forge:gears/allthemodium'], tier: 'iv' },
         { name: 'industrialforegoing:infinity_charger', components: ['robot', '2x gear', '2x piston'], other: ['4x #gtceu:batteries/iv'], tier: 'iv' },
-        { name: 'industrialforegoing:simulated_hydroponic_bed', components: ['2x gear', '4x plastic', '2x small_gear', 'generator', '2x motor', '2x pump'], other: ['industrialforegoing:hydroponic_simulation_processor'], tier: 'iv' },
+        { name: 'industrialforegoing:simulated_hydroponic_bed', components: ['2x gear', '2x small_gear', 'generator', '2x motor', '2x pump'], other: ['industrialforegoing:hydroponic_simulation_processor'], tier: 'iv' },
 
         // --- Supreme -> LuV ---
-        { name: 'industrialforegoing:wither_builder', components: ['frame','5x emitter', 'generator', '2x conveyor', '2x motor'], other: ['8x minecraft:nether_star', '2x #forge:gears/vibranium'], tier: 'luv' },
+        { name: 'industrialforegoing:wither_builder', components: ['frame','5x emitter', 'generator', '2x conveyor', '2x motor'], other: ['2x #forge:gears/vibranium'], tier: 'luv' },
         { name: 'industrialforegoing:black_hole_controller', components: ['frame', '2x generator', '4x conveyor', '4x motor', '4x piston'], tier: 'luv' },
         //{ name: 'industrialforegoing:ore_laser_base', components: ['frame', '4x gear', '2x motor', 'piston'], other: ['2x #forge:gears/allthemodium','gtceu:titanium_crate'], tier: 'luv' },
         //{ name: 'industrialforegoing:fluid_laser_base', components: ['frame', '4x gear', '2x pump'], other: ['2x #forge:gears/allthemodium','gtceu:titanium_drum'], tier: 'luv' },

@@ -267,10 +267,11 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/praseodymium')
         .inputFluids('#forge:oxygen 3000')
         .itemOutputs('5x gtceu:praseodymium_oxide_dust')
+        .circuit(3)
         .EUt(IV).duration(200);
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:chemical_reactor/ancient_dust')
-        .itemInputs('#forge:dusts/ancient')
+        .itemInputs('minecraft:dragon_head')
         .inputFluids('#forge:necrotic_acid 500')
         .itemOutputs('thermal_extra:ancient_dust')
         .duration(100)
@@ -289,7 +290,7 @@ ServerEvents.recipes(allthemods => {
         .duration(600)
         .EUt(EV);
 
-    allthemods.recipes.gtceu.chemical_reactor('gregification:chemical_reactor/necrotic_acid')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:chemical_reactor/necrotic_acid')
         .itemInputs('4x #forge:dusts/witherite', '#forge:dusts/nether_star', '#forge:dusts/necrotic')
         .inputFluids('#forge:aqua_regia 4000')
         .outputFluids('gtceu:necrotic_acid 1000')

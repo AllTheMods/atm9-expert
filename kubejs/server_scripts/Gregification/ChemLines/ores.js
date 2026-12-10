@@ -42,6 +42,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/indium_hydroxide')
         .itemOutputs('2x gtceu:indium_ingot')
         .blastFurnaceTemp(tempMars)
+        .circuit(1)
         .duration(Duration)
         .EUt(EUMars);
 
@@ -114,7 +115,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:rubidium_carbonate_blasting')
         .itemInputs(['#forge:dusts/calcium'])
-        .inputFluids('#forge:rubidium_carbonate 1000', '#forge:water 1000')
+        .inputFluids('#forge:rubidium_carbonate 1000')
         .itemOutputs(['2x gtceu:rubidium_dust', 'gtceu:calcium_hydroxide_dust'])
         .outputFluids('gtceu:carbon_dioxide 1000')
         .blastFurnaceTemp(tempGlacio)
@@ -327,7 +328,7 @@ ServerEvents.recipes(allthemods => {
         .duration(Duration)
         .EUt(EUMoon);
     
-    allthemods.recipes.gtceu.chemical_reactor('gregification:tantalum_sodium_sulfate_reaction')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:tantalum_sodium_sulfate_reaction')
         .itemInputs(['#forge:dusts/tantalum_dioxide', '2x #forge:dusts/sodium_sulfate'])
         .inputFluids('#forge:hydrogen 4000')
         .itemOutputs(['2x gtceu:tantalum_dust', '2x gtceu:sodium_bisulfate_dust', '2x gtceu:sodium_hydroxide_dust'])

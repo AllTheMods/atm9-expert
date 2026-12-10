@@ -90,7 +90,7 @@ ServerEvents.recipes(allthemods => {
     ]
 
     modelSubstrates.forEach((substrate, index) => {
-        allthemods.recipes.gtceu.chemical_reactor(substrate.id)
+        allthemods.recipes.gtceu.large_chemical_reactor(substrate.id)
             .itemInputs(`2x #gtceu:circuits/${substrate.tier}`, `4x #forge:plates/${substrate.plate}`, `8x #gtceu:wires/${substrate.wire}`)
             .inputFluids(`#forge:biomass ${index+1}000`, `#forge:saturated_tau ${(index+1) * 2}000`, `#forge:blood ${(index+1) * 4}000`)
             .itemOutputs(substrate.id)

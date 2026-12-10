@@ -2,6 +2,7 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
+
     const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     allthemods.recipes.gtceu.extractor('gregification:menril_from_plank')
         .itemInputs('integrateddynamics:menril_planks')
@@ -27,6 +28,21 @@ ServerEvents.recipes(allthemods => {
             .duration(150)
             .EUt(MV);
     });
+    
+    const extractDuration = 800;
+    const extractEut = LV;
+
+    allthemods.recipes.gtceu.extractor('gregification:prosperity_shard_extraction')
+        .itemInputs('mysticalagriculture:prosperity_shard')
+        .outputFluids('gtceu:prosperity 144')
+        .duration(extractDuration)
+        .EUt(extractEut);
+
+    allthemods.recipes.gtceu.extractor('gregification:soulium_dust_extraction')
+        .itemInputs('#forge:dusts/soulium')
+        .outputFluids('mysticalagradditions:molten_soulium 144')
+        .duration(extractDuration)
+        .EUt(extractEut);    
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

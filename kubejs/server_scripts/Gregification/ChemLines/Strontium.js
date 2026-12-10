@@ -21,7 +21,7 @@ ServerEvents.recipes(allthemods => {
         .duration(200).EUt(StrontiumEUComplex); 
 
     // Step 3: Chemical Reactor
-    allthemods.recipes.gtceu.chemical_bath('gregification:strontium_chloride_conversion')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:strontium_chloride_conversion')
         .itemInputs('#forge:dusts/strontium_carbonate')
         .inputFluids('#forge:hydrochloric_acid 2000')
         .itemOutputs('gtceu:strontium_chloride_dust')
