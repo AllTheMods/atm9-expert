@@ -141,6 +141,38 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.remove({ type: 'forestry:fabricator' })
     allthemods.remove({ type: 'forestry:fabricator_smelting' })
+    
+    const mysticalIngotRemovals = [
+        'mysticalagriculture:inferium_ingot',
+        'mysticalagriculture:prosperity_ingot',
+        'mysticalagriculture:tertium_ingot',
+        'mysticalagriculture:imperium_ingot',
+        'mysticalagriculture:prudentium_ingot',
+        'mysticalagriculture:soulium_ingot',
+        'mysticalagriculture:supremium_ingot',        
+        'mysticalagradditions:insanium_ingot',
+        'mysticalexpansion:divinium_ingot_recipe',
+        'mysticalexpansion:etherium_ingot_recipe',
+        'mysticalexpansion:extremium_ingot_recipe',
+        'mysticalagriculture:inferium_gemstone',
+        'mysticalagriculture:prudentium_gemstone',
+        'mysticalagriculture:tertium_gemstone',
+        'mysticalagriculture:imperium_gemstone',
+        'mysticalagriculture:supremium_gemstone',
+        'mysticalagradditions:insanium_gemstone',
+        'mysticalexpansion:divinium_gemstone_recipe',
+        'mysticalexpansion:etherium_gemstone_recipe',
+        'mysticalexpansion:extremium_gemstone_recipe',
+        'mysticalagriculture:prosperity_gemstone',
+        'mysticalagriculture:soulium_gemstone',
+        'mysticalagriculture:prosperity_seed_base',
+        'mysticalagriculture:soulium_seed_base',
+        'gtceu:extractor/extract_soulium_dust'
+    ]
+
+    allthemods.remove(mysticalIngotRemovals.map(recipeId => ({ id: recipeId })));
+
+
     const forestryRemovals=[
         'forestry:squeezer/mulch', 'forestry:squeezer/fruit/papaya', 'forestry:squeezer/fruit/lemon',
         'forestry:squeezer/fruit/dates', 'forestry:squeezer/fruit/cherry', 'forestry:squeezer/fruit/feijoa',
@@ -208,6 +240,7 @@ ServerEvents.recipes(allthemods => {
     ]
 
     const moreRemovals = [
+        'forestry:amber', 'forestry:resource_storage_amber',
         'gtceu:assembly_line/energy_hatch_uhv',
         'mekanism:processing/osmium/ingot/from_ore_smelting',
         'create:smelting/osmium_ingot_from_crushed',        

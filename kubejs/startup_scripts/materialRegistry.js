@@ -192,7 +192,7 @@ MaterialDef.prototype.flags = function () {
 MaterialDef.prototype.noDecomp = function () { return this.flags(GTMaterialFlags.DISABLE_DECOMPOSITION); };
 MaterialDef.prototype.electroDecomp = function () { return this.flags(GTMaterialFlags.DECOMPOSITION_BY_ELECTROLYZING); };   // optional: force the electrolyzer
 MaterialDef.prototype.centrifugeDecomp = function () { return this.flags(GTMaterialFlags.DECOMPOSITION_BY_CENTRIFUGING); }; // optional: force the centrifuge
-MaterialDef.prototype.noSmelting = function () { return this.flags(GTMaterialFlags.NO_SMELTING); };
+MaterialDef.prototype.noSmelting = function () { return this.flags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.NO_ORE_SMELTING); };
 MaterialDef.prototype.noBlocks = function () { return this.flags(GTMaterialFlags.EXCLUDE_BLOCK_CRAFTING_RECIPES); };
 //MaterialDef.prototype.singularity = function () { return this.flags(CMMEMaterialFlags.GENERATE_SINGULARITY); };
 MaterialDef.prototype.singularity = function () { return this.flags(SINGULARITY_FLAG); };
@@ -2496,6 +2496,55 @@ const materials = [
 
     new MaterialDef('nectar').fluid().color(0xF2B646).iconSet('FLUID').noDecomp(),
 
+    //ma redesign    
+    new MaterialDef('prosperity')
+        .noSmelting().ore().color(0xA8C3C3).iconSet('SHINY').ingot().dust().materialsBasic().fluid()
+        .unify({ ore: 'mysticalagriculture:prosperity_ore', oreDeepslate: 'mysticalagriculture:deepslate_prosperity_ore', oreNetherrack: 'mysticalagradditions:nether_prosperity_ore', oreEndstone: 'mysticalagradditions:end_prosperity_ore', ingot: 'mysticalagriculture:prosperity_ingot', nugget: 'mysticalagriculture:prosperity_nugget', block: 'mysticalagriculture:prosperity_ingot_block' }),
+
+    new MaterialDef('soulium')
+        .noSmelting().ore().color(0x5A3726).iconSet('SHINY').ingot().dust().fluid().materialsBasic().noSmelting()        
+        .unify({ oreNetherrack: 'mysticalagriculture:soulium_ore', ingot: 'mysticalagriculture:soulium_ingot', nugget: 'mysticalagriculture:soulium_nugget', dust: 'mysticalagriculture:soulium_dust', block: 'mysticalagriculture:soulium_ingot_block', fluid: 'mysticalagradditions:molten_soulium' }),
+
+    new MaterialDef('inferium')
+        .color(0x6E8400).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalagriculture:inferium_ingot', nugget: 'mysticalagriculture:inferium_nugget', block: 'mysticalagriculture:inferium_ingot_block' }),
+
+
+    new MaterialDef('tertium')
+        .color(0xA63900).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalagriculture:tertium_ingot', nugget: 'mysticalagriculture:tertium_nugget', block: 'mysticalagriculture:tertium_ingot_block' }),
+
+    new MaterialDef('imperium')
+        .color(0x0068B1).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalagriculture:imperium_ingot', nugget: 'mysticalagriculture:imperium_nugget', block: 'mysticalagriculture:imperium_ingot_block' }),
+
+    new MaterialDef('prudentium')
+        .color(0x007C14).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalagriculture:prudentium_ingot', nugget: 'mysticalagriculture:prudentium_nugget', block: 'mysticalagriculture:prudentium_ingot_block' }),    
+
+    new MaterialDef('supremium')
+        .color(0xAE0000).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalagriculture:supremium_ingot', nugget: 'mysticalagriculture:supremium_nugget', block: 'mysticalagriculture:supremium_ingot_block' }),
+
+    new MaterialDef('awakened_supremium')
+        .color(0xAE3200).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalagriculture:awakened_supremium_ingot', nugget: 'mysticalagriculture:awakened_supremium_nugget', block: 'mysticalagriculture:awakened_supremium_ingot_block' }),
+
+    new MaterialDef('insanium')
+        .color(0x5D0190).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalagradditions:insanium_ingot', nugget: 'mysticalagradditions:insanium_nugget', block: 'mysticalagradditions:insanium_ingot_block' }),
+
+    new MaterialDef('divinium')
+        .color(0xBFBB00).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalexpansion:divinium_ingot', nugget: 'mysticalexpansion:divinium_nugget', block: 'mysticalexpansion:divinium_ingot_block' }),
+
+    new MaterialDef('etherium')
+        .color(0x00C6A9).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalexpansion:etherium_ingot', nugget: 'mysticalexpansion:etherium_nugget', block: 'mysticalexpansion:etherium_ingot_block' }),
+
+    new MaterialDef('extremium')
+        .color(0x5A1E14).iconSet('SHINY').ingot().dust().materialsBasic()
+        .unify({ ingot: 'mysticalexpansion:extremium_ingot', nugget: 'mysticalexpansion:extremium_nugget', block: 'mysticalexpansion:extremium_ingot_block' }),
     
 
 ];

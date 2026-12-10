@@ -33,7 +33,7 @@ ServerEvents.recipes(allthemods => {
         .duration(durationComplex)
         .EUt(EUComplex);
 
-    allthemods.recipes.gtceu.distillation_tower('gregification:sea_brine/blow_out')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:sea_brine/blow_out')
         .inputFluids('#forge:bromine_laden_brine 50000', '#forge:air 20000')
         .itemOutputs('8x gtceu:salt_dust')
         .outputFluids(

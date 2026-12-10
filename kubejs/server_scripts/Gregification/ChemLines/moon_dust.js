@@ -118,6 +118,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/gypsum', '#forge:dusts/carbon')
         .itemOutputs('2x gtceu:quicklime_dust')
         .outputFluids('gtceu:sulfur_dioxide 2000', 'gtceu:carbon_dioxide 1000')
+        .circuit(7)
         .duration(durationSimple)
         .EUt(EUSimple);
 
