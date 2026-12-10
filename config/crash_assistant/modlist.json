@@ -2736,6 +2736,14 @@
     "curseForgeHash": 3280984966,
     "modrinthHash": "fa3b506a45d3e9c465551cd533fd50c899496e9f"
   },
+  "unrestricted-1.20.1-1.0.0.jar": {
+    "jarName": "unrestricted-1.20.1-1.0.0.jar",
+    "modId": "unrestricted",
+    "name": "Unrestricted",
+    "version": "1.20.1-1.0.0",
+    "curseForgeHash": 2302682703,
+    "modrinthHash": "4b7093d335a3628727c1137185ca4ae30d15519b"
+  },
   "utilitarian-1.20.1-0.9.1.jar": {
     "jarName": "utilitarian-1.20.1-0.9.1.jar",
     "modId": "utilitarian",
