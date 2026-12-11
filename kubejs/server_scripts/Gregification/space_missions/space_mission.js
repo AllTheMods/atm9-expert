@@ -255,9 +255,8 @@ ServerEvents.recipes(allthemods => {
         var rNav = t > 1 ? 'gtceu:navigation_research_mk' + prev : null;
         var circ = '#gtceu:circuits/' + TIER_NAMES[t];
 
-        var hullInputs = [frame];
-        hullInputs.push('8x #forge:plates/' + p.hull);
-        addPart('hull_mk' + t, t, hullInputs, 'gtceu:ship_hull_mk' + t, rTherm).circuit(22);
+        var hullInputs = [frame, '1x #forge:dense_plates/' + p.hull];
+        addPart('hull_mk' + t, t, hullInputs, 'gtceu:ship_hull_mk' + t, rTherm);
 
         var engineInputs = [frame];
         if (t <= 2) {

@@ -529,8 +529,8 @@ const materials = [
 
     new MaterialDef('etrium')
         .cable({ voltage: 8388608, loss: 2 })
-        .dust().ingot().fluid().element('etrium').color(0x5ABFB5).iconSet('SHINY').materialsAll().noSmelting()
-        .blast({ temp: COIL_TEMPS.DRACONIUM_AWAKENED, eut: UEV, duration: 800 })
+        .dust().ingot().fluid().element('etrium').color(0x5ABFB5).iconSet('SHINY').materialsAll()//.noSmelting()
+        .blast({ temp: COIL_TEMPS.DRACONIUM, eut: UEV, duration: 800 })
         .unify({ ingot: 'ad_astra:etrium_ingot', nugget: 'ad_astra:etrium_nugget', plate: 'ad_astra:etrium_plate', block: 'ad_astra:etrium_block', rod: 'ad_astra:etrium_rod' })
         .byproducts(['blue_ice', 'lapis', 'etrium']),
 
@@ -2495,6 +2495,9 @@ const materials = [
         .unify({ fluid: 'irons_spellbooks:legendary_ink' }),
 
     new MaterialDef('nectar').fluid().color(0xF2B646).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('stainless_steel').modify().flags(GTMaterialFlags.GENERATE_DENSE),
+    new MaterialDef('titanium').modify().flags(GTMaterialFlags.GENERATE_DENSE),
 
     //ma redesign    
     new MaterialDef('prosperity')

@@ -245,7 +245,9 @@ ServerEvents.recipes(allthemods => {
     addRecipe('squeezer', ['#forge:fruits'], null, null, ['forestry:mulch@0.2'], 'forestry:juice 250', 20);
     addRecipe('fermenter', ['#minecraft:saplings'], { modifier: 1.5 }, 'forestry:juice 1', null, 'gtceu:biomass', 250);
     addRecipe('fermenter', ['#forge:crops'], { modifier: 1.5 }, 'forestry:juice 1', null, 'gtceu:biomass', 250);
-    addRecipe('still', null, null, 'gtceu:biomass 1000', null, 'gtceu:ethanol 600', 70);
+    //addRecipe('still', null, null, 'gtceu:biomass 1000', null, 'gtceu:ethanol 600', 70);
+    addRecipe('still', null, null, 'gtceu:biomass 50', null, 'gtceu:ethanol 30', 70);
+    //addRecipe('still', null, null, 'gtceu:biomass 100', null, 'gtceu:ethanol 60', 70);
 
 
 

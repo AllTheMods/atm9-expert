@@ -11,5 +11,5 @@
       "modid": "gtceu"
     }
   ],
-  "flowerFluid": "gtceu:fermium"
+  "flowerItem": "gtceu:fermium_bucket"
 }

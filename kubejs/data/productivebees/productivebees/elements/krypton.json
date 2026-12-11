@@ -5,7 +5,7 @@
   "beeTexture": "productivebees:textures/entity/bee/krypton/bee",
   "size": 0.7,
   "translucent": true,
-  "flowerFluid": "gtceu:krypton",
+  "flowerItem": "gtceu:krypton_bucket",
   "conditions": [
     {
       "type": "forge:mod_loaded",
