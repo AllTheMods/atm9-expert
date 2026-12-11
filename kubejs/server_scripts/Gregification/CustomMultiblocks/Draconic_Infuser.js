@@ -518,7 +518,7 @@ ServerEvents.recipes(allthemods => {
 
     const dragonModel = Item.of('hostilenetworks:data_model', '{data_model:{data:1254,id:"hostilenetworks:ender_dragon"}}').strongNBT();
 
-    allthemods.recipes.gtceu.draconic_infuser_chaotic('gregification:draconic_infuser/dragon_soul')
+    allthemods.recipes.gtceu.draconic_infuser_draconic('gregification:draconic_infuser/dragon_soul')
         .itemInputs([
             'draconicevolution:chaotic_core',
             '8x draconicevolution:dragon_heart',

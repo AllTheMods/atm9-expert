@@ -5,7 +5,7 @@
   "beeTexture": "productivebees:textures/entity/bee/helium/bee",
   "size": 0.7,
   "translucent": true,
-  "flowerFluid": "gtceu:helium",
+  "flowerItem": "gtceu:helium_bucket",
   "conditions": [
     {
       "type": "forge:mod_loaded",

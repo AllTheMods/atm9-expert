@@ -11,5 +11,5 @@
       "modid": "gtceu"
     }
   ],
-  "flowerFluid": "gtceu:moscovium"
+  "flowerItem": "gtceu:moscovium_bucket"
 }

@@ -144,6 +144,13 @@ ServerEvents.recipes(allthemods => {
         .duration(600)
         .EUt(LV)
 
+    allthemods.recipes.gtceu.circuit_assembler('gregification:envirotech/flash_memory')
+        .itemInputs(['2x gtceu:ram_chip', '4x #forge:plates/gold', '#forge:dusts/redstone'])
+        .inputFluids(solder)
+        .itemOutputs('envirocore:flash_memory')
+        .duration(600)
+        .EUt(LV)
+
     allthemods.recipes.gtceu.circuit_assembler('gregification:envirotech/cpu')
         .itemInputs(['gtceu:cpu_chip', '2x #gtceu:transistors', '2x #gtceu:resistors', '4x #forge:fine_wires/gold', '#forge:dusts/redstone'])
         .inputFluids('#forge:soldering_alloy 144')

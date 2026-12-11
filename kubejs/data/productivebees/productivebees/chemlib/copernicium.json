@@ -11,5 +11,5 @@
       "modid": "gtceu"
     }
   ],
-  "flowerFluid": "gtceu:copernicium"
+  "flowerItem": "gtceu:copernicium_bucket"
 }

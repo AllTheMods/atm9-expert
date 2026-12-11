@@ -68,6 +68,38 @@ ServerEvents.recipes(allthemods => {
 
     addMA(
         [
+            `4x mysticalagriculture:supremium_essence`,
+            `mysticalagriculture:supremium_gemstone`
+        ],
+        [
+            `#forge:fire_essence ${quantity2}`,
+            `#forge:water_essence ${quantity2}`,
+            `#forge:air_essence ${quantity2}`,
+            `#forge:earth_essence ${quantity2}`
+        ],
+        `mysticalagriculture:awakened_supremium_gemstone`,
+        LuV,
+        800
+    );
+
+    addMA(
+        [
+            `4x mysticalagriculture:supremium_essence`,
+            `mysticalagriculture:supremium_ingot`
+        ],
+        [
+            `#forge:fire_essence ${quantity2}`,
+            `#forge:water_essence ${quantity2}`,
+            `#forge:air_essence ${quantity2}`,
+            `#forge:earth_essence ${quantity2}`
+        ],
+        `mysticalagriculture:awakened_supremium_ingot`,
+        LuV,
+        800
+    );
+
+    addMA(
+        [
             `2x mysticalagriculture:awakened_supremium_gemstone`,
             `2x mysticalagriculture:awakened_supremium_ingot`,
             `mysticalagradditions:supremium_paxel`
@@ -264,7 +296,7 @@ ServerEvents.recipes(allthemods => {
         .blastFurnaceTemp(COIL_TEMPS.CUPRONICKEL);
 
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:soulium_ingot_smelting')
-        .itemInputs('#forge:ingots/dark_steel')
+        .itemInputs('#forge:ingots/soularium')
         .inputFluids('#forge:soulium 576')
         .itemOutputs('mysticalagriculture:soulium_ingot')
         .duration(800)
