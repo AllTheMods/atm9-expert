@@ -65,7 +65,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/potassium_thorium_hexafluoride', '#forge:dusts/berkelium_osmium_phosphate')
         .inputFluids('#forge:hydrogen 11000')
         .itemOutputs('gtceu:thorium_berkelium_alloy_ingot', 'alltheores:osmium_ingot', '4x gtceu:potassium_fluoride_dust')
-        .outputFluids('gtceu:hydrofluoric_acid 8000', 'gtceu:phosphoric_acid 1000')
+        .outputFluids('gtceu:hydrofluoric_acid 8000')
         .blastFurnaceTemp(7200)
         .duration(400)
         .EUt(eut);

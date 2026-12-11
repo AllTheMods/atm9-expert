@@ -394,11 +394,10 @@ ServerEvents.recipes(allthemods => {
 
 
     //peat generator recipes
-    const energyMultiplier = 12;
-    const peatDuration = 60;
-    const peatEut = LV * energyMultiplier;
-    const bituminousDuration = 120;
-    const bituminousEut = LV * energyMultiplier * 2;
+    const peatDuration = 720;
+    const peatEut = LV;
+    const bituminousDuration = 2880;
+    const bituminousEut = LV;
 
     allthemods.recipes.gtceu.peat_generator('gregification:peat_generator/peat')
         .itemInputs('forestry:peat')

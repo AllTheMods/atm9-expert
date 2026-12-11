@@ -41,8 +41,7 @@ ServerEvents.recipes(allthemods => {
             'gtceu:iv_machine_hull',
             '#forge:frames/terrasteel'
         ],
-        [
-            'gtceu:soldering_alloy 576',
+        [            
             'gtceu:polytetrafluoroethylene 576'
         ],
         'gtceu:empowerer',
@@ -565,7 +564,8 @@ ServerEvents.recipes(allthemods => {
         null,
         "quarryplus:flex_marker",
         EV,
-        600
+        600,
+        8
     );
 
     //placer

@@ -4,7 +4,8 @@
 ServerEvents.recipes(allthemods => {
     const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA;
 
-    const lunarCaseousColony = Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"LunarCaseous"}').weakNBT();
+    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
+    const lunarCaseousColony = colonyIn('LunarCaseous');
 
     const galalithDuration = 200;
     const galalithEut = LuV;

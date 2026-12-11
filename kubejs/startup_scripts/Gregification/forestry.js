@@ -28,13 +28,13 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
                 .recipeType('bit_processor')
                 .workableTieredHullModel('gtceu:block/machines/macerator')
         )
-        
+
     allthemods.create('peat_generator', 'multiblock')
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('peat_generator')
-        .noRecipeModifier()
+        .recipeModifier(GTRecipeModifiers.OC_PERFECT)
         .generator(true)
-        .recoveryStacks(() => [Item.of('forestry:ash')])
+        .recoveryStacks(() => Ingredient.of('forestry:ash').getStacks().toArray())
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('FFF', 'CCC', 'CCC', 'CCC', 'CCC')

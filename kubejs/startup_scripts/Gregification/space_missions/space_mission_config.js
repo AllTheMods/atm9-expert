@@ -108,7 +108,7 @@ global.SPACE_DESTINATIONS = [
     {"id":"stratosphere_skim","name":"Stratosphere skim","mk":1,"d":1,"data":"P","gate":"","haul":[["ozone",64,"fluid"],["hydrogen_peroxide",32,"fluid"]]},
     {"id":"aurora_ring","name":"Aurora ring","mk":1,"d":1,"data":"T","gate":"","haul":[["mana_essence",32,"item"]]},
     {"id":"lunar_orbit","name":"Lunar orbit","mk":1,"d":1,"data":"P","gate":"","haul":[["helium_3",64,"fluid"],["gallium",48,"item"]]},
-    {"id":"dead_satellite_graveyard","name":"Dead satellite graveyard","mk":1,"d":1,"data":"N","gate":"","haul":[["gold",48,"item"],["gallium_arsenide",32,"item"],["circuit_scrap",32,"item"]]},
+    {"id":"dead_satellite_graveyard","name":"Dead satellite graveyard","mk":1,"d":1,"data":"N","gate":"","haul":[["gold",48,"item"],["gallium_arsenide",32,"item"],["circuit_scrap",4,"item"]]},
     {"id":"lunar_polar_craters","name":"Lunar polar craters","mk":1,"d":1,"data":"T","gate":"","haul":[["blue_ice",64,"item"],["mercury",32,"item"],["methanol",32,"fluid"],["ethylene",32,"fluid"]]},
     {"id":"lunar_kreep_terrane","name":"Lunar KREEP terrane","mk":1,"d":1,"data":"N","gate":"","haul":[["thorium",32,"item"],["uranium",32,"item"],["uraninite",64,"ore"]]},
     {"id":"near_earth_asteroid","name":"Near-Earth asteroid","mk":1,"d":2,"data":"N","gate":"","haul":[["platinum",48,"item"],["cobalt",48,"item"]]},

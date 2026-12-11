@@ -15,7 +15,7 @@ ServerEvents.recipes(allthemods => {
             '16x #gtceu:wires/hex/cadmium_copper'
         ])
         .itemOutputs('gtceu:seed_fabricator')        
-        .inputFluids('#forge:polybenzimidazole 1440', '#forge:selenium 1000')
+        .inputFluids('#forge:selenium 1440')
         .duration(600)
         .EUt(IV)
         .circuit(1);
@@ -31,7 +31,7 @@ ServerEvents.recipes(allthemods => {
             '16x #gtceu:wires/hex/cadmium_copper'            
         ])
         .itemOutputs('gtceu:awakening_altar')        
-        .inputFluids('#forge:polybenzimidazole 1440', '#forge:selenium 1000')
+        .inputFluids('#forge:selenium 1440')
         .duration(600)
         .EUt(IV)
         .circuit(2);

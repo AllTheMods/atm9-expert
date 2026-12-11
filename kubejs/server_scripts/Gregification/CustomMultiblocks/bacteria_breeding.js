@@ -12,6 +12,8 @@ ServerEvents.recipes(allthemods => {
         infinity: 25000
     };
 
+    const fuelTierChance = 500;
+
     const vatTiers = {
         1: { fluid: '#forge:sugar_water', coil: vatCoils.rtm_alloy, chance: 35, volts: IV },
         2: { fluid: '#forge:growth_medium', coil: vatCoils.hssg, chance: 25, volts: LuV },
@@ -77,7 +79,8 @@ ServerEvents.recipes(allthemods => {
             parent: null,
             children: ['Methanogenesis'],
             origin: 'gtceu:bio_chaff',
-            catalyst: '#forge:dusts/potassium'
+            catalyst: '#forge:dusts/potassium',
+            tierChance: fuelTierChance
             //uses: Tier 1 rocket fuel component
         },
 
@@ -224,7 +227,8 @@ ServerEvents.recipes(allthemods => {
             parent: 'Saccharomyces',
             children: ['LigninBreaker'],
             origin: null,
-            catalyst: 'gtceu:gelled_toluene'
+            catalyst: 'gtceu:gelled_toluene', 
+            tierChance: fuelTierChance
             //uses: Tier 2 rocket fuel component
         },
 
@@ -261,7 +265,8 @@ ServerEvents.recipes(allthemods => {
             parent: 'Methanogenesis',
             children: ['Sphingomonas'],
             origin: null,
-            catalyst: '#forge:dusts/naquadria'
+            catalyst: '#forge:dusts/naquadria',
+            tierChance: fuelTierChance
             //uses: Tier 3 rocket fuel component
         },
 
@@ -274,7 +279,8 @@ ServerEvents.recipes(allthemods => {
             parent: 'DeinococcusRadiodurans',
             children: [],
             origin: null,
-            catalyst: '#forge:dusts/atm_star'
+            catalyst: '#forge:dusts/atm_star',
+            tierChance: fuelTierChance
             //precursor component for creative items.
         },
     ];
@@ -303,9 +309,9 @@ ServerEvents.recipes(allthemods => {
         items.push('gtceu:petri_dish');
 
         if (strain.parent) {
-            // substrain: consume the parent's culture instead of a raw origin
             items.push(bacteriaItems[strain.parent]);
-        } else if (strain.origin) {
+        }
+        if (strain.origin) {
             if (strain.originType === 'fluid') {
                 fluids.push(strain.origin + ' 1000');
             } else {
@@ -324,7 +330,7 @@ ServerEvents.recipes(allthemods => {
         let recipe = allthemods.recipes.gtceu.bacterial_growth_chamber('bacteria/grow/' + strain.nbt.toLowerCase())
             .itemInputs(items)
             .inputFluids(fluids)
-            .chancedOutput(bacteriaItems[strain.nbt], tierData.chance * 100, 0)
+            .chancedOutput(bacteriaItems[strain.nbt], tierData.chance * 100, strain.tierChance ? strain.tierChance : 0)
             .duration(200 * strain.bTier)
             .addData('ebf_temp', 5400)
             .EUt(tierData.volts);

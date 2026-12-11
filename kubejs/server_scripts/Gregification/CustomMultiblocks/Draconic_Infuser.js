@@ -700,7 +700,7 @@ ServerEvents.recipes(allthemods => {
         [
             '#forge:gems/diamond',
             '4x #forge:ingots/draconium',
-            '4x #forge:plates/tellurium'
+            '4x #forge:plates/germanium'
         ],
         [],
         TIME.medium,

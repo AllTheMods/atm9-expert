@@ -167,6 +167,16 @@ ServerEvents.recipes(allthemods => {
     addAssembler("4x immersiveengineering:wirecoil_copper", "gtceu:rubber 288", "4x immersiveengineering:wirecoil_copper_ins", MV, 40)
     addAssembler("4x immersiveengineering:wirecoil_electrum", "gtceu:rubber 288", "4x immersiveengineering:wirecoil_electrum_ins", MV, 40)
 
+    allthemods.custom({
+        type: 'immersiveengineering:squeezer',
+        energy: 19200,
+        input: {
+            base_ingredient: { tag: 'forge:dusts/coke' },
+            count: 8
+        },
+        result: { tag: 'forge:dusts/hop_graphite' }
+    }).id('gregification:immersiveengineering/squeezer/graphite_dust_gt_coke');
+
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

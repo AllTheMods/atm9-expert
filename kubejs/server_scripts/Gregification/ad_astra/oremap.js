@@ -119,12 +119,12 @@ GTCEuServerEvents.oreVeins(event => {
         ];
 
     const venusOreGroups = [
+        ['germanite', 'renierite', 'argyrodite'],        // germanium minerals        
         ['calaverite', 'kurilite', 'telluride'],         // telluride minerals (Au-Te, Ag-Te-Se, Ag-Te)
         ['laurite']                                       // ruthenium/osmium sulfide
     ];
 
-    const glacioOreGroups = [
-        ['germanite', 'renierite', 'argyrodite'],        // germanium minerals        
+    const glacioOreGroups = [        
         ['rubicline', 'rhodizite'],                
         ['tenebrius', 'etrium', 'chaotic']                // flavor/lore ores
     ];
