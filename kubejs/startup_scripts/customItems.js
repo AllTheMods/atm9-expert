@@ -14,6 +14,9 @@ StartupEvents.registry('item', allthemods => {
 
     */
 
+    allthemods.create('gtceu:meteor_catalyst')
+        .displayName('Meteor Catalyst')
+        .tooltip('A catalyst for calling down meteors.')
 
     allthemods.create('gtceu:bose_einstein_condensate')
         .displayName('Bose-Einstein Condensate')
@@ -37,8 +40,11 @@ StartupEvents.registry('item', allthemods => {
         .displayName('42')
         .tooltip('Meaning of Life');
 
-    allthemods.create('gtceu:technomancy_orb')
+    allthemods.create('gtceu:technomancy_orb', 'blood_orb')
         .displayName('Technomancy Orb')
+        .tier(6)
+        .capacity(32000000)
+        .fillRate(200)
         .tooltip('Orb of Technomantic Ascendancy')
         //.rarity('ie_masterwork')
 

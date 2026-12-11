@@ -157,6 +157,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('gtceu:calcium_sulfate_dust')
         .outputFluids('gtceu:hydrofluoric_acid 2000')
         .duration(leachDuration)
+        .circuit(1)
         .EUt(leachEUt);
 
     allthemods.recipes.gtceu.chemical_reactor('gregification:silicate_leach/calcium_hydroxide_synthesis')

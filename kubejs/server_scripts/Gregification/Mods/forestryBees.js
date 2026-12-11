@@ -119,9 +119,9 @@ ServerEvents.recipes(allthemods => {
     //forestry:bee_comb_hyper_intelligent - done
     //forestry:bee_comb_sentient - done
     const voltaicComb = [
-        { eu: LV, tier: 'lv', duration: 200, circuit: 1, output: [{ item: 'motor', chance: 2000 }, { item: 'pump', chance: 1000 }, { item: 'piston', chance: 1000 }] },
-        { eu: MV, tier: 'mv', duration: 200, circuit: 2, output: [{ item: 'motor', chance: 2000 }, { item: 'pump', chance: 1000 }, { item: 'piston', chance: 1000 }] },
-        { eu: HV, tier: 'hv', duration: 200, circuit: 3, output: [{ item: 'motor', chance: 2000 }, { item: 'pump', chance: 1000 }, { item: 'piston', chance: 1000 }] },
+        { eu: LV, tier: 'lv', duration: 200, circuit: 1, output: [{ item: 'motor', chance: 500 }, { item: 'pump', chance: 500 }, { item: 'piston', chance: 500 }] },
+        { eu: MV, tier: 'mv', duration: 200, circuit: 2, output: [{ item: 'motor', chance: 500 }, { item: 'pump', chance: 500 }, { item: 'piston', chance: 500 }] },
+        { eu: HV, tier: 'hv', duration: 200, circuit: 3, output: [{ item: 'motor', chance: 500 }, { item: 'pump', chance: 500 }, { item: 'piston', chance: 500 }] },
     ];
     voltaicComb.forEach((r) => {
         var recipe = allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/' + r.tier + '_voltaic_comb')
@@ -136,9 +136,9 @@ ServerEvents.recipes(allthemods => {
     })
 
     const intelligentComb = [
-        { eu: LV, tier: 'lv', duration: 200, circuit: 1, chance: 1500, bonus: 1000 },
-        { eu: MV, tier: 'mv', duration: 200, circuit: 2, chance: 1000, bonus: 1000 },
-        { eu: HV, tier: 'hv', duration: 200, circuit: 3, chance: 500, bonus: 1000 }
+        { eu: LV, tier: 'lv', duration: 200, circuit: 1, chance: 500, bonus: 100 },
+        { eu: MV, tier: 'mv', duration: 200, circuit: 2, chance: 400, bonus: 100 },
+        { eu: HV, tier: 'hv', duration: 200, circuit: 3, chance: 300, bonus: 100 }
     ];
     intelligentComb.forEach((r) => {
         allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/' + r.tier + '_universal_circuit')
@@ -150,9 +150,9 @@ ServerEvents.recipes(allthemods => {
     });
 
     const hyperIntelligentComb = [
-        { eu: EV, tier: 'ev', duration: 200, circuit: 1, chance: 400, bonus: 1000 },
-        { eu: IV, tier: 'iv', duration: 200, circuit: 2, chance: 300, bonus: 1000 },
-        { eu: LuV, tier: 'luv', duration: 200, circuit: 3, chance: 200, bonus: 1000 }
+        { eu: EV, tier: 'ev', duration: 200, circuit: 1, chance: 400, bonus: 500 },
+        { eu: IV, tier: 'iv', duration: 200, circuit: 2, chance: 300, bonus: 500 },
+        { eu: LuV, tier: 'luv', duration: 200, circuit: 3, chance: 200, bonus: 500 }
     ];
     hyperIntelligentComb.forEach((r) => {
         allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/' + r.tier + '_universal_circuit')
@@ -165,7 +165,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/zpm_universal_circuit')
         .itemInputs('forestry:bee_comb_sentient')
-        .chancedOutput('gtceu:zpm_universal_circuit', 1000, 1000)
+        .chancedOutput('gtceu:zpm_universal_circuit', 100, 500)
         .circuit(1)
         .duration(200)
         .EUt(ZPM)

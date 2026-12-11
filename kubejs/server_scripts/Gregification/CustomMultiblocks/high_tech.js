@@ -29,6 +29,8 @@ ServerEvents.recipes(allthemods => {
         INFINITY: 15000
     };
 
+    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
+
     let t = GTRecipeTypes.get('prototype_assembler');
     if (t) {
         t.setHasResearchSlot(true);
@@ -338,7 +340,7 @@ ServerEvents.recipes(allthemods => {
 
             //datastick from scanner
 
-            const bacteria = Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"PichiaPastoris"}').strongNBT()
+            const bacteria = colonyIn('PichiaPastoris')
             allthemods.recipes.gtceu.neuro_interface(`${generatedId}_neural_interface`)
                 .itemInputs(bacteria)
                 .inputItemNbtPredicate(model, modelPredicate)

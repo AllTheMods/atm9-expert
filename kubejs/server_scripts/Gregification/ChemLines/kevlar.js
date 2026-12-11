@@ -21,7 +21,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(EV); // EV
 
     // Nitrobenzene + Hydrogen + Palladium (catalyst) -> Aniline + Water
-    allthemods.recipes.gtceu.chemical_reactor('gregification:kevlar/aniline')
+    allthemods.recipes.gtceu.chemical_reactor('gregification:kevlar/aniline_alternate')
         .notConsumable('#forge:dusts/nickel')
         .inputFluids('#forge:nitrobenzene 1000', '#forge:hydrogen 6000')
         .outputFluids('gtceu:aniline 500', 'minecraft:water 2000')

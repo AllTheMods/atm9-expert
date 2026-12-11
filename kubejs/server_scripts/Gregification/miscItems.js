@@ -467,6 +467,7 @@ ServerEvents.recipes(allthemods => {
             .inputFluids(`${furnace.fluid} 576`)
             .itemOutputs(`ironfurnaces:${furnace.material}_furnace`)
             .duration(600)
+            .circuit(1)
             .EUt(furnace.eu);
 
         allthemods.recipes.gtceu.assembler(`gregification:${furnace.material}_upgrade`)
@@ -474,6 +475,7 @@ ServerEvents.recipes(allthemods => {
             .inputFluids(`${furnace.fluid} 576`)
             .itemOutputs(`ironfurnaces:upgrade_${furnace.material}`)
             .duration(600)
+            .circuit(2)
             .EUt(furnace.eu);
     });
 

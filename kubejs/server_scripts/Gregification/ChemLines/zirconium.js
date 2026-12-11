@@ -53,6 +53,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('2x gtceu:gypsum_dust')
         .outputFluids('gtceu:hydrofluoric_acid 4000')
         .duration(400)
+        .circuit(2)
         .EUt(zEU2);
 
     // Recipe 6: Potassium Recovery
@@ -69,7 +70,8 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('#forge:dusts/gypsum', '4x #forge:dusts/carbon')
         .itemOutputs('gtceu:calcium_sulfide_dust')
         .outputFluids('gtceu:carbon_monoxide 4000')
-        .duration(400)
+        .circuit(5)
+        .duration(400)    
         .EUt(zEU2); // Using your lower EU tier for this reagent step
 
     // Recipe 8: Potassium Calcium Silicate Synthesis

@@ -261,24 +261,24 @@ ServerEvents.recipes(allthemods => {
     const ifMachines = [
         // --- Pity -> HV ---
         { name: 'industrialforegoing:fluid_extractor', components: ['2x pump', 'piston', '4x small_gear'], tier: 'hv' },
-        { name: 'industrialforegoing:latex_processing_unit', components: ['pump', 'piston', 'conveyor', '4x plastic'], tier: 'hv' },
+        { name: 'industrialforegoing:latex_processing_unit', components: ['pump', 'piston', 'conveyor', '4x plastic'], tier: 'hv', circuit: 1 },
         //{ name: 'industrialforegoing:dissolution_chamber', components: [], tier: 'hv' },
         { name: 'industrialforegoing:plant_gatherer', components: ['generator', 'sensor', '4x gear', '4x small_gear', '4x plastic'], tier: 'hv' },
         { name: 'industrialforegoing:sewer', components: ['4x pump', '8x plastic', '2x piston', '2x small_gear'], other: ['gtceu:steel_drum'], tier: 'hv' },
         { name: 'industrialforegoing:sewage_composter', components: ['pump', 'conveyor', '4x plastic', '2x small_gear'], other: ['gtceu:steel_drum'], tier: 'hv' },
-        { name: 'industrialforegoing:plant_sower', components: ['sensor', 'emitter', '4x small_gear', '2x piston', '2x conveyor'], tier: 'hv' },
+        { name: 'industrialforegoing:plant_sower', components: ['sensor', 'emitter', '4x small_gear', '2x piston', '2x conveyor'], tier: 'hv', circuit: 2 },
         { name: 'industrialforegoing:mob_slaughter_factory', components: ['4x gear', 'generator', 'frame', '2x pump'], tier: 'hv' },
         { name: 'industrialforegoing:animal_rancher', components: ['frame', 'sensor', 'emitter', '2x conveyor', '2x piston'], other: ['2x #forge:tools/shears'], tier: 'hv' },
         { name: 'industrialforegoing:animal_feeder', components: ['frame', 'conveyor', '2x piston', '2x gear', '2x plastic'], tier: 'hv' },
         { name: 'industrialforegoing:animal_baby_separator', components: ['2x conveyor', 'sensor', 'generator', '2x piston', '8x plastic'], tier: 'hv' },
         { name: 'industrialforegoing:resourceful_furnace', components: ['frame', 'small_gear', '4x plastic'], other: ['2x minecraft:furnace'], tier: 'hv' },
-        { name: 'industrialforegoing:sludge_refiner', components: ['2x small_gear', 'pump', 'piston', 'conveyor', '4x plastic'], other: ['gtceu:cupronickel_coil_block'], tier: 'hv' },
+        { name: 'industrialforegoing:sludge_refiner', components: ['2x small_gear', 'pump', 'piston', 'conveyor', '4x plastic'], other: ['gtceu:cupronickel_coil_block'], tier: 'hv', circuit: 2 },
         { name: 'industrialforegoing:water_condensator', components: ['frame', 'pump', '2x small_gear', '2x plastic'], other: ['gtceu:steel_drum'], tier: 'hv' },
         { name: 'industrialforegoing:block_placer', components: ['frame', 'emitter', 'conveyor', '2x piston', '4x plastic'], other: ['gtceu:steel_crate'], tier: 'hv' },
         { name: 'industrialforegoing:block_breaker', components: ['frame', 'generator', 'conveyor', '2x piston', '4x plastic'], other: ['gtceu:steel_crate'], tier: 'hv' },
         { name: 'industrialforegoing:fluid_collector', components: ['frame', 'pump', 'emitter', 'conveyor', '4x plastic'], other: ['gtceu:steel_drum'], tier: 'hv' },
         { name: 'industrialforegoing:fluid_placer', components: ['frame', 'pump', 'generator', 'conveyor', '4x plastic'], other: ['gtceu:steel_drum'], tier: 'hv' },
-        { name: 'industrialforegoing:dye_mixer', components: ['4x small_gear', '2x piston', '2x conveyor'], tier: 'hv' },
+        { name: 'industrialforegoing:dye_mixer', components: ['4x small_gear', '2x piston', '2x conveyor'], tier: 'hv', circuit: 1 },
         { name: 'industrialforegoing:spores_recreator', components: ['frame', '4x gear', '2x conveyor'], other: ['gtceu:steel_crate', 'reliquary:fertile_lily_pad'], tier: 'hv' },
         { name: 'industrialforegoing:bioreactor', components: ['frame', '2x gear', '2x pump'], other:['4x #forge:plates/diamond', 'gtceu:steel_drum'], tier: 'hv' },
         { name: 'industrialforegoing:biofuel_generator', components: ['frame', '2x gear', '2x conveyor'], other:['4x #forge:plates/diamond', 'gtceu:steel_crate'], tier: 'hv' },
@@ -303,10 +303,10 @@ ServerEvents.recipes(allthemods => {
         { name: 'industrialforegoing:enchantment_extractor', components: ['frame', '2x robot', '4x gear', 'conveyor', 'piston'], other:['gtceu:stainless_steel_crate'], tier: 'iv' },
         { name: 'industrialforegoing:enchantment_factory', components: ['frame', '2x robot', '4x gear', '2x piston'], other: ['2x #forge:gears/allthemodium'], tier: 'iv' },
         { name: 'industrialforegoing:infinity_charger', components: ['robot', '2x gear', '2x piston'], other: ['4x #gtceu:batteries/iv'], tier: 'iv' },
-        { name: 'industrialforegoing:simulated_hydroponic_bed', components: ['2x gear', '4x plastic', '2x small_gear', 'generator', '2x motor', '2x pump'], other: ['industrialforegoing:hydroponic_simulation_processor'], tier: 'iv' },
+        { name: 'industrialforegoing:simulated_hydroponic_bed', components: ['2x gear', '2x small_gear', 'generator', '2x motor', '2x pump'], other: ['industrialforegoing:hydroponic_simulation_processor'], tier: 'iv' },
 
         // --- Supreme -> LuV ---
-        { name: 'industrialforegoing:wither_builder', components: ['frame','5x emitter', 'generator', '2x conveyor', '2x motor'], other: ['8x minecraft:nether_star', '2x #forge:gears/vibranium'], tier: 'luv' },
+        { name: 'industrialforegoing:wither_builder', components: ['frame','5x emitter', 'generator', '2x conveyor', '2x motor'], other: ['2x #forge:gears/vibranium'], tier: 'luv' },
         { name: 'industrialforegoing:black_hole_controller', components: ['frame', '2x generator', '4x conveyor', '4x motor', '4x piston'], tier: 'luv' },
         //{ name: 'industrialforegoing:ore_laser_base', components: ['frame', '4x gear', '2x motor', 'piston'], other: ['2x #forge:gears/allthemodium','gtceu:titanium_crate'], tier: 'luv' },
         //{ name: 'industrialforegoing:fluid_laser_base', components: ['frame', '4x gear', '2x pump'], other: ['2x #forge:gears/allthemodium','gtceu:titanium_drum'], tier: 'luv' },
@@ -389,12 +389,15 @@ ServerEvents.recipes(allthemods => {
         
         //console.error(machine.name + ': ' + items.join(', '));
 
-        allthemods.recipes.gtceu.assembler(`gregification/if/${cleanId}`)
+        let r = allthemods.recipes.gtceu.assembler(`gregification/if/${cleanId}`)
             .itemInputs(items)
             .inputFluids(tierData.polymer + ' 1000')
             .itemOutputs(machine.name)
             .duration(tierData.duration)
             .EUt(tierData.eu);
+        if (machine.circuit) {
+            r.circuit(machine.circuit);
+        }
     };
 
     ifMachines.forEach(machine => generateIfRecipe(allthemods, machine));

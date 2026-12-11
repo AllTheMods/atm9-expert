@@ -267,6 +267,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:soldering_alloy 1440')
         .itemOutputs('mekanism:chemical_injection_chamber')
         .duration(1000)
+        .circuit(1)
         .EUt(LuV);
 
     allthemods.shaped('mekanism:combiner', [
@@ -335,6 +336,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:soldering_alloy 1440')
         .itemOutputs('mekanism:metallurgic_infuser')
         .duration(1000)
+        .circuit(2)
         .EUt(LuV);
 
     allthemods.recipes.gtceu.assembler('gregification:mekanism/osmium_compressor')
