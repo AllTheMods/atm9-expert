@@ -140,7 +140,7 @@ ServerEvents.recipes(allthemods => {
         2000
     );
 
-    const awakenedBlock = Item.of('allthemodium:unobtainium_vibranium_alloy_block', "{HideFlags:1,display:{Name:'[{\"text\":\"Awakened Unobtainium-Vibranium Alloy Block\",\"italic\":false}]'}}").enchant('unbreaking', 1).toJson()
+    const awakenedBlock = Item.of('allthemodium:unobtainium_vibranium_alloy_block', "{HideFlags:1,display:{Name:'[{\"translate\":\"item.atm9e.awakened_unobtainium_vibranium_alloy_block\",\"italic\":false}]'}}").enchant('unbreaking', 1).toJson()
     addMA(
         [
             '2x #forge:storage_blocks/vibranium',

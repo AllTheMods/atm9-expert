@@ -43,27 +43,28 @@ ServerEvents.recipes(allthemods => {
 
     const bacteriaStageItems = (strain) => {
         const nbtTag = `{bacteriaSpecies:"${strain.nbt}"}`;
+        const strainNameText = Text.translate(`atm9e.bacteria.strain.${strain.nbt.toLowerCase()}`);
 
         return {
             base: Item.of('gtceu:bacteria_gene_sample', `{bacteriaSpecies:"${strain.nbt}",speciesName:"${strain.name}",parentName:"${strain.parent}",parent2Name:""}`).strongNBT(),
 
             seedCulture: Item.of('gtceu:bacteria_seed_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Seed Culture`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.seed_culture', strainNameText).green()).strongNBT(),
 
             cultivatedBacteria: Item.of('gtceu:bacteria_cultivated_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Cultivated Bacteria`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.cultivated_bacteria', strainNameText).green()).strongNBT(),
 
             vegetativeCulture: Item.of('gtceu:bacteria_vegetative_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Vegetative Culture`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.vegetative_culture', strainNameText).green()).strongNBT(),
 
             bacterialMatrix: Item.of('gtceu:bacteria_matrix_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Bacterial Matrix`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.bacterial_matrix', strainNameText).green()).strongNBT(),
 
             mutatedBacterium: Item.of('gtceu:bacteria_mutated_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Mutated Bacterium`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.mutated_bacterium', strainNameText).green()).strongNBT(),
 
             colony: Item.of('gtceu:bacteria_colony_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Colony`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.colony', strainNameText).green()).strongNBT(),
         };
     };
 
