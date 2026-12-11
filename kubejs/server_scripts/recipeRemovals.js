@@ -167,13 +167,16 @@ ServerEvents.recipes(allthemods => {
         'mysticalagriculture:soulium_gemstone',
         'mysticalagriculture:prosperity_seed_base',
         'mysticalagriculture:soulium_seed_base',
-        'gtceu:extractor/extract_soulium_dust'
+        'gtceu:extractor/extract_soulium_dust',
+        'mysticalagriculture:awakened_supremium_ingot',
+        'mysticalagriculture:awakened_supremium_gemstone',
     ]
 
     allthemods.remove(mysticalIngotRemovals.map(recipeId => ({ id: recipeId })));
 
 
     const forestryRemovals=[
+        'forestry:moistener', 'forestry:bottler', 'forestry:burn_barrel', 'forestry:rainmaker',
         'forestry:squeezer/mulch', 'forestry:squeezer/fruit/papaya', 'forestry:squeezer/fruit/lemon',
         'forestry:squeezer/fruit/dates', 'forestry:squeezer/fruit/cherry', 'forestry:squeezer/fruit/feijoa',
         'forestry:squeezer/fruit/plum', 'forestry:squeezer/fruit/pear', 'forestry:squeezer/fruit/orange',

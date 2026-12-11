@@ -25,8 +25,7 @@ JEIEvents.hideItems(allthemods => {
         'envirocore:lens_grinder',
         'envirocore:item_input',
         'envirocore:thermal_modifier',
-        'envirocore:rgb_controller',
-        'envirocore:flash_memory'
+        'envirocore:rgb_controller'
     ])
 
     const plainVariants = [

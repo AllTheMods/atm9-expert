@@ -17,7 +17,7 @@ ServerEvents.recipes(allthemods => {
     const basedSheetEut = LV;
 
     const insulatorSheetDuration = 200;
-    const insulatorSheetEut = MV;
+    const insulatorSheetEut = LV;
 
     const coils = [
         { id: 'cupronickel',         wire: 'cupronickel',         foil: 'bronze',             extra: null,                  micaFoils: 4,  fluid: 'tin_alloy',      fluidAmount: 144, duration: 200, eut: LV  },

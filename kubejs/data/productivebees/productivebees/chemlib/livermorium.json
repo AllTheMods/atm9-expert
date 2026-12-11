@@ -11,5 +11,5 @@
       "modid": "gtceu"
     }
   ],
-  "flowerFluid": "gtceu:livermorium"
+  "flowerItem": "gtceu:livermorium_bucket"
 }

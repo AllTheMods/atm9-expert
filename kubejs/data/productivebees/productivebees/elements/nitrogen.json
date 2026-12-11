@@ -5,7 +5,7 @@
   "translucent": true,
   "description": "productivebees.ingredient.description.only_spawnegg",
   "beeTexture": "productivebees:textures/entity/bee/nitrogen/bee",
-  "flowerFluid": "gtceu:nitrogen",
+  "flowerItem": "gtceu:nitrogen_bucket",
   "conditions": [
     {
       "type": "forge:mod_loaded",
