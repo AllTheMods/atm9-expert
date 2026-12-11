@@ -3,6 +3,7 @@
 
 // @ts-nocheck
 // priority: -1000
+//search:ebf
 ServerEvents.recipes(allthemods => {
     const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     const COIL_TEMPS = {
@@ -55,7 +56,16 @@ ServerEvents.recipes(allthemods => {
     addEBF(['1x #forge:dusts/ytterbium_oxide', '2x #forge:dusts/lanthanum'], '#forge:argon 1000', ['2x gtceu:ytterbium_ingot', '1x gtceu:lanthanum_oxide_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);    
     addEBF(['1x #forge:dusts/lanthanum_oxide', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:lanthanum_dust', '3x gtceu:quicklime_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);
     addEBF(['2x #forge:dusts/curium_fluoride', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:curium_ingot', '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRITANIUM, 800, UV);    
-    addEBF(['#forge:dusts/steel', '#forge:dusts/dark_gem'], null, '2x gtceu:umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
+    addEBF(['#forge:dusts/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
+
+    addEBF(['#forge:dusts/atm_star', '#forge:dusts/atm_trio'], '#forge:antimatter 16', 'allthetweaks:atm_star', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
+    addEBF(['artifacts:everlasting_beef','bloodmagic:demonslate'], '#forge:meat 16000', 'artifacts:eternal_steak', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
+    addEBF('#forge:dusts/draconium', '#forge:liquid_dragon_breath 2000', 'gtceu:hot_draconium_ingot', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);              
+    addEBF('#forge:dusts/titanium_palladium_gold', '#forge:succinic_acid 1000', 'gtceu:hot_titanium_palladium_gold_ingot', null, COIL_TEMPS.HSS_G, 1200, IV);
+
+    
+    addEBF('create:crushed_raw_aluminum', null, 'alltheores:aluminum_ingot', null, COIL_TEMPS.CUPRONICKEL, 884, LV, 1, 'crushed_raw_aluminum');
+    addEBF('create:crushed_raw_aluminum', '#forge:nitrogen 1000', 'alltheores:aluminum_ingot', null, COIL_TEMPS.CUPRONICKEL, 592, LV, 2, 'crushed_raw_aluminum_2');
 
     ['erbium', 'holmium', 'thulium'].forEach(el => {
         addEBF([`2x #forge:dusts/${el}_fluoride`, '3x #forge:dusts/calcium'], '#forge:argon 1000', [`2x gtceu:${el}_ingot`, '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);
@@ -75,6 +85,7 @@ ServerEvents.recipes(allthemods => {
         { name: 'dubnium', duration: 500, eut: ZPM, coolant: '#forge:super_coolant 1000' },
         { name: 'hassium', duration: 500, eut: ZPM, coolant: '#forge:super_coolant 1000' },
         { name: 'meitnerium', duration: 500, eut: ZPM, coolant: '#forge:super_coolant 1000' },
+        { name: 'titanium_palladium_gold', duration: 500, eut: IV}
 
     ];
     
@@ -89,7 +100,7 @@ ServerEvents.recipes(allthemods => {
         if (entry.coolant) r.inputFluids(entry.coolant);
     });
 
-    addEBF('2x #forge:dusts/indium_hydroxide', null, '1x gtceu:indium_iii_oxide_dust', 'gtceu:steam 3000', COIL_TEMPS.HSS_G, 300, IV, 1, 'indium_oxide_calcination');
+    addEBF('2x #forge:dusts/indium_hydroxide', null, '1x gtceu:indium_iii_oxide_dust', 'gtceu:steam 3000', COIL_TEMPS.HSS_G, 300, IV, 2, 'indium_oxide_calcination');
 
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:smelting/allthemodium_ingot')
         .notConsumable('forbidden_arcanus:artisan_relic')
@@ -173,7 +184,7 @@ ServerEvents.recipes(allthemods => {
         ['gtceu:germanium_tetrachloride 1000'],
         ['gtceu:germanium_boule', '6x gtceu:cerium_chloride_dust'],
         null,
-        12600,
+        COIL_TEMPS.DRACONIUM,
         9000,
         ZPM
     )
@@ -194,7 +205,7 @@ ServerEvents.recipes(allthemods => {
         null,
         'gtceu:atomic_boule',
         null,
-        12600,
+        COIL_TEMPS.DRACONIUM,
         9000,
         ZPM
     );
