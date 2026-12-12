@@ -59,6 +59,30 @@ ServerEvents.recipes(allthemods => {
   allthemods.shaped('constructionwand:stone_wand', ['  C', ' S ', 'S  '], { C: '#minecraft:stone_crafting_materials', S: '#forge:rods/wooden' }).noMirror().id(`allthemods:constructionwand/stone_wand`)
   allthemods.shaped('constructionwand:iron_wand', ['  C', ' S ', 'S  '], { C: '#forge:ingots/iron', S: '#forge:rods/wooden' }).noMirror().id(`allthemods:constructionwand/iron_wand`)
 
+  // GTCEu electrolyzer conflicts
+  const electrolyzerCircuitOne = [
+    'gtceu:electrolyzer/water_electrolysis',
+    'gtceu:electrolyzer/decomposition_electrolyzing_copper_ii_sulfate',
+    'gtceu:electrolyzer/decomposition_electrolyzing_zinc_sulfate',
+    'gtceu:electrolyzer/decomposition_electrolyzing_sodium_sulfate',
+  ]
+  electrolyzerCircuitOne.forEach(targetId => {
+    allthemods.forEachRecipe({ id: targetId }, rawRecipe => {
+      let recipe = JSON.parse(rawRecipe.json)
+      recipe.inputs = recipe.inputs || {}
+      recipe.inputs.item = (recipe.inputs.item || []).filter(
+        i => !i.content || i.content.type !== 'gtceu:circuit'
+      )
+      recipe.inputs.item.push({
+        content: { type: 'gtceu:circuit', configuration: 1 },
+        chance: 0,
+        maxChance: 10000,
+        tierChanceBoost: 0
+      })
+      rawRecipe.json = JsonIO.toObject(recipe)
+    })
+  })
+
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9.

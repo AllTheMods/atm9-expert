@@ -21,20 +21,19 @@ ServerEvents.recipes(allthemods => {
         .duration(200)
         .EUt(EV);
 
-        /*
     allthemods.recipes.gtceu.electrolyzer('gregification:electrowinning/copper')
-        .circuit(2)
+        .circuit(4)
         .itemInputs('2x #forge:dusts/copper_ii_sulfate')
         .inputFluids('minecraft:water 2000')
         .itemOutputs('2x gtceu:copper_dust')
-        .chancedOutput('gtceu:tellurium_dust', 150, 500)
-        .chancedOutput('gtceu:selenium_dust', 250, 500)
-        .outputFluids('gtceu:sulfuric_acid 2000', 'gtceu:oxygen 2000')
+        .chancedOutput('gtceu:tellurium_dust', 150, 50)
+        .chancedOutput('gtceu:selenium_dust', 250, 50)
+        .outputFluids('gtceu:diluted_sulfuric_acid 2000', 'gtceu:oxygen 1000')
         .duration(400)
         .EUt(LuV);
-*/
+
     allthemods.recipes.gtceu.electrolyzer('gregification:electrowinning/zinc')
-        .circuit(1)
+        .circuit(4)
         .itemInputs('2x #forge:dusts/zinc_sulfate')
         .inputFluids('minecraft:water 2000')
         .itemOutputs('2x gtceu:zinc_dust')

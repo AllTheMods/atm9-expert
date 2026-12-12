@@ -72,6 +72,7 @@ ServerEvents.recipes(allthemods => {
     
         // Electrolyze the Sodium Sulfate from the Germanium line to recover acid and base
         allthemods.recipes.gtceu.electrolyzer('gregification:sodium_sulfate_recovery')
+            .circuit(4)
             .itemInputs('#forge:dusts/sodium_sulfate')
             .inputFluids('minecraft:water 2000')
             .itemOutputs('2x gtceu:sodium_hydroxide_dust')
