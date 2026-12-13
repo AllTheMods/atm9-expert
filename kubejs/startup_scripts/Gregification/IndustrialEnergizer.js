@@ -10,12 +10,32 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
         .setSound(GTSoundEntries.CHEMICAL)	
 })
 
+// Coil temperature check and coil EU discount for a recipe that OC_PERFECT has already overclocked.
+// With 4A/16A energy hatches, OC_PERFECT overclocks to the hatches' total power, which can put a
+// low-parallel recipe above the machine's voltage tier. The stock ebfOverclock then re-checks the
+// tier on that overclocked recipe and cancels it ("Voltage Tier Too Low").
+// Keep the stock result whenever stock accepts the recipe. When stock cancels and the coils are hot
+// enough, apply only the coil EU discount. OC_PERFECT still checks the base recipe's tier first.
+const industrialEnergizerCoilModifier = (machine, recipe) => {
+    let stock = GTRecipeModifiers.ebfOverclock(machine, recipe)
+    try {
+        if (stock.apply(recipe) != null) return stock
+        let furnaceTemp = machine.getCoilType().getCoilTemperature() + 100 * Math.max(0, machine.getTier() - GTValues.MV)
+        let recipeTemp = recipe.data.getInt('ebf_temp')
+        if (!recipe.data.contains('ebf_temp') || recipeTemp > furnaceTemp) return stock
+        let steps = recipeTemp < 900 ? 0 : Math.max(0, Math.floor((furnaceTemp - recipeTemp) / 900))
+        return ModifierFunction.builder().eutMultiplier(Math.pow(0.95, steps)).build()
+    } catch (e) {
+        return stock
+    }
+}
+
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('industrial_energizer', 'multiblock')
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('industrial_energizer') 
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
-        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, (machine, recipe) => GTRecipeModifiers.ebfOverclock(machine, recipe)])
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, industrialEnergizerCoilModifier])
         .pattern(definition => FactoryBlockPattern.start()            
 			.aisle('CCCCCCC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CCCCCCC')
 			.aisle('CCCCCCC', 'G     G', 'G     G', 'G     G', 'G     G', 'GAAAAAG', 'CCCCCCC')
