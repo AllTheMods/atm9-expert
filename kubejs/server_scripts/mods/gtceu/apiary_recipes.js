@@ -350,6 +350,7 @@ ServerEvents.recipes(allthemods => {
     })
 
     allthemods.forEachRecipe({ type: 'productivebees:centrifuge' }, rawRecipe => {
+        if (rawRecipe.getId() == 'productivebees:centrifuge/honeycomb_ender_integrateddynamics') return
         let recipe = JSON.parse(rawRecipe.json)
         let duration = 300 / 9 
         let inputObj = recipe.ingredient 
@@ -358,6 +359,13 @@ ServerEvents.recipes(allthemods => {
         let inputMAXBlock
         let id = 'kubejs:gtceu/comb_processor' + rawRecipe.getId().replace('productivebees:centrifuge', '')
         let outputs = recipe.outputs 
+        let skipBlock = id.indexOf('dusts/comb_blazing') != -1 || id.indexOf('dusts/honeycomb_blazing') != -1
+        let sink = {
+            chancedFluidOutput: function () { return sink },
+            outputFluids: function () { return sink },
+            chancedOutput: function () { return sink },
+            itemOutputs: function () { return sink }
+        }
 
         if (inputObj.hasOwnProperty('nbt')) { 
             if (typeof (inputObj.nbt) == 'string') {
@@ -385,13 +393,13 @@ ServerEvents.recipes(allthemods => {
             .EUt(MV)
             .itemInputs(input)
 
-        let combBlockRecipeBuilder = allthemods.recipes.gtceu.comb_processor(id + '_block')
+        let combBlockRecipeBuilder = skipBlock ? sink : allthemods.recipes.gtceu.comb_processor(id + '_block')
             .duration(duration)
             .EUt(MV)
             .itemInputs(inputBlock)
             .circuit(1)
 
-        let combBlockMAXRecipeBuilder = allthemods.recipes.gtceu.comb_processor(id + '_block_max')
+        let combBlockMAXRecipeBuilder = skipBlock ? sink : allthemods.recipes.gtceu.comb_processor(id + '_block_max')
             .duration(20 * 16)
             .EUt(UEV)
             .itemInputs(inputMAXBlock)

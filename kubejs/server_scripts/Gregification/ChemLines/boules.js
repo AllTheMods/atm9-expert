@@ -24,6 +24,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:oxygen 3000')
         .itemOutputs('gtceu:yttrium_oxide_dust')
         .duration(400)
+        .circuit(9)
         .EUt(IV);    
 
     allthemods.recipes.gtceu.crystal_growth_chamber('gregification:bismuth_telluride_boule')

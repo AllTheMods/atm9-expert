@@ -17,9 +17,9 @@
     },
     {
       "item": {
-        "tag": "forge:dusts/tellurium"
+        "tag": "forge:small_dusts/tellurium"
       },
-      "chance": 10
+      "chance": 40
     },
     {
       "fluid": {
@@ -37,7 +37,7 @@
       "type": "forge:not",
       "value": {
         "type": "forge:tag_empty",
-        "tag": "forge:dusts/tellurium"
+        "tag": "forge:small_dusts/tellurium"
       }
     }
   ]

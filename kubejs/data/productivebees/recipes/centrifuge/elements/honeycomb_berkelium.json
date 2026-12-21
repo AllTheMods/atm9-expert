@@ -17,9 +17,9 @@
     },
     {
       "item": {
-        "tag": "forge:dusts/berkelium"
+        "tag": "forge:small_dusts/berkelium"
       },
-      "chance": 10
+      "chance": 40
     },
     {
       "fluid": {
@@ -37,7 +37,7 @@
       "type": "forge:not",
       "value": {
         "type": "forge:tag_empty",
-        "tag": "forge:dusts/berkelium"
+        "tag": "forge:small_dusts/berkelium"
       }
     }
   ]

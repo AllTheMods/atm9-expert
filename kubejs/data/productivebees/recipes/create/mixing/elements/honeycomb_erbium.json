@@ -14,8 +14,8 @@
   ],
   "results": [
     {
-      "item": "gtceu:erbium_dust",
-      "chance": 0.1
+      "item": "gtceu:small_erbium_dust",
+      "chance": 0.4
     },
     {
       "item": "productivebees:wax"
@@ -36,7 +36,7 @@
     },
     {
       "type": "forge:item_exists",
-      "item": "gtceu:erbium_dust"
+      "item": "gtceu:small_erbium_dust"
     }
   ]
 }

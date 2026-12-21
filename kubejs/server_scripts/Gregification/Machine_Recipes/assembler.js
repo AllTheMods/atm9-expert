@@ -565,7 +565,7 @@ ServerEvents.recipes(allthemods => {
         "quarryplus:flex_marker",
         EV,
         600,
-        8
+        9
     );
 
     //placer
@@ -712,22 +712,6 @@ ServerEvents.recipes(allthemods => {
         "2x gtceu:iv_electric_piston"],
         "gtceu:polytetrafluoroethylene 144",
         "thermal:machine_frame",
-        IV, 600
-    );
-
-    addAssembler(
-        [
-            '4x pneumaticcraft:turbine_rotor',
-            '#forge:frames/plastic',
-            '2x #gtceu:circuits/ev',
-            'gtceu:titanium_crate',
-            '4x #forge:gears/plastic',
-            '#gtceu:batteries/ev'
-        ],
-        [
-            '#forge:lubricant 1000'
-        ],
-        'pneumaticcraft:collector_drone',
         IV, 600
     );
 

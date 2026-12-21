@@ -117,6 +117,13 @@ ServerEvents.recipes(allthemods => {
             .duration(DUR)
             .EUt(LUV);
 
+        allthemods.recipes.gtceu.mixer(`gregification:bacteria/${strainName}_matrix_alginate`)
+            .itemInputs(speciesIn('gtceu:bacteria_vegetative_dust', strain.nbt), '2x #forge:dusts/sodium_alginate')
+            .inputFluids('#forge:water_stage_4 250')
+            .itemOutputs(pichia.bacterialMatrix)
+            .duration(DUR * 2)
+            .EUt(LUV);
+
         // Step 5: Chemical Reactor
         allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/${strainName}_mutated`)
             .itemInputs(speciesIn('gtceu:bacteria_matrix_dust', strain.nbt), '#forge:dusts/protactinium')
@@ -193,7 +200,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.gene_sequencer(`gregification:sequencer`)
         .itemInputs('#forge:tiny_dusts/platinum')
         .inputFluids('#forge:concentrated_liquid_dna 10')
-        .chancedOutput('gtceu:dna', 1500, 1500)
+        .chancedOutput('gtceu:dna', 500, 100)
         .chancedFluidOutput('gtceu:dna_tolerance 100', 50, 50)
         .chancedFluidOutput('gtceu:dna_productivity 100', 50, 50)
         .chancedFluidOutput('gtceu:dna_behavior 100', 50, 50)

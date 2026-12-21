@@ -17,9 +17,9 @@
     },
     {
       "item": {
-        "tag": "forge:dusts/meitnerium"
+        "tag": "forge:tiny_dusts/meitnerium"
       },
-      "chance": 10
+      "chance": 40
     },
     {
       "fluid": {
@@ -37,7 +37,7 @@
       "type": "forge:not",
       "value": {
         "type": "forge:tag_empty",
-        "tag": "forge:dusts/meitnerium"
+        "tag": "forge:tiny_dusts/meitnerium"
       }
     }
   ]

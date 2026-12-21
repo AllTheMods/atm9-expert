@@ -1,30 +1,10 @@
 {
-  "type": "productivebees:advanced_beehive",
-  "ingredient": "productivebees:hyper_experience",
-  "results": [
-    {
-      "item": {
-        "type": "forge:nbt",
-        "item": "productivebees:configurable_honeycomb",
-        "nbt": {
-          "EntityTag": {
-            "type": "productivebees:hyper_experience"
-          }
+    "type": "productivebees:advanced_beehive",
+    "ingredient": "productivebees:hyper_experience",
+    "results": [],
+    "conditions": [
+        {
+            "type": "forge:false"
         }
-      },
-      "chance": 30
-    },
-    {
-      "item": {
-        "tag": "forge:pollen"
-      },
-      "chance": 5
-    }
-  ],
-  "conditions": [
-    {
-      "type": "productivebees:bee_exists",
-      "bee": "productivebees:hyper_experience"
-    }
-  ]
+    ]
 }

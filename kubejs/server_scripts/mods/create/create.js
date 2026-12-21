@@ -7,7 +7,6 @@ let missingCreateOres = [
     //'aluminum',
     'lead',
     'nickel',
-    'osmium',
     'platinum',
     'silver',
     'tin',

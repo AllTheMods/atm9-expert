@@ -43,6 +43,9 @@ StartupEvents.registry('block', allthemods => {
         { id: 'fission_casing', name: 'Fission Casing'},
         { id: 'galalith_panel_casing', name: 'Galalith Panel Casing'},
         { id: 'gantry_control_casing', name: 'Gantry Control Casing'},
+        { id: 'lithography_hull_casing', name: 'Lithography Hull Casing' },
+        { id: 'optics_barrel_casing', name: 'Optics Barrel Casing' },
+        { id: 'excimer_laser_casing', name: 'Excimer Laser Casing' },
     ];
     const coils = [
         //'draconium', 'wyvern', 'draconic', 'chaotic'

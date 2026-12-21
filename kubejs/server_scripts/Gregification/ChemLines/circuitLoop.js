@@ -8,6 +8,13 @@
 ServerEvents.recipes(allthemods => {
     const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     const bouleTemp = 10800
+    const $ResearchManager = Java.loadClass('com.gregtechceu.gtceu.utils.ResearchManager')
+    const componentAssemblerType = GTRecipeTypes.get('component_assembler')
+    if (componentAssemblerType) {
+        componentAssemblerType.onRecipeBuild((b, p) => $ResearchManager.createDefaultResearchRecipe(b, p))
+    } else {
+        console.error('component_assembler recipe type is null in ServerEvents.recipes')
+    }
     // step name in the arrays -> recipe type
     const STEP_MACHINE = {
         matrix: 'assembler',
@@ -26,6 +33,7 @@ ServerEvents.recipes(allthemods => {
         assembler: { items: 9, fluids: 1 },
         circuit_assembler: { items: 6, fluids: 1 },
         assembly_line: { items: 16, fluids: 4 },
+        component_assembler: { items: 15, fluids: 3, outputs: 9 },
         cutter: { items: 1, fluids: 1 },
         laser_engraver: { items: 2, fluids: 1 },
         crystal_growth_chamber: { items: 6, fluids: 3 }
@@ -94,6 +102,19 @@ ServerEvents.recipes(allthemods => {
                 ' fluids, recipe has ' + itemCount + ' / ' + ins.fluids.length)
             return false
         }
+        const outStacks = []
+        let outLeft = outAmount
+        if (type === 'component_assembler') {
+            while (outLeft > 64) {
+                outStacks.push(withCount(nsId(outId), 64))
+                outLeft -= 64
+            }
+        }
+        outStacks.push(withCount(nsId(outId), outLeft))
+        if (lim && lim.outputs && outStacks.length > lim.outputs) {
+            console.error('[circuits] ' + recipeId + ' skipped: ' + type + ' takes ' + lim.outputs + ' outputs, recipe has ' + outStacks.length)
+            return false
+        }
         const missing = missingIds(ins.items).concat(missingIds(ins.notConsumable)).concat(missingIds([withCount(nsId(outId), outAmount)]))
         if (missing.length > 0) {
             console.error('[circuits] ' + recipeId + ' skipped: item does not exist: ' + missing.join(', '))
@@ -103,7 +124,7 @@ ServerEvents.recipes(allthemods => {
         if (ins.items.length > 0) r.itemInputs(ins.items)
         ins.notConsumable.forEach(n => r.notConsumable(n))
         if (ins.fluids.length > 0) r.inputFluids(ins.fluids)
-        r.itemOutputs(withCount(nsId(outId), outAmount))
+        r.itemOutputs(outStacks)
         r.duration(duration)
         r.EUt(eut)
         if (sterile) r.cleanroom(CleanroomType.STERILE_CLEANROOM)
@@ -156,22 +177,26 @@ ServerEvents.recipes(allthemods => {
 
     let stepCount = 0
     const roots = [
-        global.circuitParts, global.smdParts, global.chipsetParts,
-        global.circuitCores, global.circuitBoards, global.socParts
+        { root: global.circuitParts },
+        { root: global.smdParts, machine: 'component_assembler' },
+        { root: global.chipsetParts },
+        { root: global.circuitCores },
+        { root: global.circuitBoards },
+        { root: global.socParts }
     ]
-    roots.forEach(root => {
-        walk(root, '', (step, def) => {
+    roots.forEach(entry => {
+        walk(entry.root, '', (step, def) => {
             if (!def.machine) {
                 console.error('[circuits] ' + step + ' -> ' + def.output.item + ' skipped: no machine (duration entry missing in circuitDurations)')
                 return
             }
-            const type = STEP_MACHINE[step]
+            const type = entry.machine || STEP_MACHINE[step]
             if (!type) {
                 console.error('[circuits] unknown step "' + step + '" (output ' + def.output.item + ')')
                 return
             }
             const recipeId = 'gregification:circuits/' + step + '/' + idSafe(def.output.item)
-            const ins = resolveComponents(def.components, recipeId, true)
+            const ins = resolveComponents(def.components, recipeId, !entry.machine)
             if (!ins) return
             if (register(type, recipeId, ins, def.output.item, def.output.amount,
                 def.machine.eut, def.machine.duration, isSterile(def.machine))) stepCount++
@@ -194,7 +219,10 @@ ServerEvents.recipes(allthemods => {
         } else if (s.fixed) {
             amount = s.amount
         } else {
-            amount = Math.ceil(s.amount * scale[f.id])
+            const scaled = s.amount * scale[f.id]
+            amount = s.fluid
+                ? Math.max(144, Math.round(scaled / 144) * 144)
+                : Math.max(8, Math.round(scaled / 8) * 8)
         }
         if (!amount || amount <= 0) return null
 
@@ -233,7 +261,7 @@ ServerEvents.recipes(allthemods => {
 
             variants.forEach(v => {
                 const recipeId = 'gregification:circuits/stage/' + circuitId(f, stage) + v.suffix
-                const split = true
+                const split = tpl.machine === 'assembly_line'
                 const ins = { items: [], fluids: [], notConsumable: [] }
                 v.slots.forEach(s => {
                     const r = resolveSlot(f, si, s)
@@ -245,7 +273,7 @@ ServerEvents.recipes(allthemods => {
                 const eut = f.stageEut[stage.id]
                 const research = f.research ? f.research[tpl.research] : null
                 const cwut = f.cwut ? f.cwut[tpl.research] : null
-                const extra = (tpl.machine === 'assembly_line' && research)
+                const extra = ((tpl.machine === 'assembly_line' || tpl.machine === 'component_assembler') && research)
                     ? r => r.stationResearch(b => b.researchStack(Item.of(research)).EUt(eut).CWUt(cwut))
                     : null
 

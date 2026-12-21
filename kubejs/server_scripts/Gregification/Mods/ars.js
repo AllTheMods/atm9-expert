@@ -109,8 +109,12 @@ ServerEvents.recipes(allthemods => {
             .itemOutputs(outputItem)
             .duration(apparatusDuration)
             .EUt(apparatusVoltage);
-        if (recipe.sourceCost > 0) {
+        if (recipe.sourceCost > 0) {                        
             gtRecipe.inputFluids(`#forge:source ${recipe.sourceCost}`);
+        }
+        let threadId = rawRecipe.getId().toString()
+        if (threadId.indexOf('thread_high_step') != -1 || threadId.indexOf('thread_immolation') != -1) {
+            gtRecipe.circuit(1)
         }
     });
 

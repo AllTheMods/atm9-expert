@@ -76,6 +76,7 @@ ServerEvents.recipes(allthemods => {
             .inputFluids('minecraft:water 2000')
             .itemOutputs('2x gtceu:sodium_hydroxide_dust')
             .outputFluids('gtceu:sulfuric_acid 1000')
+            .circuit(9)
             .duration(300).EUt(GermaniumEUComplex); 
 
 });
