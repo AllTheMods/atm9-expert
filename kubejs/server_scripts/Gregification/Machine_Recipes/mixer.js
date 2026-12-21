@@ -37,6 +37,7 @@ ServerEvents.recipes(allthemods => {
     addMixer(['5x #forge:dusts/cobalt', '2x #forge:dusts/chromium', '#forge:dusts/molybdenum'], '8x gtceu:vitallium_dust', HV, 800, 2);
     addMixer(['6x #forge:dusts/copper', '#forge:dusts/beryllium'], '7x gtceu:beryllium_copper_dust', HV, 400);
     addMixer(['3x #forge:dusts/gold', '#forge:dusts/bismuth'], '4x gtceu:bismuth_gold_dust', HV, 300);
+    addMixer(['4x #forge:dusts/steel', '#forge:dusts/vanadium', '#forge:dusts/carbon', '#forge:dusts/nickel'], '7x gtceu:damascus_steel_dust', MV, 300, 7);
 
     allthemods.recipes.gtceu.mixer('gregification:arcane_wax_blend')
         .itemInputs('#forge:dusts/soul_wax', '#forge:dusts/arcane_wax', '#forge:dusts/netherite', '#forge:dusts/source')
@@ -566,7 +567,7 @@ ServerEvents.recipes(allthemods => {
         addMixer(
             dust.components,
             `4x ${dust.name}`,
-            IV,
+            EV,
             400
         );
     });
@@ -671,7 +672,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/refractory_wax', '2x #forge:dusts/brick', '2x #forge:dusts/blazing_pyrotheum')
         .itemOutputs('6x gtceu:refractory_composite_dust')
         .duration(400)
-        .EUt(IV)
+        .EUt(MV)
 
 });
 

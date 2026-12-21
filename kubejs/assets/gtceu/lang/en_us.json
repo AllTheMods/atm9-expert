@@ -1365,5 +1365,6 @@
     "block.gtceu.comb_centrifuge": "Comb Centrifuge",
     "gtceu.bee_hatchery": "Bee Hatchery",
     "block.gtceu.bee_hatchery": "Bee Hatchery",
-    "material.gtceu.ethylene_oxide": "Ethylene Oxide"
+    "material.gtceu.ethylene_oxide": "Ethylene Oxide",
+    "material.gtceu.packed_ice": "Packed Ice"
 }

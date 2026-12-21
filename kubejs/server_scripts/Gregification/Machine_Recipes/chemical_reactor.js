@@ -142,7 +142,8 @@ ServerEvents.recipes(allthemods => {
         null,
         HV,
         600,
-        'titanium_dioxide'
+        'titanium_dioxide',
+        7
     );
 
     //cyclohexanone
@@ -244,6 +245,13 @@ ServerEvents.recipes(allthemods => {
 
     addChemical('#forge:dusts/sodium_hydroxide', '#forge:sulfuric_acid 1000', '7x gtceu:sodium_bisulfate_dust', 'minecraft:water 1000' , LV, 60, 'sodium_bisulfate_from_hydroxide', 4)
 
+    allthemods.recipes.gtceu.chemical_reactor('gregification:chemical_reactor/phosphor_phosphoric_acid')
+        .itemInputs('forestry:phosphor')
+        .inputFluids('#forge:sulfuric_acid 3000')
+        .outputFluids('gtceu:phosphoric_acid 2000')
+        .itemOutputs('3x gtceu:calcium_sulfate_dust')
+        .duration(300)
+        .EUt(IV)
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:chemical_reactor/pr_yag_dope')
         .itemInputs('#forge:dusts/yttrium_aluminium_garnet', '#forge:dusts/praseodymium_oxide')

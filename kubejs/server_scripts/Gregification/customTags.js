@@ -3,6 +3,7 @@
 
 ServerEvents.tags('fluid', allthemods => {
 	// 0. Adding fluid tags
+	allthemods.add('forge:ice', 'forestry:ice');
 	allthemods.add('forge:diesel', 'thermal_extra:diesel');
 	allthemods.add('forge:light_fuel', 'thermal:light_oil');
 	allthemods.add('forge:diesel', 'gtceu:bio_diesel');

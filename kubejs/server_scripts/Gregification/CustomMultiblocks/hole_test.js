@@ -26,7 +26,7 @@ ServerEvents.recipes(allthemods => {
             packet1: {Out: 1, circuit: 3},
             packet2: {Out: 1024, circuit: 4},
             final: 'gtceu:stabilized_tesseract',
-            additional: ['#forge:frames/infinity', '4x #forge:plates/adamantium', '4x #forge:plates/sunnarium', '4x #forge:plates/neutronium', '4x #forge:plates/lunarium']
+            additional: ['#forge:singularities/infinity', '64x #forge:dense_plates/adamantium', '64x #forge:dense_plates/sunnarium', '64x #forge:dense_plates/neutronium', '64x #forge:dense_plates/lunarium', '64x gtceu:naquadric_processor_mainframe', '64x #gtceu:wires/hex/moscovium_roentgenium_alloy']
         }
     ]
     holeLoop.forEach(loop => {
@@ -84,7 +84,8 @@ ServerEvents.recipes(allthemods => {
             '6x #forge:plates/neutronium',
             '4x #forge:plates/roentgenium',
             '1x #forge:frames/neutronium',
-            '2x #gtceu:circuits/uxv'
+            '2x #gtceu:circuits/uxv',
+            '2x #forge:plates/divinium'
         )
         .inputFluids('#forge:dark_matter 576')
         .itemOutputs('2x gtceu:black_hole_casing')
@@ -112,7 +113,8 @@ ServerEvents.recipes(allthemods => {
             '6x #forge:plates/mendelevium',
             '4x #forge:plates/lawrencium',
             '1x #forge:frames/mendelevium',
-            '2x #gtceu:circuits/uxv'
+            '2x #gtceu:circuits/uxv',
+            '2x #forge:plates/divinium'
         )
         .inputFluids('#forge:red_matter 576')
         .itemOutputs('2x gtceu:white_hole_casing')

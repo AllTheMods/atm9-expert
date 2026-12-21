@@ -29,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('P', Predicates.blocks(GTBlocks.CASING_STAINLESS_CLEAN.get()))
             .where('D', Predicates.blocks(GTBlocks.CASING_STEEL_GEARBOX.get()))
             .where('T', Predicates.blocks(GTBlocks.CASING_TEMPERED_GLASS.get()))
-            .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get())
+            .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get()).setMinGlobalLimited(33)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1)))
             .build())

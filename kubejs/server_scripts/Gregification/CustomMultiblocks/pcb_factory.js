@@ -192,6 +192,31 @@ ServerEvents.recipes(allthemods => {
         .circuit(2)
         .duration(multilayerDuration)
         .EUt(multilayerEut);
+
+    const wetwareDuration = 1800;
+    const wetwareEut = HV;
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/wetware_printed_circuit_board_sodium_persulfate')
+        .itemInputs(
+            'gtceu:wetware_circuit_board',
+            '32x #forge:foils/niobium_titanium'
+        )
+        .inputFluids('#forge:sodium_persulfate 10000')
+        .itemOutputs('gtceu:wetware_printed_circuit_board')
+        .circuit(1)
+        .duration(wetwareDuration)
+        .EUt(wetwareEut);
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/wetware_printed_circuit_board_iron_iii_chloride')
+        .itemInputs(
+            'gtceu:wetware_circuit_board',
+            '32x #forge:foils/niobium_titanium'
+        )
+        .inputFluids('#forge:iron_iii_chloride 5000')
+        .itemOutputs('gtceu:wetware_printed_circuit_board')
+        .circuit(2)
+        .duration(wetwareDuration)
+        .EUt(wetwareEut);
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

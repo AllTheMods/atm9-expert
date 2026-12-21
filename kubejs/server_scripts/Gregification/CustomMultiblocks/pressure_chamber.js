@@ -86,15 +86,15 @@ ServerEvents.recipes(allthemods => {
     );
    
     //compressed bee
-    addPC(
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iron"}}').strongNBT(),
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:compressed_iron"}}').strongNBT(),
-        null,
-        null,        
-        4,
-        null,
-        'compressed_bee'
-    );
+    //addPC(
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iron"}}').strongNBT(),
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:compressed_iron"}}').strongNBT(),
+        //null,
+        //null,        
+        //4,
+        //null,
+        //'compressed_bee'
+    //);
 
 
     //sourdough - using forge flour dust

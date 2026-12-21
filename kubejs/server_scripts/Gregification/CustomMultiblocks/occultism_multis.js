@@ -471,7 +471,7 @@ ServerEvents.recipes(allthemods => {
     addRitual(['mekanism:digital_miner', '4x #gtceu:circuits/zpm', 'occultism:mining_dim_core', 'allthemodium:piglich_heart', 'allthemodium:unobtainium_pickaxe', '#forge:frames/infinity', '4x #forge:plates/adamantium'], 'occultism:miner_ancient_eldritch', 'ronazas_contract', null, 'eldritch_miner_digital');
     
     const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
-    addRitual(['#occultism:miner/eldritch', '8x gtceu:eldritch_spirit', '8x #forge:dusts/hell_essence',colonyIn('ArcaneMycelial')], 'occultism:miner_otherworld', 'osorins_unbound_calling');
+    addRitual(['#occultism:miner/eldritch', 'allthetweaks:atm_star', '8x gtceu:eldritch_spirit', '8x #forge:dusts/hell_essence',colonyIn('ArcaneMycelial')], 'occultism:miner_otherworld', 'osorins_unbound_calling');
     
 
     addRitual(['#forge:dusts/netherite', 'minecraft:wither_skeleton_skull', '#forge:dusts/blackstone', 'minecraft:wither_rose'], 'occultism:witherite_dust', 'seviras_permanent_confinment');
@@ -769,7 +769,7 @@ ServerEvents.recipes(allthemods => {
     addSpiritInfuser(["minecraft:writable_book"], null, 'occultism:book_of_binding_empty', null, MV, 40);
     addSpiritInfuser(["minecraft:feather"], null, 'occultism:awakened_feather', null, MV, 40);
 
-    addSpiritInfuser([Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:silver"}}').strongNBT()], null, [Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iesnium"}}')], null, EV, 600, 'iesnium_bee');
+    //addSpiritInfuser([Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:silver"}}').strongNBT()], null, [Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iesnium"}}')], null, EV, 600, 'iesnium_bee');
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

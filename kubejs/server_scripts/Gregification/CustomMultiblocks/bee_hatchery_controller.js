@@ -5,15 +5,15 @@ ServerEvents.recipes(allthemods => {
     const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA;
 
     const hatcheryControllerDuration = 400;
-    const hatcheryControllerEut = HV;
+    const hatcheryControllerEut = EV;
 
     allthemods.recipes.gtceu.assembler('gregification:craft_bee_hatchery')
         .itemInputs(
-            'gtceu:hv_machine_hull',
-            '2x #gtceu:circuits/hv',
-            '2x gtceu:hv_electric_pump',
-            'gtceu:hv_sensor',
-            'gtceu:hv_emitter',
+            'gtceu:ev_machine_hull',
+            '2x #gtceu:circuits/ev',
+            '2x gtceu:ev_electric_pump',
+            'gtceu:ev_sensor',
+            'gtceu:ev_emitter',
             '4x gtceu:clean_machine_casing',
             'productivebees:upgrade_simulator',
             '4x gtceu:tempered_glass'

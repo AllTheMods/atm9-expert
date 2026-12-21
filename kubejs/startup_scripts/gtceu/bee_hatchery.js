@@ -5,7 +5,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
     allthemods.create('bee_hatchery')
         .category('multiblock')
         .setEUIO('in')
-        .setMaxIOSize(6, 2, 3, 1)
+        .setMaxIOSize(9, 2, 3, 1)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.ASSEMBLER)
 })
@@ -19,7 +19,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         .tooltips(
             Component.literal('§7A giant skep: hexagonal brood cells around a glass queen chamber.'),
             Component.literal('§7Hatches Productive Bees from two parent spawn eggs, a DNA strand and mutagen.'),
-            Component.literal('§7Parent eggs are not consumed and the result is a caged bee. Each bee also needs a block, raw ore block, dust or fluid of what it produces.'),
+            Component.literal('§7Parent eggs are not consumed, an empty bee cage is, and the result is a caged bee. Each bee also needs a block, raw ore block, dust or fluid of what it produces.'),
             Component.literal('§7The recipe sets the voltage: use an energy hatch of the bee tier or higher.')
         )
         .pattern(definition => FactoryBlockPattern.start()

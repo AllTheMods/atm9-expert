@@ -62,7 +62,7 @@ ServerEvents.recipes(allthemods => {
         { tree: 'hornbeam', ash: 'iron_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:magnetite_dust', eu: EV },
 
         // --- Direct products ---
-        { tree: 'time_traveller', machine: 'electromagnetic_separator', chanced: [{ item: 'gtceu:tachyon', chance: 100 }], eu: UV },
+        { tree: 'time_traveller', machine: 'electromagnetic_separator', chanced: [{ item: 'gtceu:tachyon', chance: 100 }], eu: UEV },
         { tree: 'blue_yonder', machine: 'vacuum_freezer', fruit: 'productivetrees:planet_peach', outItem: '2x thermal:blizz_powder', eu: IV },
         { tree: 'black_ember', machine: 'macerator', outItem: '2x thermal:basalz_powder', eu: IV },
         { tree: 'aquilaria', machine: 'centrifuge', outItem: 'gtceu:agarwood', eu: HV },
@@ -109,14 +109,16 @@ ServerEvents.recipes(allthemods => {
             return;
         }
 
-        // Step 1: CO2-assisted pyrolysis to bio-ash
+        // Step 1: CO2-assisted pyrolysis to bio-ash, consuming a dose of the metal
+        let base = p.ash.replace('_bio_ash', '');
+        let seed = { pgm: 'platinum', rare_earth: 'gadolinium' }[base] || base;
+
         inputs.forEach(i => {
             allthemods.recipes.gtceu.pyrolyse_oven(`gregification:${p.ash}_${i.id}`)
-                .itemInputs(i.item)
+                .itemInputs([i.item, `#forge:dusts/${seed}`])
                 .inputFluids('gtceu:carbon_dioxide 500')
                 .outputFluids('gtceu:carbon_monoxide 1000')
-                .itemOutputs(`gtceu:${p.ash}_dust`)
-                .circuit(i.circuit)
+                .itemOutputs(`3x gtceu:${p.ash}_dust`)
                 .duration(duration).EUt(eu);
         });
 

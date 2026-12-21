@@ -30,7 +30,7 @@
       }
     },
     {
-      "chance": 40,
+      "chance": 10,
       "item": {
         "tag": "forge:small_dusts/palladium"
       }

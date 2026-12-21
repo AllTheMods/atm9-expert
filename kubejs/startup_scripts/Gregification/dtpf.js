@@ -77,7 +77,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle('   CCCCC   ', '   CCKCC   ', '           ', '   CCCCC   ', '           ', '           ', '   CCCCC   ', '           ', '           ', '   CCCCC   ', '           ')
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
             .where('P', Predicates.blocks('gtceu:neural_pillar_core'))
-            .where('C', Predicates.blocks('gtceu:hyperneural_casing')
+            .where('C', Predicates.blocks('gtceu:hyperneural_casing').setMinGlobalLimited(242)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
             )

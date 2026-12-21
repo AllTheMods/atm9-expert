@@ -868,13 +868,13 @@ global.circuitBoards = {
         print: {
             machine: circuitDurations.pcb.photonic,
             components: [
-                { item: 'substrate_board', amount: 1 },
-                { item: 'uhv_electric_pump', amount: 1 },
-                { item: 'uv_sensor', amount: 1 },
-                { item: 'etrium_foil', amount: 64 },
-                { fluid: 'polyimide', amount: 1152 }
+                { item: 'substrate_board', amount: 4 },
+                { item: 'uhv_electric_pump', amount: 4 },
+                { item: 'uv_sensor', amount: 4 },
+                { item: 'etrium_foil', amount: 256 },
+                { fluid: 'polyimide', amount: 4608 }
             ],
-            output: { item: 'photonic_printed_circuit_board', amount: 1 }
+            output: { item: 'photonic_printed_circuit_board', amount: 4 }
         }
     },
     bioengineered: {
@@ -883,13 +883,13 @@ global.circuitBoards = {
         print: {
             machine: circuitDurations.pcb.bioengineered,
             components: [
-                { item: 'substrate_board', amount: 1 },
-                { item: 'uev_electric_pump', amount: 1 },
-                { item: 'uhv_sensor', amount: 1 },
-                { item: 'tenebrium_foil', amount: 96 },
-                { fluid: 'organic_polymer', amount: 1152 }
+                { item: 'substrate_board', amount: 4 },
+                { item: 'uev_electric_pump', amount: 4 },
+                { item: 'uhv_sensor', amount: 4 },
+                { item: 'tenebrium_foil', amount: 384 },
+                { fluid: 'organic_polymer', amount: 4608 }
             ],
-            output: { item: 'bioengineered_printed_circuit_board', amount: 1 }
+            output: { item: 'bioengineered_printed_circuit_board', amount: 4 }
         }
     },
     chaotic: {
@@ -898,13 +898,13 @@ global.circuitBoards = {
         print: {
             machine: circuitDurations.pcb.chaotic,
             components: [
-                { item: 'substrate_board', amount: 1 },
-                { item: 'uiv_electric_pump', amount: 1 },
-                { item: 'uev_sensor', amount: 1 },
-                { item: 'infinity_foil', amount: 128 },
-                { fluid: 'chaos_plastic', amount: 1152 }
+                { item: 'substrate_board', amount: 4 },
+                { item: 'uiv_electric_pump', amount: 4 },
+                { item: 'uev_sensor', amount: 4 },
+                { item: 'infinity_foil', amount: 512 },
+                { fluid: 'chaos_plastic', amount: 4608 }
             ],
-            output: { item: 'chaotic_printed_circuit_board', amount: 1 }
+            output: { item: 'chaotic_printed_circuit_board', amount: 4 }
         }
     },
     naquadric: {
@@ -913,13 +913,13 @@ global.circuitBoards = {
         print: {
             machine: circuitDurations.pcb.naquadric,
             components: [
-                { item: 'substrate_board', amount: 1 },
-                { item: 'uxv_electric_pump', amount: 1 },
-                { item: 'uiv_sensor', amount: 1 },
-                { item: 'dark_matter_foil', amount: 192 },
-                { fluid: 'naquadria_awakened', amount: 2304 }
+                { item: 'substrate_board', amount: 4 },
+                { item: 'uxv_electric_pump', amount: 4 },
+                { item: 'uiv_sensor', amount: 4 },
+                { item: 'dark_matter_foil', amount: 768 },
+                { fluid: 'naquadria_awakened', amount: 9216 }
             ],
-            output: { item: 'naquadric_printed_circuit_board', amount: 1 }
+            output: { item: 'naquadric_printed_circuit_board', amount: 4 }
         }
     },
     antimatter: {
@@ -928,13 +928,13 @@ global.circuitBoards = {
         print: {
             machine: circuitDurations.pcb.antimatter,
             components: [
-                { item: 'substrate_board', amount: 1 },
-                { item: 'opv_electric_pump', amount: 1 },
-                { item: 'uxv_sensor', amount: 1 },
-                { item: 'red_matter_foil', amount: 256 },
-                { fluid: 'fifth_element', amount: 2304 }
+                { item: 'substrate_board', amount: 4 },
+                { item: 'opv_electric_pump', amount: 4 },
+                { item: 'uxv_sensor', amount: 4 },
+                { item: 'red_matter_foil', amount: 1024 },
+                { fluid: 'fifth_element', amount: 9216 }
             ],
-            output: { item: 'antimatter_printed_circuit_board', amount: 1 }
+            output: { item: 'antimatter_printed_circuit_board', amount: 4 }
         }
     }
 };

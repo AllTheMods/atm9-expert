@@ -5,7 +5,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
     allthemods.create('star_forge')
         .category('gregstar')
         .setEUIO('in')
-        .setMaxIOSize(15, 5, 5, 0)
+        .setMaxIOSize(15, 8, 6, 0)
         .setSlotOverlay(false, false, GuiTextures.SOLIDIFIER_OVERLAY)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.ARC);
@@ -41,7 +41,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('S', Predicates.blocks("mekanism:supercharged_coil"))
             .where('E', Predicates.abilities(PartAbility.INPUT_ENERGY).setMinGlobalLimited(2)
                 .or(Predicates.blocks('gtceu:atomic_casing'))) 
-            .where('C', Predicates.blocks('gtceu:atomic_casing')
+            .where('C', Predicates.blocks('gtceu:atomic_casing').setMinGlobalLimited(205)
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setExactLimit(1))) 
             .where('F', Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(5)
                 .or(Predicates.blocks('gtceu:atomic_casing'))) 

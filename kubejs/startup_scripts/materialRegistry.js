@@ -165,6 +165,7 @@ MaterialDef.prototype.gas = function () { this.traits.gas = true; return this; }
 MaterialDef.prototype.molten = function () { this.traits.molten = true; return this; };
 MaterialDef.prototype.fluid = function (customStill) { this.traits.fluid = true; if (customStill) this.traits.fluidStill = true; return this; };
 MaterialDef.prototype.plasma = function (customStill) { this.traits.plasma = true; if (customStill) this.traits.plasmaStill = true; return this; };
+MaterialDef.prototype.placeable = function () { this.traits.fluid = true; this.traits.fluidBlock = true; return this; };
 //MaterialDef.prototype.fluid = function () { this.traits.fluid = true; return this; };
 //MaterialDef.prototype.plasma = function () { this.traits.plasma = true; return this; };
 MaterialDef.prototype.ore = function (oreMultiplier, byproductMultiplier) {
@@ -315,6 +316,7 @@ MaterialDef.prototype.register = function (event) {
     if (this.traits.gem) b.gem();
     if (this.traits.fluid) {
         if (this.traits.fluidStill) b.liquid(new GTFluidBuilder().state(GTFluidState.LIQUID).customStill().block());
+        else if (this.traits.fluidBlock) b.liquid(new GTFluidBuilder().state(GTFluidState.LIQUID).block());
         else b.fluid();
     }
     if (this.traits.gas) b.gas();
@@ -837,17 +839,17 @@ const materials = [
 
     new MaterialDef('activated_carbon_slurry').noDecomp().fluid().color(0x1A1A1A).iconSet('DULL').formula('CZnHCl').components('1x activated_carbon, 1x zinc, 1x hydrochloric_acid'),
 
-    new MaterialDef('water_stage_1').noDecomp().fluid().color(0x33A1DE).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_1').noDecomp().fluid().color(0x33A1DE).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_2').noDecomp().fluid().color(0x3366FF).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_2').noDecomp().fluid().color(0x3366FF).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_3').noDecomp().fluid().color(0x4682B4).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_3').noDecomp().fluid().color(0x4682B4).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_4').noDecomp().fluid().color(0x5F9EA0).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_4').noDecomp().fluid().color(0x5F9EA0).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_5').noDecomp().fluid().color(0xAFEEEE).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_5').noDecomp().fluid().color(0xAFEEEE).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_6').noDecomp().fluid().color(0x87CEEB).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_6').noDecomp().fluid().color(0x87CEEB).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
     new MaterialDef('polyaluminium_chloride').fluid().color(0xCCCCCC).iconSet('DULL').noDecomp().formula('Al2(OH)3Cl3').components('2x aluminium_hydroxide, 3x hydrochloric_acid'),
 
@@ -1389,21 +1391,9 @@ const materials = [
         .cable({ voltage: 524288, loss: 2 })
         .unify({ ingot: 'mekanism:alloy_atomic' }),
 
-    new MaterialDef('rhenium_nickel_alloy').color(0xEAEAEA).iconSet('METALLIC').formula('Re3Ni2').components('3x rhenium, 2x nickel').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
-        .rotor({ speed: 800, power: 500, efficiency: 10.0, durability: 163840 }),
-
-    new MaterialDef('rheni_zirconium_alloy').color(0x7B1FA2).iconSet('METALLIC').formula('Re3Ni2Zr').components('1x rhenium_nickel_alloy, 1x zirconium').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
-        .rotor({ speed: 1000, power: 750, efficiency: 15.0, durability: 327680 }),
-
     new MaterialDef('thorium_berkelium_alloy').color(0x7B1FA2).iconSet('METALLIC').formula('Th2Bk').components('2x thorium, 1x berkelium').ingot().fluid().materialsAll()
         .cable({ voltage: 131072, superconductor: true })
-        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: ZPM, duration: 1200 }),
-
-    new MaterialDef('potassium_calcium_orthosilicate').color(0xDAA520).iconSet('METALLIC').formula('K2CaSiO4').components('2x potassium, 1x calcium, 1x silicon, 4x oxygen').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: ZPM, duration: 1200 })
-        .rotor({ speed: 1200, power: 850, efficiency: 17.0, durability: 400000 }),
+        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: ZPM, duration: 1200 }),    
 
     new MaterialDef('signalum').pipe().color(0xFF5500).iconSet('METALLIC').formula('AgCu3Si4Fe20S40Cr4Al8O12Hg12').components('1x silver, 3x copper, 4x redstone').ingot().fluid().materialsAll()
         .cable({ voltage: 128, loss: 2 })
@@ -2203,31 +2193,42 @@ const materials = [
 
     //UEV UIV UXV OPV MAX structural and conductive alloys    
 
+    new MaterialDef('rhenium_nickel_alloy').color(0xEAEAEA).iconSet('METALLIC').formula('Re3Ni2').components('3x rhenium, 2x nickel').ingot().fluid().materialsAll()
+        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
+        .rotor({ speed: 900, power: 300, efficiency: 10.0, durability: 65536 }),
+
+    new MaterialDef('rheni_zirconium_alloy').color(0x7B1FA2).iconSet('METALLIC').formula('Re3Ni2Zr').components('1x rhenium_nickel_alloy, 1x zirconium').ingot().fluid().materialsAll()
+        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
+        .rotor({ speed: 1000, power: 400, efficiency: 11.0, durability: 131072 }),
+
+    new MaterialDef('potassium_calcium_orthosilicate').color(0xDAA520).iconSet('METALLIC').formula('K2CaSiO4').components('2x potassium, 1x calcium, 1x silicon, 4x oxygen').ingot().fluid().materialsAll()
+        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: ZPM, duration: 1200 })
+        .rotor({ speed: 1100, power: 500, efficiency: 12.0, durability: 262144 }),
 
     new MaterialDef('corrosive_etrium_alloy').pipe().components('4x etrium, 3x eternal, 2x corrosive, 1x bohrium')
         .color(0x0B5CFE).iconSet('METALLIC').formula('Et7⚝C2Bh').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.TRITANIUM, eut: UHV, duration: 1200 })
-        .rotor({ speed: 1200, power: 300, efficiency: 13.0, durability: 655360 }),
+        .rotor({ speed: 1200, power: 600, efficiency: 13.0, durability: 524288 }),
 
     new MaterialDef('destructive_scandozirconium').pipe().components('4x zirconium, 3x scandium, 2x destructive, 1x hassium')
         .color(0x914E91).iconSet('METALLIC').formula('Zr4Sc3⚝E2Hs').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.DRACONIUM, eut: UEV, duration: 1500 })
-        .rotor({ speed: 1400, power: 400, efficiency: 14.0, durability: 2621440 }),
+        .rotor({ speed: 1400, power: 700, efficiency: 14.0, durability: 1048576 }),
 
     new MaterialDef('vengeful_gadomeitnerium_alloy').pipe().components('4x gadolinium, 3x vengeful, 2x meitnerium, 1x rutherfordium')
         .color(0x488748).iconSet('METALLIC').formula('Gd4⚝V3Mt2Rf').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.DRACONIUM_AWAKENED, eut: UIV, duration: 2000 })
-        .rotor({ speed: 1600, power: 500, efficiency: 16.0, durability: 10485760 }),
+        .rotor({ speed: 1600, power: 800, efficiency: 15.0, durability: 2097152 }),
 
     new MaterialDef('steadfast_rhenobedrock_alloy').pipe().components('4x bedrockium, 3x rhenium, 2x steadfast, 1x seaborgium')
         .color(0x8C0000).iconSet('METALLIC').formula('Bdk4Re3⚝S2Sg').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.ETRIUM, eut: UXV, duration: 2500 })
-        .rotor({ speed: 1800, power: 600, efficiency: 18.0, durability: 41943040 }),
+        .rotor({ speed: 1800, power: 900, efficiency: 16.0, durability: 4194304 }),
 
     new MaterialDef('demonic_antimatter_alloy').pipe().components('4x antimatter, 3x dubnium, 2x demon, 1x fermium').noDecomp()
         .color(0x2828F5).iconSet('METALLIC').formula('-4Db3⚝D2Fm').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.INFINITY, eut: OpV, duration: 3000 })
-        .rotor({ speed: 2000, power: 800, efficiency: 20.0, durability: 167772160 }),
+        .rotor({ speed: 2000, power: 1000, efficiency: 17.0, durability: 8388608 }),
 
     new MaterialDef('infused_star').pipe().components('4x alloy_infused, 1x atm_star')
         .color(0xE61940).iconSet('METALLIC').formula('Fe4ATM*').ingot().fluid().materialsAll()

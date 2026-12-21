@@ -100,7 +100,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('J', Predicates.blocks('ars_nouveau:source_jar'))
             .where('N', Predicates.blocks('gtceu:source_conduit_casing'))
             .where('E', Predicates.blocks('gtceu:glyph_core_casing'))
-            .where('C', Predicates.blocks('gtceu:sourcestone_plating_casing')
+            .where('C', Predicates.blocks('gtceu:sourcestone_plating_casing').setMinGlobalLimited(50)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(GTX.SOURCE_INPUT).setMaxGlobalLimited(1))
                 .or(Predicates.abilities(GTX.SOURCE_OUTPUT).setMaxGlobalLimited(1))

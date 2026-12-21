@@ -6,10 +6,10 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'gtceu:extruder/nan_certificate' })
 
     allthemods.recipes.gtceu.extruder('nan_certificate_modified')
-        .itemInputs(['64x gtceu:neutronium_block', '64x gtceu:neutronium_block'])
+        .itemInputs(['16x #forge:storage_blocks/infinity', '16x #forge:storage_blocks/alloy_atomic'])
         .itemOutputs('gtceu:nan_certificate')
         .duration(16400)
-        .EUt(UHV)
+        .EUt(UEV)
 
     allthemods.recipes.gtceu.chemical_bath('kubejs:inert_star')
         .itemInputs('minecraft:wither_skeleton_skull')

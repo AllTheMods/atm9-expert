@@ -34,7 +34,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('A', Predicates.blocks('draconicevolution:awakened_draconium_block'))				
             .where('L', Predicates.blocks('gtceu:superconducting_coil'))
             .where('G', Predicates.blocks('gtceu:fusion_glass'))            
-            .where('C', Predicates.blocks('gtceu:inert_machine_casing')
+            .where('C', Predicates.blocks('gtceu:inert_machine_casing').setMinGlobalLimited(308)
 				.or(Predicates.autoAbilities(definition.getRecipeTypes()))	
 				.or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))				

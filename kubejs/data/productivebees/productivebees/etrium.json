@@ -1,0 +1,17 @@
+{
+    "primaryColor": "#5ABFB5",
+    "secondaryColor": "#7FD6CC",
+    "tertiaryColor": "#3A8F86",
+    "particleColor": "#6ACBC1",
+    "renderer": "default_shell",
+    "size": 1,
+    "flowerTag": "forge:storage_blocks/etrium",
+    "description": "productivebees.ingredient.description.only_spawnegg",
+    "name": "Etrium Bee",
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "gtceu"
+        }
+    ]
+}

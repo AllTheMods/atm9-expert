@@ -834,15 +834,16 @@ ServerEvents.recipes(allthemods => {
         [
             'allthetweaks:atm_star',
             Ingredient.of('mekanism:ultimate_energy_cube', 1),
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, 'mekanism_cube', 0
+        UIV, 32, 'mekanism_cube', 0
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'createaddition:creative_energy',
@@ -850,59 +851,63 @@ ServerEvents.recipes(allthemods => {
             'allthetweaks:atm_star',
             'createaddition:alternator',
             '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'ae2:creative_energy_cell',
         [
             'allthetweaks:atm_star',
             'ae2:energy_acceptor',
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'integrateddynamics:energy_battery_creative',
         [
             'allthetweaks:atm_star',
             'integrateddynamics:crystalized_menril_block',
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'powah:energy_cell_creative',
         [
             'allthetweaks:atm_star',
             'powah:energy_cell_nitro',
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', 'ender_dragon', 'outworld', null,
