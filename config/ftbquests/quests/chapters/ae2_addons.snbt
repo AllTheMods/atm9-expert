@@ -1,0 +1,2183 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae2_addons"
+	group: "1AC60211DE7427FC"
+	icon: "expatternprovider:ex_pattern_provider"
+	id: "6FE83ED665E44367"
+	images: [
+		{
+			height: 0.99d
+			image: "atm:textures/questpics/ae2/cards.png"
+			rotation: 0.0d
+			width: 2.87d
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			height: 0.99d
+			image: "atm:textures/questpics/ae2/applied_flux.png"
+			rotation: 0.0d
+			width: 6.27d
+			x: 9.75d
+			y: -3.0d
+		}
+		{
+			height: 0.99d
+			image: "atm:textures/questpics/ae2/extendedae.png"
+			rotation: 0.0d
+			width: 5.73d
+			x: 17.0d
+			y: -3.0d
+		}
+		{
+			height: 1.92d
+			image: "atm:textures/questpics/ae2/wireless_terminals.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 24.25d
+			y: -3.46d
+		}
+		{
+			height: 0.99d
+			image: "atm:textures/questpics/ae2/advanced_ae.png"
+			rotation: 0.0d
+			width: 5.73d
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			height: 0.99d
+			image: "atm:textures/questpics/ae2/mega_cells.png"
+			rotation: 0.0d
+			width: 5.2d
+			x: 13.75d
+			y: 4.5d
+		}
+		{
+			height: 0.99d
+			image: "atm:textures/questpics/ae2/ae_additions.png"
+			rotation: 0.0d
+			width: 6.27d
+			x: 20.25d
+			y: 4.5d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_start.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_start.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_start.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_start.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_start.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_start.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_start.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 18.5d
+			y: 6.5d
+		}
+		{
+			height: 2.8d
+			image: "atm:textures/questpics/ae2/pics/quantum_computer_cutout.png"
+			rotation: 0.0d
+			width: 2.8d
+			x: 7.75d
+			y: 10.4d
+		}
+		{
+			height: 2.0d
+			image: "atm:textures/questpics/ae2/pics/exae_assembler_matrix.png"
+			rotation: 0.0d
+			width: 2.3d
+			x: 19.0d
+			y: 2.25d
+		}
+		{
+			height: 1.5d
+			image: "atm:textures/questpics/ae2/pics/wt_pattern_terminals.png"
+			rotation: 0.0d
+			width: 3.28d
+			x: 25.75d
+			y: 3.1d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3B06C4138570B12A"]
+			description: [
+				"Want your buses faster, or pickier? &bUpgrade cards&r slot into AE2 devices for more speed, more filter slots or redstone control."
+				""
+				"This pack makes the &bBasic&r and &bAdvanced Card&r from MV circuits and compressed-iron wire; wiremill the wire from compressed-iron ingots. Capacity Cards add filter slots and Redstone Cards add control."
+				""
+				"The Acceleration Card is the awkward one: it also wants lumium wire and PneumaticCraft's glycerol. Glycerol drops out as a by-product when a Fluid Mixer turns plant oil and ethanol into biodiesel. Only make the cards your devices accept."
+			]
+			icon: "ae2:advanced_card"
+			id: "4E2566D383639E07"
+			optional: true
+			rewards: [{
+				id: "67BB280B12C6A6F9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Small cards, fewer chores"
+			tasks: [
+				{
+					id: "3E0353AA11501810"
+					item: "ae2:basic_card"
+					type: "item"
+				}
+				{
+					id: "6AB031BC7A9A0CB0"
+					item: "ae2:advanced_card"
+					type: "item"
+				}
+				{
+					id: "2EB7FFAA4DFDB4D5"
+					item: "ae2:speed_card"
+					type: "item"
+				}
+				{
+					id: "47D58F5A8C7109B2"
+					item: "ae2:capacity_card"
+					type: "item"
+				}
+				{
+					id: "314D5CDB3209A978"
+					item: "ae2:redstone_card"
+					type: "item"
+				}
+			]
+			title: "Upgrade Cards"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E2566D383639E07"]
+			description: [
+				"Filter almost right? A &bFuzzy Card&r makes a filter ignore damage or NBT, and an &bInverter Card&r turns a whitelist into a blacklist. Both are an Advanced Card plus wool or a redstone torch."
+				""
+				"The &bCrafting Card&r, a Basic Card and a crafting table, lets a device ask your autocrafting for things that aren't in storage. Save it until autocrafting works."
+			]
+			id: "39B7FBB557FD4820"
+			optional: true
+			rewards: [{
+				id: "37A7E380186F97F7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Be picky on purpose"
+			tasks: [
+				{
+					id: "2483ED36E687718D"
+					item: "ae2:fuzzy_card"
+					type: "item"
+				}
+				{
+					id: "1128853E4C96331A"
+					item: "ae2:inverter_card"
+					type: "item"
+				}
+				{
+					id: "7939E060BD6C3DAE"
+					item: "ae2:crafting_card"
+					type: "item"
+				}
+			]
+			title: "Filter Cards"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"39B7FBB557FD4820"
+				"180F1393392D5319"
+			]
+			description: [
+				"Tired of swapping circuit numbers by hand? This card lets each pattern set the machine's circuit for you."
+				""
+				"Craft it from a &bCrafting Card&r and a GregTech &bProgrammed Circuit&r, the numbered circuit you already use to pick GregTech recipes. It goes in the Provider's upgrade slot, with blocking mode on."
+				""
+				"Add the circuit number to each processing pattern. Start with one Provider per machine."
+			]
+			id: "19E54E5DDF16579D"
+			optional: true
+			rewards: [{
+				id: "7B79D840E09A282E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "No more circuit juggling"
+			tasks: [{
+				id: "4D7D617D6087FC6F"
+				item: "pccard:card_programmed_circuit"
+				type: "item"
+			}]
+			title: "Programmed Circuit Card"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4E2566D383639E07"]
+			description: [
+				"Want some inventory slots emptied into storage, or kept topped up? An &bInsert Card&r sends the slots you pick into your network; an &bExport Card&r fills the slots you pick from it."
+				""
+				"Each one is built on the matching Import or Export Bus plus an Advanced Card, with a few processors and a redstone block."
+				""
+				"Set the filter before you switch one on, so only the slots you meant start moving."
+			]
+			id: "4C28BD1FEAF6B677"
+			optional: true
+			rewards: [{
+				id: "6BF4AA4BA3A695E1"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Only the slots you choose"
+			tasks: [
+				{
+					id: "3FABFF40231B5AE9"
+					item: "ae2insertexportcard:insert_card"
+					type: "item"
+				}
+				{
+					id: "394D4C384449929E"
+					item: "ae2insertexportcard:export_card"
+					type: "item"
+				}
+			]
+			title: "Insert and Export Cards"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E2566D383639E07"]
+			description: [
+				"Want a cell kept just for one thing? Put it in a &bCell Workbench&r and choose what it may hold. That's &epartitioning&r: a filter on the cell itself."
+				""
+				"It's a plain crafting-table recipe with wool, iron, a chest and a Calculation Processor. Reach for it when one bulk resource keeps spreading through all your cells."
+				""
+				"The workbench is also where cell upgrade cards go in."
+			]
+			id: "48BAB5A9BC0F08A9"
+			optional: true
+			rewards: [{
+				id: "510CB0445FE20BDC"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "A filter for every cell"
+			tasks: [{
+				id: "4B2D7D5636B23150"
+				item: "ae2:cell_workbench"
+				type: "item"
+			}]
+			title: "Cell Workbench"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48BAB5A9BC0F08A9"]
+			description: [
+				"Two cards for the Cell Workbench. An &bEqual Distribution Card&r splits a cell into equal sections, one per item it's partitioned to, so no single item can fill the whole cell."
+				""
+				"An &bOverflow Destruction Card&r deletes incoming items once the cell is full. With both cards in, an item gets voided when its own section is full, even if the others are empty. Partition first, and keep it away from valuables."
+				""
+				"Both are a Calculation Processor plus a card: Advanced for distribution, Basic for overflow."
+			]
+			id: "11ACD90D837E4D90"
+			optional: true
+			rewards: [{
+				id: "5E0BCF6A726D283A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Think before deleting"
+			tasks: [
+				{
+					id: "471E2B56C51B6818"
+					item: "ae2:equal_distribution_card"
+					type: "item"
+				}
+				{
+					id: "4F15227519528771"
+					item: "ae2:void_card"
+					type: "item"
+				}
+			]
+			title: "Cards for Cells"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4E2566D383639E07"
+				"66DDBD663C909308"
+			]
+			description: [
+				"An &bEnergy Card&r gives some tools more energy storage, portable terminals for example. It also makes a &bVibration Chamber&r more efficient."
+				""
+				"In ExtendedAE's Wireless Connector, each Energy Card cuts the power cost by 10%."
+				""
+				"Craft it from an Advanced Card and a &bDense Energy Cell&r, which is eight Energy Cells around a Calculation Processor. The Energy Cells quest in Applied Energistics 2 shows those. Check the device has a slot for it first."
+			]
+			id: "17101492E6360559"
+			optional: true
+			rewards: [{
+				id: "5673DB4C5F9397E9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "A bigger tank for tools"
+			tasks: [{
+				id: "606FA809900E0862"
+				item: "ae2:energy_card"
+				type: "item"
+			}]
+			title: "Energy Card"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2EC6F87EFFDCA3FF"]
+			description: [
+				"Want to keep machine power in your storage network? &bApplied Flux&r stores Forge Energy (FE) in ME cells and sends it back out to your machines."
+				""
+				"That's different from AE2's own Energy Cells, which only buffer the network's power. Start once your MV network, processors and Charger work."
+			]
+			icon: "appflux:fe_1k_cell"
+			id: "727B5A04E3FA578B"
+			optional: true
+			rewards: [{
+				id: "0B0A6FF47810A102"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Your factory's battery drawer"
+			tasks: [{
+				id: "0B0BDE2E9DABAA5A"
+				type: "checkmark"
+			}]
+			title: "Applied Flux"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"727B5A04E3FA578B"
+				"022811931E4835BF"
+			]
+			description: [
+				"Applied Flux runs on its own &bEnergy Processor&r. Start by dropping a redstone block, Fluix Dust and Sky Dust into water for a &bRedstone Crystal&r, then charge it in your Charger."
+				""
+				"Sky Dust is macerated meteorite Sky Stone; an LV Macerator does it. Charge an iron block in the Charger too: that's the Energy Press."
+				""
+				"In an &6MV&r Forming Press, print the Charged Redstone with that press, then combine the print with redstone and Printed Silicon for the processor."
+			]
+			id: "62EC20A7A8F64E01"
+			optional: true
+			rewards: [{
+				id: "2BC222188D041265"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Redstone gets a promotion"
+			tasks: [
+				{
+					id: "39062991AA82F62E"
+					item: "appflux:redstone_crystal"
+					type: "item"
+				}
+				{
+					id: "5D76868BC2FEACA2"
+					item: "appflux:charged_redstone"
+					type: "item"
+				}
+				{
+					id: "6EAC67E2ED30E82F"
+					item: "appflux:energy_processor_press"
+					type: "item"
+				}
+				{
+					id: "26D539C57F88B4C8"
+					item: "appflux:energy_processor"
+					type: "item"
+				}
+				{
+					id: "75D2F0A3DDE55DD2"
+					item: "gtceu:lv_macerator"
+					type: "item"
+				}
+				{
+					id: "29AFED0D98B2C295"
+					item: "gtceu:mv_forming_press"
+					type: "item"
+				}
+			]
+			title: "Energy Processors"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["62EC20A7A8F64E01"]
+			description: [
+				"FE cells need two new parts. &bInsulating Resin&r is a shapeless craft from things you probably have: a water bucket, cactus, bone meal, silicon, a slime ball and glowstone dust."
+				""
+				"The &b1k FE Core&r is a crafting-grid recipe around Redstone Crystals, Certus Quartz Dust and a Logic Processor, so keep a few crystals back from the last step."
+				""
+				"The resin makes the shell; the core gives the cell its capacity."
+			]
+			id: "70FC32011EB69528"
+			optional: true
+			rewards: [{
+				id: "4BBB9EB22D857915"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "The bits inside the battery"
+			tasks: [
+				{
+					id: "5E65C4DBBE7FADE2"
+					item: "appflux:insulating_resin"
+					type: "item"
+				}
+				{
+					id: "3C3DC8A55FD99410"
+					item: "appflux:core_1k"
+					type: "item"
+				}
+			]
+			title: "Resin and FE Cores"
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["70FC32011EB69528"]
+			description: [
+				"Combine an &bFE Cell Housing&r (resin, Quartz Glass and redstone) with your 1k core, and that's your first FE cell. You can also craft the 1k cell directly and skip the housing."
+				""
+				"Each bigger core takes three of the previous core plus an Energy Processor, so make cores in threes. From 4k up they also want &bVibrant Quartz Glass&r: Quartz Glass crafted with glowstone dust."
+				""
+				"The 4k and 16k cells are their core with resin, Quartz Glass and redstone."
+			]
+			id: "563156345C86AAB9"
+			optional: true
+			rewards: [{
+				id: "448AD283E3800372"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "A different kind of storage"
+			tasks: [
+				{
+					id: "1E6BBFD4B0421AF0"
+					item: "appflux:fe_cell_housing"
+					type: "item"
+				}
+				{
+					id: "79548AD077E8AD55"
+					item: "appflux:fe_1k_cell"
+					type: "item"
+				}
+				{
+					id: "40A748BC299B3A34"
+					item: "appflux:fe_4k_cell"
+					type: "item"
+				}
+				{
+					id: "53CE0BA77836ADBB"
+					item: "appflux:fe_16k_cell"
+					type: "item"
+				}
+			]
+			title: "Your First FE Cell"
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["563156345C86AAB9"]
+			description: [
+				"Stored FE only helps if it comes back out. Put a &bFlux Accessor&r on the network and run a power cable from it to your machines."
+				""
+				"It's an Energy Acceptor and an Energy Processor with copper and glowstone. Add a Basic Card for an &bInduction Card&r: it lets supported AE devices handle FE, and lets a portable FE cell charge your inventory."
+			]
+			id: "464DDEBE4C114472"
+			optional: true
+			rewards: [{
+				id: "2E0D78E3BE829AFE"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Let the battery earn rent"
+			tasks: [
+				{
+					id: "61D590EBAD057740"
+					item: "appflux:flux_accessor"
+					type: "item"
+				}
+				{
+					id: "3C52BC29D645AFBE"
+					item: "appflux:induction_card"
+					type: "item"
+				}
+			]
+			title: "Get FE Back Out"
+			x: 11.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["464DDEBE4C114472"]
+			description: [
+				"Need more room for power? The 64k and 256k FE cores follow the same pattern, three of the previous core each; the 256k one wants ender-pearl dust. Build the cells around them with resin, Quartz Glass and redstone."
+				""
+				"Want FE in your pocket? The &bPortable FE Cell&r needs an &bME Chest&r, an Energy Cell, a 1k core and an FE housing. This pack builds the ME Chest from an ME Terminal and a Network Casing, with glass, fluix glass cable and aluminium plates."
+			]
+			id: "7199DC6790DC4032"
+			optional: true
+			rewards: [{
+				id: "4C8E4B2DFB937076"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Power for the road"
+			tasks: [
+				{
+					id: "4A3715FE933B253F"
+					item: "appflux:fe_64k_cell"
+					type: "item"
+				}
+				{
+					id: "353497EEAE4C492C"
+					item: "appflux:fe_256k_cell"
+					type: "item"
+				}
+				{
+					id: "0CA457B8B50F0243"
+					item: "appflux:fe_1k_portable_cell"
+					type: "item"
+				}
+			]
+			title: "Bigger FE Cells"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7199DC6790DC4032"
+				"3BB51D5973BFA818"
+			]
+			description: [
+				"For a factory-sized battery, the MEGA FE cells go up to 256M. The awkward part is &bSky Insulating Resin&r, made in your &6HV&r Electric Blast Furnace from Redstone Crystal, Sky Stone, hardened resin and lava."
+				""
+				"Harden ordinary resin by smelting it in a furnace. The MEGA FE housing then takes Sky Resin, Redstone Crystals and Vibrant Quartz Glass."
+				""
+				"Climb the core ladder from 256k through 1M, 4M, 16M and 64M to 256M, and build the cells to match. They store FE, not items."
+			]
+			id: "1A2790C916961BE1"
+			optional: true
+			rewards: [{
+				id: "656D29081B08CD47"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "A battery for the factory"
+			tasks: [
+				{
+					id: "0E54867F6BA717B0"
+					item: "appflux:sky_harden_insulating_resin"
+					type: "item"
+				}
+				{
+					id: "65E39FACF410574E"
+					item: "appflux:mega_fe_cell_housing"
+					type: "item"
+				}
+				{
+					id: "38F826925803F010"
+					item: "appflux:fe_1m_cell"
+					type: "item"
+				}
+				{
+					id: "58656F7E7C2DCE9D"
+					item: "appflux:fe_256m_cell"
+					type: "item"
+				}
+			]
+			title: "MEGA FE Cells"
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1802295DE50452CB"]
+			description: [
+				"&bExtendedAE&r gives you larger, faster versions of devices you already know, like the Pattern Provider."
+				""
+				"Come back once your first autocrafting works. When your Providers start feeling cramped, this is the fix."
+				""
+				"The first upgrades are made from devices you already own, so you don't rebuild anything."
+			]
+			icon: "expatternprovider:ex_pattern_provider"
+			id: "6C9A9E9585EC9C93"
+			optional: true
+			rewards: [{
+				id: "2AB81474735D4402"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Same AE2, more of it"
+			tasks: [{
+				id: "0A02E3FC275C1F18"
+				type: "checkmark"
+			}]
+			title: "ExtendedAE"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C9A9E9585EC9C93"]
+			description: [
+				"Out of pattern slots? Turn a Pattern Provider into an &bExtended Pattern Provider&r in a crafting grid, with two Capacity Cards and an Engineering Processor."
+				""
+				"A Capacity Card is a Basic Card plus Certus Quartz. The &bExtended Interface&r for stocking supplies works the same way: an Interface, two Capacity Cards and a Logic Processor."
+			]
+			id: "26490B5A499EE678"
+			optional: true
+			rewards: [{
+				id: "35BFD566F123356B"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Room for more recipes"
+			tasks: [
+				{
+					id: "4B9F308610102055"
+					item: "expatternprovider:ex_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "2A236AF3041110B6"
+					item: "expatternprovider:ex_interface"
+					type: "item"
+				}
+			]
+			title: "Extended Pattern Provider"
+			x: 15.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["26490B5A499EE678"]
+			description: [
+				"The extended Inscriber and IO Port are upgrades, so make a plain &bInscriber&r and &bME IO Port&r first. You may not own an Inscriber yet: in this pack, processors come from the Forming Press."
+				""
+				"Both are crafting-grid builds. This pack's Inscriber takes a Network Casing, an MV emitter and sensor, aluminium plates and two sticky pistons. The IO Port needs two ME Drives and a Logic Processor."
+			]
+			id: "6EC1490A1DE57C22"
+			optional: true
+			rewards: [{
+				id: "667D94890FF89C30"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Start with the original"
+			tasks: [
+				{
+					id: "77522A304E5F40AD"
+					item: "ae2:inscriber"
+					type: "item"
+				}
+				{
+					id: "3B3AABAC9DB30B7F"
+					item: "ae2:io_port"
+					type: "item"
+				}
+			]
+			title: "Before the Upgrades"
+			x: 17.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6EC1490A1DE57C22"]
+			description: [
+				"Upgrade whichever device is holding your factory back. The &bExtended Drive&r, &bExtended Molecular Assembler&r, Extended Inscriber and faster buses are crafting-grid upgrades of the normal ones."
+				""
+				"Count before you start: the Extended Molecular Assembler takes four Molecular Assemblers, and the Extended Inscriber four Inscribers and four Storage Buses."
+				""
+				"The Extended IO Port and the faster buses also need Acceleration Cards, with their lumium wire and glycerol."
+			]
+			id: "3DD29E6F882DEC23"
+			optional: true
+			rewards: [{
+				id: "6FDD8DE257BB212A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Upgrade the actual bottleneck"
+			tasks: [
+				{
+					id: "1ACAE7549DAB6DEF"
+					item: "expatternprovider:ex_drive"
+					type: "item"
+				}
+				{
+					id: "14CC52FE62747272"
+					item: "expatternprovider:ex_inscriber"
+					type: "item"
+				}
+				{
+					id: "22D4D0DEDDD4D9A6"
+					item: "expatternprovider:ex_molecular_assembler"
+					type: "item"
+				}
+				{
+					id: "2BC04422BDBE8EF5"
+					item: "expatternprovider:ex_io_port"
+					type: "item"
+				}
+				{
+					id: "378E40FD426C78BA"
+					item: "expatternprovider:ex_import_bus_part"
+					type: "item"
+				}
+				{
+					id: "5CE5212F04C1E583"
+					item: "expatternprovider:ex_export_bus_part"
+					type: "item"
+				}
+			]
+			title: "Extended Devices"
+			x: 18.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DD29E6F882DEC23"]
+			description: [
+				"The &bAssembler Matrix&r is a big multiblock crafter. Make its frames and walls in an &6MV&r Assembler; the awkward parts are stainless-steel and energetic-alloy plates."
+				""
+				"Build a filled box 3 to 7 blocks along each edge: frames on the edges, walls or glass on the faces, with at least one pattern core and one craft core."
+				""
+				"A batch of six lumen paint balls makes two cores, blue for pattern, purple for craft. Surround a dye with eight &bMatter Balls&r, from a Matter Condenser in matter-ball mode, then surround glowstone dust with eight of the paint balls."
+			]
+			id: "631BDED91A3AC54E"
+			optional: true
+			rewards: [{
+				id: "7C37DF2E3892F8D7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Give crafting its own room"
+			tasks: [
+				{
+					id: "4FE71057DEA2A755"
+					item: "expatternprovider:assembler_matrix_frame"
+					type: "item"
+				}
+				{
+					id: "03111A705479BF4B"
+					item: "expatternprovider:assembler_matrix_wall"
+					type: "item"
+				}
+				{
+					id: "17800C72E06C1F6F"
+					item: "expatternprovider:assembler_matrix_pattern"
+					type: "item"
+				}
+				{
+					id: "1953DE69F91C2F94"
+					item: "expatternprovider:assembler_matrix_crafter"
+					type: "item"
+				}
+				{
+					id: "31D687F0A19D5F02"
+					item: "expatternprovider:assembler_matrix_speed"
+					type: "item"
+				}
+			]
+			title: "Assembler Matrix"
+			x: 20.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DD29E6F882DEC23"]
+			description: [
+				"Tired of walking to a stonecutter? The &bExtended Crafting Terminal&r adds stonecutter, smithing table and anvil modes to your Crafting Terminal. Craft it from those three blocks, the terminal and an Engineering Processor."
+				""
+				"Once your Providers get hard to browse, the &bExtended Pattern Access Terminal&r adds pattern search and highlighting. It's a Pattern Access Terminal with three Logic Processors and a redstone lamp."
+			]
+			id: "7483B3CCC578DB3C"
+			optional: true
+			rewards: [{
+				id: "160010AE05C8C333"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Fewer workbenches to visit"
+			tasks: [
+				{
+					id: "2588A40B52A6E897"
+					item: "expatternprovider:ex_crafting_terminal"
+					type: "item"
+				}
+				{
+					id: "696D36EE1CFF4668"
+					item: "expatternprovider:ex_pattern_access_part"
+					type: "item"
+				}
+			]
+			title: "Extended Terminals"
+			x: 18.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6C9A9E9585EC9C93"
+				"36AFC6AF7EA05489"
+			]
+			description: [
+				"Need endless water or cobblestone? An &bInfinity Cell&r is a storage cell that supplies one of them and swallows it too."
+				""
+				"It's built around a 16k storage component with Quartz Glass and diamonds. The water version takes three water buckets; the cobblestone one takes two water buckets and a lava bucket."
+				""
+				"It covers that one resource only, not everything you own."
+			]
+			id: "57C5E5EC778BB1B2"
+			optional: true
+			rewards: [{
+				id: "3DF8A2C98893C1EF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "One resource, on tap"
+			tasks: [{
+				id: "3084E7E33108B519"
+				item: "expatternprovider:infinity_cell"
+				type: "item"
+			}]
+			title: "Infinity Cell"
+			x: 15.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"57C5E5EC778BB1B2"
+				"559B69B967730811"
+				"6E988F7FAD1E25EC"
+			]
+			description: [
+				"A machine too far for a cable? &bWireless Connectors&r join two parts of your network with nothing in between. Link them with the &bWireless Setup Kit&r."
+				""
+				"The awkward part is the &bBetavoltaic Microcell&r, an &6IV&r part made in the Circuit Assembler inside a cleanroom. Get that first; the rest is EV circuits and an EV emitter."
+				""
+				"The farther apart they are, the more power they draw, and each Energy Card cuts that by 10%. A Hub links up to eight connections."
+			]
+			id: "1DB81BD4C8067102"
+			optional: true
+			rewards: [{
+				id: "5469FFD95BB30B41"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Skip the long cable run"
+			tasks: [
+				{
+					id: "72B664019EB108C7"
+					item: "expatternprovider:wireless_connect"
+					type: "item"
+				}
+				{
+					id: "3099B3B32D03A0FE"
+					item: "expatternprovider:wireless_hub"
+					type: "item"
+				}
+				{
+					id: "15D360746E0A35CE"
+					item: "expatternprovider:wireless_tool"
+					type: "item"
+				}
+			]
+			title: "Wireless Connector"
+			x: 17.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5843DF0694C84602"]
+			description: [
+				"Walking back to your terminals all day? &bAE2 Wireless Terminals&r adds wireless pattern terminals and a Universal Terminal that combines them."
+				""
+				"Finish the Wireless Terminal quest in Applied Energistics 2 first: a working Access Point and a linked terminal. Everything here builds on that setup."
+			]
+			icon: "ae2wtlib:wireless_universal_terminal"
+			id: "67351A38724B075D"
+			optional: true
+			rewards: [{
+				id: "18E0415E8D05B452"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Take the screens with you"
+			tasks: [{
+				id: "1BE497669C0BDBA3"
+				type: "checkmark"
+			}]
+			title: "Wireless Terminals"
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67351A38724B075D"]
+			description: [
+				"Encode and manage patterns away from your wired screens. Each wireless version is its wired terminal stacked with a &bWireless Receiver&r and a &bDense Energy Cell&r."
+				""
+				"The Receiver is the IV part you already made for your Wireless Terminal, so you know the way. Keep your existing wireless setup running."
+			]
+			id: "73B1DF0DC44235AA"
+			optional: true
+			rewards: [{
+				id: "3FBD0D8A1A6EFBEB"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Recipes, wherever you're standing"
+			tasks: [
+				{
+					id: "45003C8B15AF6167"
+					item: "ae2wtlib:wireless_pattern_access_terminal"
+					type: "item"
+				}
+				{
+					id: "01E09601BEB0AB16"
+					item: "ae2wtlib:wireless_pattern_encoding_terminal"
+					type: "item"
+				}
+			]
+			title: "Wireless Pattern Terminals"
+			x: 23.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["73B1DF0DC44235AA"]
+			description: [
+				"Too many terminals in your pockets? Combine wireless terminals in a crafting grid for a &bWireless Universal Terminal&r."
+				""
+				"Merge two at a time: start with the Wireless Crafting Terminal and one of the pattern terminals, then add the other if you want all three. Only combine the screens you actually use."
+			]
+			id: "4D7C2E22CCEFC6A6"
+			optional: true
+			rewards: [{
+				id: "3E9FB41946736696"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "One tool, fewer pockets"
+			tasks: [{
+				id: "14959CF24734DB34"
+				item: "ae2wtlib:wireless_universal_terminal"
+				type: "item"
+			}]
+			title: "Universal Terminal"
+			x: 25.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4D7C2E22CCEFC6A6"
+				"03D0686E13A21440"
+			]
+			description: [
+				"The &bMagnet Card&r gives your wireless terminal pickup modes and filters. It needs an &bAnnihilation Plane&r, which keeps its normal AE2 recipe, plus an Advanced Card and redstone, lapis and iron blocks."
+				""
+				"Got the Quantum Bridge from Applied Energistics 2? The &bQuantum Bridge Card&r lets the terminal use it for unlimited range. It takes a Wireless Receiver and two Fluix Pearls, each made from Fluix Dust, Fluix and an ender pearl."
+			]
+			id: "0BDCFC6BB05B70B9"
+			optional: true
+			rewards: [{
+				id: "14C36D55603F7BE6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Pick up, reach out"
+			tasks: [
+				{
+					id: "70C5ABBB288D03C7"
+					item: "ae2wtlib:magnet_card"
+					type: "item"
+				}
+				{
+					id: "177FF6A6DB8B8EC9"
+					item: "ae2wtlib:quantum_bridge_card"
+					type: "item"
+				}
+			]
+			title: "Magnet and Bridge Cards"
+			x: 26.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"67351A38724B075D"
+				"6F17FA543C36A520"
+			]
+			description: [
+				"Want more range than your Access Point gives? An &bInfinity Range Booster&r goes in its booster slot and covers the same dimension."
+				""
+				"Don't let its spot next to your terminals fool you: it needs an &bunobtainium&r ingot, which comes much later. The ingot is smelted in a ZPM Electric Blast Furnace and then frozen; the ProjectE chapter has a quest for it."
+				""
+				"It also takes three Wireless Boosters and two enderium plates."
+			]
+			id: "6C75E95A67120217"
+			optional: true
+			rewards: [{
+				id: "2873B0185C8361D0"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "The whole dimension is home"
+			tasks: [{
+				id: "352B67CD9CDB5923"
+				item: "aeinfinitybooster:infinity_card"
+				type: "item"
+			}]
+			title: "Infinity Range Booster"
+			x: 23.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6C75E95A67120217"]
+			description: [
+				"Off in another dimension and need your stuff? The &bDimension Card&r reaches home from there. It replaces the booster in your Wireless Access Point."
+				""
+				"Plan ahead: it takes four Infinity Range Boosters, four Nether Stars and an Eye of Ender. Range doesn't keep things running, so keep your network powered and its chunks loaded."
+			]
+			id: "1C64F5C320EDE80C"
+			optional: true
+			rewards: [{
+				id: "6175DB70C2348734"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Home, from somewhere else"
+			tasks: [{
+				id: "485ED9C755DB59ED"
+				item: "aeinfinitybooster:dimension_card"
+				type: "item"
+			}]
+			title: "Dimension Card"
+			x: 25.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1802295DE50452CB"]
+			description: [
+				"&bAdvanced AE&r lets a Provider send each ingredient to a different side of a machine, and later builds a whole quantum crafting computer."
+				""
+				"Come here when ordinary Providers can't feed your machines the way they need. The directional Providers need Blood Magic metal; the quantum line waits for the EV Reaction Chamber, with its core at LuV."
+			]
+			icon: "advanced_ae:quantum_core"
+			id: "506F45D5FDC26985"
+			optional: true
+			rewards: [{
+				id: "451EC1B6E8D51F5F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Teach machines some precision"
+			tasks: [{
+				id: "44C9A75C3BCA737E"
+				type: "checkmark"
+			}]
+			title: "Advanced AE"
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["506F45D5FDC26985"]
+			description: [
+				"Some machines want each ingredient on its own side. The &bAdvanced Pattern Provider&r does that, and the &bAdvanced Pattern Encoder&r is where you pick the side for each ingredient."
+				""
+				"The awkward part is hellforged plates, from Blood Magic. The Pathway to the Endless Realm ritual opens the Demon Realm, the only place with Demonite Ore. Smelt Raw Demonite into Hellforged Ingots, then make plates the usual GregTech way."
+				""
+				"The Blood Magic chapter's Raw Demonite and Hellforged Ingot quests walk you through it. Start with the small Provider; upgrade it when you need more slots."
+			]
+			id: "44FAB7291DF3C767"
+			optional: true
+			rewards: [{
+				id: "3AADC74CBD30D0A3"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "This ingredient, that face"
+			tasks: [
+				{
+					id: "771C784D238BF12A"
+					item: "advanced_ae:small_adv_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "76A959E539186CD9"
+					item: "advanced_ae:adv_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "3E88C1182D5A8771"
+					item: "advanced_ae:adv_pattern_encoder"
+					type: "item"
+				}
+			]
+			title: "Directional Providers"
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"44FAB7291DF3C767"
+				"5AFDDEAC15B75BE5"
+			]
+			description: [
+				"Quantum materials eat &bSingularities&r. Make them in a &bMatter Condenser&r: put a 64k storage component in its top slot and pick singularity mode."
+				""
+				"Each Singularity costs 256,000 items or buckets, and they're destroyed, so feed it something you have endless amounts of, not your storage."
+				""
+				"The Condenser is a crafting recipe with a Network Casing and MV circuits."
+			]
+			id: "455D3B09D637544E"
+			optional: true
+			rewards: [{
+				id: "536AAD212CACCD39"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Give the leftovers a purpose"
+			tasks: [
+				{
+					id: "5E6711E1AD8196CB"
+					item: "ae2:condenser"
+					type: "item"
+				}
+				{
+					id: "2562DA2A35FF8525"
+					item: "ae2:singularity"
+					type: "item"
+				}
+			]
+			title: "Make a Singularity"
+			x: 5.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"455D3B09D637544E"
+				"792970D8A1BF8DDC"
+			]
+			description: [
+				"Time for the &6EV&r &bReaction Chamber&r. React a Singularity with ender-pearl dust, Sky Dust and a little lava for a &bShattered Singularity&r."
+				""
+				"Macerate one into &bQuantum Infused Dust&r, then react the dust with water in the chamber for Quantum Infusion fluid. A Mekanism Crusher makes the dust too."
+				""
+				"Keep some fluid and spare Shattered Singularities: Quantum Alloy needs both next. More Sky Dust is macerated Sky Stone."
+			]
+			id: "37B22E3607B17403"
+			optional: true
+			rewards: [{
+				id: "01BDB612D12FE41A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Break it, then dissolve it"
+			tasks: [
+				{
+					id: "1860F68C69D37F70"
+					item: "advanced_ae:shattered_singularity"
+					type: "item"
+				}
+				{
+					id: "5FAF9030A931C17E"
+					item: "advanced_ae:quantum_infused_dust"
+					type: "item"
+				}
+			]
+			title: "Quantum Infusion"
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["37B22E3607B17403"]
+			description: [
+				"React four copper ingots, four Shattered Singularities and four Singularities with Quantum Infusion in your Reaction Chamber for &bQuantum Alloy&r. Stock up first."
+				""
+				"Next, the &bQuantum Press&r: an Inscriber recipe from the Logic and Engineering Presses plus a Shattered Singularity. No Inscriber yet? The Before the Upgrades quest in the ExtendedAE line covers it."
+				""
+				"Print Quantum Alloy with the press in an &6HV&r Forming Press, then combine the print with redstone and Printed Silicon there for &bQuantum Processors&r."
+			]
+			id: "10999C8FD96A5B3C"
+			optional: true
+			rewards: [{
+				id: "21AD84BC71CC4794"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Now the strange parts connect"
+			tasks: [
+				{
+					id: "2238BE93469C853C"
+					item: "advanced_ae:shattered_singularity"
+					type: "item"
+				}
+				{
+					id: "6D03CDCDE27B540A"
+					item: "advanced_ae:quantum_alloy"
+					type: "item"
+				}
+				{
+					id: "1055BAFC52567320"
+					item: "advanced_ae:quantum_processor_press"
+					type: "item"
+				}
+				{
+					id: "0EE8845E570EB67A"
+					item: "advanced_ae:quantum_processor"
+					type: "item"
+				}
+				{
+					id: "0B680F2C351D1CC6"
+					item: "gtceu:hv_forming_press"
+					type: "item"
+				}
+			]
+			title: "Quantum Materials"
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["10999C8FD96A5B3C"]
+			description: [
+				"Craft &bQuantum Units&r and &bQuantum Structure&r in a crafting grid. Both need EV circuits and vibrant-alloy plates."
+				""
+				"Each Quantum Unit eats two Quantum Processors and two Singularities around a Crafting Unit, so keep the Condenser busy. Units go into most of what follows: the storage, the Accelerator and the Core."
+				""
+				"Quantum Structure is a Network Casing with Vibrant Quartz Glass, which is Quartz Glass crafted with glowstone dust."
+			]
+			id: "5D16766E6BA189DD"
+			optional: true
+			rewards: [{
+				id: "22006C4155F4A942"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "The computer's building blocks"
+			tasks: [
+				{
+					id: "0C967176B9B79F9C"
+					item: "advanced_ae:quantum_unit"
+					type: "item"
+				}
+				{
+					id: "575C456D5C72CDC8"
+					item: "advanced_ae:quantum_structure"
+					type: "item"
+				}
+			]
+			title: "Quantum Crafting Parts"
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"5D16766E6BA189DD"
+				"29D1EECACEBD0C90"
+			]
+			description: [
+				"The Quantum Core eats a Quantum Unit, an Accelerator and a 256M storage block, so build them first. Start with the &bQuantum Storage Component&r: four Quantum Processors, three 256k components and a 2x Spatial Component."
+				""
+				"The spatial part is a Fluix Pearl (Fluix Dust, Fluix and an ender pearl) with glowstone and an Engineering Processor."
+				""
+				"&b128M storage&r takes four of those components, four Shattered Singularities and a Quantum Unit; two 128M, one more Shattered Singularity and another Quantum Unit make a 256M. The &bQuantum Accelerator&r takes four Shattered Singularities, four Quantum Processors and a Quantum Unit."
+			]
+			id: "436B4FC58FD4AC73"
+			optional: true
+			rewards: [{
+				id: "6D2A2F1321355D04"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Build its ingredients first"
+			tasks: [
+				{
+					id: "3A64CA0DC0340C61"
+					item: "advanced_ae:quantum_storage_component"
+					type: "item"
+				}
+				{
+					id: "0CC2FA3A146BBDA3"
+					item: "advanced_ae:quantum_storage_128"
+					type: "item"
+				}
+				{
+					id: "70643672968D75FF"
+					item: "advanced_ae:quantum_storage_256"
+					type: "item"
+				}
+				{
+					id: "436A25CC9569C657"
+					item: "advanced_ae:quantum_accelerator"
+					type: "item"
+				}
+			]
+			title: "Before the Quantum Core"
+			x: 6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"436B4FC58FD4AC73"
+				"74707175481B8EDA"
+			]
+			description: [
+				"The &bQuantum Core&r is a &6LuV&r &bPrototype Assembler&r recipe, but its 64 germanium diodes are &6ZPM&r work, so the core arrives at ZPM."
+				""
+				"Blast a &bGermanium Boule&r in a ZPM Electric Blast Furnace and cut it into four wafers in an IV Cutter. A ZPM Laser Engraver and Assembler turn each wafer into 16 diodes: one boule is exactly one core's worth."
+				""
+				"First scan the Elder Guardian data model through the Neuro Interface and finish the research in the Psycho Fraculator."
+				""
+				"The assembly also eats your Quantum Unit, Accelerator and 256M storage, eight Singularities, eight Shattered Singularities and a strontium-aluminate frame. Have Quantum Infusion and polybenzimidazole ready too."
+			]
+			id: "33A59AE464BD7EA5"
+			optional: true
+			rewards: [{
+				id: "603271605DA37CDB"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Really a ZPM project"
+			tasks: [
+				{
+					id: "7F27BDFFE2D0CDC0"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					id: "07D5473353A999FD"
+					item: "gtceu:prototype_assembler"
+					type: "item"
+				}
+			]
+			title: "The Quantum Core"
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["33A59AE464BD7EA5"]
+			description: [
+				"Build the &bQuantum Computer&r around exactly one Quantum Core; Advanced AE's Quantum Computer guide page shows where everything goes. Add the storage and Accelerators you already know how to make."
+				""
+				"Two new blocks cost a Quantum Core each. The &bMulti-Threader&r also takes four Accelerators, and the &bData Entangler&r three 256M storage blocks. Plan your cores before you spend them."
+			]
+			id: "133AD32EA00FB3D7"
+			optional: true
+			rewards: [{
+				id: "7762DF1340799F67"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "One core, room to grow"
+			tasks: [
+				{
+					id: "2FEB7B2B57F7FFD7"
+					item: "advanced_ae:quantum_storage_128"
+					type: "item"
+				}
+				{
+					id: "48BE57EFC2C2950D"
+					item: "advanced_ae:quantum_storage_256"
+					type: "item"
+				}
+				{
+					id: "438C109E0A00ABF3"
+					item: "advanced_ae:quantum_accelerator"
+					type: "item"
+				}
+				{
+					id: "16067EF029994D5E"
+					item: "advanced_ae:quantum_multi_threader"
+					type: "item"
+				}
+				{
+					id: "6FE8C29AC10873AA"
+					item: "advanced_ae:data_entangler"
+					type: "item"
+				}
+			]
+			title: "Quantum Computer"
+			x: 5.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["133AD32EA00FB3D7"]
+			description: [
+				"Want a machine kept at a set stock instead of flooded? The &bAdvanced IO Bus&r exports up to the amount you set."
+				""
+				"Make its two parts first: an import/export part (Import Bus, Export Bus, Logic Processor) and a stock-export part (Export Bus, Calculation and Logic Processors). Then add four Acceleration Cards and three Quantum Processors."
+				""
+				"The &bThroughput Monitor&r, a Storage Monitor plus a Calculation Processor, lets you inspect transfers."
+			]
+			id: "3CEB8CF2B06F157D"
+			optional: true
+			rewards: [{
+				id: "55061D8D0F26C6DD"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Enough stock, not a flood"
+			tasks: [
+				{
+					id: "638C6EEB273A09DC"
+					item: "advanced_ae:advanced_io_bus_part"
+					type: "item"
+				}
+				{
+					id: "2C26880695819422"
+					item: "advanced_ae:throughput_monitor"
+					type: "item"
+				}
+			]
+			title: "Advanced I/O"
+			x: 3.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3CEB8CF2B06F157D"]
+			description: [
+				"Want to wear your network? &bQuantum Armour&r is netherite armour upgraded in a crafting grid. Link each piece through a Wireless Access Point and stay in its range for the extra perks."
+				""
+				"Each piece takes four Quantum Processors, two &bQuantum Alloy Plates&r, a Quantum Storage Component and a Wireless Access Point. The plates come from the Reaction Chamber: eight Quantum Alloy, two netherite ingots, a Nether Star and Quantum Infusion."
+				""
+				"None of this is needed to run your network."
+			]
+			id: "4865720147DDFF29"
+			optional: true
+			rewards: [{
+				id: "365A45C4599430FA"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Storage isn't the only upgrade"
+			tasks: [
+				{
+					id: "353FC34EEB67A3FD"
+					item: "advanced_ae:quantum_helmet"
+					type: "item"
+				}
+				{
+					id: "5E8976F4D9AD92CA"
+					item: "advanced_ae:quantum_chestplate"
+					type: "item"
+				}
+				{
+					id: "57B62A9165D7D24F"
+					item: "advanced_ae:quantum_leggings"
+					type: "item"
+				}
+				{
+					id: "3A01AA499F21AA08"
+					item: "advanced_ae:quantum_boots"
+					type: "item"
+				}
+			]
+			title: "Quantum Armour"
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["4865720147DDFF29"]
+			description: [
+				"The &bQuantum Upgrade Base Card&r does nothing on its own: every Quantum Armour upgrade card is crafted from it. It takes a Quantum Alloy Plate and four Quantum Processors."
+				""
+				"Upgrades include flight, step assist, night vision, water breathing, auto-feeding and a magnet. Wear the armour and press N to open its menu, where you add cards and switch them on or off."
+				""
+				"Read Advanced AE's Quantum Armor Set guide page and make only the ones you want."
+			]
+			id: "6CDC67CB5B26A029"
+			optional: true
+			rewards: [{
+				id: "02C6922E483BABA7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Choose what you will wear"
+			tasks: [{
+				id: "0842DE08E94034B9"
+				item: "advanced_ae:quantum_upgrade_base"
+				type: "item"
+			}]
+			title: "Quantum Armour Cards"
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["29D1EECACEBD0C90"]
+			description: [
+				"&bMEGA Cells&r adds storage cells in the millions and bigger crafting parts. Come here when normal cells and crafting memory start feeling small."
+				""
+				"Its first component eats three 256k components, so keep your 256k production running. The Sky Steel and processor quests next prepare everything else."
+			]
+			icon: "megacells:item_storage_cell_1m"
+			id: "0C2C837DBF3844D0"
+			optional: true
+			rewards: [{
+				id: "737B5D2E31ECAFC5"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "When thousands stop being enough"
+			tasks: [{
+				id: "45A6F7DF5F158C78"
+				type: "checkmark"
+			}]
+			title: "MEGA Cells"
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0C2C837DBF3844D0"]
+			description: [
+				"Make &bSky Steel&r in your &6HV&r Electric Blast Furnace from iron, Sky Stone, Charged Certus and Ether Gas. You get two ingots per run; the usual water recipe is gone."
+				""
+				"The gas is the catch. It comes from a GregTech &bAtmospheric Collector&r in the Nether on circuit 17, running on &6IV&r power. Ignore the Industrial Foregoing name on the fluid: you don't need that mod's machines."
+			]
+			id: "42975B3B691F9F28"
+			optional: true
+			rewards: [{
+				id: "06EF2A11D250ADDA"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "The gas holds you back"
+			tasks: [
+				{
+					id: "2FC2B718CC1F1EE1"
+					item: "megacells:sky_steel_ingot"
+					type: "item"
+				}
+				{
+					id: "6DBDCC925EAE27A2"
+					item: "gtceu:atmospheric_collector"
+					type: "item"
+				}
+			]
+			title: "Sky Steel"
+			x: 13.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["42975B3B691F9F28"]
+			description: [
+				"Make the &bAccumulation Press&r in an &bInscriber&r from the Calculation and Engineering Presses plus a Singularity. No Inscriber yet? The Before the Upgrades quest in the ExtendedAE line covers it."
+				""
+				"For the Singularity, put a 64k component in a Matter Condenser, pick singularity mode and feed it 256,000 disposable items or buckets."
+				""
+				"Print Sky Steel with the press in an &6HV&r Forming Press, then combine the print with Fluix Dust and Printed Silicon there for &bAccumulation Processors&r. An Inscriber can do this step too."
+			]
+			id: "3C9AF9ADF6C0F3A9"
+			optional: true
+			rewards: [{
+				id: "7D2A3FEA31D11C79"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "New press, big plans"
+			tasks: [
+				{
+					id: "4C1BE38F8E95EA31"
+					item: "megacells:accumulation_processor_press"
+					type: "item"
+				}
+				{
+					id: "5F69DB03105496E3"
+					item: "megacells:accumulation_processor"
+					type: "item"
+				}
+			]
+			title: "Accumulation Processors"
+			x: 14.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3C9AF9ADF6C0F3A9"]
+			description: [
+				"Craft a &b1M Component&r from three 256k components, an Accumulation Processor, four Sky Dust and Vibrant Quartz Glass. Sky Dust is macerated Sky Stone; the glass is Quartz Glass crafted with glowstone."
+				""
+				"Wrap the component in more vibrant glass and Sky Dust, with iron for an item cell or copper for a fluid cell. Then put the finished cell in a Drive."
+			]
+			id: "2D9995328CBDF3DA"
+			optional: true
+			rewards: [{
+				id: "0073D08275ADF157"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Millions, here we come"
+			tasks: [
+				{
+					id: "2F67A47A12A50DB7"
+					item: "megacells:cell_component_1m"
+					type: "item"
+				}
+				{
+					id: "472613BF865915F9"
+					item: "megacells:item_storage_cell_1m"
+					type: "item"
+				}
+				{
+					id: "27DE6568A6FEE7DB"
+					item: "megacells:fluid_storage_cell_1m"
+					type: "item"
+				}
+			]
+			title: "Your First MEGA Cell"
+			x: 16.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2D9995328CBDF3DA"]
+			description: [
+				"Need more? Each bigger MEGA component, from 4M up to 256M, takes three of the previous one plus an Accumulation Processor and Vibrant Quartz Glass."
+				""
+				"The filler changes: 4M and 16M want ender-pearl dust, 64M and 256M want &bMatter Balls&r. Switch your Matter Condenser to matter-ball mode; 256 disposable items or buckets make one ball."
+				""
+				"Then build the item or fluid cell around it, as before."
+			]
+			id: "5385988E03588D68"
+			optional: true
+			rewards: [{
+				id: "06660D2229386D25"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Bigger numbers, familiar steps"
+			tasks: [
+				{
+					id: "4325905C23456A75"
+					item: "megacells:cell_component_4m"
+					type: "item"
+				}
+				{
+					id: "7CB1A3DA4DFCE0A6"
+					item: "megacells:cell_component_16m"
+					type: "item"
+				}
+				{
+					id: "66DFA79FF04FC73E"
+					item: "megacells:cell_component_64m"
+					type: "item"
+				}
+				{
+					id: "07007C1B2A7F6DF0"
+					item: "megacells:cell_component_256m"
+					type: "item"
+				}
+			]
+			title: "Bigger MEGA Components"
+			x: 16.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5385988E03588D68"]
+			description: [
+				"The &bBulk Cell&r starts with a Bulk Component: a 1M component, a 2x Spatial Component, two Accumulation Processors, four Sky Dust and Vibrant Quartz Glass. The cell itself adds netherite."
+				""
+				"The spatial part is a Fluix Pearl (Fluix Dust, Fluix and an ender pearl) with glowstone and an Engineering Processor."
+				""
+				"The optional &bCompression Card&r is an Advanced Card and a Matter Ball; add processors and iron for the Decompression Module."
+			]
+			id: "3DFD3E137EC661CC"
+			optional: true
+			rewards: [{
+				id: "426761EFB8F104E3"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "For the mountain of leftovers"
+			tasks: [
+				{
+					id: "44E70FE02E61EBD4"
+					item: "megacells:bulk_cell_component"
+					type: "item"
+				}
+				{
+					id: "6BE6CDD637C86F3D"
+					item: "megacells:bulk_item_cell"
+					type: "item"
+				}
+				{
+					id: "5037E2FFE38E8BE0"
+					item: "megacells:compression_card"
+					type: "item"
+				}
+				{
+					id: "2B901DD42771BB11"
+					item: "megacells:decompression_module"
+					type: "item"
+				}
+			]
+			title: "Bulk Cell"
+			x: 14.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"3DFD3E137EC661CC"
+				"2858DE300DAFF223"
+			]
+			description: [
+				"Big jobs need a big CPU. Craft a &bMEGA Crafting Unit&r from four Crafting Units, two Logic Processors, two Smart Cables and an Accumulation Processor."
+				""
+				"Add a MEGA component for crafting storage, or an Engineering Processor for an accelerator with four threads per block. An Accumulation Processor also upgrades an Interface or Pattern Provider."
+				""
+				"For network power, the &bSuperdense Energy Cell&r is eight Dense Energy Cells around that processor. It buffers AE power, not FE."
+			]
+			id: "022D37A356582031"
+			optional: true
+			rewards: [{
+				id: "3EDC0E34EB5D772E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Let the CPU breathe"
+			tasks: [
+				{
+					id: "7B229BA0ADEDB339"
+					item: "megacells:1m_crafting_storage"
+					type: "item"
+				}
+				{
+					id: "43C8910437FA2AAE"
+					item: "megacells:256m_crafting_storage"
+					type: "item"
+				}
+				{
+					id: "457C992ECD98FB39"
+					item: "megacells:mega_crafting_accelerator"
+					type: "item"
+				}
+				{
+					id: "0F392B14576E1423"
+					item: "megacells:mega_energy_cell"
+					type: "item"
+				}
+				{
+					id: "564DE9D198BBC8CA"
+					item: "megacells:mega_interface"
+					type: "item"
+				}
+				{
+					id: "0F8C73A9ECC8B5C1"
+					item: "megacells:mega_pattern_provider"
+					type: "item"
+				}
+				{
+					id: "0EEFC9855EF4F748"
+					item: "megacells:mega_crafting_unit"
+					type: "item"
+				}
+			]
+			title: "MEGA Crafting and Power"
+			x: 13.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["022D37A356582031"]
+			description: [
+				"The &bGreater Energy Card&r is MEGA Cells' bigger Energy Card. AE2's guide says Energy Cards add energy storage to some tools, like portable terminals."
+				""
+				"Craft it from an Advanced Card and a &bSuperdense Energy Cell&r, or use an Energy Card in place of the Advanced Card."
+				""
+				"Check that your device takes energy cards before you spend a Superdense cell on one."
+			]
+			id: "6847725A7AD54213"
+			optional: true
+			rewards: [{
+				id: "2B63AD7DFAC98EA1"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "A very substantial card"
+			tasks: [{
+				id: "5992987E6772853E"
+				item: "megacells:greater_energy_card"
+				type: "item"
+			}]
+			title: "Greater Energy Card"
+			x: 11.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5E45BD5639FBC17E"]
+			description: [
+				"&bAE Additions&r gives ordinary cells bigger components, and adds &bSuper Cells&r that share their space between items and fluids. Come here when normal storage needs more room."
+				""
+				"It's separate from MEGA Cells, so you don't need that line for this one. Bring 256k components from Applied Energistics 2."
+			]
+			icon: "ae2additions:cell_component_1024"
+			id: "3E58E14A9EF0860E"
+			optional: true
+			rewards: [{
+				id: "061A7C1F453740C4"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Another way to grow"
+			tasks: [{
+				id: "4C065FE8A51708DD"
+				type: "checkmark"
+			}]
+			title: "AE Additions"
+			x: 18.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3E58E14A9EF0860E"]
+			description: [
+				"Craft a &b1024k Component&r from three 256k components, four diamonds, an Engineering Processor and Quartz Glass, all in a crafting grid."
+				""
+				"Each next size, 4096k, 16384k and 65536k, takes three of the previous one and the same extras. The hard part is keeping 256k components coming, so stop at the size you need."
+			]
+			id: "0337A91A7D5D7C04"
+			optional: true
+			rewards: [{
+				id: "3611BC613D052373"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Keep the component factory running"
+			tasks: [
+				{
+					id: "2774D84BD44BF2DC"
+					item: "ae2additions:cell_component_1024"
+					type: "item"
+				}
+				{
+					id: "76E05DC08E6C1AEA"
+					item: "ae2additions:cell_component_4096"
+					type: "item"
+				}
+				{
+					id: "3CD83B4BA7959130"
+					item: "ae2additions:cell_component_16384"
+					type: "item"
+				}
+				{
+					id: "34E17B581307C52C"
+					item: "ae2additions:cell_component_65536"
+					type: "item"
+				}
+			]
+			title: "Larger Components"
+			x: 20.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0337A91A7D5D7C04"]
+			description: [
+				"Turn a component into storage: combine it with the usual Item Cell Housing or Fluid Cell Housing in a crafting grid, then put the cell in a Drive."
+				""
+				"Item cells go all the way to 65536k; fluid cells stop at 16384k. Pick the size your storage actually needs."
+			]
+			id: "7D721E8C4E6A3BC5"
+			optional: true
+			rewards: [{
+				id: "179A8C4C61E4A62C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Put a shell around it"
+			tasks: [
+				{
+					id: "5EDB67BCC5ADC33F"
+					item: "ae2additions:item_storage_cell_1024"
+					type: "item"
+				}
+				{
+					id: "03D6F9DD3F8B97D0"
+					item: "ae2additions:item_storage_cell_65536"
+					type: "item"
+				}
+				{
+					id: "205F49F9895677E8"
+					item: "ae2additions:fluid_storage_cell_1024"
+					type: "item"
+				}
+				{
+					id: "354A5F61F98156B9"
+					item: "ae2additions:fluid_storage_cell_16384"
+					type: "item"
+				}
+			]
+			title: "Larger Cells"
+			x: 22.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"0337A91A7D5D7C04"
+				"2858DE300DAFF223"
+			]
+			description: [
+				"Crafting jobs running out of memory? Combine a Crafting Unit with an AE Additions component for bigger &bCrafting Storage&r, from 1024k up to 65536k."
+				""
+				"Place it as part of a Crafting CPU, like the one from the Crafting CPU quest. It gives jobs more memory; it doesn't add space to your Drive."
+			]
+			id: "2875C4B99F8CBAE1"
+			optional: true
+			rewards: [{
+				id: "308CAFFB0D93FC1E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Memory for the bigger jobs"
+			tasks: [
+				{
+					id: "36ED15BA9F8E0630"
+					item: "ae2additions:1024k_crafting_storage"
+					type: "item"
+				}
+				{
+					id: "63C170D919597FFA"
+					item: "ae2additions:65536k_crafting_storage"
+					type: "item"
+				}
+			]
+			title: "Larger Crafting Storage"
+			x: 22.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3E58E14A9EF0860E"]
+			description: [
+				"A &bSuper Cell&r shares its bytes between different kinds of resources, like items and fluids. Start with a 1k Super Component: seven ordinary 1k components and two diamonds."
+				""
+				"The &bSuper Cell Housing&r is Quartz Glass, redstone and diamonds; put housing and component together for the cell."
+				""
+				"Each size up, all the way to 65M, takes three of the previous Super Component and six diamonds, so stock up on diamonds."
+			]
+			id: "4A66E944A0E0E76C"
+			optional: true
+			rewards: [{
+				id: "16E74C41BEEC4B52"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Different resources, shared room"
+			tasks: [
+				{
+					id: "40FDD5F5E6FB2790"
+					item: "ae2additions:super_cell_housing"
+					type: "item"
+				}
+				{
+					id: "059FA695049BF334"
+					item: "ae2additions:super_cell_component_1k"
+					type: "item"
+				}
+				{
+					id: "5E4D198E1FCF178E"
+					item: "ae2additions:super_cell_1k"
+					type: "item"
+				}
+				{
+					id: "1E61A6FE4F05E6D8"
+					item: "ae2additions:super_cell_component_65m"
+					type: "item"
+				}
+			]
+			title: "Super Cells"
+			x: 20.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3E58E14A9EF0860E"
+				"5843DF0694C84602"
+			]
+			description: [
+				"Two fixed spots on your network with no cable between them? Craft two &bME Wireless Transceivers&r, one for each end."
+				""
+				"Each takes two Wireless Receivers, two Engineering Processors, four Fluix and a diamond. The Receivers are the IV part from your Wireless Terminal."
+				""
+				"Make a named channel, set one as broadcaster and the other as subscriber. It links network devices; it won't extend your terminal's range."
+			]
+			id: "100F47C0CAC31E45"
+			optional: true
+			rewards: [{
+				id: "535BD0A4158D04AF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Two endpoints, no cable run"
+			tasks: [{
+				id: "4DAA7E43A8B78F80"
+				item: "ae2additions:me_wireless_transceiver"
+				type: "item"
+			}]
+			title: "Wireless Transceiver"
+			x: 18.5d
+			y: 8.5d
+		}
+	]
+	title: "AE2 Addons"
+}
