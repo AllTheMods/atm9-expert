@@ -1,0 +1,3 @@
+ignoreItems = ["productivebees:advanced_oak_beehive"]
+ignoreProfessions = []
+applyToWanderingTrader = true
