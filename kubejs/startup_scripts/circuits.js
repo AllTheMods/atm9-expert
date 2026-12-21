@@ -1062,13 +1062,13 @@ global.socParts = {
 };
 
 // ---- stage templates: wetware's own recipes, one per stage. Slots are the circuitLadder field names.
-// Amounts are the wetware amounts; unless fixed: true they are multiplied by circuitScale[family] and rounded up
-// (no cap). In the assembly_line stages (computer, mainframe) any item slot over 64 is split into 64-sized stacks plus the remainder. bus and oscillator come from circuitParts.<part>.perStage, not from here.
+// Amounts are the wetware amounts; unless fixed: true they are multiplied by circuitScale[family] and rounded to the nearest 8
+// (fluids to the nearest 144, no cap). All four stages run in the component_assembler, so no 64-stack splitting. bus and oscillator come from circuitParts.<part>.perStage, not from here.
 global.circuitScale = { photonic: 1.2, bioengineered: 1.4, chaotic: 1.6, naquadric: 1.8, antimatter: 2.0 };
 
 global.circuitRecipes = {
     processor: {
-        machine: 'circuit_assembler', duration: 200, output: 2,
+        machine: 'component_assembler', duration: 200, output: 2,
         slots: [
             { slot: 'core', amount: 1, fixed: true },
             { slot: 'cpu_1', amount: 1, fixed: true },
@@ -1089,7 +1089,7 @@ global.circuitRecipes = {
         }
     },
     assembly: {
-        machine: 'circuit_assembler', duration: 400, output: 2, previous: 'processor',
+        machine: 'component_assembler', duration: 400, output: 2, previous: 'processor',
         slots: [
             { slot: 'previous', amount: 2, fixed: true },
             { slot: 'board', amount: 1, fixed: true },
@@ -1101,7 +1101,7 @@ global.circuitRecipes = {
         ]
     },
     computer: {
-        machine: 'assembly_line', duration: 400, output: 1, previous: 'assembly', research: 'computer',
+        machine: 'component_assembler', duration: 400, output: 1, previous: 'assembly', research: 'computer',
         slots: [
             { slot: 'previous', amount: 2, fixed: true },
             { slot: 'board', amount: 1, fixed: true },
@@ -1117,7 +1117,7 @@ global.circuitRecipes = {
         ]
     },
     mainframe: {
-        machine: 'assembly_line', duration: 2000, output: 1, previous: 'computer', research: 'mainframe',
+        machine: 'component_assembler', duration: 2000, output: 1, previous: 'computer', research: 'mainframe',
         slots: [
             { slot: 'frame', amount: 2, fixed: true },
             { slot: 'previous', amount: 2, fixed: true },

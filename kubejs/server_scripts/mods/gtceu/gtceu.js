@@ -123,6 +123,7 @@ ServerEvents.recipes(allthemods => {
         .duration(63180000)
         .EUt(IV)
 
+    /*
     // Ad Astra Plates
     allthemods.recipes.gtceu.bender('desh_plate')
         .itemInputs('ad_astra:desh_ingot')
@@ -145,12 +146,14 @@ ServerEvents.recipes(allthemods => {
         .duration(100)
         .EUt(24)
 
+    
     // fluix, sky steel dust, and shattered singularity maceration
     allthemods.recipes.gtceu.macerator('macerate_fluix')
         .itemInputs('ae2:fluix_crystal')
         .itemOutputs('ae2:fluix_dust')
         .duration(80)
         .EUt(ULV)
+        */
 
     allthemods.recipes.gtceu.macerator('macerate_sky_stone')
         .itemInputs('ae2:sky_stone_block')

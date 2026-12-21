@@ -58,6 +58,15 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
         .setSlotOverlay(false, false, GuiTextures.CRUSHED_ORE_OVERLAY)
         .setSlotOverlay(true, false, GuiTextures.DUST_OVERLAY)
         .setProgressBar(GuiTextures.PROGRESS_BAR_MACERATE, FillDirection.LEFT_TO_RIGHT)
+
+    event.create('essence_compressor')
+        .category('essence_compressor')
+        .setEUIO('in')
+        .setMaxIOSize(1, 1, 0, 0)
+        .setSound(GTSoundEntries.COMPRESSOR)
+        .setSlotOverlay(false, false, GuiTextures.COMPRESSOR_OVERLAY)
+        .setSlotOverlay(true, false, GuiTextures.COMPRESSOR_OVERLAY)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_COMPRESS, FillDirection.LEFT_TO_RIGHT)
 })
 
 GTCEuStartupEvents.registry("gtceu:machine", event => {
@@ -114,6 +123,15 @@ GTCEuStartupEvents.registry("gtceu:machine", event => {
                 .recipeType("unifier")
                 .workableTieredHullModel("gtceu:block/machines/distillery")
         );
+
+    event.create('essence_compressor', 'simple')
+        .tiers(GTValues.LV, GTValues.MV, GTValues.HV, GTValues.EV, GTValues.IV, GTValues.LuV, GTValues.ZPM, GTValues.UV)
+        .definition((tier, builder) =>
+            builder
+                .rotationState(RotationState.NON_Y_AXIS)
+                .recipeType('essence_compressor')
+                .workableTieredHullModel('gtceu:block/machines/compressor')
+        )
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

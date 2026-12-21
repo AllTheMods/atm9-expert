@@ -66,7 +66,7 @@ ServerEvents.recipes(allthemods => {
             //"forbidden_arcanus:growing_edelwood",
             sapling,
             120,
-            IV, [], null, index
+            IV, [], null, index+1
         )
     });
 

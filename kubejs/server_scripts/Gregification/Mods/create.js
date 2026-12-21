@@ -166,6 +166,18 @@ ServerEvents.recipes(allthemods => {
         ]
     }).id('gregification:mixing/magma_cream');
 
+    allthemods.custom({
+        type: 'create:mixing',        
+        ingredients: [
+            { tag: 'forge:dusts/flour' },
+            { tag: 'forge:dusts/flour' },
+            { tag: 'forge:dusts/ash' },
+            { tag: 'forge:dusts/sulfur' },
+            { tag: 'forge:dusts/redstone' }
+        ],
+        results: [{ item: 'create:cinder_flour', count: 2 }]
+    }).id('gregification:create/cinder_flour_from_flour')
+
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

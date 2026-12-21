@@ -64,6 +64,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:hydrogen_sulfide 16000', '#forge:oxygen 16000')
         .itemOutputs('16x gtceu:sulfur_dust')
         .outputFluids('minecraft:water 16000')
+        .circuit(5)
         .duration(300)
         .EUt(MV);
 

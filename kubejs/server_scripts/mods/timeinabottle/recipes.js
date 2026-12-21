@@ -10,6 +10,14 @@ ServerEvents.recipes(allthemods => {
     C: 'gtceu:tachyon',
     B: 'allthetweaks:atm_star'
   })
+
+  allthemods.shaped('justdirethings:time_wand', ['UUU', 'DCD', 'LBL'], {
+    U: '#forge:plates/unobtainium',
+    D: 'mysticalexpansion:divinium_essence',
+    L: '#forge:ingots/eclipsealloy',
+    C: 'gtceu:tachyon',
+    B: 'allthetweaks:atm_star'
+  })
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9.

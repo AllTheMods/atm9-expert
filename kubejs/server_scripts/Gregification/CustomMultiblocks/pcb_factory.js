@@ -61,33 +61,57 @@ ServerEvents.recipes(allthemods => {
     const phenolicDuration = 200;
     const phenolicEut = LV;
 
-    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/phenolic_printed_circuit_board')
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/phenolic_printed_circuit_board_sodium_persulfate')
         .itemInputs(
             '8x #forge:dusts/wood',
             '32x #forge:foils/silver'
         )
         .inputFluids('#forge:glue 400', '#forge:sodium_persulfate 1600')
         .itemOutputs('8x gtceu:phenolic_printed_circuit_board')
+        .circuit(1)
+        .duration(phenolicDuration)
+        .EUt(phenolicEut);
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/phenolic_printed_circuit_board_iron_iii_chloride')
+        .itemInputs(
+            '8x #forge:dusts/wood',
+            '32x #forge:foils/silver'
+        )
+        .inputFluids('#forge:glue 400', '#forge:iron_iii_chloride 800')
+        .itemOutputs('8x gtceu:phenolic_printed_circuit_board')
+        .circuit(2)
         .duration(phenolicDuration)
         .EUt(phenolicEut);
 
     const plasticDuration = 300;
     const plasticEut = MV;
 
-    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/plastic_printed_circuit_board')
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/plastic_printed_circuit_board_sodium_persulfate')
         .itemInputs(
             '4x #forge:plates/polyvinyl_chloride',
             '64x #forge:foils/copper'
         )
         .inputFluids('#forge:sulfuric_acid 1000', '#forge:sodium_persulfate 4000')
         .itemOutputs('8x gtceu:plastic_printed_circuit_board')
+        .circuit(1)
+        .duration(plasticDuration)
+        .EUt(plasticEut);
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/plastic_printed_circuit_board_iron_iii_chloride')
+        .itemInputs(
+            '4x #forge:plates/polyvinyl_chloride',
+            '64x #forge:foils/copper'
+        )
+        .inputFluids('#forge:sulfuric_acid 1000', '#forge:iron_iii_chloride 2000')
+        .itemOutputs('8x gtceu:plastic_printed_circuit_board')
+        .circuit(2)
         .duration(plasticDuration)
         .EUt(plasticEut);
 
     const epoxyDuration = 400;
     const epoxyEut = HV;
 
-    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/epoxy_printed_circuit_board')
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/epoxy_printed_circuit_board_sodium_persulfate')
         .itemInputs(
             '8x #forge:plates/epoxy',
             '64x #forge:foils/gold',
@@ -95,13 +119,28 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:sulfuric_acid 4000', '#forge:sodium_persulfate 8000')
         .itemOutputs('8x gtceu:epoxy_printed_circuit_board')
+        .circuit(1)
         .duration(epoxyDuration)
         .EUt(epoxyEut);
 
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/epoxy_printed_circuit_board_iron_iii_chloride')
+        .itemInputs(
+            '8x #forge:plates/epoxy',
+            '64x #forge:foils/gold',
+            '64x #forge:foils/electrum'
+        )
+        .inputFluids('#forge:sulfuric_acid 4000', '#forge:iron_iii_chloride 4000')
+        .itemOutputs('8x gtceu:epoxy_printed_circuit_board')
+        .circuit(2)
+        .duration(epoxyDuration)
+        .EUt(epoxyEut);
+
+
+    
     const fiberDuration = 500;
     const fiberEut = EV;
 
-    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/fiber_reinforced_printed_circuit_board')
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/fiber_reinforced_printed_circuit_board_sodium_persulfate')
         .itemInputs(
             '4x #forge:plates/reinforced_epoxy_resin',
             '64x #forge:foils/annealed_copper',
@@ -109,13 +148,26 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:sulfuric_acid 500', '#forge:sodium_persulfate 8000')
         .itemOutputs('4x gtceu:fiber_reinforced_printed_circuit_board')
+        .circuit(1)
+        .duration(fiberDuration)
+        .EUt(fiberEut);
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/fiber_reinforced_printed_circuit_board_iron_iii_chloride')
+        .itemInputs(
+            '4x #forge:plates/reinforced_epoxy_resin',
+            '64x #forge:foils/annealed_copper',
+            '16x #forge:foils/annealed_copper'
+        )
+        .inputFluids('#forge:sulfuric_acid 500', '#forge:iron_iii_chloride 4000')
+        .itemOutputs('4x gtceu:fiber_reinforced_printed_circuit_board')
+        .circuit(2)
         .duration(fiberDuration)
         .EUt(fiberEut);
 
     const multilayerDuration = 600;
     const multilayerEut = IV;
 
-    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/multilayer_fiber_reinforced_printed_circuit_board')
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/multilayer_fiber_reinforced_printed_circuit_board_sodium_persulfate')
         .itemInputs(
             '8x #forge:plates/reinforced_epoxy_resin',
             '64x #forge:foils/annealed_copper',
@@ -124,6 +176,20 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:sulfuric_acid 3000', '#forge:sodium_persulfate 16000')
         .itemOutputs('4x gtceu:multilayer_fiber_reinforced_printed_circuit_board')
+        .circuit(1)
+        .duration(multilayerDuration)
+        .EUt(multilayerEut);
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/multilayer_fiber_reinforced_printed_circuit_board_iron_iii_chloride')
+        .itemInputs(
+            '8x #forge:plates/reinforced_epoxy_resin',
+            '64x #forge:foils/annealed_copper',
+            '32x #forge:foils/palladium',
+            '32x #forge:foils/platinum'
+        )
+        .inputFluids('#forge:sulfuric_acid 3000', '#forge:iron_iii_chloride 8000')
+        .itemOutputs('4x gtceu:multilayer_fiber_reinforced_printed_circuit_board')
+        .circuit(2)
         .duration(multilayerDuration)
         .EUt(multilayerEut);
 });

@@ -75,7 +75,8 @@ ServerEvents.recipes(allthemods => {
         null,
         HV,
         600,
-        'pyromellitic_dianhydride'
+        'pyromellitic_dianhydride',
+        9
     );
 
     //polyimide
@@ -239,6 +240,9 @@ ServerEvents.recipes(allthemods => {
     addChemical('#forge:seeds', '#forge:seed_oil 1000', null, 'gtceu:refined_seed_oil 1000', EV, 600, 'seed_oil')
     addChemical('gtceu:crystallized_seed', 'gtceu:refined_seed_oil 1000', null, 'gtceu:crystallized_oil 1000', EV, 600, 'refined_seed_oil')
     addChemical('gtceu:empowered_seed', 'gtceu:crystallized_oil 1000', null, 'gtceu:empowered_oil 1000', EV, 600, 'empowered_seed_oil')
+
+
+    addChemical('#forge:dusts/sodium_hydroxide', '#forge:sulfuric_acid 1000', '7x gtceu:sodium_bisulfate_dust', 'minecraft:water 1000' , LV, 60, 'sodium_bisulfate_from_hydroxide', 4)
 
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:chemical_reactor/pr_yag_dope')

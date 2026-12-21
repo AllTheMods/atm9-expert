@@ -636,7 +636,7 @@ const materials = [
     new MaterialDef('dark_gem').ore().gem()
         .byproducts(['coagulite', 'dark_gem','iron'])
         .color(0x262626).iconSet('NETHERSTAR').gem()
-        .unify({ gemFlawless: true, gemExquisite: true, gem: 'evilcraft:dark_gem', dust: 'evilcraft:dark_gem_crushed', block: 'evilcraft:dark_block', ore: 'evilcraft:dark_ore' }),
+        .unify({ gem: 'evilcraft:dark_gem', dust: 'evilcraft:dark_gem_crushed', block: 'evilcraft:dark_block', ore: 'evilcraft:dark_ore' }),
 
     new MaterialDef('bitumen').dust().color(0x1F1A16).iconSet('DULL')
         .unify({ dust: 'thermal:bitumen', block: 'thermal:bitumen_block', dustSmall: true, dustTiny: true }),
@@ -1633,12 +1633,12 @@ const materials = [
         .byproducts(['blazegold', 'ender_pearl', 'obsidian']),
 
     new MaterialDef('celestigem').gem().ore().color(0x53dfcf).iconSet('diamond')
-        .unify({ gem: 'justdirethings:celestigem', block: 'justdirethings:celestigem_block', ore: 'justdirethings:raw_celestigem_ore', gemFlawless: true, gemExquisite: true })
+        .unify({ gem: 'justdirethings:celestigem', block: 'justdirethings:celestigem_block', ore: 'justdirethings:raw_celestigem_ore' })
         .byproducts(['diamond', 'apatite', 'celestigem']),
 
     new MaterialDef('coagulite').gem().ore().color(0x5C0A0A).iconSet('METALLIC').noDecomp()
         .byproducts(['demon', 'source'])
-        .unify({ plate: true, block: true, gemFlawless: true, gemExquisite: true, gem: 'evilcraft:condensed_blood' }),
+        .unify({ plate: true, block: true, gem: 'evilcraft:condensed_blood' }),
 
     new MaterialDef('azure_silver').ore().color(0xDE81E6).iconSet('METALLIC')
         .unify({ ingot: 'silentgear:azure_silver_ingot', block: 'silentgear:azure_silver_block', nugget: 'silentgear:azure_silver_nugget', dust: 'silentgear:azure_silver_dust', rawOre: 'silentgear:raw_azure_silver', oreEndstone: 'silentgear:azure_silver_ore' })
@@ -2014,8 +2014,7 @@ const materials = [
     new MaterialDef('lapotron').modify().singularity(),
 
     new MaterialDef('nether_star').modify().ore().color(0xD8D8C0).iconSet('SHINY').fluid()
-        .byproducts(['nether_quartz', 'glowstone', 'sulfur'])
-        .unify({ gemFlawless: true, gemExquisite: true }),
+        .byproducts(['nether_quartz', 'glowstone', 'sulfur']),
 
     new MaterialDef('kevlar_carbon_fiber_mesh').ingot().color(0x8A7A46).iconSet('kevlar').noSmelting().noBlocks().flags(GTMaterialFlags.GENERATE_PLATE),
 
@@ -2112,7 +2111,7 @@ const materials = [
 
     //rest of the perioditic table
     new MaterialDef('actinium').modify().dust().ingot().fluid().materialsBasic(),
-    new MaterialDef('bohrium').modify().dust().ingot().fluid().noSmelting().blastCoil(COIL_TEMPS.DRACONIUM_AWAKENED).materialsBasic(),
+    new MaterialDef('bohrium').modify().dust().ingot().fluid().noSmelting().blastCoil(COIL_TEMPS.DRACONIUM).materialsBasic(),
     new MaterialDef('copernicium').modify().fluid(),
     new MaterialDef('curium').modify().dust().ingot().fluid().plasma().noSmelting().materialsBasic(), //chemical reaction
     new MaterialDef('dubnium').modify().dust().ingot().fluid().noSmelting().blastCoil(COIL_TEMPS.DRACONIUM_AWAKENED).materialsBasic(),
@@ -2549,6 +2548,17 @@ const materials = [
         .color(0x5A1E14).iconSet('SHINY').ingot().dust().materialsBasic()
         .unify({ ingot: 'mysticalexpansion:extremium_ingot', nugget: 'mysticalexpansion:extremium_nugget', block: 'mysticalexpansion:extremium_ingot_block' }),
     
+    new MaterialDef('demineralized_kelp').dust().color(0x4F6B3A).iconSet('DULL').noDecomp(),
+    
+    new MaterialDef('crude_alginate_liquor').fluid().color(0x6B5A2E).iconSet('FLUID').noDecomp(),
+    
+    new MaterialDef('clarified_alginate_liquor').fluid().color(0xA68F3E).iconSet('FLUID').noDecomp(),
+    
+    new MaterialDef('calcium_alginate').dust().color(0xD9C27A).iconSet('DULL').noDecomp().formula('CaC12H14O12').components('1x calcium, 12x carbon, 14x hydrogen, 12x oxygen'),
+    
+    new MaterialDef('alginic_acid').dust().color(0xC9A84A).iconSet('DULL').noDecomp().formula('C6H8O6').components('6x carbon, 8x hydrogen, 6x oxygen'),
+    
+    new MaterialDef('sodium_alginate').dust().color(0xE3D3A0).iconSet('DULL').noDecomp().formula('NaC6H7O6').components('1x sodium, 6x carbon, 7x hydrogen, 6x oxygen'),
 
 ];
 

@@ -10,12 +10,14 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
         .setSound(GTSoundEntries.CHEMICAL)	
 })
 
+
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('industrial_energizer', 'multiblock')
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('industrial_energizer') 
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
-        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, (machine, recipe) => GTRecipeModifiers.ebfOverclock(machine, recipe)])
+        //.recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, (machine, recipe) => GTRecipeModifiers.ebfOverclock(machine, recipe)])
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, RecipeModifier])
         .pattern(definition => FactoryBlockPattern.start()            
 			.aisle('CCCCCCC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CCCCCCC')
 			.aisle('CCCCCCC', 'G     G', 'G     G', 'G     G', 'G     G', 'GAAAAAG', 'CCCCCCC')

@@ -66,6 +66,8 @@ ServerEvents.recipes(allthemods => {
     
     addEBF('create:crushed_raw_aluminum', null, 'alltheores:aluminum_ingot', null, COIL_TEMPS.CUPRONICKEL, 884, LV, 1, 'crushed_raw_aluminum');
     addEBF('create:crushed_raw_aluminum', '#forge:nitrogen 1000', 'alltheores:aluminum_ingot', null, COIL_TEMPS.CUPRONICKEL, 592, LV, 2, 'crushed_raw_aluminum_2');
+    addEBF('create:crushed_raw_osmium', null, 'alltheores:osmium_ingot', null, COIL_TEMPS.RTM, 1000, LuV, 1, 'crushed_raw_osmium');
+    addEBF('create:crushed_raw_osmium', '#forge:argon 1000', 'alltheores:osmium_ingot', null, COIL_TEMPS.RTM, 670, LuV, 2, 'crushed_raw_osmium_2');
 
     ['erbium', 'holmium', 'thulium'].forEach(el => {
         addEBF([`2x #forge:dusts/${el}_fluoride`, '3x #forge:dusts/calcium'], '#forge:argon 1000', [`2x gtceu:${el}_ingot`, '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);
@@ -165,7 +167,8 @@ ServerEvents.recipes(allthemods => {
         null,
         2800,
         400,
-        HV
+        HV,
+        9
     );
 
     //red alloy ingot

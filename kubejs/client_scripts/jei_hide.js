@@ -11,6 +11,7 @@ JEIEvents.hideItems(allthemods => {
     });
 
     const hiddenItems = [
+        'gendustry:mutagen_producer',
         'sophisticatedstorage:feeding_upgrade',
         'sophisticatedstorage:advanced_feeding_upgrade',
         'sophisticatedstorage:smelting_upgrade',

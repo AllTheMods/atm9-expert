@@ -14,8 +14,8 @@
   ],
   "results": [
     {
-      "item": "gtceu:lanthanum_dust",
-      "chance": 0.1
+      "item": "gtceu:small_lanthanum_dust",
+      "chance": 0.4
     },
     {
       "item": "productivebees:wax"
@@ -36,7 +36,7 @@
     },
     {
       "type": "forge:item_exists",
-      "item": "gtceu:lanthanum_dust"
+      "item": "gtceu:small_lanthanum_dust"
     }
   ]
 }

@@ -17,9 +17,9 @@
     },
     {
       "item": {
-        "tag": "forge:dusts/barium"
+        "tag": "forge:small_dusts/barium"
       },
-      "chance": 80
+      "chance": 40
     },
     {
       "fluid": {
@@ -37,7 +37,7 @@
       "type": "forge:not",
       "value": {
         "type": "forge:tag_empty",
-        "tag": "forge:dusts/barium"
+        "tag": "forge:small_dusts/barium"
       }
     }
   ]

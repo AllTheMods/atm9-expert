@@ -5,6 +5,8 @@ ServerEvents.recipes(allthemods => {
     const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
 
     const bitDuration = 400
+    const combCentrifugeDuration = 320
+    const combCentrifugeEut = MV
 
     const bitRecipes = [
         { id: 'iron', bit: 'mobees:iron_bit', item: 'gtceu:iron_dust', eut: LV, chances: [1500, 500, 100] },
@@ -74,6 +76,15 @@ ServerEvents.recipes(allthemods => {
                     { item: r.bit, chance: 0.1, count: 3 }
                 ]
             }).id('gregification:forestry/centrifuge/bee_comb_' + r.id + '_to_bits')
+            allthemods.recipes.gtceu.comb_centrifuge('gregification:comb_centrifuge/bee_comb_' + r.id)
+                .itemInputs('forestry:bee_comb_' + r.id)
+                .chancedOutput('forestry:beeswax', 8000, 0)
+                .chancedOutput('forestry:honey_drop', 5000, 0)
+                .itemOutputs(r.bit)
+                .chancedOutput('2x ' + r.bit, 3000, 0)
+                .chancedOutput('3x ' + r.bit, 1000, 0)
+                .duration(combCentrifugeDuration)
+                .EUt(combCentrifugeEut)
         }
         if (r.comb === 'gas') {
             allthemods.custom({
@@ -87,6 +98,14 @@ ServerEvents.recipes(allthemods => {
                     { item: r.bit, chance: 1.0 }
                 ]
             }).id('gregification:forestry/centrifuge/bee_comb_' + r.id + '_to_bits')
+            allthemods.recipes.gtceu.comb_centrifuge('gregification:comb_centrifuge/bee_comb_' + r.id)
+                .itemInputs('forestry:bee_comb_' + r.id)
+                .chancedOutput('forestry:beeswax', 8000, 0)
+                .itemOutputs(r.bit)
+                .chancedOutput('2x ' + r.bit, 5000, 0)
+                .chancedOutput('3x ' + r.bit, 2000, 0)
+                .duration(combCentrifugeDuration)
+                .EUt(combCentrifugeEut)
         }
         let recipe = allthemods.recipes.gtceu.bit_processor('gregification:bit_processor/' + r.id)
             .itemInputs(r.bit)

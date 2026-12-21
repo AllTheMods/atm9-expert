@@ -594,6 +594,20 @@ ServerEvents.recipes(allthemods => {
         200
     )
 
+    addAssembler(
+        [
+            '4x ae2:sky_dust',
+            'megacells:accumulation_processor',
+            'ae2:cell_component_256k',
+            'ae2:quartz_vibrant_glass',
+            '4x #forge:dense_plates/rheni_zirconium_alloy'
+        ],
+        'gtceu:soldering_alloy 576',
+        'megacells:radioactive_cell_component',
+        ZPM,
+        600
+    )
+
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

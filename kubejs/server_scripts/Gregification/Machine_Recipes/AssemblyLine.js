@@ -103,7 +103,7 @@ ServerEvents.recipes(allthemods => {
             
         ],
         [
-            '#forge:selenium 1000',
+            '#forge:peroxodisulfuric_acid 16000',
             '#forge:lubricant 1000'
 
         ],
