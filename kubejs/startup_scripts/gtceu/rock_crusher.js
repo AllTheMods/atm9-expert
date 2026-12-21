@@ -38,7 +38,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('F', Predicates.frames(GTMaterials.Steel))
             .where('O', Predicates.abilities(PartAbility.MUFFLER).setExactLimit(1))
             .where(' ', Predicates.any())
-            .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get()).setMinGlobalLimited(314)
+            .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get()).setMinGlobalLimited(306)
                 .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setExactLimit(1))
                 .or(Predicates.machines(GTMachines.ITEM_IMPORT_BUS[0]).setExactLimit(1))
                 .or(Predicates.machines(GTMachines.FLUID_IMPORT_HATCH[0]).setExactLimit(2))

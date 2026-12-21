@@ -41,7 +41,7 @@ GTCEuStartupEvents.registry('gtceu:machine', event => {
             .where('T', Predicates.blocks(GTBlocks.CASING_TUNGSTENSTEEL_ROBUST.get()))
             .where('S', Predicates.blocks(GTBlocks.CASING_TUNGSTENSTEEL_PIPE.get()))
             .where('G', Predicates.blocks(GTBlocks.CASING_LAMINATED_GLASS.get()))            
-            .where('C', Predicates.blocks('gtceu:clean_machine_casing')                
+            .where('C', Predicates.blocks('gtceu:clean_machine_casing').setMinGlobalLimited(974)                
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setExactLimit(2))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1)))

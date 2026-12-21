@@ -65,7 +65,7 @@ ServerEvents.recipes(allthemods => {
     const launchEUt = UV;
     const launchArrows = 1024;
     const neuronChance = 500;
-    const curseChance = 5000;
+    const curseChance = 500;
     const selfAwareData = 1254;
 
     allthemods.recipes.gtceu.subatomic_projectile_launcher('gregification:subatomic_projectile_launch')
@@ -77,7 +77,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.subatomic_projectile_launcher('gregification:curse_breaker')
         .itemInputs(launchArrows + 'x minecraft:arrow', '#forge:ingots/atm_star')                
-        .chancedOutput('gtceu:curse_breaker', curseChance, 1000)
+        .chancedOutput('gtceu:curse_breaker', curseChance, 500)
         .duration(launchDuration)
         .EUt(launchEUt);
 

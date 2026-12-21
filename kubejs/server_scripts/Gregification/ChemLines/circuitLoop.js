@@ -17,15 +17,15 @@ ServerEvents.recipes(allthemods => {
     }
     // step name in the arrays -> recipe type
     const STEP_MACHINE = {
-        matrix: 'assembler',
-        matrix_alt: 'assembler',
-        assemble: 'assembler',
+        matrix: 'component_assembler',
+        matrix_alt: 'component_assembler',
+        assemble: 'component_assembler',
         boule: 'crystal_growth_chamber',
         wafer_cut: 'cutter',
         engrave: 'laser_engraver',
         cut: 'cutter',
         circuit_assemble: 'circuit_assembler',
-        print: 'assembler'
+        print: 'pcb_factory'
     }
 
     // max inputs per recipe type (items, fluids); a lens counts as an item
@@ -34,6 +34,7 @@ ServerEvents.recipes(allthemods => {
         circuit_assembler: { items: 6, fluids: 1 },
         assembly_line: { items: 16, fluids: 4 },
         component_assembler: { items: 15, fluids: 3, outputs: 9 },
+        pcb_factory: { items: 6, fluids: 3, outputs: 2 },
         cutter: { items: 1, fluids: 1 },
         laser_engraver: { items: 2, fluids: 1 },
         crystal_growth_chamber: { items: 6, fluids: 3 }
@@ -63,7 +64,7 @@ ServerEvents.recipes(allthemods => {
     const bacteriaStack = (species, n) =>
         Item.of('gtceu:bacteria_colony_dust', '{bacteriaSpecies:"' + species + '"}').weakNBT().withCount(n)
 
-    // assembly line item buses are ULV: nothing over 64 per slot, so split into 64s plus the remainder
+    // assembly line and component assembler item buses: nothing over 64 per slot, so split into 64s plus the remainder
     const pushItem = (list, id, n, split) => {
         if (!split) {
             list.push(withCount(id, n))
@@ -181,7 +182,7 @@ ServerEvents.recipes(allthemods => {
         { root: global.smdParts, machine: 'component_assembler' },
         { root: global.chipsetParts },
         { root: global.circuitCores },
-        { root: global.circuitBoards },
+        { root: global.circuitBoards, machine: 'pcb_factory' },
         { root: global.socParts }
     ]
     roots.forEach(entry => {
@@ -196,7 +197,7 @@ ServerEvents.recipes(allthemods => {
                 return
             }
             const recipeId = 'gregification:circuits/' + step + '/' + idSafe(def.output.item)
-            const ins = resolveComponents(def.components, recipeId, !entry.machine)
+            const ins = resolveComponents(def.components, recipeId, type !== 'pcb_factory')
             if (!ins) return
             if (register(type, recipeId, ins, def.output.item, def.output.amount,
                 def.machine.eut, def.machine.duration, isSterile(def.machine))) stepCount++
@@ -261,7 +262,7 @@ ServerEvents.recipes(allthemods => {
 
             variants.forEach(v => {
                 const recipeId = 'gregification:circuits/stage/' + circuitId(f, stage) + v.suffix
-                const split = tpl.machine === 'assembly_line'
+                const split = tpl.machine === 'assembly_line' || tpl.machine === 'component_assembler'
                 const ins = { items: [], fluids: [], notConsumable: [] }
                 v.slots.forEach(s => {
                     const r = resolveSlot(f, si, s)

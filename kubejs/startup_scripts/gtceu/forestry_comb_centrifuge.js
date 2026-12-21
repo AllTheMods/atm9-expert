@@ -36,7 +36,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('X', Predicates.blocks(GTBlocks.CASING_STAINLESS_CLEAN.get())
                 .or(Predicates.abilities(PartAbility.MUFFLER).setExactLimit(1))
             )
-            .where('C', Predicates.blocks(GTBlocks.CASING_STAINLESS_CLEAN.get()).setMinGlobalLimited(84)
+            .where('C', Predicates.blocks(GTBlocks.CASING_STAINLESS_CLEAN.get()).setMinGlobalLimited(81)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))

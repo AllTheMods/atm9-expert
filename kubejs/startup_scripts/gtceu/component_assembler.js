@@ -37,7 +37,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle('          CCCCC ', '          CCCCC ', '          CCKCC ', '          CCCCC ', '          CCCCC ', '                ', '                ', '                ', '                ', '                ', '                ', '                ', '                ')
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
             .where('#', Predicates.air())
-            .where('C', Predicates.blocks('gtceu:lithography_hull_casing').setMinGlobalLimited(382)
+            .where('C', Predicates.blocks('gtceu:lithography_hull_casing').setMinGlobalLimited(379)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.DATA_ACCESS, PartAbility.OPTICAL_DATA_RECEPTION).setExactLimit(1))

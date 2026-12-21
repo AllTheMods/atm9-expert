@@ -40,8 +40,8 @@ ServerEvents.recipes(allthemods => {
     });*/
 
 
-    const supremiumBee = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:supremium"}}').strongNBT();
-    const awakenedSupremiumBee = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:awakened_supremium"}}').strongNBT();
+    //const supremiumBee = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:supremium"}}').strongNBT();
+    //const awakenedSupremiumBee = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:awakened_supremium"}}').strongNBT();
     const sItems = ['scythe', 'axe', 'boots', 'chestplate', 'bow', 'furnace', 'sword', 'shovel', 'sickle', 'leggings', 'hoe', 'shears', 'fishing_rod', 'crossbow', 'helmet', 'pickaxe', 'upgrade'];
 
 
@@ -115,7 +115,7 @@ ServerEvents.recipes(allthemods => {
         200
     );
 
-
+    /*
     addMA(
         [
             supremiumBee,
@@ -130,7 +130,7 @@ ServerEvents.recipes(allthemods => {
         IV,
         200,
         'awakened_supremeium_bee'
-    );
+    );*/
 
     addMA(
         [

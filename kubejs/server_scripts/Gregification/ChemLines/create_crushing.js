@@ -98,8 +98,7 @@ ServerEvents.recipes(allthemods => {
         ],
         results: [
             { 'count': 1, 'item': 'gtceu:hot_blazing_soularium_ingot' }            
-        ],
-        processingTime: 150
+        ]
     }).id('gregification:haunting/hot_blazing_soularium')
 
     allthemods.custom({
@@ -109,8 +108,7 @@ ServerEvents.recipes(allthemods => {
         ],
         results: [
             { 'count': 1, 'item': 'gtceu:hot_blazing_energetic_alloy_ingot' }            
-        ],
-        processingTime: 150
+        ]
     }).id('gregification:haunting/hot_blazing_energetic_alloy')
 
 });

@@ -44,7 +44,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('H', Predicates.blocks('immersiveengineering:steel_scaffolding_standard'))
             .where('T', Predicates.blocks('immersiveengineering:steel_scaffolding_grate_top'))
             .where('P', Predicates.blocks('immersiveengineering:fluid_pipe'))
-            .where('W', Predicates.blocks('gtceu:galalith_panel_casing')
+            .where('W', Predicates.blocks('gtceu:galalith_panel_casing').setMinGlobalLimited(146)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1)))
             .build())

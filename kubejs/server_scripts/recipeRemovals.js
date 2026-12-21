@@ -25,6 +25,13 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'productivebees:bee_conversion/create_enchantment_industry/hyper_experience_bee' })
     allthemods.remove({ id: 'productivebees:bee_produce/create_enchantment_industry/hyper_experience_bee' })
     allthemods.remove({ id: /^gcteu:.*_bee$/ })
+    allthemods.remove({ type: 'productivebees:bee_breeding', not: { id: /^productivebees:bee_breeding\/(cupid|dye|farmer|lumber|quarry|rancher)_bee$/ } })
+    allthemods.remove({ type: 'productivebees:bee_conversion', not: { id: /^productivebees:bee_conversion\/(collector|creeper|hoarder)_bee$/ } })
+    allthemods.remove({ id: /^productivebees:item_conversion\/reactors\/.*_bee$/ })
+    allthemods.remove({ id: /^productivebees:powah\/.*_bee$/ })
+    allthemods.remove({ id: /^productivebees:item_conversion\/(ad_astra\/cheese|fluxnetworks\/flux|enderio\/infinity)_bee$/ })
+    allthemods.remove({ id: 'gtceu:elements/bee_combine_neodymium' })
+    allthemods.remove({ id: 'gtceu:elements/bee_dissolve_astatine' })
 
 
     /*allthemods.forEachRecipe({ type: 'productivebees:centrifuge' }, recipe => {        
@@ -199,16 +206,24 @@ ServerEvents.recipes(allthemods => {
         'forestry:bog_earth_bucket', 'forestry:bog_earth_refractory', 'forestry:bog_earth_wax_capsule',
         'forestry:bog_earth_can', 'forestry:carpenter/bog_earth', 'forestry:bituminous_peat', 'forestry:carpenter/impregnated_casing',
         'forestry:sturdy_machine', 'forestry:centrifuge', 'forestry:carpenter/circuits/basic',
-        'forestry:alveary_swarmer', 'forestry:alveary_fan', 'forestry:alveary_heater',
+        'forestry:alveary_swarmer', 'forestry:alveary_fan', 'forestry:alveary_heater', 'forestry:alveary_plain',
         'forestry:alveary_hygro', 'forestry:alveary_stabiliser', 'forestry:alveary_sieve',
         'forestry:carpenter/circuits/enhanced', 'forestry:carpenter/circuits/refined', 'forestry:carpenter/circuits/intricate',
+
+        'productivebees:mysticalagriculture/inferium_bee',
+        'productivebees:mysticalagriculture/prudentium_bee',
+        'productivebees:mysticalagriculture/tertium_bee',
+        'productivebees:mysticalagriculture/imperium_bee',
+        'productivebees:mysticalagriculture/supremium_bee',
+        'productivebees:mysticalagriculture/awakened_supremium_bee',
+        'productivebees:mysticalagriculture/insanium_bee',
 
         'mobees:osmium_from_bits_mekanism', 'mobees:zinc_from_bits_create', 'mobees:certus_from_bits_ae2',
         'mobees:cobalt_from_bits_tconstruct', 'mobees:apatite_from_bits', 'mobees:tin_from_bits',
         'mobees:netherite_scrap_from_bits', 'mobees:gold_ingot_from_bits', 'mobees:aluminum_from_bits_immersiveengineering',
         'mobees:lead_from_bits_gtceu', 'mobees:silver_from_bits_immersiveengineering', 'mobees:coal_from_bits',
         'mobees:nickel_from_bits_gtceu', 'mobees:yellorium_from_bits_bigreactors', 'mobees:copper_ingot_from_bits',
-        'mobees:iron_ingot_from_bits', 'mobees:alveary_mutator',
+        'mobees:iron_ingot_from_bits', 'mobees:alveary_mutator', 'mobees:lead_from_bits_mekanism',
         'forestry:farm_plain_stone_brick', 'forestry:farm_plain_mossy_stone_brick', 'forestry:farm_plain_cracked_stone_brick',
         'forestry:farm_plain_brick', 'forestry:farm_plain_cut_sandstone', 'forestry:farm_plain_sandstone_chiseled',
         'forestry:farm_plain_brick_nether', 'forestry:farm_plain_brick_chiseled', 'forestry:farm_plain_quartz',

@@ -199,7 +199,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.gene_sequencer(`gregification:sequencer`)
         .itemInputs('#forge:tiny_dusts/platinum')
-        .inputFluids('#forge:concentrated_liquid_dna 10')
+        .inputFluids('#forge:concentrated_liquid_dna 100')
         .chancedOutput('gtceu:dna', 500, 100)
         .chancedFluidOutput('gtceu:dna_tolerance 100', 50, 50)
         .chancedFluidOutput('gtceu:dna_productivity 100', 50, 50)
@@ -304,7 +304,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/slime_waste_water_treatment`)
         .itemInputs(colonyIn('Dehalococcoides'))
         .inputFluids('#forge:water_stage_4 50', '#forge:slime_waste_water 15950')
-        .outputFluids('gtceu:water_stage_5 400')
+        .outputFluids('gtceu:water_stage_5 2000')
         .duration(200)
         .EUt(IV);
 

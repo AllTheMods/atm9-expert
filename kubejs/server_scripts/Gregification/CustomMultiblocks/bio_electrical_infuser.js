@@ -263,7 +263,7 @@ ServerEvents.recipes(allthemods => {
 	}).id('allthemods:shaped/bee_speed_upgrade');
 	
 	const upgradeDuration = 800
-    const upgradeEut = IV
+    const upgradeEut = EV
 	const upgradeFluid = '#forge:succinic_acid 1000'
 
 	allthemods.recipes.gtceu.assembler('gregification:assembler/bee_speed_upgrade')

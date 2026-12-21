@@ -29,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))                                                
             .where('L', Predicates.blocks('gtceu:rtm_alloy_coil_block'))
             .where('S', Predicates.blocks('gtceu:solid_machine_casing'))            
-            .where('C', Predicates.blocks('gtceu:inert_machine_casing')
+            .where('C', Predicates.blocks('gtceu:inert_machine_casing').setMinGlobalLimited(140)
 				.or(Predicates.autoAbilities(definition.getRecipeTypes()))	
 				.or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))				

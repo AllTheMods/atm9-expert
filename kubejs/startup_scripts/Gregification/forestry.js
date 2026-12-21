@@ -40,7 +40,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle('FFF', 'CCC', 'CCC', 'CCC', 'CCC')
             .aisle('FFF', 'CPC', 'CPC', 'CPC', 'CMC')
             .aisle('FFF', 'CKC', 'CCC', 'CCC', 'CCC')
-            .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get())
+            .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get()).setMinGlobalLimited(16)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
             )

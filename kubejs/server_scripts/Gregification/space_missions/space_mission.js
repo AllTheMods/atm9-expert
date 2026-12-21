@@ -154,7 +154,7 @@ ServerEvents.recipes(allthemods => {
     
 
     const fragmentDuration = 4800
-    const fragmentEut = UIV;
+    const fragmentEut = UEV;
 
     allthemods.recipes.gtceu.research_compiler('gregification:space/knowledge_fragment')
         .itemInputs('1024x gtceu:cosmic_knowledge')

@@ -28,7 +28,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle("BBCCCBB", "BBCICBB", "BBCCCBB", "BBCCCBB", "BBEEEBB", "BBEEEBB")
             .where("A", Predicates.blocks("minecraft:air"))
             .where("B", Predicates.any())
-            .where('C', Predicates.blocks('gtceu:solid_machine_casing').setMinGlobalLimited(10) 
+            .where('C', Predicates.blocks('gtceu:solid_machine_casing').setMinGlobalLimited(66) 
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
                 .or(Predicates.autoAbilities(definition.getRecipeTypes())))
