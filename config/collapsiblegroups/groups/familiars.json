@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "familiars",
+  "name": {
+    "translate": "collapsible_groups.group.familiars",
+    "fallback": "Familiars"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ars_nouveau:familiar_bookwyrm"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:familiar_drygmy"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:familiar_whirlisprig"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:familiar_wixie"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:familiar_starbuncle"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:familiar_amethyst_golem"
+      }
+    ]
+  }
+}

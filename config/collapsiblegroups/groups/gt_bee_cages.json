@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "gt_bee_cages",
+  "name": {
+    "translate": "collapsible_groups.group.gt_bee_cages",
+    "fallback": "GT Bee Cages"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "productivebees:bee_cage"
+  }
+}

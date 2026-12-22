@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "id": "tier_1_glyphs",
+  "name": {
+    "translate": "collapsible_groups.group.tier_1_glyphs",
+    "fallback": "Tier 1 Glyphs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_projectile"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_self"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_touch"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_underfoot"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_amplify"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_randomize"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_sensitive"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_bounce"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_break"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_phantom_block"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_light"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_craft"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_cut"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_delay"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:wololo"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_toss"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_summon_wolves"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_summon_steed"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_snare"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_rune"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_rotate"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:reset"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_redstone_signal"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_pull"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_place_block"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_leap"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_launch"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_gust"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_pickup"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_interact"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_ignite"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_harvest"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_harm"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_freeze"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_fell"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_evaporate"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_dispel"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_spark"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_conjure_terrain"
+      }
+    ]
+  }
+}

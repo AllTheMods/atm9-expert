@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "fe_input",
+  "name": {
+    "translate": "collapsible_groups.group.fe_input",
+    "fallback": "FE Input"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:fe_input"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "tier_2_glyphs",
+  "name": {
+    "translate": "collapsible_groups.group.tier_2_glyphs",
+    "fallback": "Tier 2 Glyphs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_aoe"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_accelerate"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_dampen"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_decelerate"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_duration_down"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_extend_time"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_extract"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_fortune"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_pierce"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_ender_inventory"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_cold_snap"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_conjure_water"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_crush"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_exchange"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_explosion"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_firework"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_flare"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_gravity"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_grow"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_heal"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_infuse"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_invisibility"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_name"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_sense_magic"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_slowfall"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_smelt"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_wind_shear"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_watery_grave"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_spike"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_poison_spores"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_phantom_grasp"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_bubble_shield"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_envenom"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_discharge"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_charm"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_propagator_arc"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_arc_projectile"
+      }
+    ]
+  }
+}

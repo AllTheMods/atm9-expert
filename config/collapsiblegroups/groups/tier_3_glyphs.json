@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "tier_3_glyphs",
+  "name": {
+    "translate": "collapsible_groups.group.tier_3_glyphs",
+    "fallback": "Tier 3 Glyphs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_split"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_blink"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:burst"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_fangs"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_glide"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_hex"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_intangible"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_lightning"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_linger"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_orbit"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:rewind"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_summon_decoy"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_summon_undead"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_summon_vex"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_wall"
+      },
+      {
+        "type": "item",
+        "id": "ars_nouveau:glyph_wither"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_life_link"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_propagator_homing"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_homing_projectile"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "frequency_modifier",
+  "name": {
+    "translate": "collapsible_groups.group.frequency_modifier",
+    "fallback": "Frequency Modifier"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:frequency_modifier"
+  }
+}

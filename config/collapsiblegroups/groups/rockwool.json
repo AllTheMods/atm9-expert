@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "rockwool",
+  "name": {
+    "translate": "collapsible_groups.group.rockwool",
+    "fallback": "Rockwool"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "thermal:blue_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:black_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:red_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:green_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:brown_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:purple_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:cyan_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:light_gray_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:gray_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:pink_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:lime_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:yellow_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:light_blue_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:magenta_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:orange_rockwool"
+      },
+      {
+        "type": "item",
+        "id": "thermal:white_rockwool"
+      }
+    ]
+  }
+}

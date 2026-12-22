@@ -199,6 +199,134 @@
       {
         "type": "item",
         "id": "mobees:bee_comb_redstone"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_andesite_alloy"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_bitumen"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_oxygen"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_fluix"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_ruby"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_quartzite"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_sentient"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_hyper_intelligent"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_cadmium"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_chromium"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_fluorine"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_nitrogen"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_intelligent"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_voltaic"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_energized"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_hydrogen"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_manganese"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_magnesium"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_aureal"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_soul"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_blood"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_source"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_mana"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_arsenic"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_gallium"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_antimony"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_rock_salt"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_sulfur"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_gregbee"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_dark_gem"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bee_comb_peridot"
       }
     ]
   }
