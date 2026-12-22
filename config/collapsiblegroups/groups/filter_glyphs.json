@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "filter_glyphs",
+  "name": {
+    "translate": "collapsible_groups.group.filter_glyphs",
+    "fallback": "Filter Glyphs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_undead_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_summon_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_not_undead_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_not_summon_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_not_insect_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_not_aquatic_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_not_aerial_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_insect_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_not_fiery_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_fiery_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_aquatic_filter"
+      },
+      {
+        "type": "item",
+        "id": "ars_elemental:glyph_aerial_filter"
+      }
+    ]
+  }
+}

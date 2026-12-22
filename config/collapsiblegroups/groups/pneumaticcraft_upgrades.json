@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "pneumaticcraft_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.pneumaticcraft_upgrades",
+    "fallback": "PneumaticCraft Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "pneumaticcraft:volume_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:thaumcraft_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:stomp_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:standby_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:speed_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:security_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:search_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:scuba_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:range_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:radiation_shielding_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:night_vision_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:minigun_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:magnet_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jumping_upgrade_4"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jumping_upgrade_3"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jumping_upgrade_2"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jumping_upgrade_1"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jet_boots_upgrade_5"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jet_boots_upgrade_4"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jet_boots_upgrade_3"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jet_boots_upgrade_2"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:jet_boots_upgrade_1"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:item_life_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:inventory_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:gilded_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:flippers_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:entity_tracker_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:ender_visor_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:elytra_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:dispenser_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:creative_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:coordinate_tracker_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:chunkloader_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:charging_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:block_tracker_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:armor_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "pneumaticcraft:air_conditioning_upgrade"
+      }
+    ]
+  }
+}

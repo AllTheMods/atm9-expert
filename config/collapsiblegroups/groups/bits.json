@@ -71,6 +71,114 @@
       {
         "type": "item",
         "id": "mobees:silver_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:aureal_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:soul_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:blood_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:source_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:mana_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:arsenic_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:gallium_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:antimony_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:rock_salt_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:sulfur_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:dark_gem_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:peridot_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:ruby_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:sapphire_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:fluix_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:oxygen_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:bitumen_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:andesite_alloy_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:cadmium_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:chromium_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:fluorine_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:nitrogen_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:magnesium_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:manganese_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:hydrogen_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:energized_bit"
+      },
+      {
+        "type": "item",
+        "id": "forestry:quartzite_bit"
       }
     ]
   }

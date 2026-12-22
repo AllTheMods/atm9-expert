@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "edelwood_buckets",
+  "name": {
+    "translate": "collapsible_groups.group.edelwood_buckets",
+    "fallback": "Edelwood Buckets"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_bat_soup_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_beetroot_soup_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_suspicious_stew_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_mushroom_stew_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_allay_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_axolotl_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_chicken_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_slime_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_strider_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_magma_cube_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_bee_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_glow_squid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_squid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_bat_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_tropical_fish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_cod_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_salmon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_pufferfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_powder_snow_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_milk_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_lava_bucket"
+      },
+      {
+        "type": "item",
+        "id": "forbidden_arcanus:edelwood_water_bucket"
+      }
+    ]
+  }
+}
