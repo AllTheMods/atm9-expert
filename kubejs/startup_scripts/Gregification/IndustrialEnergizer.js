@@ -10,12 +10,14 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
         .setSound(GTSoundEntries.CHEMICAL)	
 })
 
+
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('industrial_energizer', 'multiblock')
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('industrial_energizer') 
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
-        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, (machine, recipe) => GTRecipeModifiers.ebfOverclock(machine, recipe)])
+        //.recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, (machine, recipe) => GTRecipeModifiers.ebfOverclock(machine, recipe)])
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, RecipeModifier])
         .pattern(definition => FactoryBlockPattern.start()            
 			.aisle('CCCCCCC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CGGGGGC', 'CCCCCCC')
 			.aisle('CCCCCCC', 'G     G', 'G     G', 'G     G', 'G     G', 'GAAAAAG', 'CCCCCCC')
@@ -29,7 +31,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('P', Predicates.blocks('gtceu:ptfe_pipe_casing'))
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
             .where('G', Predicates.blocks('gtceu:cleanroom_glass'))
-            .where('C', Predicates.blocks('gtceu:inert_machine_casing')
+            .where('C', Predicates.blocks('gtceu:inert_machine_casing').setMinGlobalLimited(102)
 				.or(Predicates.autoAbilities(definition.getRecipeTypes()))	
 				.or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))				

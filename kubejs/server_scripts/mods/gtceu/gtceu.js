@@ -6,10 +6,10 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'gtceu:extruder/nan_certificate' })
 
     allthemods.recipes.gtceu.extruder('nan_certificate_modified')
-        .itemInputs(['64x gtceu:neutronium_block', '64x gtceu:neutronium_block'])
+        .itemInputs(['16x #forge:storage_blocks/infinity', '16x #forge:storage_blocks/alloy_atomic'])
         .itemOutputs('gtceu:nan_certificate')
         .duration(16400)
-        .EUt(UHV)
+        .EUt(UEV)
 
     allthemods.recipes.gtceu.chemical_bath('kubejs:inert_star')
         .itemInputs('minecraft:wither_skeleton_skull')
@@ -86,43 +86,44 @@ ServerEvents.recipes(allthemods => {
         .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
         .itemOutputs('allthemodium:unobtainium_allthemodium_alloy_ingot')
         .duration(7800000)
-        .EUt(LV)
+        .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_allthemodium_alloy_block')
         .itemInputs(['allthemodium:allthemodium_block', 'allthemodium:unobtainium_block'])
         .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
         .itemOutputs('allthemodium:unobtainium_allthemodium_alloy_block')
         .duration(63180000)
-        .EUt(LV)
+        .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_vibranium_alloy_ingot')
         .itemInputs(['allthemodium:vibranium_ingot', 'allthemodium:unobtainium_ingot'])
         .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
         .itemOutputs('allthemodium:unobtainium_vibranium_alloy_ingot')
         .duration(7800000)
-        .EUt(LV)
+        .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_vibranium_alloy_block')
         .itemInputs(['allthemodium:vibranium_block', 'allthemodium:unobtainium_block'])
         .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
         .itemOutputs('allthemodium:unobtainium_vibranium_alloy_block')
         .duration(63180000)
-        .EUt(LV)
+        .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('vibranium_allthemodium_alloy_ingot')
         .itemInputs(['allthemodium:allthemodium_ingot', 'allthemodium:vibranium_ingot'])
         .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
         .itemOutputs('allthemodium:vibranium_allthemodium_alloy_ingot')
         .duration(7800000)
-        .EUt(LV)
+        .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('vibranium_allthemodium_alloy_block')
         .itemInputs(['allthemodium:allthemodium_block', 'allthemodium:vibranium_block'])
         .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
         .itemOutputs('allthemodium:vibranium_allthemodium_alloy_block')
         .duration(63180000)
-        .EUt(LV)
+        .EUt(IV)
 
+    /*
     // Ad Astra Plates
     allthemods.recipes.gtceu.bender('desh_plate')
         .itemInputs('ad_astra:desh_ingot')
@@ -145,12 +146,14 @@ ServerEvents.recipes(allthemods => {
         .duration(100)
         .EUt(24)
 
+    
     // fluix, sky steel dust, and shattered singularity maceration
     allthemods.recipes.gtceu.macerator('macerate_fluix')
         .itemInputs('ae2:fluix_crystal')
         .itemOutputs('ae2:fluix_dust')
         .duration(80)
         .EUt(ULV)
+        */
 
     allthemods.recipes.gtceu.macerator('macerate_sky_stone')
         .itemInputs('ae2:sky_stone_block')

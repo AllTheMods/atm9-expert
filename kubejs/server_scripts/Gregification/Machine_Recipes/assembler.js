@@ -1,6 +1,8 @@
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
+//search:assembler
+
 ServerEvents.recipes(allthemods => {
     const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
 
@@ -20,6 +22,32 @@ ServerEvents.recipes(allthemods => {
             recipe.circuit(program)
         }
     };
+
+
+    addAssembler(
+        [
+            'forestry:royal_jelly',
+            'forestry:pollen_cluster_normal',
+            '#forge:wax',
+            '3x #minecraft:planks'
+        ],
+        '#forge:honey 500',
+        'forestry:scented_paneling',
+        MV,
+        400
+    )
+
+    addAssembler(
+        [
+            'forestry:impregnated_casing',
+            '4x forestry:scented_paneling',
+            '4x gtceu:refractory_composite_plate'
+        ],
+        '#forge:wax 288',
+        'forestry:alveary_plain',
+        MV,
+        400
+    )
 
     addAssembler(
         [
@@ -565,7 +593,7 @@ ServerEvents.recipes(allthemods => {
         "quarryplus:flex_marker",
         EV,
         600,
-        8
+        9
     );
 
     //placer
@@ -712,22 +740,6 @@ ServerEvents.recipes(allthemods => {
         "2x gtceu:iv_electric_piston"],
         "gtceu:polytetrafluoroethylene 144",
         "thermal:machine_frame",
-        IV, 600
-    );
-
-    addAssembler(
-        [
-            '4x pneumaticcraft:turbine_rotor',
-            '#forge:frames/plastic',
-            '2x #gtceu:circuits/ev',
-            'gtceu:titanium_crate',
-            '4x #forge:gears/plastic',
-            '#gtceu:batteries/ev'
-        ],
-        [
-            '#forge:lubricant 1000'
-        ],
-        'pneumaticcraft:collector_drone',
         IV, 600
     );
 

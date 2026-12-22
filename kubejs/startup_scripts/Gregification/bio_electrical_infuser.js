@@ -41,7 +41,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('R', Predicates.blocks('gtceu:blood_vein_casing'))
             .where('I', Predicates.blocks('evilcraft:blood_infuser'))
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
-            .where('C', Predicates.blocks('gtceu:dark_gem_casing')
+            .where('C', Predicates.blocks('gtceu:dark_gem_casing').setMinGlobalLimited(15)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))

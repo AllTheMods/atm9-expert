@@ -126,9 +126,9 @@ ServerEvents.recipes(allthemods => {
         let flowerId = flowerDef.substring(flowerDef.indexOf(':') + 1)
         let flower
         if (isFluid) {
-            flower = Fluid.of(flowerId, 1000)
+            flower = Item.of(flowerId + '_bucket')
             if (flower.isEmpty()) {
-                console.error('[apiary_elements] missing fluid for ' + bee + ': ' + flowerId)
+                console.error('[apiary_elements] missing bucket for ' + bee + ': ' + flowerId + '_bucket')
                 return
             }
         } else {
@@ -143,19 +143,13 @@ ServerEvents.recipes(allthemods => {
         let input = Item.of('productivebees:bee_cage', 1, '{type:"productivebees:' + bee + '", entity: "productivebees:configurable_bee"}')
         let inputII = Item.of('productivebees:bee_cage', 1, goodBeeGenes + 'type:"productivebees:' + bee + '", entity: "productivebees:configurable_bee"}')
 
-        // Apiary I
-        let apiaryI = allthemods.recipes.gtceu.apiary_i('kubejs:gtceu/apiary_i/' + bee)
+        allthemods.recipes.gtceu.apiary_i('kubejs:gtceu/apiary_i/' + bee)
             .EUt(MV)
             .duration(5250 / 2)
             .chancedInput(IngredientHelper.weakNBT(input), 100, 50)
             .itemOutputs(IngredientHelper.strongNBT(comb))
-        if (isFluid) {
-            apiaryI.notConsumableFluid(flower)
-        } else {
-            apiaryI.notConsumable(flower)
-        }
+            .notConsumable(flower)
 
-        // Apiary II (circuit 5)
         let circuit = 5
         let apiaryII = allthemods.recipes.gtceu.apiary_ii('kubejs:gtceu/apiary_ii/' + bee + '/circuit_' + circuit)
             .circuit(circuit)
@@ -163,12 +157,8 @@ ServerEvents.recipes(allthemods => {
             .duration(5250 / 8)
             .notConsumable(IngredientHelper.weakNBT(inputII).withCount(circuit))
             .notConsumable(Item.of('productivebees:upgrade_productivity_4').withCount((Math.floor((circuit - 1) / 5) + 1) * 4))
+            .notConsumable(flower)
         addOutputs(apiaryII, comb, 40 * circuit)
-        if (isFluid) {
-            apiaryII.notConsumableFluid(flower)
-        } else {
-            apiaryII.notConsumable(flower)
-        }
     })
 })
 

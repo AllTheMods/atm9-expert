@@ -3,6 +3,7 @@
 
 ServerEvents.tags('fluid', allthemods => {
 	// 0. Adding fluid tags
+	allthemods.add('forge:ice', 'forestry:ice');
 	allthemods.add('forge:diesel', 'thermal_extra:diesel');
 	allthemods.add('forge:light_fuel', 'thermal:light_oil');
 	allthemods.add('forge:diesel', 'gtceu:bio_diesel');
@@ -126,6 +127,14 @@ ServerEvents.tags('item', allthemods => {
 	allthemods.add('forge:ingots/alloy_atomic', 'mekanism:alloy_atomic');
 
 	allthemods.remove('forge:ingots/compressed_iron', 'minecraft:iron_ingot')
+
+	allthemods.add('forge:drones', [
+        'pneumaticcraft:drone',
+        'pneumaticcraft:collector_drone',
+        'pneumaticcraft:guard_drone',
+        'pneumaticcraft:harvesting_drone',
+        'pneumaticcraft:logistics_drone'
+    ]);
 	
 })
 

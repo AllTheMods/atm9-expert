@@ -4,7 +4,7 @@
   "beeTexture": "productivebees:textures/entity/bee/chlorine/bee",
   "size": 0.6,
   "translucent": true,
-  "flowerFluid": "gtceu:chlorine",
+  "flowerItem": "gtceu:chlorine_bucket",
   "conditions": [
     {
       "type": "forge:mod_loaded",

@@ -250,45 +250,45 @@ ServerEvents.recipes(allthemods => {
     );
 
     //bees
-    addEnergize(
-        [beeSpirited.withCount(2), beeRedstone, beeBlazingCrystal, '2x powah:nitro_crystal_block'],
-        beeNitro,
-        2000000,
-        6,
-        'nitro_bee'
-    );
+    //addEnergize(
+        //[beeSpirited.withCount(2), beeRedstone, beeBlazingCrystal, '2x powah:nitro_crystal_block'],
+        //beeNitro,
+        //2000000,
+        //6,
+        //'nitro_bee'
+    //);
 
-    addEnergize(
-        [beeBlazingCrystal.withCount(2), beeDiamond, '2x powah:niotic_crystal_block'],
-        beeNiotic,
-        2000000,
-        6,
-        'niotic_bee'
-    );
+    //addEnergize(
+        //[beeBlazingCrystal.withCount(2), beeDiamond, '2x powah:niotic_crystal_block'],
+        //beeNiotic,
+        //2000000,
+        //6,
+        //'niotic_bee'
+    //);
 
-    addEnergize(
-        [beeNiotic.withCount(2), beeEmerald, '2x powah:spirited_crystal_block'],
-        beeSpirited,
-        2000000,
-        6,
-        'spirited_bee'
-    );
+    //addEnergize(
+        //[beeNiotic.withCount(2), beeEmerald, '2x powah:spirited_crystal_block'],
+        //beeSpirited,
+        //2000000,
+        //6,
+        //'spirited_bee'
+    //);
 
-    addEnergize(
-        [beeIron.withCount(2), beeGold, '2x powah:energized_steel_block'],
-        beeEnergized,
-        2000000,
-        6,
-        'energized_bee'
-    );
+    //addEnergize(
+        //[beeIron.withCount(2), beeGold, '2x powah:energized_steel_block'],
+        //beeEnergized,
+        //2000000,
+        //6,
+        //'energized_bee'
+    //);
 
-    addEnergize(
-        [beeEnergized.withCount(2), beeBlazing, '2x powah:blazing_crystal_block'],
-        beeBlazingCrystal,
-        2000000,
-        6,
-        'blazing_bee'
-    );
+    //addEnergize(
+        //[beeEnergized.withCount(2), beeBlazing, '2x powah:blazing_crystal_block'],
+        //beeBlazingCrystal,
+        //2000000,
+        //6,
+        //'blazing_bee'
+    //);
 
     addEnergize(
         '#forge:exquisite_gems/diamond',

@@ -144,7 +144,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.custom({
         type: 'create:mixing',
-        ingredients: [            
+        ingredients: [
             { tag: 'forge:dusts/charcoal' },
             { tag: 'forge:dusts/gunpowder' },
             { tag: 'forge:dusts/niter' },
@@ -166,6 +166,50 @@ ServerEvents.recipes(allthemods => {
         ]
     }).id('gregification:mixing/magma_cream');
 
+    allthemods.custom({
+        type: 'create:mixing',
+        ingredients: [
+            { tag: 'forge:dusts/flour' },
+            { tag: 'forge:dusts/flour' },
+            { tag: 'forge:dusts/ash' },
+            { tag: 'forge:dusts/sulfur' },
+            { tag: 'forge:dusts/redstone' }
+        ],
+        results: [{ item: 'create:cinder_flour', count: 2 }]
+    }).id('gregification:create/cinder_flour_from_flour')
+    //create:belt_connector
+    allthemods.shaped('create:belt_connector',
+        [
+            '   ',
+            'RRR',
+            'RRR'
+        ],
+        {
+            R: 'gtceu:rubber_plate'
+        }
+    ).id('gregification:create/belt_rubber');
+
+    allthemods.shaped('2x create:belt_connector',
+        [
+            '   ',
+            'RRR',
+            'RRR'
+        ],
+        {
+            R: 'gtceu:silicone_rubber_plate'
+        }
+    ).id('gregification:create/belt_silicone_rubber');
+
+    allthemods.shaped('4x create:belt_connector',
+        [
+            '   ',
+            'RRR',
+            'RRR'
+        ],
+        {
+            R: 'gtceu:styrene_butadiene_rubber_plate'
+        }
+    ).id('gregification:create/belt_styrene_butadiene_rubber');
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

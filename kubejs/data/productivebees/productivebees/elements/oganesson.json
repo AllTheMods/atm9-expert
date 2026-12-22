@@ -11,5 +11,5 @@
       "modid": "gtceu"
     }
   ],
-  "flowerFluid": "gtceu:oganesson"
+  "flowerItem": "gtceu:oganesson_bucket"
 }

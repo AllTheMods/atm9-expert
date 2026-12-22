@@ -45,7 +45,7 @@ ServerEvents.recipes(allthemods => {
 
     addEBF('#forge:dusts/bismuth_strontium_calcium_copper_oxide', '#forge:terephthalic_acid 1000', 'gtceu:hot_bismuth_strontium_calcium_copper_oxide_ingot', null, COIL_TEMPS.RTM, 2400, IV);
     addEBF(['#forge:dusts/neodymium_praseodymium', '14x #forge:dusts/iron', '1x #forge:dusts/boron'], 'industrialforegoing:ether_gas 1000', 'gtceu:hot_neodymium_praseodymium_iron_boron_ingot', null, COIL_TEMPS.NAQUADAH, 2400, LuV);
-    addEBF('1x #forge:dusts/manganese', '#forge:bohrium 144', 'gtceu:hot_bohrium_ingot', null, COIL_TEMPS.DRACONIUM_AWAKENED, 2400, UV);
+    addEBF('1x #forge:dusts/manganese', '#forge:bohrium 144', 'gtceu:hot_bohrium_ingot', null, COIL_TEMPS.DRACONIUM, 2400, UV);
     addEBF('1x #forge:dusts/flerovium', '#forge:hydrogen 1000', 'gtceu:flerovium_ingot', null, COIL_TEMPS.DRACONIUM, 2400, UV);
     addEBF('1x #forge:dusts/zirconium', '#forge:rutherfordium 144', 'gtceu:hot_rutherfordium_ingot', null, COIL_TEMPS.DRACONIUM_AWAKENED, 2400, UV);
     addEBF('1x #forge:dusts/niobium', '#forge:dubnium 144', 'gtceu:hot_dubnium_ingot', null, COIL_TEMPS.DRACONIUM_AWAKENED, 2400, UV);
@@ -56,7 +56,7 @@ ServerEvents.recipes(allthemods => {
     addEBF(['1x #forge:dusts/ytterbium_oxide', '2x #forge:dusts/lanthanum'], '#forge:argon 1000', ['2x gtceu:ytterbium_ingot', '1x gtceu:lanthanum_oxide_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);    
     addEBF(['1x #forge:dusts/lanthanum_oxide', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:lanthanum_dust', '3x gtceu:quicklime_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);
     addEBF(['2x #forge:dusts/curium_fluoride', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:curium_ingot', '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRITANIUM, 800, UV);    
-    addEBF(['#forge:dusts/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.RTM, 400, LV);
+    addEBF(['#forge:dusts/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
 
     addEBF(['#forge:dusts/atm_star', '#forge:dusts/atm_trio'], '#forge:antimatter 16', 'allthetweaks:atm_star', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
     addEBF(['artifacts:everlasting_beef','bloodmagic:demonslate'], '#forge:meat 16000', 'artifacts:eternal_steak', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
@@ -66,6 +66,8 @@ ServerEvents.recipes(allthemods => {
     
     addEBF('create:crushed_raw_aluminum', null, 'alltheores:aluminum_ingot', null, COIL_TEMPS.CUPRONICKEL, 884, LV, 1, 'crushed_raw_aluminum');
     addEBF('create:crushed_raw_aluminum', '#forge:nitrogen 1000', 'alltheores:aluminum_ingot', null, COIL_TEMPS.CUPRONICKEL, 592, LV, 2, 'crushed_raw_aluminum_2');
+    addEBF('create:crushed_raw_osmium', null, 'alltheores:osmium_ingot', null, COIL_TEMPS.RTM, 1000, LuV, 1, 'crushed_raw_osmium');
+    addEBF('create:crushed_raw_osmium', '#forge:argon 1000', 'alltheores:osmium_ingot', null, COIL_TEMPS.RTM, 670, LuV, 2, 'crushed_raw_osmium_2');
 
     ['erbium', 'holmium', 'thulium'].forEach(el => {
         addEBF([`2x #forge:dusts/${el}_fluoride`, '3x #forge:dusts/calcium'], '#forge:argon 1000', [`2x gtceu:${el}_ingot`, '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);
@@ -101,6 +103,14 @@ ServerEvents.recipes(allthemods => {
     });
 
     addEBF('2x #forge:dusts/indium_hydroxide', null, '1x gtceu:indium_iii_oxide_dust', 'gtceu:steam 3000', COIL_TEMPS.HSS_G, 300, IV, 2, 'indium_oxide_calcination');
+
+    allthemods.recipes.gtceu.electric_blast_furnace('gregification:phosphorus_boule_phosphor')
+        .itemInputs('16x forestry:phosphor', '32x #forge:dusts/silicon', '2x #forge:small_dusts/gallium_arsenide')
+        .inputFluids('#forge:nitrogen 8000')
+        .itemOutputs('gtceu:phosphorus_boule')
+        .duration(8000)
+        .EUt(HV)
+        .blastFurnaceTemp(COIL_TEMPS.KANTHAL);
 
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:smelting/allthemodium_ingot')
         .notConsumable('forbidden_arcanus:artisan_relic')
@@ -165,7 +175,8 @@ ServerEvents.recipes(allthemods => {
         null,
         2800,
         400,
-        HV
+        HV,
+        9
     );
 
     //red alloy ingot

@@ -65,26 +65,6 @@ ServerEvents.recipes(allthemods => {
         1
     );
 
-    //compressed iron block
-    addPC(
-        '4x #forge:storage_blocks/iron',
-        '4x pneumaticcraft:compressed_iron_block',
-        null,
-        null,
-        1,        
-        1
-    );
-
-    //compressed iron ingot
-    addPC(
-        '36x #forge:ingots/iron',
-        '36x pneumaticcraft:ingot_iron_compressed',
-        null,
-        null,        
-        0,
-        1
-    );
-
     //wrought iron block
     addPC(
         '4x #forge:storage_blocks/iron',
@@ -106,61 +86,16 @@ ServerEvents.recipes(allthemods => {
     );
    
     //compressed bee
-    addPC(
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iron"}}').strongNBT(),
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:compressed_iron"}}').strongNBT(),
-        null,
-        null,        
-        4,
-        null,
-        'compressed_bee'
-    );
+    //addPC(
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iron"}}').strongNBT(),
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:compressed_iron"}}').strongNBT(),
+        //null,
+        //null,        
+        //4,
+        //null,
+        //'compressed_bee'
+    //);
 
-    //slime ball
-    addPC(
-        '4x #forge:dyes/green',
-        '4x minecraft:slime_ball',
-        '#forge:milk 100',
-        null,
-        1
-    );
-
-    //ice
-    addPC(
-        '64x minecraft:snow_block',
-        '16x minecraft:ice',
-        null,
-        null,
-        1
-    );
-
-    //packed ice
-    addPC(
-        '64x minecraft:ice',
-        '16x minecraft:packed_ice',
-        null,
-        null,
-        1
-    );
-
-    //blue ice
-    addPC(
-        '16x minecraft:packed_ice',
-        '4x minecraft:blue_ice',
-        null,
-        null,
-        2
-    );
-
-
-    //flour
-    addPC(
-        '8x #forge:grain/wheat',
-        '24x pneumaticcraft:wheat_flour',
-        null,
-        null,
-        0
-    );
 
     //sourdough - using forge flour dust
     addPC(
@@ -169,33 +104,6 @@ ServerEvents.recipes(allthemods => {
         'pneumaticcraft:yeast_culture 4000',
         null,
         1
-    );
-
-    //compressed stone
-    addPC(
-        '32x #forge:stone',
-        '32x pneumaticcraft:compressed_stone',
-        null,
-        null,
-        1
-    );
-
-    //transistor
-    addPC(
-        ['8x #forge:plates/plastic', '8x #forge:fine_wires/tin', '2x #forge:dusts/redstone', '2x #forge:foils/aluminium'],
-        '8x pneumaticcraft:transistor',
-        null,
-        null,
-        0
-    );
-
-    //capacitor
-    addPC(
-        ['8x #forge:plates/plastic', '8x #forge:fine_wires/gold', '2x #forge:dusts/redstone', '2x #forge:plates/silicon'],
-        '8x pneumaticcraft:capacitor',
-        null,
-        null,
-        0
     );
 
     //pulsating black hole
@@ -219,51 +127,7 @@ ServerEvents.recipes(allthemods => {
         'pulsating_black_hole'
     );
 
-    //etching acid
-    addPC(
-        '#forge:dusts/gunpowder',
-        null,
-        ['gtceu:iron_iii_chloride 1000', '#forge:plastic 2000', 'gtceu:hydrochloric_acid 2000'],
-        'pneumaticcraft:etching_acid 1000',
-        1
-    );
 
-    //empty pcb
-    addPC(
-        ['8x #forge:plates/plastic', '32x #forge:fine_wires/platinum', '32x #forge:fine_wires/copper'],
-        '8x pneumaticcraft:empty_pcb',
-        null,
-        null,
-        1
-    );
-
-
-    //turbine blade
-    addPC(
-        ['#forge:plates/gold', '2x #forge:plates/redstone', '#forge:rods/steel'],
-        'pneumaticcraft:turbine_blade',
-        null,
-        null,
-        1
-    );
-
-    //diamond
-    addPC(
-        '8x #forge:storage_blocks/coal',
-        'minecraft:diamond',
-        null,
-        null,
-        2
-    );
-
-    //solar wafer
-    addPC(
-        ['pneumaticcraft:upgrade_matrix', '#gtceu:circuits/lv'],
-        'pneumaticcraft:solar_wafer',
-        null,
-        null,
-        1,
-    );
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

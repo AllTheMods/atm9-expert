@@ -17,7 +17,7 @@
     },
     {
       "item": {
-        "tag": "forge:dusts/germanium"
+        "tag": "forge:small_dusts/germanium"
       },
       "chance": 10
     },
@@ -37,7 +37,7 @@
       "type": "forge:not",
       "value": {
         "type": "forge:tag_empty",
-        "tag": "forge:dusts/germanium"
+        "tag": "forge:small_dusts/germanium"
       }
     }
   ]

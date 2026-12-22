@@ -518,7 +518,7 @@ ServerEvents.recipes(allthemods => {
 
     const dragonModel = Item.of('hostilenetworks:data_model', '{data_model:{data:1254,id:"hostilenetworks:ender_dragon"}}').strongNBT();
 
-    allthemods.recipes.gtceu.draconic_infuser_chaotic('gregification:draconic_infuser/dragon_soul')
+    allthemods.recipes.gtceu.draconic_infuser_draconic('gregification:draconic_infuser/dragon_soul')
         .itemInputs([
             'draconicevolution:chaotic_core',
             '8x draconicevolution:dragon_heart',
@@ -638,61 +638,61 @@ ServerEvents.recipes(allthemods => {
     );
 
     //chaos bee
-    draconicInfuser(
-        [
-            Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:awakened"}}').strongNBT(),
-            '2x draconicevolution:chaotic_core',
-            'draconicevolution:awakened_core',
-            '2x #forge:storage_blocks/honeycombs',
-            'minecraft:honey_block',
-            '#forge:ingots/draconium_awakened',
-            'draconicevolution:medium_chaos_frag'
-        ],
-        [],
-        [Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:chaos"}}').strongNBT()],
-        [],
-        TIER.chaotic,
-        TIME.very_long,
-        coils.chaotic,
-        "chaos_bee"
-    );
+    //draconicInfuser(
+        //[
+            //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:awakened"}}').strongNBT(),
+            //'2x draconicevolution:chaotic_core',
+            //'draconicevolution:awakened_core',
+            //'2x #forge:storage_blocks/honeycombs',
+            //'minecraft:honey_block',
+            //'#forge:ingots/draconium_awakened',
+            //'draconicevolution:medium_chaos_frag'
+        //],
+        //[],
+        //[Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:chaos"}}').strongNBT()],
+        //[],
+        //TIER.chaotic,
+        //TIME.very_long,
+        //coils.chaotic,
+        //"chaos_bee"
+    //);
 
     //awakened bee
-    draconicInfuser(
-        [
-            Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:draconium"}}').strongNBT(),
-            '2x draconicevolution:awakened_core',
-            '2x #forge:storage_blocks/honeycombs',
-            'minecraft:honey_block',
-            '2x #forge:ingots/draconium_awakened',
-            'draconicevolution:dragon_heart'
-        ],
-        [],
-        [Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:awakened"}}').strongNBT()],
-        [],
-        TIER.draconic,
-        TIME.long,
-        coils.draconic,
-        "awakened_bee"
-    );
+    //draconicInfuser(
+        //[
+            //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:draconium"}}').strongNBT(),
+            //'2x draconicevolution:awakened_core',
+            //'2x #forge:storage_blocks/honeycombs',
+            //'minecraft:honey_block',
+            //'2x #forge:ingots/draconium_awakened',
+            //'draconicevolution:dragon_heart'
+        //],
+        //[],
+        //[Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:awakened"}}').strongNBT()],
+        //[],
+        //TIER.draconic,
+        //TIME.long,
+        //coils.draconic,
+        //"awakened_bee"
+    //);
 
     //draconium bee
-    draconicInfuser(
-        [
-            Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:draconic"}}').strongNBT(),
-            '2x draconicevolution:draconium_core',
-            '2x #forge:storage_blocks/honeycombs',
-            '2x #forge:storage_blocks/draconium',
-            '2x #forge:dusts/draconium',
-        ],
-        [],
-        [Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:draconium"}}').strongNBT()],
-        [],
-        TIER.wyvern,
-        TIME.medium,
-        coils.wyvern,
-        "draconium_bee"
-    );
+    //draconicInfuser(
+        //[
+            //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:draconic"}}').strongNBT(),
+            //'2x draconicevolution:draconium_core',
+            //'2x #forge:storage_blocks/honeycombs',
+            //'2x #forge:storage_blocks/draconium',
+            //'2x #forge:dusts/draconium',
+        //],
+        //[],
+        //[Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:draconium"}}').strongNBT()],
+        //[],
+        //TIER.wyvern,
+        //TIME.medium,
+        //coils.wyvern,
+        //"draconium_bee"
+    //);
 
     //draconium core
     addAssemblyLine(

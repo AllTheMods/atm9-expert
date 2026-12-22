@@ -5,7 +5,7 @@
   "beeTexture": "productivebees:textures/entity/bee/xenon/bee",
   "size": 0.7,
   "translucent": true,
-  "flowerFluid": "gtceu:xenon",
+  "flowerItem": "gtceu:xenon_bucket",
   "conditions": [
     {
       "type": "forge:mod_loaded",

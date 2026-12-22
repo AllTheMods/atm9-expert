@@ -2,7 +2,7 @@
   "primaryColor": "#b3c9c8",
   "particleColor": "#bccfcc",
   "beeTexture": "productivebees:textures/entity/bee/polonium/bee",
-  "flowerFluid": "gtceu:polonium",
+  "flowerItem": "gtceu:polonium_bucket",
   "conditions": [
     {
       "type": "forge:mod_loaded",

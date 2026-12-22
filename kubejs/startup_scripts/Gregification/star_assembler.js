@@ -60,7 +60,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('F', Predicates.blocks('gtceu:star_frame_casing'))
             .where('P', Predicates.blocks('gtceu:star_pipe_casing'))
             .where('O', Predicates.abilities(PartAbility.EXPORT_ITEMS).setExactLimit(1))
-            .where('I', Predicates.blocks('gtceu:star_internal_casing')
+            .where('I', Predicates.blocks('gtceu:star_internal_casing').setMinGlobalLimited(123)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMinGlobalLimited(1).setMaxGlobalLimited(2))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))

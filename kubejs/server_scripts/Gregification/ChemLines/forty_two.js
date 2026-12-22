@@ -361,7 +361,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(trueInfinityEut);
 
     allthemods.recipes.gtceu.deep_thought('gregification:deep_thought/forty_two')
-        .itemInputs(fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon')
+        .itemInputs(fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', '42x #forge:storage_blocks/alloy_atomic')
         .itemOutputs('gtceu:forty_two')
         .duration(fortyTwoDuration)
         .EUt(fortyTwoEut);

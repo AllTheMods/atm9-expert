@@ -2,20 +2,20 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
-  allthemods.create('superheated_pyrolyzing_oven')
+  /*allthemods.create('superheated_pyrolyzing_oven')
     .category('dim')
     .setEUIO('in')
     .setMaxIOSize(2, 1, 1, 1) 
     .setSlotOverlay(false, false, GuiTextures.SOLIDIFIER_OVERLAY)
     .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
-    .setSound(GTSoundEntries.CHEMICAL);
+    .setSound(GTSoundEntries.CHEMICAL);*/
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create("superheated_pyrolyzing_oven", "multiblock")
         .rotationState(RotationState.NON_Y_AXIS)
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
-        .recipeTypes('superheated_pyrolyzing_oven')
+        .recipeTypes('pyrolyse_oven')
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT,GTRecipeModifiers.BATCH_MODE, (machine, recipe) => GTRecipeModifiers.pyrolyseOvenOverclock(machine, recipe)])
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .pattern(definition => FactoryBlockPattern.start()
@@ -28,7 +28,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle("BBCCCBB", "BBCICBB", "BBCCCBB", "BBCCCBB", "BBEEEBB", "BBEEEBB")
             .where("A", Predicates.blocks("minecraft:air"))
             .where("B", Predicates.any())
-            .where('C', Predicates.blocks('gtceu:solid_machine_casing').setMinGlobalLimited(10) 
+            .where('C', Predicates.blocks('gtceu:solid_machine_casing').setMinGlobalLimited(66) 
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
                 .or(Predicates.autoAbilities(definition.getRecipeTypes())))

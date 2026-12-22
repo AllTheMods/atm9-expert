@@ -120,6 +120,9 @@ ServerEvents.recipes(allthemods => {
     blackHole(['#forge:singularities/core', '4096x eidolon:tattered_cloth'], null, 'gtceu:tattered_singularity', null, LuV, compressionDuration, 'tattered_singularity')
     blackHole(['#forge:singularities/core', '4096x eidolon:wraith_heart'], null, 'gtceu:wraith_heart_singularity', null, LuV, compressionDuration, 'wraith_heart_singularity')
 
+    
+    blackHole(['#forge:singularities/core', '512x #forge:ingots/infinity'], null, 'gtceu:infinity_singularity', null, ZPM, compressionDuration, 'infinity_singularity')
+
     blackHole(['#forge:singularities/core', '512x #forge:gems/carminite'], null, 'gtceu:carminite_singularity', null, ZPM, compressionDuration, 'carminite_singularity')
     blackHole(['#forge:singularities/core', '512x #forge:ingots/steeleaf'], null, 'gtceu:steeleaf_singularity', null, ZPM, compressionDuration, 'steeleaf_singularity')
     blackHole(['#forge:singularities/core', '512x #forge:ingots/fiery'], null, 'gtceu:fiery_singularity', null, ZPM, compressionDuration, 'fiery_singularity')

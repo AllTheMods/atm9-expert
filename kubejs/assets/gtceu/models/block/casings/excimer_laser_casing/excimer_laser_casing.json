@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gtceu:block/casings/excimer_laser_casing/excimer_laser_casing"
+  }
+}

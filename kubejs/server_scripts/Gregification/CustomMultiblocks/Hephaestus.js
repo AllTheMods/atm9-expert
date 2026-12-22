@@ -66,7 +66,7 @@ ServerEvents.recipes(allthemods => {
             //"forbidden_arcanus:growing_edelwood",
             sapling,
             120,
-            IV, [], null, index
+            IV, [], null, index+1
         )
     });
 
@@ -229,23 +229,23 @@ ServerEvents.recipes(allthemods => {
     )
 
     //stellarite bee
-    hephaestus(
-        [
-            Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:diamond"}}').strongNBT(),
-            "4x forbidden_arcanus:xpetrified_orb",
-            "2x forbidden_arcanus:eternal_stella"
-        ],
-        [
-            "#forge:aureal 82",
-            "#forge:soul 1",
-            '#forge:blood 1000'
-        ],
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:stellarite"}}').strongNBT(),
-        1200,
-        LuV,
-        null,
-        "stellarite_bee"
-    )
+    //hephaestus(
+        //[
+            //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:diamond"}}').strongNBT(),
+            //"4x forbidden_arcanus:xpetrified_orb",
+            //"2x forbidden_arcanus:eternal_stella"
+        //],
+        //[
+            //"#forge:aureal 82",
+            //"#forge:soul 1",
+            //'#forge:blood 1000'
+        //],
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:stellarite"}}').strongNBT(),
+        //1200,
+        //LuV,
+        //null,
+        //"stellarite_bee"
+    //)
 
 });
 

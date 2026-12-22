@@ -68,6 +68,7 @@ ServerEvents.recipes(allthemods => {
         W: 'gendustry:power_module'
     }).id('gregification:craft_protein_liquefier');
 
+    /*
     allthemods.shaped('gendustry:mutagen_producer', ['PVP', 'WSW', 'GUG'], {
         P: '#forge:plates/titanium_palladium_gold',
         V: 'gtceu:iv_conveyor_module',
@@ -75,7 +76,7 @@ ServerEvents.recipes(allthemods => {
         S: 'forestry:hardened_machine',
         G: '#forge:gears/titanium_palladium_gold',
         U: 'gtceu:iv_electric_pump'
-    }).id('gregification:craft_mutagen_producer');
+    }).id('gregification:craft_mutagen_producer');*/
 
     allthemods.shaped('gendustry:genetic_transposer', ['GPG', 'HSH', 'PWP'], {
         G: '#forge:gears/titanium_palladium_gold',
@@ -250,7 +251,7 @@ ServerEvents.recipes(allthemods => {
     const weatherproofUpgradeDuration = 300;
     const weatherproofUpgradeEut = IV;
     allthemods.recipes.gtceu.assembler('gregification:gendustry/weatherproof_upgrade')
-        .itemInputs(['gendustry:upgrade_frame', 'gendustry:environmental_processor', '2x forestry:beeswax', '3x #forge:dusts/redstone', '2x #forge:small_gears/beryllium_copper'])
+        .itemInputs(['gendustry:upgrade_frame', 'gendustry:environmental_processor', '2x #forge:wax', '3x #forge:dusts/redstone', '2x #forge:small_gears/beryllium_copper'])
         .inputFluids('#forge:bismuth_gold 288')
         .itemOutputs('gendustry:weatherproof_upgrade')
         .duration(weatherproofUpgradeDuration)

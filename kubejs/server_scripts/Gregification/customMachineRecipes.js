@@ -149,6 +149,7 @@ ServerEvents.recipes(allthemods => {
         { machine: '_pure_daisy', startTier: 1, endTier: 8 },
         { machine: '_twilight_layline', startTier: 5, endTier: 8 },
         { machine: '_bit_processor', startTier: 1, endTier: 8 },
+        { machine: 'essence_compressor', startTier: 1, endTier: 8 },
     ]
 
     machineTiers.forEach(tData => {
@@ -163,6 +164,22 @@ ServerEvents.recipes(allthemods => {
         let motor = `gtceu:${tData.tier}_electric_motor`;
 
         customMachines.forEach(mData => {
+            if (mData.machine == 'essence_compressor' && tData.t >= mData.startTier && tData.t <= mData.endTier) {
+                allthemods.shaped(`gtceu:${tData.tier}_essence_compressor`, [
+                    'TIT',
+                    'MHM',
+                    'CVC'
+                ], {
+                    H: hull,
+                    T: plate,
+                    C: circuit,
+                    I: piston,
+                    M: motor,
+                    V: 'mysticalagriculture:master_infusion_crystal'
+                }).id(`gregification:${tData.tier}_essence_compressor`);
+            }
+
+
             if (mData.machine == '_bit_processor' && tData.t >= mData.startTier && tData.t <= mData.endTier) {
                 allthemods.shaped(`gtceu:${tData.tier}_bit_processor`, [
                     'TIT',

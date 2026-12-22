@@ -17,7 +17,7 @@
     },
     {
       "item": {
-        "tag": "forge:dusts/thallium"
+        "tag": "forge:small_dusts/thallium"
       },
       "chance": 10
     },
@@ -37,7 +37,7 @@
       "type": "forge:not",
       "value": {
         "type": "forge:tag_empty",
-        "tag": "forge:dusts/thallium"
+        "tag": "forge:small_dusts/thallium"
       }
     }
   ]

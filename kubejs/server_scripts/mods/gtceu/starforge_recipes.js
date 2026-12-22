@@ -15,14 +15,14 @@ ServerEvents.recipes(allthemods => {
 		}
 	} 
 	// Gregstar Components with fluids
-	starForge('robust_star_housing', 4000, ZPM, 'kubejs:star_housing', ['allthetweaks:patrick_star', '32x gtceu:double_tungsten_steel_plate', '64x gtceu:tungsten_steel_screw'], [Fluid.of('gtceu:oxygen_plasma', 2880), Fluid.of('gtceu:nitrogen_plasma', 2880), Fluid.of('gtceu:argon_plasma', 2880), Fluid.of('gtceu:helium_plasma', 2880)])
-	starForge('absolute_reaction_plating', 1000, ZPM, 'kubejs:absolute_reaction_plating', ['gtceu:neutronium_block', '16x gtceu:fusion_coil', '16x gtceu:fusion_casing_mk3', '16x gtceu:fusion_glass'], Fluid.of('gtceu:uranium_235', 2000))
-	starForge('superthermal_transference_coil', 1000, ZPM, 'kubejs:superthermal_transference_coil', ['16x gtceu:uv_voltage_coil', '16x gtceu:tritanium_coil_block', '4x gtceu:uv_naquadria_battery'], Fluid.of('gtceu:europium', 2000))
-	starForge('cable_of_hyperconductivity', 1000, ZPM, 'kubejs:cable_of_hyperconductivity', ['8x gtceu:manganese_phosphide_hex_wire', '8x gtceu:magnesium_diboride_hex_wire', '8x gtceu:mercury_barium_calcium_cuprate_hex_wire', '8x gtceu:uranium_triplatinum_hex_wire', '8x gtceu:samarium_iron_arsenic_oxide_hex_wire', '8x gtceu:indium_tin_barium_titanium_cuprate_hex_wire', '8x gtceu:uranium_rhodium_dinaquadide_hex_wire','8x gtceu:enriched_naquadah_trinium_europium_duranide_hex_wire'], [Fluid.of('gtceu:styrene_butadiene_rubber', 16000), Fluid.of('gtceu:silicone_rubber', 32000), Fluid.of('gtceu:rubber', 64000)])
+	starForge('robust_star_housing', 4000, UEV, 'kubejs:star_housing', ['allthetweaks:patrick_star', '32x #forge:double_plates/alloy_atomic', '64x #forge:screws/infinity'], ['#forge:oxygen_plasma 2880', '#forge:nitrogen_plasma 2880', '#forge:argon_plasma 2880', '#forge:helium_plasma 2880', '#forge:antimatter_plasma 2880'])
+	starForge('absolute_reaction_plating', 4000, UEV, 'kubejs:absolute_reaction_plating', ['16x #forge:dense_plates/red_matter', '16x #forge:dense_plates/rheni_zirconium_alloy', '16x #forge:dense_plates/eternium', '16x #forge:dense_plates/infinity'], ['#forge:uranium_235 2880', '#forge:naquadria_awakened 2880'])
+	starForge('superthermal_transference_coil', 4000, UEV, 'kubejs:superthermal_transference_coil', ['16x gtceu:uiv_voltage_coil', '16x gtceu:infinity_coil_block', '16x gtceu:lapotron_singularity'], ['#forge:einsteinium 2880', '#forge:lawrencium 2880', 'gtceu:moscovium 2880'])
+	starForge('cable_of_hyperconductivity', 4000, UEV, 'kubejs:cable_of_hyperconductivity', ['8x #gtceu:wires/hex/manganese_phosphide', '8x #gtceu:wires/hex/magnesium_diboride', '8x #gtceu:wires/hex/mercury_barium_calcium_cuprate', '8x #gtceu:wires/hex/uranium_triplatinum', '8x #gtceu:wires/hex/samarium_iron_arsenic_oxide', '8x #gtceu:wires/hex/indium_tin_barium_titanium_cuprate', '8x #gtceu:wires/hex/uranium_rhodium_dinaquadide', '8x #gtceu:wires/hex/enriched_naquadah_trinium_europium_duranide', '8x #gtceu:wires/hex/ruthenium_trinium_americium_neutronate', '8x #gtceu:wires/hex/copernicium_dysprosium_alloy', '8x #gtceu:wires/hex/nihonium_bismuth_alloy'], ['#forge:styrene_butadiene_rubber 64000', 'gtceu:chaos_plastic 64000'])
 	
 	// star compression module
 	allthemods.recipes.gtceu.star_forge('star_compression_module')
-		.itemInputs(['allthetweaks:atm_star', '16x gtceu:energy_cluster', '4x gtceu:uv_transformer_16a', '4x gtceu:uv_energy_input_hatch_16a'])
+		.itemInputs(['allthetweaks:atm_star', '16x gtceu:energy_cluster', '4x gtceu:uv_transformer_16a', '64x gtceu:photonic_processor_mainframe', '16x thermal:rf_coil_creative_augment', 'advanced_ae:quantum_core'])
 		.itemOutputs('kubejs:star_compression_module')
 		.duration(1000)
 		.EUt(ZPM)
@@ -31,7 +31,7 @@ ServerEvents.recipes(allthemods => {
 	starForge('micro_universe_catalyst', 2000, UV, 'kubejs:micro_universe_catalyst', ['16x gtceu:naquadria_plate', '32x gtceu:uv_electric_piston', '8x gtceu:gravi_star'], [Fluid.of('gtceu:neutronium', 144 * 32), Fluid.of('gtceu:star_matter_plasma', 10000)])
 
 	// Gregstar
-	starForge('gregstar', 1280000, ULV, 'allthetweaks:greg_star', 
+	starForge('gregstar', 1280000, UXV, 'allthetweaks:greg_star', 
 		[
 			'kubejs:star_housing',
 			'gtceu:nan_certificate',
@@ -39,14 +39,16 @@ ServerEvents.recipes(allthemods => {
 			'kubejs:star_compression_module',
 			'kubejs:superthermal_transference_coil', 
 			'kubejs:cable_of_hyperconductivity', 
-			'32x mekanism:pellet_antimatter', 
-			'8x industrialforegoing:black_hole_controller',
-			'16x ironfurnaces:unobtainium_furnace',
-			//'32x computercraft:computer_advanced',
-			//Item.of('exchangers:end_steel_exchanger', 8, '{Energy:50000000}').weakNBT()
+			'gtceu:forty_two',
+			'gtceu:curse_breaker',
+			'gtceu:stabilized_tesseract',
+			'gtceu:cosmic_knowledge_compendium'
 		], 
 		[
-			Fluid.of('gtceu:europium', 10000)
+			
+			'#forge:purest_water 100000',
+			'#forge:antimatter 10000'				
+			
 		]
 	)
 
@@ -61,122 +63,65 @@ ServerEvents.recipes(allthemods => {
 		.EUt(ZPM)
 
 	// Gregstar creative uses
-	allthemods.recipes.gtceu.star_forge('infinite_polonium')
-		.itemInputs(['1000x mekanism:pellet_polonium', '2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "appmek:chemical", gasName: "mekanism:polonium", t:0b, amount: 1000L}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_plutonium')
-		.itemInputs(['1000x mekanism:pellet_plutonium', '2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "appmek:chemical", gasName: "mekanism:plutonium", t:0b, amount: 1000L}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_chlorine')
-		.inputFluids(Fluid.of('gtceu:chlorine', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:chlorine"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_sulfuric_acid')
-		.inputFluids(Fluid.of('gtceu:sulfuric_acid', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:sulfuric_acid"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_hydrogen')
-		.inputFluids(Fluid.of('gtceu:hydrogen', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:hydrogen"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_oxygen')
-		.inputFluids(Fluid.of('gtceu:oxygen', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:oxygen"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_styrene')
-		.inputFluids(Fluid.of('gtceu:styrene_butadiene_rubber', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:styrene_butadiene_rubber"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_lava')
-		.inputFluids(Fluid.of('minecraft:lava', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "minecraft:lava"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_ptfe')
-		.inputFluids(Fluid.of('gtceu:polytetrafluoroethylene', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:polytetrafluoroethylene"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_pbi')
-		.inputFluids(Fluid.of('gtceu:polybenzimidazole', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:polybenzimidazole"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_ethylene')
-		.inputFluids(Fluid.of('gtceu:ethylene', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:ethylene"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_lubricant')
-		.inputFluids(Fluid.of('gtceu:lubricant', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:lubricant"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_air')
-		.inputFluids(Fluid.of('gtceu:air', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:air"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_nether_air')
-		.inputFluids(Fluid.of('gtceu:nether_air', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:nether_air"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_end_air')
-		.inputFluids(Fluid.of('gtceu:ender_air', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:ender_air"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_fluorine')
-		.inputFluids(Fluid.of('gtceu:fluorine', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:fluorine"}}'))
-		.duration(4000)
-		.EUt(ZPM)
-	
-	allthemods.recipes.gtceu.star_forge('infinite_solder')
-		.inputFluids(Fluid.of('gtceu:soldering_alloy', 10000000))
-		.itemInputs(['2x kubejs:greg_star_shard'])
-		.itemOutputs(Item.of('expatternprovider:infinity_cell', '{record: {"#c": "ae2:f", id: "gtceu:soldering_alloy"}}'))
-		.duration(4000)
-		.EUt(ZPM)
+
+
+	const starInput = 'allthetweaks:greg_star';
+	const creativeFluids = [
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:polonium', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:chlorine', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:sulfuric_acid', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:hydrogen', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:oxygen', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:styrene_butadiene_rubber', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'minecraft:lava', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:lubricant', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:polytetrafluoroethylene', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:polybenzimidazole', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:ethylene', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:air', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:nether_air', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:ender_air', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:fluorine', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:sanguine_concentrate', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:soldering_alloy', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:sodium_persulfate', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:hydrochloric_acid', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:hydrofluoric_acid', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:helium', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:xenon', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:radon', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:krypton', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:neon', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:argon', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:polyethylene', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:rubber', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:silicone_rubber', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:distilled_water', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:water_stage_1', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:water_stage_2', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:water_stage_3', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:water_stage_4', eu: UIV, duration: 10000 },
+		//{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:mana_essence', eu: UIV, duration: 10000 },
+		//{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:source', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:corrosive', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:vengeful', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:destructive', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:demon', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:steadfast', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:aureal', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:oil', eu: UIV, duration: 10000 }
+	]
+
+	creativeFluids.forEach(fluid => {
+		allthemods.recipes.gtceu.star_forge(`infinite_${fluid.output}`)
+			.inputFluids('#forge:'+ fluid.output.split(':').pop() + ' 1024000')
+			.itemInputs(fluid.catalyst)
+			.itemInputs([starInput])
+			.itemOutputs(Item.of('expatternprovider:infinity_cell', `{record: {"#c": "ae2:f", id: "${fluid.output}"}}`))
+			.duration(fluid.duration)
+			.EUt(fluid.eu)
+	})
+
 
 	// Other Star Forge Recipes
 	allthemods.recipes.gtceu.star_forge('atm_star')

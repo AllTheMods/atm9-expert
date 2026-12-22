@@ -15,6 +15,12 @@ ServerEvents.recipes(allthemods => {
         .duration(150)
         .EUt(MV);
 
+    allthemods.recipes.gtceu.extractor('gregification:wax_extraction')
+        .itemInputs('#forge:wax')
+        .outputFluids('gtceu:wax 144')
+        .duration(150)
+        .EUt(MV);
+
     ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black'].forEach(color => {
         allthemods.recipes.gtceu.extractor(`gregification:petal_from_${color}_flower`)
             .itemInputs(`botania:${color}_mystical_flower`)
@@ -43,6 +49,10 @@ ServerEvents.recipes(allthemods => {
         .outputFluids('mysticalagradditions:molten_soulium 144')
         .duration(extractDuration)
         .EUt(extractEut);    
+
+    
+
+        
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

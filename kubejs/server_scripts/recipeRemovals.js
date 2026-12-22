@@ -17,6 +17,21 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.remove({ id: /^productivebees:bee_produce\/chemlib\/.*/ })
     allthemods.remove({ id: /^productivebees:bee_breeding\/chemlib\/.*/ })
+    allthemods.remove({ id: /^productivebees:bee_conversion\/chemlib\/.*/ })
+    allthemods.remove({ id: 'productivebees:bee_conversion/gtceu/realgar_bee' })
+    allthemods.remove({ id: 'productivebees:bee_conversion/gtceu/neutronium_bee' })
+    allthemods.remove({ id: 'productivebees:bee_conversion/reactors/graphite_bee' })
+    allthemods.remove({ id: 'productivebees:bee_conversion/gems/lepidolite_bee' })
+    allthemods.remove({ id: 'productivebees:bee_conversion/create_enchantment_industry/hyper_experience_bee' })
+    allthemods.remove({ id: 'productivebees:bee_produce/create_enchantment_industry/hyper_experience_bee' })
+    allthemods.remove({ id: /^gcteu:.*_bee$/ })
+    allthemods.remove({ type: 'productivebees:bee_breeding', not: { id: /^productivebees:bee_breeding\/(cupid|dye|farmer|lumber|quarry|rancher)_bee$/ } })
+    allthemods.remove({ type: 'productivebees:bee_conversion', not: { id: /^productivebees:bee_conversion\/(collector|creeper|hoarder)_bee$/ } })
+    allthemods.remove({ id: /^productivebees:item_conversion\/reactors\/.*_bee$/ })
+    allthemods.remove({ id: /^productivebees:powah\/.*_bee$/ })
+    allthemods.remove({ id: /^productivebees:item_conversion\/(ad_astra\/cheese|fluxnetworks\/flux|enderio\/infinity)_bee$/ })
+    allthemods.remove({ id: 'gtceu:elements/bee_combine_neodymium' })
+    allthemods.remove({ id: 'gtceu:elements/bee_dissolve_astatine' })
 
 
     /*allthemods.forEachRecipe({ type: 'productivebees:centrifuge' }, recipe => {        
@@ -167,13 +182,16 @@ ServerEvents.recipes(allthemods => {
         'mysticalagriculture:soulium_gemstone',
         'mysticalagriculture:prosperity_seed_base',
         'mysticalagriculture:soulium_seed_base',
-        'gtceu:extractor/extract_soulium_dust'
+        'gtceu:extractor/extract_soulium_dust',
+        'mysticalagriculture:awakened_supremium_ingot',
+        'mysticalagriculture:awakened_supremium_gemstone',
     ]
 
     allthemods.remove(mysticalIngotRemovals.map(recipeId => ({ id: recipeId })));
 
 
     const forestryRemovals=[
+        'forestry:moistener', 'forestry:bottler', 'forestry:burn_barrel', 'forestry:rainmaker',
         'forestry:squeezer/mulch', 'forestry:squeezer/fruit/papaya', 'forestry:squeezer/fruit/lemon',
         'forestry:squeezer/fruit/dates', 'forestry:squeezer/fruit/cherry', 'forestry:squeezer/fruit/feijoa',
         'forestry:squeezer/fruit/plum', 'forestry:squeezer/fruit/pear', 'forestry:squeezer/fruit/orange',
@@ -188,16 +206,24 @@ ServerEvents.recipes(allthemods => {
         'forestry:bog_earth_bucket', 'forestry:bog_earth_refractory', 'forestry:bog_earth_wax_capsule',
         'forestry:bog_earth_can', 'forestry:carpenter/bog_earth', 'forestry:bituminous_peat', 'forestry:carpenter/impregnated_casing',
         'forestry:sturdy_machine', 'forestry:centrifuge', 'forestry:carpenter/circuits/basic',
-        'forestry:alveary_swarmer', 'forestry:alveary_fan', 'forestry:alveary_heater',
+        'forestry:alveary_swarmer', 'forestry:alveary_fan', 'forestry:alveary_heater', 'forestry:alveary_plain',
         'forestry:alveary_hygro', 'forestry:alveary_stabiliser', 'forestry:alveary_sieve',
         'forestry:carpenter/circuits/enhanced', 'forestry:carpenter/circuits/refined', 'forestry:carpenter/circuits/intricate',
+
+        'productivebees:mysticalagriculture/inferium_bee',
+        'productivebees:mysticalagriculture/prudentium_bee',
+        'productivebees:mysticalagriculture/tertium_bee',
+        'productivebees:mysticalagriculture/imperium_bee',
+        'productivebees:mysticalagriculture/supremium_bee',
+        'productivebees:mysticalagriculture/awakened_supremium_bee',
+        'productivebees:mysticalagriculture/insanium_bee',
 
         'mobees:osmium_from_bits_mekanism', 'mobees:zinc_from_bits_create', 'mobees:certus_from_bits_ae2',
         'mobees:cobalt_from_bits_tconstruct', 'mobees:apatite_from_bits', 'mobees:tin_from_bits',
         'mobees:netherite_scrap_from_bits', 'mobees:gold_ingot_from_bits', 'mobees:aluminum_from_bits_immersiveengineering',
         'mobees:lead_from_bits_gtceu', 'mobees:silver_from_bits_immersiveengineering', 'mobees:coal_from_bits',
         'mobees:nickel_from_bits_gtceu', 'mobees:yellorium_from_bits_bigreactors', 'mobees:copper_ingot_from_bits',
-        'mobees:iron_ingot_from_bits', 'mobees:alveary_mutator',
+        'mobees:iron_ingot_from_bits', 'mobees:alveary_mutator', 'mobees:lead_from_bits_mekanism',
         'forestry:farm_plain_stone_brick', 'forestry:farm_plain_mossy_stone_brick', 'forestry:farm_plain_cracked_stone_brick',
         'forestry:farm_plain_brick', 'forestry:farm_plain_cut_sandstone', 'forestry:farm_plain_sandstone_chiseled',
         'forestry:farm_plain_brick_nether', 'forestry:farm_plain_brick_chiseled', 'forestry:farm_plain_quartz',
@@ -240,16 +266,28 @@ ServerEvents.recipes(allthemods => {
     ]
 
     const moreRemovals = [
-        'forestry:amber', 'forestry:resource_storage_amber',
+        'create:splashing/mekanism/crushed_raw_osmium',
+        
+        'gtceu:fluid_solidifier/solidify_soulium_small_gear',
+        'gtceu:fluid_solidifier/solidify_soulium_gear',
+        'gtceu:fluid_solidifier/solidify_soulium_to_ingot',
+        'gtceu:fluid_solidifier/solidify_soulium_to_plate',
+        'gtceu:fluid_solidifier/solidify_soulium_to_nugget',
+
+        'gtceu:fluid_solidifier/solidify_prosperity_to_plate',
+        'gtceu:fluid_solidifier/solidify_prosperity_gear',
+        'gtceu:fluid_solidifier/solidify_prosperity_small_gear',
+        'gtceu:fluid_solidifier/solidify_prosperity_to_ingot',
+        'gtceu:fluid_solidifier/solidify_prosperity_to_nugget',
+        'create:crushing/netherrack', 'gtceu:extractor/ink_dye', 'justdirethings:time_wand', 'gtceu:chemical_reactor/sodium_bisulfate_from_hydroxide',
+        'forestry:amber', 'forestry:resource_storage_amber', 'megacells:crafting/radioactive_cell_component',
         'gtceu:assembly_line/energy_hatch_uhv',
         'mekanism:processing/osmium/ingot/from_ore_smelting',
-        'create:smelting/osmium_ingot_from_crushed',        
         'mekanism:processing/osmium/ingot/from_raw_smelting',
         'create:smelting/ingot_osmium_compat_mekanism',
 
         'create:blasting/ingot_osmium_compat_mekanism',
         'mekanism:processing/osmium/ingot/from_dust_blasting',
-        'create:blasting/osmium_ingot_from_crushed',
         'mekanism:processing/osmium/ingot/from_raw_blasting',
         'alltheores:osmium_ingot_from_ore_blasting',
 
@@ -269,7 +307,7 @@ ServerEvents.recipes(allthemods => {
         'enderio:smelting/alltheores/iridium_ingot_from_ore',
         'enderio:smelting/alltheores/iridium_ingot_from_dust',
 
-        'pneumaticcraft:pressure_gauge', 'tombstone:book_of_recycling',
+        'tombstone:book_of_recycling',
         'mekanism:antiprotonic_nucleosynthesizer', 'mekanism:pigment_extractor', 'mekanism:resistive_heater', 'mekanism:control_circuit/basic',        
         'mekanism:processing/refined_obsidian/dust/from_obsidian_dust', 'mekanism:control_circuit/advanced', 'mekanism:control_circuit/elite', 'mekanism:control_circuit/ultimate',
         'mekanism:metallurgic_infusing/alloy/infused', 'mekanism:metallurgic_infusing/alloy/reinforced', 'mekanism:metallurgic_infusing/alloy/atomic',
@@ -434,7 +472,6 @@ ServerEvents.recipes(allthemods => {
 
     ]
     const globalRemoves3 = [
-        'pneumaticcraft:flux_compressor',
         'projecte:relay_mk1', 'mob_grinding_utils:recipe_entity_conveyor', 'mekanism:geiger_counter', 'mekanism:module_geiger_unit',
         'projecte:collector_mk1', 'projecte:collector_mk2', 'projecte:collector_mk3',
         'integrateddynamics:special/part_connector_omni_directional_copy', 'integrateddynamics:special/part_connector_omni_directional', 'integrateddynamics:crafting/part_connector_mono_directional',
@@ -539,7 +576,6 @@ ServerEvents.recipes(allthemods => {
         'draconicevolution:machines/basic_crafting_injector', 'draconicevolution:machines/awakened_crafting_injector',
         'draconicevolution:chaotic_crafting_injector', 'draconicevolution:wyvern_crafting_injector',
         'draconicevolution:components/wyvern_core', 'draconicevolution:components/draconium_core',
-        'pneumaticcraft:collector_drone',
 
 
 
@@ -604,8 +640,7 @@ ServerEvents.recipes(allthemods => {
         'pylons:harvester_pylon', 'pylons:expulsion_pylon', 'pylons:infusion_pylon', 'pylons:interdiction_pylon',
 
         // --- PNC ---
-        'pneumaticcraft:printed_circuit_board', 'pneumaticcraft:pressure_chamber/transistor',
-        'pneumaticcraft:pressure_chamber/capacitor', 'gtceu:fluid_solidifier/solidify_plastic_to_plate',
+        'gtceu:fluid_solidifier/solidify_plastic_to_plate',
 
         // --- Pipez & LaserIO ---
         'pipez:item_pipe', 'pipez:fluid_pipe', 'pipez:gas_pipe', 'pipez:energy_pipe', 'pipez:universal_pipe',

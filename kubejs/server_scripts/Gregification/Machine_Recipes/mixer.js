@@ -29,14 +29,15 @@ ServerEvents.recipes(allthemods => {
 
     addMixer(['#forge:dusts/thorn_rose', '#forge:dusts/oblivion'], '2x gtceu:oblivion_essence_dust', LuV, 800);
     addMixer(['#forge:dusts/unobtainium_allthemodium_alloy', '#forge:dusts/unobtainium_vibranium_alloy', '#forge:dusts/vibranium_allthemodium_alloy'], '2x gtceu:atm_trio_dust', ZPM, 1400);
-    addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/promethium'], '4x gtceu:neodymium_promethium_dopant_dust', ZPM, 400);
-    addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/terbium'], '4x gtceu:neodymium_terbium_dopant_dust', ZPM, 400);
-    addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/dysprosium'], '4x gtceu:neodymium_dysprosium_dopant_dust', ZPM, 400);
-    addMixer(['2x #forge:dusts/neodymium', '#forge:dusts/terbium', '#forge:dusts/dysprosium'], '4x gtceu:neodymium_terbium_dysprosium_dopant_dust', ZPM, 400, 1);
+    addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/promethium'], '4x gtceu:neodymium_promethium_dopant_dust', ZPM, 400, 1 );
+    addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/terbium'], '4x gtceu:neodymium_terbium_dopant_dust', ZPM, 400,1 );
+    addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/dysprosium'], '4x gtceu:neodymium_dysprosium_dopant_dust', ZPM, 400, 1 );
+    addMixer(['2x #forge:dusts/neodymium', '#forge:dusts/terbium', '#forge:dusts/dysprosium'], '4x gtceu:neodymium_terbium_dysprosium_dopant_dust', ZPM, 400, 2);
     addMixer(['2x #forge:dusts/neodymium', '#forge:dusts/praseodymium', '#forge:dusts/promethium', '#forge:dusts/terbium', '#forge:dusts/dysprosium'], '6x gtceu:neodymium_rare_earth_dopant_dust', ZPM, 400, 2);
-    addMixer(['5x #forge:dusts/cobalt', '2x #forge:dusts/chromium', '#forge:dusts/molybdenum'], '8x gtceu:vitallium_dust', HV, 800);
+    addMixer(['5x #forge:dusts/cobalt', '2x #forge:dusts/chromium', '#forge:dusts/molybdenum'], '8x gtceu:vitallium_dust', HV, 800, 2);
     addMixer(['6x #forge:dusts/copper', '#forge:dusts/beryllium'], '7x gtceu:beryllium_copper_dust', HV, 400);
     addMixer(['3x #forge:dusts/gold', '#forge:dusts/bismuth'], '4x gtceu:bismuth_gold_dust', HV, 300);
+    addMixer(['4x #forge:dusts/steel', '#forge:dusts/vanadium', '#forge:dusts/carbon', '#forge:dusts/nickel'], '7x gtceu:damascus_steel_dust', MV, 300, 7);
 
     allthemods.recipes.gtceu.mixer('gregification:arcane_wax_blend')
         .itemInputs('#forge:dusts/soul_wax', '#forge:dusts/arcane_wax', '#forge:dusts/netherite', '#forge:dusts/source')
@@ -228,7 +229,7 @@ ServerEvents.recipes(allthemods => {
     addMixer(['3x #forge:dusts/gold', '#forge:dusts/titanium', '#forge:dusts/palladium'], '5x gtceu:titanium_palladium_gold_dust', IV, 600, 7);
     addMixer(['3x #forge:dusts/gold', '#forge:dusts/titanium'], '3x gtceu:titanium_gold_dust', EV, 200, 5);
     addMixer(['4x #forge:dusts/titanium_carbonitride', '2x #forge:dusts/nickel', '1x #forge:dusts/molybdenum'],'7x gtceu:cermet_blend_dust',EV, 600)
-    addMixer(['3x #forge:dusts/neodymium', '1x #forge:dusts/praseodymium'], 'gtceu:neodymium_praseodymium_dust', LuV, 600);
+    addMixer(['3x #forge:dusts/neodymium', '1x #forge:dusts/praseodymium'], 'gtceu:neodymium_praseodymium_dust', LuV, 600, 4 );
 
     //zirconium_lattice    
     addMixer(
@@ -566,7 +567,7 @@ ServerEvents.recipes(allthemods => {
         addMixer(
             dust.components,
             `4x ${dust.name}`,
-            IV,
+            EV,
             400
         );
     });
@@ -671,7 +672,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/refractory_wax', '2x #forge:dusts/brick', '2x #forge:dusts/blazing_pyrotheum')
         .itemOutputs('6x gtceu:refractory_composite_dust')
         .duration(400)
-        .EUt(IV)
+        .EUt(MV)
 
 });
 

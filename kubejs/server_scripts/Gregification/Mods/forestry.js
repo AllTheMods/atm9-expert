@@ -33,10 +33,10 @@ ServerEvents.recipes(allthemods => {
         return s.replace(/^\d+x /, '').split(' ')[0].split('@')[0].replace('#', '').split(':').pop().replace(/[^a-z0-9_\/.-]/g, '_')
     }
 
-    function addRecipe(machine, input, schema, inputFluid, output, outputFluid, duration) {
+    function addRecipe(machine, input, schema, inputFluid, output, outputFluid, duration, rID) {
         let outName = outputFluid ? slug(outputFluid) : slug(output[0])
         let inName = input && input.length > 0 ? slug(input[0]) : (inputFluid ? slug(inputFluid) : 'none')
-        let id = machine + '/' + (machine === 'carpenter' || machine === 'fabricator' ? outName + '_' + stack(output[0]).count : inName + (input && input.length > 0 && inputFluid ? '_' + slug(inputFluid) : '') + '_to_' + outName)
+        let id = rID || (machine + '/' + (machine === 'carpenter' || machine === 'fabricator' ? outName + '_' + stack(output[0]).count : inName + (input && input.length > 0 && inputFluid ? '_' + slug(inputFluid) : '') + '_to_' + outName))
         let json
         if (machine === 'squeezer') {
             let rem = output && output.length > 0 ? stack(output[0]) : null
@@ -245,7 +245,9 @@ ServerEvents.recipes(allthemods => {
     addRecipe('squeezer', ['#forge:fruits'], null, null, ['forestry:mulch@0.2'], 'forestry:juice 250', 20);
     addRecipe('fermenter', ['#minecraft:saplings'], { modifier: 1.5 }, 'forestry:juice 1', null, 'gtceu:biomass', 250);
     addRecipe('fermenter', ['#forge:crops'], { modifier: 1.5 }, 'forestry:juice 1', null, 'gtceu:biomass', 250);
-    addRecipe('still', null, null, 'gtceu:biomass 1000', null, 'gtceu:ethanol 600', 70);
+    //addRecipe('still', null, null, 'gtceu:biomass 1000', null, 'gtceu:ethanol 600', 70);
+    addRecipe('still', null, null, 'gtceu:biomass 50', null, 'gtceu:ethanol 30', 70);
+    //addRecipe('still', null, null, 'gtceu:biomass 100', null, 'gtceu:ethanol 60', 70);
 
 
 
@@ -563,7 +565,7 @@ ServerEvents.recipes(allthemods => {
         'PHP',
         'PPP'
     ], {
-        H: 'forestry:impregnated_casing',
+        H: '#forge:frames/treated_wood',
         G: '#forge:glass',
         P: '#forge:treated_wood'
     }).id('gregification:craft_apiary');
@@ -646,6 +648,18 @@ ServerEvents.recipes(allthemods => {
         .cleanroom(CleanroomType.CLEANROOM)
         .duration(duration)
         .EUt(eut);
+
+    addRecipe('moistener', ['forestry:bog_earth'], null, null, ['minecraft:soul_sand'], null, 5000)
+    
+    addRecipe('carpenter', null, {
+        pattern: [' J ', '###', 'WPW'],
+        key: { '#': '#minecraft:planks', J: 'forestry:royal_jelly', P: 'forestry:pollen_cluster_normal', W: 'forestry:beeswax' }
+    }, 'create:honey 500', ['forestry:scented_paneling'], null, 50, 'carpenter/scented_paneling_create_honey');
+
+    addRecipe('carpenter', null, {
+        pattern: [' J ', '###', 'WPW'],
+        key: { '#': '#minecraft:planks', J: 'forestry:royal_jelly', P: 'forestry:pollen_cluster_normal', W: 'forestry:beeswax' }
+    }, 'productivebees:honey 500', ['forestry:scented_paneling'], null, 50, 'carpenter/scented_paneling_productive_honey');
 
 })
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

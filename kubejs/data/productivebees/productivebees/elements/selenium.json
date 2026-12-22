@@ -3,7 +3,7 @@
   "particleColor": "#b6e3de",
   "description": "productivebees.ingredient.description.only_spawnegg",
   "beeTexture": "productivebees:textures/entity/bee/selenium/bee",
-  "flowerFluid": "gtceu:selenium",
+  "flowerItem": "gtceu:selenium_bucket",
   "conditions": [
     {
       "type": "forge:mod_loaded",
