@@ -1895,8 +1895,8 @@ const materials = [
         .unify({ gear: 'alltheores:osmium_gear',rawOre: 'alltheores:raw_osmium' })
         .ignoreAllOrePrefixes(),
     
-    new MaterialDef('constantan').color(0xD39A6A).components('1x copper, 1x nickel').iconSet('METALLIC').formula('CuNi').components('1x copper, 1x nickel').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.CUPRONICKEL, eut: HV, duration: 400 })
+    new MaterialDef('constantan').color(0xD39A6A).components('1x copper, 1x nickel').iconSet('METALLIC').formula('CuNi').components('1x copper, 1x nickel').ingot().fluid().materialsBasic()
+        //.blast({ temp: COIL_TEMPS.CUPRONICKEL, eut: HV, duration: 400 })
         .unify({ dust: 'alltheores:constantan_dust', nugget: 'alltheores:constantan_nugget', ingot: 'alltheores:constantan_ingot', block: 'alltheores:constantan_block', plate: 'alltheores:constantan_plate', gear: 'alltheores:constantan_gear', rod: 'alltheores:constantan_rod', fluid: 'tconstruct:molten_constantan' }),
     
     new MaterialDef('aluminium').modify().flags(GTMaterialFlags.GENERATE_GEAR).unify({ gear: 'alltheores:aluminum_gear' }),

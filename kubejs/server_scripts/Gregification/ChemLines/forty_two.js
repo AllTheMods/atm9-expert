@@ -117,6 +117,7 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:tennessine 576')
         .itemOutputs('2x gtceu:segment_casing')
+        .circuit(1)
         .duration(segmentCasingDuration)
         .EUt(segmentCasingEut);
 
@@ -146,6 +147,7 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:tennessine 576')
         .itemOutputs('2x gtceu:display_casing')
+        .circuit(2)
         .duration(displayCasingDuration)
         .EUt(displayCasingEut);
 

@@ -280,6 +280,7 @@ ServerEvents.recipes(allthemods => {
         'gtceu:fluid_solidifier/solidify_prosperity_to_ingot',
         'gtceu:fluid_solidifier/solidify_prosperity_to_nugget',
         'create:crushing/netherrack', 'gtceu:extractor/ink_dye', 'justdirethings:time_wand', 'gtceu:chemical_reactor/sodium_bisulfate_from_hydroxide',
+        'gtceu:electrolyzer/water_electrolysis', 'gtceu:electrolyzer/decomposition_electrolyzing_zinc_sulfate', 'gtceu:electrolyzer/decomposition_electrolyzing_sodium_sulfate',
         'forestry:amber', 'forestry:resource_storage_amber', 'megacells:crafting/radioactive_cell_component',
         'gtceu:assembly_line/energy_hatch_uhv',
         'mekanism:processing/osmium/ingot/from_ore_smelting',

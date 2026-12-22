@@ -349,7 +349,7 @@ ServerEvents.recipes(allthemods => {
         recipe.itemInputs('productivebees:bee_cage');
 
         if (bee.dna > 0) {
-            recipe.itemInputs('gtceu:dna');
+            recipe.itemInputs(bee.dna + 'x gtceu:dna');
         }
         bee.items.forEach(function (item) {
             recipe.itemInputs(item);
