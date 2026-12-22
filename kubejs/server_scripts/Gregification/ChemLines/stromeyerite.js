@@ -34,7 +34,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(LuV);
 */
     allthemods.recipes.gtceu.electrolyzer('gregification:electrowinning/zinc')
-        .circuit(1)
+        .circuit(2)
         .itemInputs('2x #forge:dusts/zinc_sulfate')
         .inputFluids('minecraft:water 2000')
         .itemOutputs('2x gtceu:zinc_dust')

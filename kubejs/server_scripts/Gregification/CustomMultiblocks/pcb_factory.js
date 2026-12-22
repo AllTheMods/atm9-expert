@@ -176,7 +176,7 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:sulfuric_acid 3000', '#forge:sodium_persulfate 16000')
         .itemOutputs('4x gtceu:multilayer_fiber_reinforced_printed_circuit_board')
-        .circuit(1)
+        .circuit(3)
         .duration(multilayerDuration)
         .EUt(multilayerEut);
 
@@ -189,7 +189,7 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:sulfuric_acid 3000', '#forge:iron_iii_chloride 8000')
         .itemOutputs('4x gtceu:multilayer_fiber_reinforced_printed_circuit_board')
-        .circuit(2)
+        .circuit(4)
         .duration(multilayerDuration)
         .EUt(multilayerEut);
 

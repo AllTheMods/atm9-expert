@@ -18,7 +18,7 @@ ServerEvents.tags('fluid', allthemods => {
 	allthemods.add('forge:plantoil', ['gtceu:seed_oil', 'forestry:seed_oil', 'createaddition:seed_oil']);
 	allthemods.add('forge:cosmic_matter', 'gtceu:primordial_cosmic_soup');
 
-	allthemods.add('forge:cupronickel', 'tconstruct:molten_constantan')
+	//allthemods.add('forge:cupronickel', 'tconstruct:molten_constantan')
 	allthemods.add('forge:plastic', 'pneumaticcraft:plastic')
 	allthemods.add('forge:crude_oil', 'gtceu:oil')
 	allthemods.add('forge:mana', 'gtceu:mana_essence');
@@ -83,11 +83,11 @@ ServerEvents.tags('item', allthemods => {
 
 	allthemods.add('gtceu:transistors', 'pneumaticcraft:transistor')
 	allthemods.add('gtceu:capacitors', 'pneumaticcraft:capacitor')
-	allthemods.add('forge:ingots/cupronickel', 'alltheores:constantan_ingot')
-	allthemods.add('forge:plates/cupronickel', 'alltheores:constantan_plate')
-	allthemods.add('forge:dusts/cupronickel', 'alltheores:constantan_dust')
-	allthemods.add('forge:nuggets/cupronickel', 'alltheores:constantan_nugget')
-	allthemods.add('forge:storage_blocks/cupronickel', 'alltheores:constantan_block')
+	//allthemods.add('forge:ingots/cupronickel', 'alltheores:constantan_ingot')
+	//allthemods.add('forge:plates/cupronickel', 'alltheores:constantan_plate')
+	//allthemods.add('forge:dusts/cupronickel', 'alltheores:constantan_dust')
+	//allthemods.add('forge:nuggets/cupronickel', 'alltheores:constantan_nugget')
+	//allthemods.add('forge:storage_blocks/cupronickel', 'alltheores:constantan_block')
 
 
 
