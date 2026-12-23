@@ -972,7 +972,7 @@
 				id: "2961B4035EA95EEA"
 				type: "checkmark"
 			}]
-			title: "Create Crafts & Additions"
+			title: "Create Crafts \\& Additions"
 			x: 6.5d
 			y: 0.0d
 		}
@@ -1176,7 +1176,7 @@
 			description: [
 				"The fluid to aim for in a &bBiogas Engine&r. &bSeed Oil&r runs it at &e30 FE/t&r, about 75 FE per mB, ahead of honey or fruit juice."
 				""
-				"Forestry's &bSqueezer&r presses it from seeds or fruit, so a seed farm you already run turns into fuel. PneumaticCraft's &bvegetable oil&r and Create Crafts & Additions' &bseed oil&r carry the same tag and work too."
+				"Forestry's &bSqueezer&r presses it from seeds or fruit, so a seed farm you already run turns into fuel. PneumaticCraft's &bvegetable oil&r and Create Crafts \\& Additions' &bseed oil&r carry the same tag and work too."
 			]
 			id: "4E1BCA08249AEC93"
 			rewards: [{
@@ -1488,7 +1488,7 @@
 		}
 		{
 			dependencies: ["34EB71DBCEC5F2C1"]
-			description: ["Moving FE without touching a GregTech cable. Create Crafts & Additions' &bConnectors&r link up with a &bspool&r of copper, gold or electrum wire, with no controller or network to set up. An &bAlternator&r can feed straight into one."]
+			description: ["Moving FE without touching a GregTech cable. Create Crafts \\& Additions' &bConnectors&r link up with a &bspool&r of copper, gold or electrum wire, with no controller or network to set up. An &bAlternator&r can feed straight into one."]
 			icon: "createaddition:connector"
 			id: "112E2FF5A64FE69C"
 			rewards: [{
@@ -1528,7 +1528,7 @@
 				item: "createaddition:connector"
 				type: "item"
 			}]
-			title: "Create Crafts & Additions Wiring"
+			title: "Create Crafts \\& Additions Wiring"
 			x: 20.5d
 			y: 1.5d
 		}
