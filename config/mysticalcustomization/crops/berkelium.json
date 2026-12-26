@@ -1,0 +1,19 @@
+{
+    "name": "Berkelium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:extremium",
+    "ingredient": {
+        "tag": "forge:storage_blocks/berkelium"
+    },
+    "color": "C47AC4",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

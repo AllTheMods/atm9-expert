@@ -1,0 +1,18 @@
+{
+    "name": "Manganese",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalagriculture:2",
+    "ingredient": {
+        "tag": "forge:storage_blocks/manganese"
+    },
+    "color": "88B5DB",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

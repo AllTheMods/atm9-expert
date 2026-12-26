@@ -1,0 +1,19 @@
+{
+    "name": "Ytterbium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:extremium",
+    "ingredient": {
+        "tag": "forge:storage_blocks/ytterbium"
+    },
+    "color": "D6C385",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

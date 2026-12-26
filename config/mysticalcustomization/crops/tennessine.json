@@ -1,0 +1,19 @@
+{
+    "name": "Tennessine",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:etherium",
+    "ingredient": {
+        "item": "gtceu:tennessine_bucket"
+    },
+    "color": "DD995E",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

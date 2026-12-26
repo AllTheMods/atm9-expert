@@ -1,0 +1,19 @@
+{
+    "name": "Flerovium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:divinium",
+    "ingredient": {
+        "tag": "forge:storage_blocks/flerovium"
+    },
+    "color": "7B5182",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}
