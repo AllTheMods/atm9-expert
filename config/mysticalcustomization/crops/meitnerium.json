@@ -1,0 +1,19 @@
+{
+    "name": "Meitnerium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:etherium",
+    "ingredient": {
+        "tag": "forge:storage_blocks/meitnerium"
+    },
+    "color": "9C6D61",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}
