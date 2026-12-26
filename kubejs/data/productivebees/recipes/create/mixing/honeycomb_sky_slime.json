@@ -1,0 +1,38 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "productivebees:configurable_honeycomb",
+      "nbt": {
+        "EntityTag": {
+          "type": "productivebees:sky_slime"
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:sky_slime_ball",
+      "chance": 0.5
+    },
+    {
+      "item": "productivebees:wax"
+    },
+    {
+      "fluid": "gtceu:glue",
+      "amount": 50
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:sky_slime"
+    }
+  ]
+}

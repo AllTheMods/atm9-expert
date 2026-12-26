@@ -1,0 +1,30 @@
+{
+  "type": "productivebees:advanced_beehive",
+  "ingredient": "productivebees:pure",
+  "results": [
+    {
+      "item": {
+        "item": "botania:livingwood_log"
+      },
+      "chance": 50
+    },
+    {
+      "item": {
+        "item": "botania:livingrock"
+      },
+      "chance": 50
+    },
+    {
+      "item": {
+        "tag": "forge:pollen"
+      },
+      "chance": 5
+    }
+  ],
+  "conditions": [
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:pure"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gtceu:block/casings/aluminium_basin_lining/aluminium_basin_lining"
+  }
+}

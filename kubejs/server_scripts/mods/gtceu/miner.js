@@ -8,15 +8,15 @@ ServerEvents.recipes((event) => {
         .itemInputs("gtceu:lv_miner",
             "gtceu:mv_miner",
             "gtceu:hv_miner",
-            "4x gtceu:lv_field_generator",
-            "4x gtceu:mv_field_generator",
-            "4x gtceu:hv_field_generator",
-            "4x #gtceu:circuits/ev",
-            "gtceu:long_titanium_rod",
-            "4x gtceu:titanium_plate")
+            "4x gtceu:ev_field_generator",
+            "4x gtceu:iv_field_generator",
+            "4x #gtceu:circuits/iv",
+            "8x gtceu:void_anchor_casing",
+            "2x #forge:rods/long/tungsten_steel",
+            "8x #forge:plates/tungsten_steel")
         .inputFluids("gtceu:soldering_alloy 1440")
         .itemOutputs("gtceu:void_miner")
-        .EUt(GTValues.VA[GTValues.HV])
+        .EUt(IV)
         .duration(800)
 
     const world_data_scanner = [

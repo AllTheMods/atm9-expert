@@ -2,23 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    // --- 1. VOLTAGE MAP ---
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
-    const COIL_TEMPS = {
-        CUPRONICKEL: 1800,
-        KANTHAL: 2700,
-        NICHROME: 3600,
-        RTM: 4500,
-        HSS_G: 5400,
-        NAQUADAH: 7200,
-        TRINIUM: 9000,
-        TRITANIUM: 10800,
-        DRACONIUM: 11200,
-        DRACONIUM_AWAKENED: 12800,
-        ETRIUM: 13500,
-        INFINITY: 15000
-    };
 
     allthemods.shaped('gtceu:industrial_leacher', [
         'TCT',
@@ -67,6 +50,8 @@ ServerEvents.recipes(allthemods => {
     const neuronChance = 500;
     const curseChance = 500;
     const selfAwareData = 1254;
+    const cultureDuration = 600;
+    const cultureEut = LuV;
 
     allthemods.recipes.gtceu.subatomic_projectile_launcher('gregification:subatomic_projectile_launch')
         .itemInputs(launchArrows + 'x minecraft:arrow')
@@ -74,6 +59,17 @@ ServerEvents.recipes(allthemods => {
         .chancedOutput('gtceu:raw_model_neuron', neuronChance, 0)
         .duration(launchDuration)
         .EUt(launchEUt);
+
+    allthemods.recipes.gtceu.bacterial_vat('gregification:cultured_model_neuron')
+        .notConsumable('hostilenetworks:blank_data_model')
+        .itemInputs('gtceu:cortex_matrix', colonyIn('PichiaPastoris', 4))
+        .inputFluids('#forge:artificial_cerebrospinal_fluid 2000', '#forge:sterilized_growth_medium 1000')
+        .stage(70, null, true, null)
+        .stage(60, null, true, null)
+        .stage(50, 'gtceu:raw_model_neuron', true, null)
+        .addData('ebf_temp', COIL_TEMPS.HSS_G)
+        .duration(cultureDuration)
+        .EUt(cultureEut);
 
     allthemods.recipes.gtceu.subatomic_projectile_launcher('gregification:curse_breaker')
         .itemInputs(launchArrows + 'x minecraft:arrow', '#forge:ingots/atm_star')                

@@ -1,5 +1,4 @@
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA;
     const [ ULVx2, LVx2, MVx2, HVx2, EVx2 ] = GTValues.VHA;
 
     const coreDuration = 16;

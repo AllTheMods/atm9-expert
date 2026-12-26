@@ -6,10 +6,6 @@ const rodMetals = ['iron', 'gold', 'copper', 'tin', 'lead', 'silver', 'nickel', 
 const rodMetalsATM = [ 'allthemodium', 'vibranium', 'unobtainium' ];
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
-
-
     const addCentrifugeChanced = (itemsIn, fluidIn, itemsOut, chancedItems, fluidOut, eu, duration, ID) => {
         // Generate a base ID using the first item of the guaranteed outputs
         const baseName = itemsOut.length > 0 ? itemsOut[0].split(':')[1] : 'processing';

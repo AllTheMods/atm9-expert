@@ -7,7 +7,6 @@
 // Verify both assumptions against 2-3 entries in-game before trusting the full list.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     const customOres = [
         { ore: 'hellish', weight: 500 },
         { ore: 'terraria', weight: 500 },

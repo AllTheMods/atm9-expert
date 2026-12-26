@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     allthemods.shaped('pneumaticcraft:aerial_interface', [
         'SAS',
         'EHE',
@@ -1247,6 +1245,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 30000')
         .itemOutputs('4x minecraft:blue_ice')
         .duration(1200)
+        .addData('ebf_temp', 3600)
         .EUt(HV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/capacitor')
@@ -1259,6 +1258,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 10000')
         .itemOutputs('8x pneumaticcraft:capacitor')
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/coal_to_diamond')
@@ -1268,6 +1268,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 30000')
         .itemOutputs('minecraft:diamond')
         .duration(1200)
+        .addData('ebf_temp', 3600)
         .EUt(HV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/compressed_iron_block')
@@ -1278,6 +1279,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('4x pneumaticcraft:compressed_iron_block')
         .circuit(1)
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/compressed_iron_ingot')
@@ -1288,6 +1290,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('36x pneumaticcraft:ingot_iron_compressed')
         .circuit(1)
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/compressed_stone')
@@ -1297,6 +1300,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('32x pneumaticcraft:compressed_stone')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/empty_pcb')
@@ -1308,6 +1312,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('8x pneumaticcraft:empty_pcb')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/etching_acid')
@@ -1317,6 +1322,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids(['#forge:compressed_air 20000', 'gtceu:iron_iii_chloride 1000', '#forge:plastic 2000', 'gtceu:hydrochloric_acid 2000'])
         .outputFluids('pneumaticcraft:etching_acid 1000')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/ice')
@@ -1326,6 +1332,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('16x minecraft:ice')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/milk_to_slime_balls')
@@ -1335,6 +1342,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids(['#forge:compressed_air 20000', '#forge:milk 100'])
         .itemOutputs('4x minecraft:slime_ball')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/packed_ice')
@@ -1344,6 +1352,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('16x minecraft:packed_ice')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/solar_wafer')
@@ -1354,6 +1363,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('pneumaticcraft:solar_wafer')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/transistor')
@@ -1366,6 +1376,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 10000')
         .itemOutputs('8x pneumaticcraft:transistor')
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/turbine_blade')
@@ -1377,6 +1388,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('pneumaticcraft:turbine_blade')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/wheat_flour')
@@ -1386,6 +1398,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 10000')
         .itemOutputs('24x pneumaticcraft:wheat_flour')
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.shapeless('pneumaticcraft:pressure_chamber_glass', [
@@ -1584,6 +1597,20 @@ ServerEvents.recipes(allthemods => {
         B: 'minecraft:stone',
         I: '#forge:plates/compressed_iron'
     }).id('gregification:pneumaticcraft/reinforced_stone')
+
+    allthemods.recipes.gtceu.assembler('gregification:pneumaticcraft/safety_tube_module')
+        .itemInputs([
+            'pneumaticcraft:pressure_tube',
+            'pneumaticcraft:pressure_gauge',
+            '#create:valve_handles',
+            '#forge:small_springs/steel',
+            '#forge:rings/rubber',
+            '2x #forge:screws/steel'
+        ])
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('pneumaticcraft:safety_tube_module')
+        .duration(200)
+        .EUt(LV);
 
     allthemods.recipes.gtceu.assembler('gregification:pneumaticcraft/scuba_upgrade')
         .itemInputs([

@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     allthemods.shaped('8x advgenerators:upgrade_kit', [
         'PWP',
         'WCW',
@@ -296,6 +294,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 10000')
         .itemOutputs('advgenerators:turbine_blade')
         .duration(200)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.recipes.gtceu.assembler('gregification:advgenerators/turbines/kit_tier2')

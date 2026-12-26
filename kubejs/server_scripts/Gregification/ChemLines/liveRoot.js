@@ -2,10 +2,10 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const liverootDuration = 1200;
     const liverootDurationShort = 400;
     const liverootEut = MV;
+    const bioOilEut = IV;
     const liverootCoilTemp = 1800;
 
     allthemods.recipes.gtceu.mixer('gregification:liveroot/extraction')
@@ -27,6 +27,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('minecraft:water 5000')
         .itemOutputs('15x gtceu:cellulose_pulp_dust')
         .outputFluids('gtceu:black_liquor 2000', 'gtceu:methanol 4000')
+        .circuit(8)
         .duration(liverootDuration)
         .EUt(liverootEut);
 
@@ -115,7 +116,7 @@ ServerEvents.recipes(allthemods => {
         .notConsumable('#forge:dusts/molybdenum')
         .outputFluids('gtceu:toluene 2000', 'gtceu:xylene 1000', 'minecraft:water 6000')
         .duration(liverootDuration)
-        .EUt(liverootEut);
+        .EUt(bioOilEut);
 
     allthemods.recipes.gtceu.chemical_reactor('gregification:liveroot/biochar_activation')
         .itemInputs('8x #forge:dusts/biochar', '4x #forge:dusts/potassium_hydroxide')

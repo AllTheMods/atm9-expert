@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     // --- Helper Function ---
     const bendPlate = (input, output, customID) => {
         let id = customID ? `gregification:mechanical_press/${customID}` : `gregification:mechanical_press/${output.split(':')[1]}_plate`;
@@ -16,6 +15,16 @@ ServerEvents.recipes(allthemods => {
             ]
         }).id(id)
     }
+
+    allthemods.shaped('create:copper_valve_handle', [
+        'PRP',
+        'SBS'
+    ], {
+        P: '#forge:plates/copper',
+        R: '#forge:rings/steel',
+        S: '#forge:screws/brass',
+        B: '#forge:rods/brass'
+    }).id('gregification:create/copper_valve_handle')
 
     bendPlate('forge:ingots/tin_alloy', 'gtceu:tin_alloy_plate')
     bendPlate('forge:ingots/wrought_iron', 'gtceu:wrought_iron_plate')
@@ -176,7 +185,25 @@ ServerEvents.recipes(allthemods => {
             { tag: 'forge:dusts/redstone' }
         ],
         results: [{ item: 'create:cinder_flour', count: 2 }]
-    }).id('gregification:create/cinder_flour_from_flour')
+    }).id('gregification:create/cinder_flour_from_flour');
+
+    allthemods.custom({
+        type: 'create:milling',
+        ingredients: [{ item: 'minecraft:rotten_flesh' }],
+        processingTime: 250,
+        results: [{ item: 'gtceu:rotten_flesh_dust' }]
+    }).id('gregification:milling/rotten_flesh_dust');
+
+    allthemods.custom({
+        type: 'create:mixing',
+        ingredients: [
+            { item: 'minecraft:sand' },
+            { tag: 'forge:dusts/rotten_flesh' },
+            { item: 'minecraft:bone_meal' },
+            { fluid: 'minecraft:water', amount: 1000 }
+        ],
+        results: [{ item: 'minecraft:soul_sand' }]
+    }).id('gregification:mixing/soul_sand');
     //create:belt_connector
     allthemods.shaped('create:belt_connector',
         [
@@ -210,6 +237,20 @@ ServerEvents.recipes(allthemods => {
             R: 'gtceu:styrene_butadiene_rubber_plate'
         }
     ).id('gregification:create/belt_styrene_butadiene_rubber');
+
+    allthemods.smelting('alltheores:platinum_ingot', 'create:crushed_raw_platinum').xp(0.1).id('create:smelting/platinum_ingot_from_crushed');
+
+    allthemods.blasting('alltheores:platinum_ingot', 'create:crushed_raw_platinum').xp(0.1).id('create:blasting/platinum_ingot_from_crushed');
+
+    allthemods.custom({
+        type: 'create:splashing',
+        ingredients: [
+            { item: 'create:crushed_raw_platinum' }
+        ],
+        results: [
+            { item: 'alltheores:platinum_nugget', count: 9 }
+        ]
+    }).id('create:splashing/crushed_raw_platinum');
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

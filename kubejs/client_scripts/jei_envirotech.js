@@ -13,8 +13,6 @@ JEIEvents.subtypes(allthemods => {
     allthemods.useNBTKey('envirocore:fe_output', 'tier')
     allthemods.useNBT('envirocore:dimensional_modifier')
     allthemods.useNBT('envirocore:interdimensional_modifier')
-    allthemods.useNBTKey('envirocore:lens', 'config')
-    allthemods.useNBTKey('envirocore:crystal_lens', 'config')
 })
 
 JEIEvents.hideItems(allthemods => {

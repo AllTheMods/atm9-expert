@@ -3,7 +3,6 @@
 GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
     allthemods.create('peat_generator')
         .category('generator')
-        .setEUIO('out')
         .setMaxIOSize(1, 0, 0, 0)
         .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.COMBUSTION)
@@ -32,8 +31,9 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('peat_generator', 'multiblock')
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('peat_generator')
-        .recipeModifier(GTRecipeModifiers.OC_PERFECT)
+        .noRecipeModifier()
         .generator(true)
+        .regressWhenWaiting(false)
         .recoveryStacks(() => Ingredient.of('forestry:ash').getStacks().toArray())
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .pattern(definition => FactoryBlockPattern.start()
@@ -42,6 +42,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle('FFF', 'CKC', 'CCC', 'CCC', 'CCC')
             .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get()).setMinGlobalLimited(16)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
+                .or(Predicates.abilities(Java.loadClass('com.gtextras.api.GTX').FE_OUTPUT).setMinGlobalLimited(1).setMaxGlobalLimited(2))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
             )
             .where('F', Predicates.blocks('gtceu:steel_firebox_casing'))
@@ -55,5 +56,33 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             'gtceu:block/multiblock/generator/large_steel_boiler'
         )
 })
+
+StartupEvents.postInit(allthemods => {
+    const FuelManager = Java.loadClass('forestry.api.fuels.FuelManager')
+    const EngineFuel = Java.loadClass('forestry.api.fuels.EngineBronzeFuel')
+
+    const burnTime = 15000
+
+    const combustionFuels = [
+        { material: GTMaterials.Ethanol, power: 40 },
+        { material: GTMaterials.Methanol, power: 13 },
+        { material: GTMaterials.Octane, power: 17 },
+        { material: GTMaterials.RocketFuel, power: 52 },
+        { material: GTMaterials.BioDiesel, power: 53 },
+        { material: GTMaterials.LightFuel, power: 67 },
+        { material: GTMaterials.Naphtha, power: 67 },
+        { material: GTMaterials.Toluene, power: 67 },
+        { material: GTMaterials.Diesel, power: 100 },
+        { material: GTMaterials.CetaneBoostedDiesel, power: 150 },
+        { material: GTMaterials.Gasoline, power: 333 },
+        { material: GTMaterials.HighOctaneGasoline, power: 667 }
+    ]
+
+    combustionFuels.forEach(fuel => {
+        let fluid = fuel.material.getFluid()
+        FuelManager.combustionEngineFuel.put(fluid, new EngineFuel(fluid, fuel.power, burnTime, 1))
+    })
+})
+
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.

@@ -1,9 +1,8 @@
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const essenceCompressorDuration = 200;
 
     const essenceTiers = [
-        { from: 'mysticalagriculture:inferium', to: 'mysticalagriculture:prudentium', name: 'inferium_to_prudentium', eut: LV },
+        { from: 'mysticalagriculture:inferium', to: 'mysticalagriculture:prudentium', name: 'inferium_to_prudentium', eut: LV, compressorDuration: 50 },
         { from: 'mysticalagriculture:prudentium', to: 'mysticalagriculture:tertium', name: 'prudentium_to_tertium', eut: MV },
         { from: 'mysticalagriculture:tertium', to: 'mysticalagriculture:imperium', name: 'tertium_to_imperium', eut: HV },
         { from: 'mysticalagriculture:imperium', to: 'mysticalagriculture:supremium', name: 'imperium_to_supremium', eut: EV },
@@ -17,13 +16,13 @@ ServerEvents.recipes(allthemods => {
         allthemods.recipes.gtceu.essence_compressor(`gregification:essence_compressor/${tier.name}_essence`)
             .itemInputs(`4x ${tier.from}_essence`)
             .itemOutputs(`${tier.to}_essence`)
-            .duration(essenceCompressorDuration)
+            .duration(tier.compressorDuration || essenceCompressorDuration)
             .EUt(tier.eut);
 
         allthemods.recipes.gtceu.essence_compressor(`gregification:essence_compressor/${tier.name}_block`)
             .itemInputs(`4x ${tier.from}_block`)
             .itemOutputs(`${tier.to}_block`)
-            .duration(essenceCompressorDuration)
+            .duration(tier.compressorDuration || essenceCompressorDuration)
             .EUt(tier.eut);
 
         allthemods.recipes.gtceu.forming_press(`gregification:forming_press/${tier.name}_essence`)

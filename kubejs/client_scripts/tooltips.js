@@ -300,22 +300,6 @@ ItemEvents.tooltip(allthemods => {
   ])
 
   //GTCEu
-  allthemods.add('gtceu:neocube',
-    [
-      Text.translate('tooltip.atm9e.neocube')
-    ]
-  )
-  allthemods.add('gtceu:neural_node',
-    [
-      Text.translate('tooltip.atm9e.neural_node')
-    ]
-  )
-  allthemods.add('gtceu:advanced_large_chemical_reactor',
-    [
-      Text.translate('tooltip.atm9e.alcr')
-    ]
-  )
-
   circuits.forEach((circuit) => {
     const shortId = circuit.id.split(':')[1]
     const tierKey = circuit.tier.split('-')[0]

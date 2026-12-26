@@ -1,6 +1,4 @@
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA;
-
     const combDurationPerTime = 16;
     const maxCombOutputs = 9;
     const combEut = MV;

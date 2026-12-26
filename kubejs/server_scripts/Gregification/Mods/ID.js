@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     allthemods.recipes.gtceu.assembler('gregification:id/squeezer')
         .itemInputs('gtceu:hv_machine_hull', '2x gtceu:hv_electric_pump', '2x gtceu:hv_electric_piston', '4x #forge:rods/signalum', '6x #forge:foils/polyimide')
         .inputFluids('#forge:soldering_alloy 2000')

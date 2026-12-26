@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const bitDuration = 400
     const combCentrifugeDuration = 320
     const combCentrifugeEut = MV
@@ -199,7 +197,7 @@ ServerEvents.highPriorityData(event => {
         duration: sentientDuration,
         inputs: {
             item: [
-                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtextras:forestry_individual', species: 'forestry:bee_hyper_intelligent', stage: 'drone' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 },
+                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtceu:forestry_individual', species: 'forestry:bee_hyper_intelligent', stage: 'drone' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 },
                 { content: { type: 'gtceu:sized', count: 1, ingredient: { item: 'gtceu:hyper_intelligent_neuron' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }
             ],
             fluid: [
@@ -210,7 +208,7 @@ ServerEvents.highPriorityData(event => {
         tickInputs: { eu: [{ content: sentientEut, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }] },
         outputs: {
             item: [
-                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtextras:forestry_individual', species: 'forestry:bee_sentient', stage: 'queen' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }
+                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtceu:forestry_individual', species: 'forestry:bee_sentient', stage: 'queen' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }
             ]
         }
     })

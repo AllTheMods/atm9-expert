@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 	
-	const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
 	//atm star componenets
 	allthemods.shapeless(
         'kubejs:quantum_sentient_circuit', 

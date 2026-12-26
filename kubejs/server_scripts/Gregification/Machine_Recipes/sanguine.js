@@ -2,7 +2,25 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
+    const keyDuration = 200
+    const keyEut = HV
+
+    allthemods.recipes.gtceu.sanguine_forge('gregification:key_cutting/iron_key')
+        .notConsumable('bloodmagic:simplekey')
+        .itemInputs('#forge:ingots/hellforged', 'bloodmagic:infusedslate')
+        .inputFluids('#forge:blood 1000')
+        .itemOutputs('4x bloodmagic:simplekey')
+        .duration(keyDuration)
+        .EUt(keyEut)
+
+    allthemods.recipes.gtceu.sanguine_forge('gregification:key_cutting/miners_key')
+        .notConsumable('bloodmagic:minekey')
+        .itemInputs('#forge:ingots/hellforged', 'bloodmagic:infusedslate')
+        .inputFluids('#forge:blood 1000')
+        .itemOutputs('bloodmagic:minekey')
+        .duration(keyDuration)
+        .EUt(keyEut)
+
     allthemods.recipes.gtceu.sanguine_refinery('evil_to_sanguuine')        
         .inputFluids('evilcraft:blood 144')
         .outputFluids('gtceu:sanguine_concentrate 144')

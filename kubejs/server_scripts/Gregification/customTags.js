@@ -54,6 +54,7 @@ ServerEvents.tags('item', allthemods => {
 	})
 
 	allthemods.add('forge:dusts/coke', 'immersiveengineering:dust_coke')
+	allthemods.add('forge:storage_blocks/etrium', 'ad_astra:etrium_block')
 	allthemods.add('forge:plates/aluminium', 'alltheores:aluminum_plate')
 	allthemods.add('forge:ingots/aluminium', 'alltheores:aluminum_ingot')
 	allthemods.add('forge:gems/coke', 'immersiveengineering:coal_coke', 'railcraft:coal_coke')	
@@ -146,6 +147,7 @@ ServerEvents.tags('block', allthemods => {
 	allthemods.add('bloodmagic:crystal_clusters', 'kubejs:allthemodium_crystal_cluster')
 	
 	allthemods.add('forge:mineable/wrench', '#gtceu:casings')
+	allthemods.add('forge:storage_blocks/etrium', 'ad_astra:etrium_block')
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

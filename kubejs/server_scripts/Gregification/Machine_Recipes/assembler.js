@@ -4,8 +4,6 @@
 //search:assembler
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const addAssembler = (itemsIn, fluidIn, itemsOut, eu, duration, program) => {
 
         const outputID = itemsOut.replace(/[^a-z0-9]/gi, '_');
@@ -45,7 +43,7 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:wax 288',
         'forestry:alveary_plain',
-        MV,
+        EV,
         400
     )
 
@@ -337,15 +335,15 @@ ServerEvents.recipes(allthemods => {
     //dielectric casing
     addAssembler(
         [
-            '#forge:frames/end_steel',
+            '#forge:frames/stainless_steel',
             '4x #forge:plates/dark_steel',
             '2x powah:dielectric_rod',
             '2x powah:dielectric_rod_horizontal',
-            '2x #gtceu:circuits/ev'
+            '2x #gtceu:circuits/hv'
         ],
         'gtceu:rubber 144',
         'powah:dielectric_casing',
-        EV,
+        HV,
         400
     );
 
@@ -353,15 +351,15 @@ ServerEvents.recipes(allthemods => {
     addAssembler(
         [
             'powah:dielectric_casing',
-            '#forge:frames/end_steel',
+            '#forge:frames/stainless_steel',
             'forbidden_arcanus:smelter_prism',
             '#forge:lenses/diamond',
             '2x gtceu:quantum_eye',
-            '2x #gtceu:circuits/ev'
+            '2x #gtceu:circuits/hv'
         ],
         'gtceu:rubber 576',
         'powah:energizing_orb',
-        EV,
+        HV,
         1200
     );
 
@@ -1025,6 +1023,13 @@ ServerEvents.recipes(allthemods => {
         ZPM,
         200
     );
+
+    allthemods.recipes.gtceu.assembler('gregification:redstone_lamp')
+        .itemInputs('4x #forge:dusts/redstone', '4x #forge:dusts/glowstone')
+        .itemOutputs('minecraft:redstone_lamp')
+        .circuit(4)
+        .duration(100)
+        .EUt(1);
 
 });
 

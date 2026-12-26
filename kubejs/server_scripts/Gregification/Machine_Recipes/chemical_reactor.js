@@ -4,8 +4,6 @@
 //@ts-check
 //search:chemical
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const addChemical = (itemsIn, fluidsIn, itemsOut, fluidsOut, eu, duration, rID, program) => {
 
         let recipe = allthemods.recipes.gtceu.chemical_reactor(`gregification:chemical_reactor/${rID}`)
@@ -240,7 +238,7 @@ ServerEvents.recipes(allthemods => {
 
     addChemical('#forge:seeds', '#forge:seed_oil 1000', null, 'gtceu:refined_seed_oil 1000', EV, 600, 'seed_oil')
     addChemical('gtceu:crystallized_seed', 'gtceu:refined_seed_oil 1000', null, 'gtceu:crystallized_oil 1000', EV, 600, 'refined_seed_oil')
-    addChemical('gtceu:empowered_seed', 'gtceu:crystallized_oil 1000', null, 'gtceu:empowered_oil 1000', EV, 600, 'empowered_seed_oil')
+    addChemical('gtceu:empowered_seed', 'gtceu:crystallized_oil 1000', null, 'gtceu:empowered_oil 1000', LuV, 600, 'empowered_seed_oil')
 
 
     addChemical('#forge:dusts/sodium_hydroxide', '#forge:sulfuric_acid 1000', '7x gtceu:sodium_bisulfate_dust', 'minecraft:water 1000' , LV, 60, 'sodium_bisulfate_from_hydroxide', 4)

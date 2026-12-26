@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     allthemods.recipes.gtceu.extractor('gregification:menril_from_plank')
         .itemInputs('integrateddynamics:menril_planks')
         .outputFluids('integrateddynamics:menril_resin 250')

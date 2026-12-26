@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const solder = '#forge:soldering_alloy 144'
     const imbuedPlate = 'envirocore:redstone_imbued_obsidian_plate'
     const structural = 'gtceu:structural_casing'
@@ -346,8 +344,8 @@ ServerEvents.recipes(allthemods => {
         { crystal: 'erodium', tier: 'mv', eut: MV, metal: 'aluminium', polymer: 'polyethylene' },
         { crystal: 'kyronite', tier: 'hv', eut: HV, metal: 'stainless_steel', polymer: 'polyethylene' },
         { crystal: 'pladium', tier: 'ev', eut: EV, metal: 'titanium', polymer: 'polyethylene', additional: 'hafnium' },
-        { crystal: 'ionite', tier: 'iv', eut: IV, metal: 'tungsten_steel', polymer: 'polytetrafluoroethylene', additional: 'desh' },
-        { crystal: 'aethium', tier: 'luv', eut: LuV, metal: 'rhodium_plated_palladium', polymer: 'polytetrafluoroethylene', additional: 'ostrum' },
+        { crystal: 'ionite', tier: 'iv', eut: IV, metal: 'tungsten_steel', polymer: 'polytetrafluoroethylene', additional: 'ostrum' },
+        { crystal: 'aethium', tier: 'luv', eut: LuV, metal: 'rhodium_plated_palladium', polymer: 'polytetrafluoroethylene', additional: 'thallium' },
         { crystal: 'nanorite', tier: 'zpm', eut: ZPM, metal: 'naquadah_alloy', polymer: 'polybenzimidazole', additional: 'calorite' },
         { crystal: 'xerothium', tier: 'uv', eut: UV, metal: 'darmstadtium', polymer: 'polybenzimidazole', additional: 'etrium' }
     ]

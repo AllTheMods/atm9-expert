@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 	// bio-infuser
-	const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
 	
 
     allthemods.shaped('gtceu:bio_electrical_infuser', [
@@ -42,21 +41,11 @@ ServerEvents.recipes(allthemods => {
 		['gtceu:glue 1000', '#forge:blood 1000', '#forge:creosote 1000', '#forge:lubricant 1000', 'gtceu:saturated_tau 1000'],
 		'gtceu:hexagonal_bio_composite', null, IV, 1200);	
 		
-		allthemods.remove({ 
-			output: /productivebees:.*_beehive/ 
-		});
-		allthemods.remove({ 
-			output: /productivetrees:.*_beehive/ 
-		});
-		
-		allthemods.remove({ 
-			output: /productivebees:expansion.*/ 
-		});
-		
-		allthemods.remove({ 
-			output: /productivetrees:expansion.*/ 
-		});
-		
+	allthemods.remove([
+		{ id: /^productivebees:(hives|expansion_boxes|stonecutter|corail)\// },
+		{ id: /^productivetrees:(hives|expansion_boxes)\// }
+	])
+
 	allthemods.shaped('productivebees:advanced_oak_beehive', [
         'SGS',
         'PCP',
@@ -289,7 +278,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(upgradeEut);
 
     allthemods.recipes.gtceu.assembler('gregification:assembler/bee_upgrade_simulator')
-        .itemInputs('productivebees:upgrade_anti_teleport', 'gtceu:iv_field_generator', '4x #forge:plates/pulsating_alloy', '3x #forge:screws/terrasteel')
+        .itemInputs('productivebees:upgrade_anti_teleport', 'gtceu:ev_field_generator', '4x #forge:plates/pulsating_alloy', '3x #forge:screws/terrasteel')
         .itemOutputs('productivebees:upgrade_simulator')
         .inputFluids(upgradeFluid)
         .duration(upgradeDuration)

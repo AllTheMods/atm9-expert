@@ -16,12 +16,6 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         .recipeTypes('bee_hatchery')
         .appearanceBlock(() => Block.getBlock('forestry:alveary_plain'))
         .recipeModifiers([GTRecipeModifiers.OC_NON_PERFECT, GTRecipeModifiers.PARALLEL_HATCH])
-        .tooltips(
-            Component.literal('§7A giant skep: hexagonal brood cells around a glass queen chamber.'),
-            Component.literal('§7Hatches Productive Bees from two parent spawn eggs, a DNA strand and mutagen.'),
-            Component.literal('§7Parent eggs are not consumed, an empty bee cage is, and the result is a caged bee. Each bee also needs a block, raw ore block, dust or fluid of what it produces.'),
-            Component.literal('§7The recipe sets the voltage: use an energy hatch of the bee tier or higher.')
-        )
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('    CCCCC    ', '    CCCCC    ', '    CCCCC    ', '      C      ', '             ', '             ', '             ', '             ', '             ', '             ', '             ', '             ')
             .aisle('   CCCCCCC   ', '   C#####C   ', '   C#####C   ', '   CCCCCCC   ', '   CGCGCGC   ', '    GCGCG    ', '      C      ', '             ', '             ', '             ', '             ', '             ')

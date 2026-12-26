@@ -130,7 +130,9 @@ ServerEvents.recipes(allthemods => {
     //////////////// Tiers one and two ////////////////
     const infTier = ['air', 'earth', 'water', 'fire', 'inferium', 'stone', 'dirt', 'wood', 'ice']
     const prudTier = ['nature', 'dye', 'nether', 'coal', 'coral', 'honey', 'amethyst', 'pig', 'chicken', 'cow', 'sheep', 'squid', 'fish', 'slime',
-        'turtle', 'rubber', 'silicon', 'sulfur', 'aluminum', 'saltpeter', 'apatite', 'grains_of_infinity', 'mystical_flower', 'limestone', 'menril']
+        'turtle', 'rubber', 'silicon', 'sulfur', 'aluminum', 'saltpeter', 'apatite', 'grains_of_infinity', 'mystical_flower', 'limestone', 'menril',
+        'arsenic', 'cadmium', 'calcium', 'chlorine', 'chromium', 'fluorine', 'gallium', 'helium', 'hydrogen',
+        'magnesium', 'manganese', 'nitrogen', 'oxygen', 'phosphorus', 'potassium', 'sodium', 'tantalum', 'vanadium']
 
     infTier.forEach((base) => {
         let id = 'kubejs:gtceu/greenhouse/mysticalagriculture/' + base
@@ -163,11 +165,14 @@ ServerEvents.recipes(allthemods => {
     //////////////// Tiers three and four ////////////////
     const tertTier = ['azure_silver', 'crimson_iron', 'iron', 'copper', 'nether_quartz', 'glowstone', 'redstone', 'obsidian', 'prismarine', 'zombie',
         'skeleton', 'creeper', 'spider', 'rabbit', 'tin', 'bronze', 'zinc', 'brass', 'silver', 'lead', 'graphite', 'blizz', 'blitz', 'basalz', 'copper_alloy',
-        'redstone_alloy', 'conductive_alloy', 'manasteel', 'steeleaf', 'ironwood', 'sky_stone', 'certus_quartz', 'quartz_enriched_iron']
+        'redstone_alloy', 'conductive_alloy', 'manasteel', 'steeleaf', 'ironwood', 'sky_stone', 'certus_quartz', 'quartz_enriched_iron',
+        'antimony', 'beryllium', 'boron', 'bromine', 'cerium', 'iodine', 'krypton', 'lithium', 'mercury',
+        'neon', 'plutonium', 'radon', 'samarium', 'xenon', 'zirconium']
     const impTier = ['gold', 'lapis_lazuli', 'end', 'experience', 'blaze', 'ghast', 'enderman', 'steel', 'nickel', 'constantan', 'electrum', 'uranium', 'ruby',
         'sapphire', 'peridot', 'soulium', 'signalum', 'lumium', 'flux_infused_ingot', 'hop_graphite', 'soularium', 'dark_steel', 'pulsating_alloy',
         'energetic_alloy', 'elementium', 'osmium', 'fluorite', 'refined_glowstone', 'refined_obsidian', 'knightmetal', 'fiery_ingot', 'compressed_iron', 'fluix',
-        'energized_steel', 'blazing_crystal']
+        'energized_steel', 'blazing_crystal',
+        'argon', 'barium', 'hafnium', 'indium', 'radium', 'selenium', 'thorium']
 
     tertTier.forEach((base) => {
         let id = 'kubejs:gtceu/greenhouse/mysticalagriculture/' + base
@@ -199,7 +204,9 @@ ServerEvents.recipes(allthemods => {
 
     //////////////// Tier five ////////////////
     const supTier = ['diamond', 'emerald', 'netherite', 'wither_skeleton', 'platinum', 'enderium', 'flux_infused_gem', 'vibrant_alloy', 'end_steel',
-        'terrasteel', 'cyanite', 'niotic_crystal', 'spirited_crystal', 'uraninite', 'draconium']
+        'terrasteel', 'cyanite', 'niotic_crystal', 'spirited_crystal', 'uraninite', 'draconium',
+        'astatine', 'cesium', 'germanium', 'niobium', 'protactinium', 'rhenium', 'rhodium', 'rubidium', 'ruthenium',
+        'scandium', 'strontium', 'tellurium', 'thallium']
 
     supTier.forEach((base) => {
         let id = 'kubejs:gtceu/greenhouse/mysticalagriculture/' + base
@@ -216,16 +223,23 @@ ServerEvents.recipes(allthemods => {
     })
 
     //////////////// Tier six ////////////////
-    const cruxTier = ['nether_star', 'dragon_egg', 'nitro_crystal', 'allthemodium', 'unobtainium', 'vibranium', 'awakened_draconium']
+    const cruxTier = ['nether_star', 'dragon_egg', 'nitro_crystal', 'allthemodium', 'unobtainium', 'vibranium', 'awakened_draconium',
+        'actinium', 'adamantium', 'americium', 'berkelium', 'bohrium', 'californium', 'copernicium', 'curium', 'darmstadtium',
+        'dubnium', 'dysprosium', 'einsteinium', 'erbium', 'etrium', 'europium', 'fermium', 'flerovium', 'francium',
+        'gadolinium', 'hassium', 'holmium', 'lanthanum', 'lawrencium', 'livermorium', 'lutetium', 'meitnerium', 'mendelevium',
+        'moscovium', 'neptunium', 'nihonium', 'nobelium', 'oganesson', 'polonium', 'praseodymium', 'promethium', 'roentgenium',
+        'rutherfordium', 'seaborgium', 'technetium', 'tennessine', 'terbium', 'thulium', 'ytterbium', 'yttrium']
+
+    const agradditionsCrux = ['nether_star', 'dragon_egg', 'nitro_crystal', 'awakened_draconium']
 
     cruxTier.forEach((base) => {
         let id = 'kubejs:gtceu/greenhouse/mysticalagriculture/' + base
         let inp = 'mysticalagriculture:' + base + '_seeds'
         let crux = ''
-        if (base.includes('allthemodium') || base.includes('unobtainium') || base.includes('vibranium')) {
-            crux = 'gtceu:magical_soil'
-        } else {
+        if (agradditionsCrux.includes(base)) {
             crux = 'mysticalagradditions:' + base + '_crux'
+        } else {
+            crux = 'gtceu:magical_soil'
         }
         let out = 'mysticalagriculture:' + base + '_essence'
         let boostOut = '4x mysticalagriculture:' + base + '_essence'

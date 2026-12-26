@@ -3,8 +3,6 @@
 
 //@ts-check
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-    
     /*
     allthemods.shaped('', [
         '',
@@ -18,19 +16,24 @@ ServerEvents.recipes(allthemods => {
     const plate = '#forge:plates/tungsten_steel'
     const field = 'gtceu:iv_field_generator'
     const battery = '#gtceu:batteries/iv'
-    const emitter = 'gtceu:iv_emitter'
-    const sensor = 'gtceu:iv_sensor'
+
+    const lvCircuit = '#gtceu:circuits/lv'
+    const lvPlate = '#forge:plates/steel'
+    const lvField = 'gtceu:lv_field_generator'
+    const lvBattery = '#gtceu:batteries/lv'
+    const lvEmitter = 'gtceu:lv_emitter'
+    const lvSensor = 'gtceu:lv_sensor'
 
     allthemods.shaped('spatialtoolscmp:portable_spatial_storage', [
         'PCP',
         'EBS',
         'PPP'
     ], {
-        P: plate,        
-        B: battery,
-        C: circuit,
-        E: emitter,
-        S: sensor
+        P: lvPlate,        
+        B: lvBattery,
+        C: lvCircuit,
+        E: lvEmitter,
+        S: lvSensor
     }).id('gregification:spatial_storage');
 
     allthemods.shaped('spatialtoolscmp:portable_spatial_cloner', [
@@ -38,12 +41,12 @@ ServerEvents.recipes(allthemods => {
         'EBS',
         'PFP'
     ], {
-        P: plate,
-        F: field,
-        B: battery,
-        C: circuit,
-        E: emitter,
-        S: sensor
+        P: lvPlate,
+        F: lvField,
+        B: lvBattery,
+        C: lvCircuit,
+        E: lvEmitter,
+        S: lvSensor
     }).id('gregification:spatial_cloner');
 
     allthemods.shaped('spatialtoolscmp:portable_spatial_replacer', [
@@ -51,11 +54,11 @@ ServerEvents.recipes(allthemods => {
         'SBE',
         'PCP'
     ], {
-        P: plate,        
-        B: battery,
-        C: circuit,
-        E: emitter,
-        S: sensor
+        P: lvPlate,        
+        B: lvBattery,
+        C: lvCircuit,
+        E: lvEmitter,
+        S: lvSensor
     }).id('gregification:spatial_replacer');
 
     allthemods.shaped('spatialtoolscmp:portable_spatial_piper', [
@@ -63,12 +66,12 @@ ServerEvents.recipes(allthemods => {
         'PBP',
         'PCP'
     ], {
-        P: plate,        
-        B: battery,
-        C: circuit,
-        E: emitter,
-        S: sensor,
-        F: field
+        P: lvPlate,        
+        B: lvBattery,
+        C: lvCircuit,
+        E: lvEmitter,
+        S: lvSensor,
+        F: lvField
     }).id('gregification:spatial_piper');
 
     
@@ -77,10 +80,10 @@ ServerEvents.recipes(allthemods => {
         'PBP',
         'PCP'
     ], {
-        P: plate,
-        F: field,
-        B: battery,
-        C: circuit
+        P: lvPlate,
+        F: lvField,
+        B: lvBattery,
+        C: lvCircuit
     }).id('gregification:gadget_building');
 
     allthemods.shaped('buildinggadgets2:gadget_exchanging', [
@@ -88,10 +91,10 @@ ServerEvents.recipes(allthemods => {
         'EBE',
         'PCP'
     ], {
-        P: plate,
-        F: field,
-        B: battery,
-        C: circuit,
+        P: lvPlate,
+        F: lvField,
+        B: lvBattery,
+        C: lvCircuit,
         E: '#forge:gems/ender_pearl'
     }).id('gregification:gadget_exchanging');
 
@@ -100,22 +103,22 @@ ServerEvents.recipes(allthemods => {
         'FBE',
         'PCP'
     ], {
-        P: plate,
-        F: field,
-        B: battery,
-        C: circuit,
+        P: lvPlate,
+        F: lvField,
+        B: lvBattery,
+        C: lvCircuit,
         E: '#forge:gems/ender_pearl'
     }).id('gregification:gadget_copy_paste');
 
     allthemods.shaped('buildinggadgets2:gadget_cut_paste', [
-        'PCP',
-        'EBF',
+        'PFP',
+        'EBC',
         'PCP'
     ], {
-        P: plate,
-        F: field,
-        B: battery,
-        C: circuit,
+        P: lvPlate,
+        F: lvField,
+        B: lvBattery,
+        C: lvCircuit,
         E: '#forge:gems/ender_pearl'
     }).id('gregification:gadget_cut_paste');
 
@@ -129,6 +132,18 @@ ServerEvents.recipes(allthemods => {
         B: battery,
         C: circuit,        
     }).id('gregification:gadget_destruction');
+
+    allthemods.shaped('justdirethings:creaturecatcher', [
+        'PCP',
+        'BFB',
+        'PMP'
+    ], {
+        P: plate,
+        F: field,
+        B: '#forge:double_plates/blazegold',
+        C: circuit,
+        M: 'industrialforegoing:mob_imprisonment_tool'
+    }).id('gregification:creature_catcher');
 
     allthemods.shaped('mininggadgets:mininggadget_simple', [
         'LFP',

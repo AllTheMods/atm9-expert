@@ -36,7 +36,7 @@ ServerEvents.recipes(event => {
         { fluid: 'gtceu:terpene_jet_fuel',  eu: 65536,  volt: 8192 }, // IV: above crystallized
         { fluid: 'gtceu:empowered_oil',     eu: 81920,  volt: 2048 }, // LuV-made: ~1.3x over burning the crystallized oil
         { fluid: 'gtceu:boron_slurry_fuel', eu: 98304,  volt: 8192 }, // LuV: ~1.5x over burning its inputs
-        { fluid: 'gtceu:xylene',            eu: 259686, volt: 8192 }  // unchanged
+        { fluid: 'gtceu:xylene',            eu: 163840, volt: 8192 }
     ];
 
     const BATCH = 10;

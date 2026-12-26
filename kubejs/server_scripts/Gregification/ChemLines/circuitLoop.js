@@ -6,8 +6,13 @@
 //   - the part / smd / chipset / core / board / soc step recipes (generic walker)
 //   - the four circuit stages per family (processor, assembly, computer, mainframe) from global.circuitRecipes
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     const bouleTemp = 10800
+    const bouleArgon = 10000
+    const bouleGrowth = [
+        { suffix: '', circuit: 1, chances: [75, 60, 50], seeded: false, argon: 0 },
+        { suffix: '_seeded', circuit: 2, chances: [90, 80, 70], seeded: true, argon: 0 },
+        { suffix: '_seeded_argon', circuit: 3, chances: [100, 95, 90], seeded: true, argon: bouleArgon }
+    ]
     const $ResearchManager = Java.loadClass('com.gregtechceu.gtceu.utils.ResearchManager')
     const componentAssemblerType = GTRecipeTypes.get('component_assembler')
     if (componentAssemblerType) {
@@ -37,7 +42,7 @@ ServerEvents.recipes(allthemods => {
         pcb_factory: { items: 6, fluids: 3, outputs: 2 },
         cutter: { items: 1, fluids: 1 },
         laser_engraver: { items: 2, fluids: 1 },
-        crystal_growth_chamber: { items: 6, fluids: 3 }
+        crystal_growth_chamber: { items: 9, fluids: 4 }
     }
 
     const nsId = id => (id.indexOf(':') === -1 ? 'gtceu:' + id : id)
@@ -129,9 +134,53 @@ ServerEvents.recipes(allthemods => {
         r.duration(duration)
         r.EUt(eut)
         if (sterile) r.cleanroom(CleanroomType.STERILE_CLEANROOM)
-        if (type === 'crystal_growth_chamber') r.addData('ebf_temp', bouleTemp)
         if (extra) extra(r)
         return true
+    }
+
+    const addArgon = (fluids, amount) => {
+        if (amount <= 0) return fluids
+        let merged = false
+        const out = fluids.map(f => {
+            if (f.indexOf('#forge:argon ') !== 0) return f
+            merged = true
+            return '#forge:argon ' + (parseInt(f.split(' ')[1]) + amount)
+        })
+        if (!merged) out.push('#forge:argon ' + amount)
+        return out
+    }
+
+    const registerBoule = (recipeId, ins, outId, eut, duration) => {
+        const boule = nsId(outId)
+        const wafer = boule.replace(/_boule$/, '_wafer')
+        const missing = missingIds(ins.items).concat(missingIds([boule, wafer]))
+        if (missing.length > 0) {
+            console.error('[circuits] ' + recipeId + ' skipped: item does not exist: ' + missing.join(', '))
+            return 0
+        }
+        const lim = LIMITS.crystal_growth_chamber
+        let added = 0
+        bouleGrowth.forEach(g => {
+            const fluids = addArgon(ins.fluids, g.argon)
+            const itemCount = ins.items.length + (g.seeded ? 2 : 1)
+            if (itemCount > lim.items || fluids.length > lim.fluids) {
+                console.error('[circuits] ' + recipeId + g.suffix + ' skipped: too many inputs ' + itemCount + ' / ' + fluids.length)
+                return
+            }
+            const r = allthemods.recipes.gtceu.crystal_growth_chamber(recipeId + g.suffix)
+            r.itemInputs(ins.items)
+            if (g.seeded) r.chancedInput(wafer, 1000, 0)
+            if (fluids.length > 0) r.inputFluids(fluids)
+            r.circuit(g.circuit)
+            r.stage(g.chances[0], null, true, null)
+            r.stage(g.chances[1], null, true, null)
+            r.stage(g.chances[2], boule, true, null)
+            r.addData('ebf_temp', bouleTemp)
+            r.duration(duration / 5)
+            r.EUt(eut)
+            added++
+        })
+        return added
     }
 
     // ---------------------------------------------------------------- step recipes (parts, smds, chipsets, cores, boards, socs)
@@ -199,6 +248,10 @@ ServerEvents.recipes(allthemods => {
             const recipeId = 'gregification:circuits/' + step + '/' + idSafe(def.output.item)
             const ins = resolveComponents(def.components, recipeId, type !== 'pcb_factory')
             if (!ins) return
+            if (type === 'crystal_growth_chamber') {
+                stepCount += registerBoule(recipeId, ins, def.output.item, def.machine.eut, def.machine.duration)
+                return
+            }
             if (register(type, recipeId, ins, def.output.item, def.output.amount,
                 def.machine.eut, def.machine.duration, isSterile(def.machine))) stepCount++
         })

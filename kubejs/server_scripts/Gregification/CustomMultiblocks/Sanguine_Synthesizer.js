@@ -4,7 +4,6 @@
 const GTX = Java.loadClass('com.gtextras.api.GTX');
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     const BLOOD_ORB_TIERS = {
         1: 'bloodmagic:weakbloodorb',
         2: 'bloodmagic:apprenticebloodorb',
@@ -89,7 +88,8 @@ ServerEvents.recipes(allthemods => {
 
             if (inputItem) builder.itemInputs([inputItem]);
             if (recipe.inputFluid && recipe.inputFluid.fluid) {
-                builder.inputFluids(`${recipe.inputFluid.fluid} ${Math.round(recipe.inputFluid.amount || 1000)}`);
+                let inputFluid = recipe.inputFluid.fluid === 'bloodmagic:life_essence_fluid' ? '#forge:blood' : recipe.inputFluid.fluid;
+                builder.inputFluids(`${inputFluid} ${Math.round(recipe.inputFluid.amount || 1000)}`);
             }
             if (recipe.outputFluid && recipe.outputFluid.fluid) {
                 builder.outputFluids(`${recipe.outputFluid.fluid} ${Math.round(recipe.outputFluid.amount || 1000)}`);

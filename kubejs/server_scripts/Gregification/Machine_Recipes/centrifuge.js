@@ -3,7 +3,6 @@
 
 //search:centrifuge
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     allthemods.recipes.gtceu.centrifuge('terraria_dust')
         .itemInputs('#forge:dusts/sanguine_terraria')
         .itemOutputs('gtceu:terrasteel_dust')

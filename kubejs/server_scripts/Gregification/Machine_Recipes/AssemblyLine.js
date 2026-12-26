@@ -2,9 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
-
     const mekLong = 400;
     
     const addAssemblyLine = (output, inputs, fluids, duration, eu, researchItem, CWUt) => {
@@ -301,10 +298,10 @@ ServerEvents.recipes(allthemods => {
         [
             'gtceu:beryllium_singularity',
             '8x #forge:plates/potassium_calcium_orthosilicate',
-            '4x #forge:plates/rhenium_nickel_alloy',
+            '4x #forge:plates/rhenium',
             '4x #forge:plates/neptunium',
             '8x #forge:foils/actinium',
-            '4x #forge:rods/technetium'
+            '4x #forge:rods/osmiridium'
         ],
         [
             '#forge:sodium_potassium 1000'
