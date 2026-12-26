@@ -186,6 +186,45 @@ StartupEvents.registry('item', allthemods => {
         .displayName('Plutonic Quark')
         //.rarity('ie_masterwork')
 
+    allthemods.create('gtceu:electron')
+        .displayName('Electron')
+
+    allthemods.create('gtceu:positron')
+        .displayName('Positron')
+
+    allthemods.create('gtceu:muon')
+        .displayName('Muon')
+
+    allthemods.create('gtceu:tau')
+        .displayName('Tau')
+
+    allthemods.create('gtceu:photon')
+        .displayName('Photon')
+
+    allthemods.create('gtceu:gluon')
+        .displayName('Gluon')
+
+    allthemods.create('gtceu:w_boson')
+        .displayName('W Boson')
+
+    allthemods.create('gtceu:z_boson')
+        .displayName('Z Boson')
+
+    allthemods.create('gtceu:graviton')
+        .displayName('Graviton')
+
+    allthemods.create('gtceu:higgs_boson')
+        .displayName('Higgs Boson')
+
+    allthemods.create('gtceu:proton')
+        .displayName('Proton')
+
+    allthemods.create('gtceu:neutron')
+        .displayName('Neutron')
+
+    allthemods.create('gtceu:antiproton')
+        .displayName('Antiproton')
+
     allthemods.create('gtceu:bacteria_gene_sample')
         .displayName('Gene Sample (Bacteria)')
         //.texture('gendustry:item/gene_sample'); // reuse visual only - confirm real path

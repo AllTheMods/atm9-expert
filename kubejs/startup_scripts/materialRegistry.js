@@ -1822,8 +1822,6 @@ const materials = [
         //.unify({ dust: 'mekanism:pellet_antimatter' }), trying the new unification method
         .unify({ plate: true, block: true, gemFlawless: true, gemExquisite: true, gem: 'mekanism:pellet_antimatter' }),
 
-    new MaterialDef('positron').fluid().color(0x5FC8FF).iconSet('FLUID').noDecomp(),
-
     new MaterialDef('cosmic_matter').dust().ingot().fluid().element('cosmic').color(0x3b004f).iconSet('METALLIC'),
 
     new MaterialDef('thorium_doped_calcium_fluoride').dust().gem().fluid().color(0xFF8C00).iconSet('CERTUS').formula('Th:CaF2').noDecomp(),

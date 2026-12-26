@@ -141,6 +141,8 @@ ServerEvents.recipes(allthemods => {
         
         
 
+        seedTiers[name] = { tier: tKey, eu: t.eu, fluid: water.split(' ')[0] };
+
         // --- STEP 4: Register Recipe ---
         allthemods.recipes.gtceu.seed_fabricator(recipeId)
             .itemInputs(b, `4x ${t.item}`, ingredient)
@@ -421,32 +423,11 @@ ServerEvents.recipes(allthemods => {
     gregifySeed('blitz', 's', 4, Item.of('mysticalagriculture:soul_jar', '{Souls:6.0d,Type:"mysticalagriculture:blitz"}').weakNBT());
     gregifySeed('basalz', 's', 4, Item.of('mysticalagriculture:soul_jar', '{Souls:6.0d,Type:"mysticalagriculture:basalz"}').weakNBT());
 
-    allthemods.shaped('gtceu:small_bedrockium_dust',[
-        'AAA',
-        'AAA',
-        'AAA'
-    ],{
-            A: 'mysticalagriculture:bedrockium_essence'
-        }
-    ).id('gregification:seeds/bedrockium_dust');
+    allthemods.shapeless('gtceu:small_bedrockium_dust', ['mysticalagriculture:bedrockium_essence']).id('gregification:seeds/bedrockium_dust');
     
-    allthemods.shaped('gtceu:small_neutronium_dust',[
-        'AAA',
-        'AAA',
-        'AAA'
-    ],{
-            A: 'mysticalagriculture:neutronium_essence'
-        }
-    ).id('gregification:seeds/neutronium_dust');
+    allthemods.shapeless('gtceu:small_neutronium_dust', ['mysticalagriculture:neutronium_essence']).id('gregification:seeds/neutronium_dust');
 
-    allthemods.shaped('gtceu:small_infinity_dust',[
-        'AAA',
-        'AAA',
-        'AAA'
-    ],{
-            A: 'mysticalagriculture:infinity_essence'
-        }
-    ).id('gregification:seeds/infinity_dust');
+    allthemods.shapeless('gtceu:small_infinity_dust', ['mysticalagriculture:infinity_essence']).id('gregification:seeds/infinity_dust');
 
 });
 

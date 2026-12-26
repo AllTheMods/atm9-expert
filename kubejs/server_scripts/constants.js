@@ -5,6 +5,7 @@
 
 const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
 const COIL_TEMPS = global.COIL_TEMPS
+const seedTiers = {}
 
 const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1)
 
