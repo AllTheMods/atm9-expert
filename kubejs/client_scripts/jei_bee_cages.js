@@ -389,8 +389,22 @@ const cageParentLabel = id => {
     return '§f' + cageTitle(id)
 }
 
+const cagedBee = nbt => {
+    if (nbt == null || !nbt.contains('entity')) return ''
+    const entity = String(nbt.getString('entity'))
+    return entity == 'productivebees:configurable_bee' ? String(nbt.getString('type')) : entity
+}
+
+const cagedBeeName = bee => {
+    const id = bee.replace(/^.*:/, '')
+    const solitary = id.replace(/_bee$/, '')
+    if (extraCageBees[id]) return extraCageBees[id].name
+    if (id != solitary) return fixedCageBees[solitary] || cageTitle(id)
+    return cageNameOverrides[id] || (id == 'bee' ? 'Bee' : cageTitle(id) + ' Bee')
+}
+
 JEIEvents.subtypes(allthemods => {
-    allthemods.useNBT('productivebees:bee_cage')
+    allthemods.registerInterpreter('productivebees:bee_cage', item => cagedBee(item.nbt))
 })
 
 JEIEvents.addItems(allthemods => {
@@ -409,6 +423,9 @@ JEIEvents.addItems(allthemods => {
 ItemEvents.tooltip(event => {
     event.addAdvanced('productivebees:bee_cage', (item, advanced, text) => {
         const nbt = item.nbt
+        if (nbt != null && nbt.contains('entity') && !nbt.contains('name')) {
+            text.set(0, Text.of('Bee Cage (' + cagedBeeName(cagedBee(nbt)) + ')'))
+        }
         if (nbt == null || !nbt.contains('type')) return
         const id = String(nbt.getString('type')).replace('productivebees:', '')
         const extra = extraCageBees[id]

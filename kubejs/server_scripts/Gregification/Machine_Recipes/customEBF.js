@@ -5,23 +5,6 @@
 // priority: -1000
 //search:ebf
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-    const COIL_TEMPS = {
-        CUPRONICKEL: 1800,
-        KANTHAL: 2700,
-        NICHROME: 3600,
-        RTM: 4500,
-        HSS_G: 5400,
-        NAQUADAH: 7200,
-        TRINIUM: 9000,
-        TRITANIUM: 10800,
-        DRACONIUM: 11200,
-        DRACONIUM_AWAKENED: 12800,
-        ETRIUM: 13500,
-        INFINITY: 15000
-    };
-
-
     function nextTier(base) {
         let VA_JS = Array.from(GTValues.VA);
         let next = VA_JS[VA_JS.indexOf(base) + 1];
@@ -58,7 +41,6 @@ ServerEvents.recipes(allthemods => {
     addEBF(['2x #forge:dusts/curium_fluoride', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:curium_ingot', '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRITANIUM, 800, UV);    
     addEBF(['#forge:dusts/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
 
-    addEBF(['#forge:dusts/atm_star', '#forge:dusts/atm_trio'], '#forge:antimatter 16', 'allthetweaks:atm_star', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
     addEBF(['artifacts:everlasting_beef','bloodmagic:demonslate'], '#forge:meat 16000', 'artifacts:eternal_steak', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
     addEBF('#forge:dusts/draconium', '#forge:liquid_dragon_breath 2000', 'gtceu:hot_draconium_ingot', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);              
     addEBF('#forge:dusts/titanium_palladium_gold', '#forge:succinic_acid 1000', 'gtceu:hot_titanium_palladium_gold_ingot', null, COIL_TEMPS.HSS_G, 1200, IV);
@@ -219,28 +201,6 @@ ServerEvents.recipes(allthemods => {
         COIL_TEMPS.DRACONIUM,
         9000,
         ZPM
-    );
-
-    //sky steel
-    addEBF(
-        ['#forge:ingots/iron', 'ae2:sky_stone_block', 'ae2:charged_certus_quartz_crystal'],
-        'industrialforegoing:ether_gas 1000',
-        '2x megacells:sky_steel_ingot',
-        null,
-        3600,
-        400,
-        HV
-    );
-
-    //sky insulated resin
-    addEBF(
-        ['appflux:redstone_crystal', 'ae2:sky_stone_block', 'appflux:harden_insulating_resin'],
-        'minecraft:lava 1000',
-        '2x appflux:sky_harden_insulating_resin',
-        null,
-        3600,
-        400,
-        HV
     );
 
     addEBF(['#forge:dusts/semi_stable_clathrate', 'evilcraft:vengeance_essence'],

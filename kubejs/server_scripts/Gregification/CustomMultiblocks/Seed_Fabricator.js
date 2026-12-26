@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     // MACHINE CONTROLLER
     allthemods.recipes.gtceu.assembler(`gregification:seed_fabricator`)
         .itemInputs([
@@ -58,7 +57,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: /allthemods:mysticalagriculture\/.*_seeds\/infusion/ });
     allthemods.remove({ id: /^mysticalagriculture:.*_seeds_infusion$/ });
 
-    const gregifySeed = (name, bKey, tKey, catalyst) => {
+    const gregifySeed = (name, bKey, tKey, catalyst, amount) => {
         let t = TIER[tKey];
         let b = BASE[bKey];
         let seedItem = `mysticalagriculture:${name}_seeds`;
@@ -66,6 +65,7 @@ ServerEvents.recipes(allthemods => {
 
         let ingredient;
         let usedCompressed = false;
+        let catalystCount = amount || 4;
         let itemsToCheck = [];
 
         // --- STEP 1: Normalize Input into a List of IDs ---
@@ -98,10 +98,10 @@ ServerEvents.recipes(allthemods => {
         if (!usedCompressed) {
             if (typeof catalyst === 'string') {
                 // Handle Tag string vs Item String
-                ingredient = catalyst.startsWith('#') ? Ingredient.of(catalyst).withCount(4) : Item.of(catalyst, 4);
+                ingredient = catalyst.startsWith('#') ? Ingredient.of(catalyst).withCount(catalystCount) : Item.of(catalyst, catalystCount);
             } else {
                 // Handle Item Object
-                ingredient = catalyst.withCount(4);
+                ingredient = catalyst.withCount(catalystCount);
             }
         }
         //let water = Fluid.of(`gtceu:water_stage_1`, tKey * 1000);\
@@ -292,6 +292,112 @@ ServerEvents.recipes(allthemods => {
 
     // Tier 9
     gregifySeed('infinity', 'r', 9, '#forge:storage_blocks/infinity');
+
+    // --- Bee Seeds ---
+    gregifySeed('arsenic', 'r', 2, '#forge:dusts/arsenic', 36);
+    gregifySeed('cadmium', 'r', 2, '#forge:storage_blocks/cadmium');
+    gregifySeed('calcium', 'r', 2, '#forge:dusts/calcium', 36);
+    gregifySeed('chlorine', 'r', 2, 'gtceu:chlorine_bucket', 9);
+    gregifySeed('chromium', 'r', 2, '#forge:storage_blocks/chromium');
+    gregifySeed('fluorine', 'r', 2, 'gtceu:fluorine_bucket', 9);
+    gregifySeed('gallium', 'r', 2, '#forge:storage_blocks/gallium');
+    gregifySeed('helium', 'r', 2, 'gtceu:helium_bucket', 9);
+    gregifySeed('hydrogen', 'r', 2, 'gtceu:hydrogen_bucket', 9);
+    gregifySeed('magnesium', 'r', 2, '#forge:dusts/magnesium', 36);
+    gregifySeed('manganese', 'r', 2, '#forge:storage_blocks/manganese');
+    gregifySeed('nitrogen', 'r', 2, 'gtceu:nitrogen_bucket', 9);
+    gregifySeed('oxygen', 'r', 2, 'gtceu:oxygen_bucket', 9);
+    gregifySeed('phosphorus', 'r', 2, '#forge:dusts/phosphorus', 36);
+    gregifySeed('potassium', 'r', 2, '#forge:dusts/potassium', 36);
+    gregifySeed('sodium', 'r', 2, '#forge:dusts/sodium', 36);
+    gregifySeed('tantalum', 'r', 2, '#forge:storage_blocks/tantalum');
+    gregifySeed('vanadium', 'r', 2, '#forge:storage_blocks/vanadium');
+
+    gregifySeed('antimony', 'r', 3, '#forge:storage_blocks/antimony');
+    gregifySeed('beryllium', 'r', 3, '#forge:storage_blocks/beryllium');
+    gregifySeed('boron', 'r', 3, '#forge:dusts/boron', 36);
+    gregifySeed('bromine', 'r', 3, 'gtceu:bromine_bucket', 9);
+    gregifySeed('cerium', 'r', 3, '#forge:dusts/cerium', 36);
+    gregifySeed('iodine', 'r', 3, '#forge:dusts/iodine', 36);
+    gregifySeed('krypton', 'r', 3, 'gtceu:krypton_bucket', 9);
+    gregifySeed('lithium', 'r', 3, '#forge:dusts/lithium', 36);
+    gregifySeed('mercury', 'r', 3, 'gtceu:mercury_bucket', 9);
+    gregifySeed('neon', 'r', 3, 'gtceu:neon_bucket', 9);
+    gregifySeed('plutonium', 'r', 3, '#forge:storage_blocks/plutonium');
+    gregifySeed('radon', 'r', 3, 'gtceu:radon_bucket', 9);
+    gregifySeed('samarium', 'r', 3, '#forge:storage_blocks/samarium');
+    gregifySeed('xenon', 'r', 3, 'gtceu:xenon_bucket', 9);
+    gregifySeed('zirconium', 'r', 3, '#forge:storage_blocks/zirconium');
+
+    gregifySeed('argon', 'r', 4, 'gtceu:argon_bucket', 9);
+    gregifySeed('barium', 'r', 4, '#forge:dusts/barium', 36);
+    gregifySeed('hafnium', 'r', 4, '#forge:storage_blocks/hafnium');
+    gregifySeed('indium', 'r', 4, '#forge:storage_blocks/indium');
+    gregifySeed('radium', 'r', 4, '#forge:storage_blocks/radium');
+    gregifySeed('selenium', 'r', 4, '#forge:storage_blocks/selenium');
+    gregifySeed('thorium', 'r', 4, '#forge:storage_blocks/thorium');
+
+    gregifySeed('astatine', 'r', 5, '#forge:storage_blocks/astatine');
+    gregifySeed('cesium', 'r', 5, '#forge:dusts/caesium', 36);
+    gregifySeed('germanium', 'r', 5, '#forge:storage_blocks/germanium');
+    gregifySeed('niobium', 'r', 5, '#forge:storage_blocks/niobium');
+    gregifySeed('protactinium', 'r', 5, '#forge:storage_blocks/protactinium');
+    gregifySeed('rhenium', 'r', 5, '#forge:storage_blocks/rhenium');
+    gregifySeed('rhodium', 'r', 5, '#forge:storage_blocks/rhodium');
+    gregifySeed('rubidium', 'r', 5, '#forge:storage_blocks/rubidium');
+    gregifySeed('ruthenium', 'r', 5, '#forge:storage_blocks/ruthenium');
+    gregifySeed('scandium', 'r', 5, '#forge:storage_blocks/scandium');
+    gregifySeed('strontium', 'r', 5, '#forge:storage_blocks/strontium');
+    gregifySeed('tellurium', 'r', 5, '#forge:storage_blocks/tellurium');
+    gregifySeed('thallium', 'r', 5, '#forge:storage_blocks/thallium');
+
+    gregifySeed('americium', 'r', 6, '#forge:storage_blocks/americium');
+    gregifySeed('californium', 'r', 6, '#forge:storage_blocks/californium');
+    gregifySeed('darmstadtium', 'r', 6, '#forge:storage_blocks/darmstadtium');
+    gregifySeed('dysprosium', 'r', 6, '#forge:storage_blocks/dysprosium');
+    gregifySeed('europium', 'r', 6, '#forge:storage_blocks/europium');
+    gregifySeed('francium', 'r', 6, '#forge:storage_blocks/francium');
+    gregifySeed('gadolinium', 'r', 6, '#forge:storage_blocks/gadolinium');
+    gregifySeed('lanthanum', 'r', 6, '#forge:dusts/lanthanum', 36);
+    gregifySeed('lutetium', 'r', 6, '#forge:dusts/lutetium', 36);
+    gregifySeed('polonium', 'r', 6, '#forge:storage_blocks/polonium');
+    gregifySeed('praseodymium', 'r', 6, '#forge:storage_blocks/praseodymium');
+    gregifySeed('promethium', 'r', 6, '#forge:dusts/promethium', 36);
+    gregifySeed('terbium', 'r', 6, '#forge:storage_blocks/terbium');
+    gregifySeed('yttrium', 'r', 6, '#forge:storage_blocks/yttrium');
+
+    gregifySeed('actinium', 'r', 7, '#forge:storage_blocks/actinium');
+    gregifySeed('adamantium', 'r', 7, '#forge:storage_blocks/adamantium');
+    gregifySeed('berkelium', 'r', 7, '#forge:storage_blocks/berkelium');
+    gregifySeed('curium', 'r', 7, '#forge:storage_blocks/curium');
+    gregifySeed('erbium', 'r', 7, '#forge:storage_blocks/erbium');
+    gregifySeed('holmium', 'r', 7, '#forge:storage_blocks/holmium');
+    gregifySeed('neptunium', 'r', 7, '#forge:storage_blocks/neptunium');
+    gregifySeed('technetium', 'r', 7, '#forge:storage_blocks/technetium');
+    gregifySeed('thulium', 'r', 7, '#forge:storage_blocks/thulium');
+    gregifySeed('ytterbium', 'r', 7, '#forge:storage_blocks/ytterbium');
+
+    gregifySeed('bohrium', 'r', 8, '#forge:storage_blocks/bohrium');
+    gregifySeed('dubnium', 'r', 8, '#forge:storage_blocks/dubnium');
+    gregifySeed('einsteinium', 'r', 8, '#forge:storage_blocks/einsteinium');
+    gregifySeed('fermium', 'r', 8, 'gtceu:fermium_bucket', 9);
+    gregifySeed('hassium', 'r', 8, '#forge:storage_blocks/hassium');
+    gregifySeed('lawrencium', 'r', 8, '#forge:storage_blocks/lawrencium');
+    gregifySeed('meitnerium', 'r', 8, '#forge:storage_blocks/meitnerium');
+    gregifySeed('mendelevium', 'r', 8, '#forge:storage_blocks/mendelevium');
+    gregifySeed('nobelium', 'r', 8, '#forge:storage_blocks/nobelium');
+    gregifySeed('oganesson', 'r', 8, 'gtceu:oganesson_bucket', 9);
+    gregifySeed('roentgenium', 'r', 8, '#forge:storage_blocks/roentgenium');
+    gregifySeed('rutherfordium', 'r', 8, '#forge:storage_blocks/rutherfordium');
+    gregifySeed('seaborgium', 'r', 8, '#forge:storage_blocks/seaborgium');
+    gregifySeed('tennessine', 'r', 8, 'gtceu:tennessine_bucket', 9);
+
+    gregifySeed('copernicium', 'r', 9, 'gtceu:copernicium_bucket', 9);
+    gregifySeed('etrium', 'r', 9, 'ad_astra:etrium_block');
+    gregifySeed('flerovium', 'r', 9, '#forge:storage_blocks/flerovium');
+    gregifySeed('livermorium', 'r', 9, 'gtceu:livermorium_bucket', 9);
+    gregifySeed('moscovium', 'r', 9, 'gtceu:moscovium_bucket', 9);
+    gregifySeed('nihonium', 'r', 9, 'gtceu:nihonium_bucket', 9);
 
     // --- Mob Seeds ---    
     gregifySeed('chicken', 's', 2, Item.of('mysticalagriculture:soul_jar', '{Souls:8.0d,Type:"mysticalagriculture:chicken"}').weakNBT());

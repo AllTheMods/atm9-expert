@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gtceu:block/casings/tungsten_steel_basin_lining/tungsten_steel_basin_lining"
+  }
+}

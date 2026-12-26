@@ -210,10 +210,10 @@ const ORES = [
     { n: 'telluride', fam: 'p_venus_tellurium', t: 7, dim: 'venus', lens: 0, y: [50, 63], miner: 'marid' },
     { n: 'laurite', fam: 'p_venus_ruthenium', t: 7, dim: 'venus', lens: 1, y: [23, 37], miner: 'marid' },
     { n: 'calorite', fam: 'p_venus_ruthenium', t: 7, dim: 'venus', lens: 2, y: [20, 101], miner: 'marid', ore: 'ad_astra:venus_calorite_ore', raw: 'ad_astra:raw_calorite' },
+    { n: 'argyrodite', fam: 'p_venus_germanium', t: 7, dim: 'venus', lens: 3, y: [83, 96], miner: 'marid' },
+    { n: 'germanite', fam: 'p_venus_germanium', t: 7, dim: 'venus', lens: 3, y: [64, 78], miner: 'marid' },
+    { n: 'renierite', fam: 'p_venus_germanium', t: 7, dim: 'venus', lens: 3, y: [37, 51], miner: 'marid' },
     // ---- glacio ----
-    { n: 'argyrodite', fam: 'p_venus_germanium', t: 8, dim: 'glacio', lens: 0, y: [83, 96], miner: 'eldritch' },
-    { n: 'germanite', fam: 'p_venus_germanium', t: 8, dim: 'glacio', lens: 0, y: [64, 78], miner: 'eldritch' },
-    { n: 'renierite', fam: 'p_venus_germanium', t: 8, dim: 'glacio', lens: 0, y: [37, 51], miner: 'eldritch' },
     { n: 'rhodizite', fam: 'p_glacio_3', t: 8, dim: 'glacio', lens: 1, y: [23, 37], miner: 'eldritch' },
     { n: 'rubicline', fam: 'p_glacio_3', t: 8, dim: 'glacio', lens: 1, y: [45, 58], miner: 'eldritch' },
     { n: 'chaotic', fam: 'p_glacio_2', t: 8, dim: 'glacio', lens: 2, y: [34, 48], miner: 'otherworld' },
@@ -333,6 +333,7 @@ ServerEvents.recipes(allthemods => {
         { n: 'destructive_will', item: 'bloodmagic:destructivecrystal', miner: 'otherworld', mw: 40 },
         { n: 'steadfast_will', item: 'bloodmagic:steadfastcrystal', miner: 'otherworld', mw: 40 },
         { n: 'vengeful_will', item: 'bloodmagic:vengefulcrystal', miner: 'otherworld', mw: 40 },
+        { n: 'cognizant_dust', item: 'mysticalagriculture:cognizant_dust', miner: 'otherworld', mw: 10 },
         { n: 'tachyon', item: 'gtceu:tachyon', miner: 'otherworld', mw: 1 }
     ];
 

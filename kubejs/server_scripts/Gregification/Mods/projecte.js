@@ -2,13 +2,12 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     allthemods.recipes.gtceu.assembler('gregification:condenser_mk1')
         .itemInputs('gtceu:iv_machine_hull', '4x minecraft:obsidian', '4x #forge:double_plates/stabilized_clathrate', 'projecte:alchemical_chest','8x #forge:plates/enderium', 'gtceu:iv_field_generator')
         .inputFluids('#forge:polytetrafluoroethylene 576')
         .itemOutputs('projecte:condenser_mk1')
         .duration(1800)
-        .EUt(HV);
+        .EUt(EV);
 
     allthemods.recipes.gtceu.assembler('gregification:condenser_mk2')
         .itemInputs('projecte:condenser_mk1', '4x #forge:plates/dark_matter', 'gtceu:uv_field_generator')
@@ -59,6 +58,10 @@ ServerEvents.recipes(allthemods => {
             .duration(300)
             .EUt(HV);
     });
+
+    allthemods.shapeless('projecte:transmutation_table', ['projecte:transmutation_tablet']).id('gregification:transmutation_tablet_to_table');
+
+    allthemods.shapeless('projecte:transmutation_tablet', ['projecte:transmutation_table']).id('gregification:transmutation_table_to_tablet');
 });
 
 

@@ -1,6 +1,5 @@
 {
-  "animation": {
-    "frametime": 2,
-    "interpolate": false
+  "ldlib": {
+    "connection": "gtceu:block/casings/star_internal_casing/star_internal_casing_ctm"
   }
 }

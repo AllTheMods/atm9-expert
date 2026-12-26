@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const alginateDuration = 600;
     const alginateFinalDuration = 900;
 
@@ -19,6 +18,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('minecraft:water 16000')
         .itemOutputs('8x gtceu:cellulose_pulp_dust')
         .outputFluids('gtceu:crude_alginate_liquor 8000')
+        .circuit(9)
         .duration(alginateDuration)
         .EUt(EV);
 

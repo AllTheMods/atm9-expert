@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const beeNomad = 'productivebees:spawn_egg_nomad_bee'
 	const beeHematophagous = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:hematophagous"}}').strongNBT();
     const beeRegenerative = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:regenerative"}}').strongNBT();	

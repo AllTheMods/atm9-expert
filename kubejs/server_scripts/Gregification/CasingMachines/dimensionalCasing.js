@@ -11,7 +11,6 @@ const quarryCards = [
 ]
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const addAssembler = (itemsIn, fluidIn, itemsOut, eu, duration, program) => {
         const outputID = itemsOut.replace(/[^a-z0-9]/gi, '_');
         let recipe = allthemods.recipes.gtceu.assembler(`allthemods:assembler/${outputID}`)

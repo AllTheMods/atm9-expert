@@ -15,11 +15,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         .rotationState(RotationState.NON_Y_AXIS)
         .recipeType('pcb_factory')
         .appearanceBlock(() => Block.getBlock('gtceu:galalith_panel_casing'))
-        .recipeModifiers([GTRecipeModifiers.OC_PERFECT])
-        .tooltips(
-            Component.literal('§7A full factory floor for printed circuit boards.'),
-            Component.literal('§7Overclocks perfectly: each tier is four times faster for four times the power.')
-        )
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT])
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('SSSSSSSSS', 'FWWWWWWWF', 'FWWWWWWWF', 'FWWGGGWWF', 'FWWGGGWWF', 'FWWGGGWWF', 'FWWWWWWWF', 'FWWWWWWWF', 'FFFFFFFFF')
             .aisle('SSSSSSSSS', 'W########', 'W########', 'G########', 'G########', 'G########', 'W########', 'W########', 'FWWWW###F')
@@ -44,9 +40,10 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('H', Predicates.blocks('immersiveengineering:steel_scaffolding_standard'))
             .where('T', Predicates.blocks('immersiveengineering:steel_scaffolding_grate_top'))
             .where('P', Predicates.blocks('immersiveengineering:fluid_pipe'))
-            .where('W', Predicates.blocks('gtceu:galalith_panel_casing').setMinGlobalLimited(146)
+            .where('W', Predicates.blocks('gtceu:galalith_panel_casing').setMinGlobalLimited(145)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
-                .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1)))
+                .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
+                .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1)))
             .build())
         .workableCasingModel(
             'gtceu:block/casings/galalith_panel_casing/galalith_panel_casing',

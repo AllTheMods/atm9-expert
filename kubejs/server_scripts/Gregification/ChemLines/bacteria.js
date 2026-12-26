@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const LUV = LuV; // matches your getVoltage() LuV tier
     const DUR = 200;
 /*
@@ -307,7 +306,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:water_stage_4 50', '#forge:slime_waste_water 15950')
         .outputFluids('gtceu:water_stage_5 2000')
         .duration(200)
-        .EUt(IV);
+        .EUt(ZPM);
 
     allthemods.recipes.gtceu.large_chemical_reactor(`gregification:bacteria/bacterial_cake_mana`)
         .itemInputs('minecraft:cake', colonyIn('Rhodoferax'))

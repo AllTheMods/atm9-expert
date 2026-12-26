@@ -4,8 +4,6 @@
 //search:forestry
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     allthemods.shaped('gendustry:mutatron', ['RHP', 'WSR', 'RUP'], {
         R: 'gendustry:receptacle',
         H: 'gendustry:genetics_processor',

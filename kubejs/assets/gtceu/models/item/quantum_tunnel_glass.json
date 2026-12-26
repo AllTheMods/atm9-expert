@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gtceu:block/casings/quantum_tunnel_glass/quantum_tunnel_glass_item"
+  }
+}

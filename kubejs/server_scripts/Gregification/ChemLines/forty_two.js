@@ -14,8 +14,6 @@ ServerEvents.tags('item', allthemods => {
 })
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const digitalGeneratorDuration = 600
     const digitalGeneratorEut = UXV
 

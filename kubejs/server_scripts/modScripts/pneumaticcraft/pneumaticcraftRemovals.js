@@ -175,6 +175,7 @@ ServerEvents.recipes(allthemods => {
         'pneumaticcraft:reinforced_chest',
         'pneumaticcraft:reinforced_chest_kit',
         'pneumaticcraft:reinforced_stone',
+        'pneumaticcraft:safety_tube_module',
         'pneumaticcraft:scuba_upgrade',
         'pneumaticcraft:search_upgrade',
         'pneumaticcraft:security_station',

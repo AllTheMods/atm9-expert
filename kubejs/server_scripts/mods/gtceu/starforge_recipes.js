@@ -1,7 +1,6 @@
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9.
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
-const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
 ServerEvents.recipes(allthemods => {
     function starForge(id, duration, eu, output, item, fluid) {
 		allthemods.recipes.gtceu.star_forge(id)
@@ -123,30 +122,6 @@ ServerEvents.recipes(allthemods => {
 	})
 
 
-	// Other Star Forge Recipes
-	allthemods.recipes.gtceu.star_forge('atm_star')
-		.itemInputs(
-			[
-				'28x allthemodium:unobtainium_allthemodium_alloy_block',
-				Item.of('allthemodium:unobtainium_vibranium_alloy_block', "{HideFlags:1,display:{Name:'[{\"translate\":\"item.atm9e.awakened_unobtainium_vibranium_alloy_block\",\"italic\":false}]'}}").enchant('minecraft:unbreaking', 1).strongNBT(),
-				Item.of('allthemodium:unobtainium_vibranium_alloy_block', "{HideFlags:1,display:{Name:'[{\"translate\":\"item.atm9e.awakened_unobtainium_vibranium_alloy_block\",\"italic\":false}]'}}").enchant('minecraft:unbreaking', 1).strongNBT(),
-				'allthetweaks:oblivion_shard',
-				'allthetweaks:dragon_soul',
-				'allthetweaks:withers_compass',
-				'allthetweaks:pulsating_black_hole',
-				'allthetweaks:nexium_emitter',
-				'allthetweaks:patrick_star',
-				'allthetweaks:dimensional_seed',
-				'allthetweaks:philosophers_fuel',
-				'allthetweaks:improbable_probability_device',
-				'mysticalagradditions:creative_essence'				
-			])
-		.inputFluids(Fluid.of('gtceu:nether_star', 1574640))
-		.itemOutputs('allthetweaks:atm_star')
-		.chancedOutput(Item.of('allthetweaks:atm_star'), 20, 20)
-		.duration(432000)
-		.EUt(ULV)
-	
 	/*allthemods.recipes.gtceu.star_forge('atm_star_from_shards')
 		.itemInputs(
 			[

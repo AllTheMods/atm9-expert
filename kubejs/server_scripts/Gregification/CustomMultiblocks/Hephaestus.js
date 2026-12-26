@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const hephaestus = (inputs, fluids, outputs, duration, eu, nonConsumables, customID, program) => {
 
         let id
@@ -177,7 +176,7 @@ ServerEvents.recipes(allthemods => {
         ],
         ['forbidden_arcanus:dark_nether_star'],
         600,
-        IV,
+        ZPM,
         null,
         'gregification:hephaestus_forge/dark_nether_star'
     )
@@ -202,7 +201,7 @@ ServerEvents.recipes(allthemods => {
         ],
         "allthetweaks:oblivion_shard",
         4800,
-        LuV,
+        ZPM,
         null
     )
 

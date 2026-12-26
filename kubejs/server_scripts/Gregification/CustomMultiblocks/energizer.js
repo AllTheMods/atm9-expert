@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const beeRedstone = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:redstone"}}').strongNBT();
     const beeSpirited = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:spirited_crystal"}}').strongNBT();
     const beeBlazingCrystal = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:blazing_crystal"}}').strongNBT();
@@ -338,7 +337,7 @@ ServerEvents.recipes(allthemods => {
 
     const capacitors = [
         {tier: 'basic', eu: LV, voltage: 'lv', mat: '#forge:plates/steel', capacitor: ''}, 
-        {tier: 'hardened', eu: MV, voltage: 'mv', mat: '#forge:plates/energized_steel', capacitor: ''}, 
+        {tier: 'hardened', eu: HV, voltage: 'hv', mat: '#forge:plates/energized_steel', capacitor: ''}, 
         {tier: 'blazing', eu: HV, voltage: 'hv', mat: '#forge:plates/blazing_crystal', capacitor: 'smd_'}, 
         {tier: 'niotic', eu: EV, voltage: 'ev', mat: '#forge:plates/niotic_crystal', capacitor: 'smd_'}, 
         {tier: 'spirited', eu: IV, voltage: 'iv', mat: '#forge:plates/spirited_crystal', capacitor: 'advanced_smd_'}, 

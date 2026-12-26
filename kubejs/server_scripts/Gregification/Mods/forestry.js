@@ -3,7 +3,6 @@
 
 //search:forestry
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     function ing(s) {
         return s.charAt(0) === '#' ? { tag: s.substring(1) } : { item: s }
     }
@@ -397,19 +396,18 @@ ServerEvents.recipes(allthemods => {
 
     //peat generator recipes
     const peatDuration = 720;
-    const peatEut = LV;
     const bituminousDuration = 2880;
-    const bituminousEut = LV;
+    const peatGeneratorFe = 2048;
 
     allthemods.recipes.gtceu.peat_generator('gregification:peat_generator/peat')
         .itemInputs('forestry:peat')
         .duration(peatDuration)
-        .EUt(-peatEut);
+        .outputFE(peatGeneratorFe);
 
     allthemods.recipes.gtceu.peat_generator('gregification:peat_generator/bituminous_peat')
         .itemInputs('forestry:bituminous_peat')
         .duration(bituminousDuration)
-        .EUt(-bituminousEut);
+        .outputFE(peatGeneratorFe);
 
     allthemods.recipes.gtceu.mixer('gregification:bacteria/contaminated_bacteria_fluid')
         .itemInputs('8x gtceu:bio_chaff', '4x #forge:dusts/meat')
@@ -660,6 +658,21 @@ ServerEvents.recipes(allthemods => {
         pattern: [' J ', '###', 'WPW'],
         key: { '#': '#minecraft:planks', J: 'forestry:royal_jelly', P: 'forestry:pollen_cluster_normal', W: 'forestry:beeswax' }
     }, 'productivebees:honey 500', ['forestry:scented_paneling'], null, 50, 'carpenter/scented_paneling_productive_honey');
+
+    const provingDuration = 600
+    const provingEut = ZPM
+
+    allthemods.recipes.gtceu.industrial_apiary('gregification:industrial_apiary/proven_frame')
+        .notConsumable({ type: 'gtceu:forestry_individual', species: 'forestry:bee_industrious', stage: 'queen' })
+        .notConsumable({ type: 'gtceu:forestry_individual', species: 'forestry:bee_imperial', stage: 'queen' })
+        .notConsumable({ type: 'gtceu:forestry_individual', species: 'forestry:bee_heroic', stage: 'queen' })
+        .itemInputs('forestry:frame_impregnated', '4x forestry:royal_jelly', '4x forestry:pollen_cluster_normal')
+        .inputFluids('#forge:honey 4000')
+        .stage(80, null, false, 'forestry:frame_untreated')
+        .stage(65, null, false, 'forestry:frame_impregnated')
+        .stage(50, 'forestry:frame_proven', false, 'forestry:frame_impregnated')
+        .duration(provingDuration)
+        .EUt(provingEut)
 
 })
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

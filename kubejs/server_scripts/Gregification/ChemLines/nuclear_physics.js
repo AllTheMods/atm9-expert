@@ -2,23 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA;
-
-    const COIL_TEMPS = {
-        CUPRONICKEL: 1800,
-        KANTHAL: 2700,
-        NICHROME: 3600,
-        RTM: 4500,
-        HSS_G: 5400,
-        NAQUADAH: 7200,
-        TRINIUM: 9000,
-        TRITANIUM: 10800,
-        DRACONIUM: 11200,
-        DRACONIUM_AWAKENED: 12800,
-        ETRIUM: 13500,
-        INFINITY: 15000
-    };
-
     const chainA = IV;
     const chainB = LuV;
     const chainC = ZPM;
@@ -84,7 +67,7 @@ ServerEvents.recipes(allthemods => {
             .inputFluids('#forge:hop_graphite 1000')
             .itemOutputs(`gtceu:thorium_${cell.size}`)
             .duration(120)
-            .EUt(IV);
+            .EUt(LuV);
     });
 
     [{ size: 'single', n: 1 }, { size: 'double', n: 2 }, { size: 'quad', n: 4 }].forEach(cell => {

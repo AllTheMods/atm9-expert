@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
     const magicGems = ['mana_essence', 'source']
     const magicWheelChanceFlawless = 1000;
     const magicWheelChanceExquisite = 2000;
@@ -57,12 +55,16 @@ ServerEvents.recipes(allthemods => {
             .EUt(elementalEnergyPowerfulShard);        
     });   
     
-    allthemods.recipes.gtceu.crystal_growth_chamber('chaos_frag_polishing')
+    const chaosDuration = 400;
+
+    allthemods.recipes.gtceu.crystal_growth_chamber('gregification:crystal_growth/chaos_fragment_fed')
         .itemInputs('draconicevolution:small_chaos_frag')
-        .inputFluids('#forge:sterilized_growth_medium 100')
-        .itemOutputs('draconicevolution:medium_chaos_frag')
-        .duration(750)
+        .inputFluids('#forge:sterilized_growth_medium 100', '#forge:liquid_chaos 250')
+        .circuit(2)
+        .stage(80, null, false, 'draconicevolution:small_chaos_frag')
+        .stage(60, 'draconicevolution:large_chaos_frag', false, 'draconicevolution:medium_chaos_frag')
         .addData('ebf_temp', 7200)
+        .duration(chaosDuration)
         .EUt(LuV);
     
     allthemods.recipes.gtceu.crystal_growth_chamber('gaia_growth')
@@ -72,31 +74,6 @@ ServerEvents.recipes(allthemods => {
         .duration(750)
         .addData('ebf_temp', 7200)
         .EUt(LuV);
-
-    //budding
-    allthemods.recipes.gtceu.gem_polisher('ae2_damaged_to_chipped')
-        .itemInputs('ae2:damaged_budding_quartz')
-        .chancedInput('gtceu:polishing_wheel', 1000, 0)
-        .inputFluids('#forge:water_stage_1 288')
-        .itemOutputs('ae2:chipped_budding_quartz')
-        .duration(150)
-        .EUt(EV);
-    
-    allthemods.recipes.gtceu.gem_polisher('ae2_chipped_to_flawed')
-        .itemInputs('ae2:chipped_budding_quartz')
-        .chancedInput('gtceu:polishing_wheel', 1000, 0)
-        .inputFluids('#forge:water_stage_2 288')
-        .itemOutputs('ae2:flawed_budding_quartz')
-        .duration(200)
-        .EUt(EV);
-
-    allthemods.recipes.gtceu.gem_polisher('ae2_flawed_to_flawless')
-        .itemInputs('ae2:flawed_budding_quartz')
-        .chancedInput('gtceu:polishing_wheel', 1000, 0)
-        .inputFluids('#forge:water_stage_3 288')
-        .itemOutputs('ae2:flawless_budding_quartz')
-        .duration(250)
-        .EUt(EV);
 
     const amberFlawlessWheelChance = 1000;
     const amberFlawlessWater = 144;

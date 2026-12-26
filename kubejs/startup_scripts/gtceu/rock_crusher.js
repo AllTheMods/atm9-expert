@@ -13,13 +13,6 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         .recipeType('rock_crusher')
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK])
-        .tooltips(
-            Component.literal('§7Hopper-fed rock crusher: stone goes in the top, the crushing wheels grind it, the output falls to the base hatches.'),
-            Component.literal('§7Put the block you want in the ULV input bus. It is never consumed.'),
-            Component.literal('§7Needs a ULV Input Bus and two ULV Input Hatches, one for each fluid.'),
-            Component.literal('§7Fluids that sit in the hatches are not consumed either.'),
-            Component.literal('§7Needs one Muffler Hatch at the top of the back.')
-        )
         .pattern(definition => FactoryBlockPattern.start()
             .aisle(' CCCCCCCCC ', ' CCCCCCCCC ', ' CCCCCCCCC ', ' CCCCCCCCC ', ' F       F ', ' F       F ', ' FCCCCCCCF ', ' FCGGGGGCF ', ' FCGGGGGCF ', ' FCCCOCCCF ', ' FFFFFFFFF ')
             .aisle(' CCCCCCCCC ', ' C#######C ', ' C##B#B##C ', ' CCCCCCCCC ', '           ', '  CCCCCCC  ', ' C#######C ', ' C#######C ', ' C#######C ', ' C#######C ', ' F       F ')

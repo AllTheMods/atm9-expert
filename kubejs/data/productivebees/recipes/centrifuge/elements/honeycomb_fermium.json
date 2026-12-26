@@ -16,16 +16,29 @@
       }
     },
     {
-      "fluid": {
-        "fluid": "gtceu:fermium"
+      "item": {
+        "tag": "forge:tiny_dusts/fermium"
       },
-      "amount": 10
+      "chance": 10
+    },
+    {
+      "fluid": {
+        "fluid": "productivebees:honey"
+      },
+      "amount": 50
     }
   ],
   "conditions": [
     {
       "type": "forge:mod_loaded",
       "modid": "gtceu"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:tiny_dusts/fermium"
+      }
     }
   ]
 }

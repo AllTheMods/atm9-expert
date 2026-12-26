@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const addAssembler = (itemsIn, fluidIn, itemsOut, eu, duration, program) => {
         
         const outputID = itemsOut.replace(/[^a-z0-9]/gi, '_');
@@ -19,6 +18,18 @@ ServerEvents.recipes(allthemods => {
             recipe.circuit(program)
         }
     };
+
+    allthemods.recipes.gtceu.assembler('gregification:industrialforegoing/mob_imprisonment_tool')
+        .itemInputs([
+            'gtceu:ev_field_generator',
+            '4x #forge:plates/polytetrafluoroethylene',
+            '2x #forge:plates/soularium',
+            'minecraft:ghast_tear'
+        ])
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('industrialforegoing:mob_imprisonment_tool')
+        .duration(200)
+        .EUt(EV);
 
     // 1. Industrial Dissolution Chamber (HV Tier - Stainless Steel)    
     addAssembler(

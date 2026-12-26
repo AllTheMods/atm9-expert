@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const addCutter = (itemsIn, itemsOut, eu, duration, offset, customFluid, cleanRoom) => {
         // 1. Clean the ID: remove quantity, namespace, and illegal chars
         const cleanName = String(itemsOut)
@@ -50,9 +49,9 @@ ServerEvents.recipes(allthemods => {
     };
 
     addCutter('gtceu:cubic_zirconia_boule', '64x gtceu:cubic_zirconia_wafer', IV, 3200, 800, null, CleanroomType.CLEANROOM)
-    addCutter('gtceu:bismuth_telluride_boule', '96x gtceu:bismuth_telluride_wafer', IV, 4800, 1200, null, CleanroomType.CLEANROOM)
+    addCutter('gtceu:bismuth_telluride_boule', ['64x gtceu:bismuth_telluride_wafer', '32x gtceu:bismuth_telluride_wafer'], IV, 4800, 1200, null, CleanroomType.CLEANROOM)
 
-    addCutter('gtceu:empowered_boule', '128x gtceu:empowered_wafer', ZPM, 6000, 1500, null, CleanroomType.STERILE_CLEANROOM)
+    addCutter('gtceu:empowered_boule', ['64x gtceu:empowered_wafer', '64x gtceu:empowered_wafer'], ZPM, 6000, 1500, null, CleanroomType.STERILE_CLEANROOM)
     addCutter('gtceu:germanium_boule', '4x gtceu:germanium_wafer', IV, 6000, 1500, null, CleanroomType.CLEANROOM)
     addCutter('gtceu:atomic_boule', '4x gtceu:atomic_wafer', LuV, 6000, 1500, null, CleanroomType.CLEANROOM)
     addCutter('gtceu:empowered_ram_wafer', '6x gtceu:empowered_ram_chip', ZPM, 900, 150, null, CleanroomType.STERILE_CLEANROOM)

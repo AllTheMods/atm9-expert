@@ -2,27 +2,10 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const cellDuration = 600;
     const mirrorDuration = 200;
     const upgradeDuration = 400;
     const panelDuration = 1000;
-
-    const COIL_TEMPS = {
-        CUPRONICKEL: 1800,
-        KANTHAL: 2700,
-        NICHROME: 3600,
-        RTM: 4500,
-        HSS_G: 5400,
-        NAQUADAH: 7200,
-        TRINIUM: 9000,
-        TRITANIUM: 10800,
-        DRACONIUM: 11200,
-        DRACONIUM_AWAKENED: 12800,
-        ETRIUM: 13500,
-        INFINITY: 15000
-    };
-
 
     const addAssembler = (itemsIn, fluidIn, itemsOut, eu, duration, program) => {
         const outputID = itemsOut.replace(/[^a-z0-9]/gi, '_');
@@ -49,7 +32,7 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:soldering_alloy 288',
         '2x solarflux:mirror',
-        MV,
+        LV,
         mirrorDuration        
     );
 
@@ -96,301 +79,267 @@ ServerEvents.recipes(allthemods => {
         mirrorDuration
     );
 
-    // Cell 1 (Tier 1)
     addAssembler(
         [
             '3x solarflux:mirror',
             '2x #gtceu:wires/copper',
-            'gtceu:mv_machine_hull',            
-            '2x #forge:plates/lapis'
+            '2x #forge:plates/lapis',
+            'gtceu:lv_machine_hull'
         ],
-        '#forge:polyethylene 288',
-        '1x solarflux:photovoltaic_cell_1',
-        MV,
+        '#forge:rubber 288',
+        'solarflux:photovoltaic_cell_1',
+        LV,
         cellDuration,
         1
     );
 
-    // Cell 2 (Tier 1)
     addAssembler(
         [
             '2x solarflux:mirror',
-            '1x solarflux:photovoltaic_cell_1',
-            '2x #gtceu:wires/copper',
-            'gtceu:mv_machine_hull',
-            '2x #forge:plates/lapis'
+            'solarflux:photovoltaic_cell_1',
+            '2x #gtceu:wires/electrum',
+            '2x #forge:plates/lapis',
+            'gtceu:hv_machine_hull'
         ],
         '#forge:polyethylene 288',
-        '1x solarflux:photovoltaic_cell_2',
+        'solarflux:photovoltaic_cell_2',
         HV,
         cellDuration,
         2
     );
 
-    // Cell 3 (Tier 2)
     addAssembler(
         [
-            '2x solarflux:mirror',
-            '1x solarflux:photovoltaic_cell_2',
+            '2x solarflux:emerald_glass',
+            'solarflux:photovoltaic_cell_2',
             '2x #gtceu:wires/electrum',
-            'gtceu:hv_machine_hull',
-            '2x #forge:plates/glowstone'
+            '2x #forge:plates/glowstone',
+            'gtceu:iv_machine_hull'
         ],
-        '#forge:polyvinyl_chloride 288',
-        '1x solarflux:photovoltaic_cell_3',
-        EV,
+        '#forge:polytetrafluoroethylene 288',
+        'solarflux:photovoltaic_cell_3',
+        IV,
         cellDuration,
         3
     );
 
-    // Cell 4 (Tier 2)
     addAssembler(
         [
-            '2x solarflux:emerald_glass',
-            '1x solarflux:photovoltaic_cell_3',
-            '2x #gtceu:wires/electrum',
-            'gtceu:hv_machine_hull',
-            '2x #forge:plates/glowstone'
+            '2x solarflux:ender_glass',
+            'solarflux:photovoltaic_cell_3',
+            '2x #gtceu:wires/end_steel',
+            '2x #forge:plates/diamond',
+            'gtceu:zpm_machine_hull'
         ],
-        '#forge:polytetrafluoroethylene 288',
-        '1x solarflux:photovoltaic_cell_4',
-        IV,
+        '#forge:polybenzimidazole 288',
+        'solarflux:photovoltaic_cell_4',
+        ZPM,
         cellDuration,
         4
     );
 
-    // Cell 5 (Tier 3)
     addAssembler(
         [
-            '2x solarflux:ender_glass',
-            '1x solarflux:photovoltaic_cell_4',
+            '2x solarflux:blazing_coating',
+            'solarflux:photovoltaic_cell_4',
             '2x #gtceu:wires/end_steel',
-            'gtceu:ev_machine_hull',
-            '2x #forge:plates/diamond',            
+            '4x #forge:plates/diamond',
+            'gtceu:uhv_machine_hull'
         ],
-        '#forge:polybenzimidazole 288',
-        '1x solarflux:photovoltaic_cell_5',
-        LuV,
+        '#forge:polybenzimidazole 576',
+        'solarflux:photovoltaic_cell_5',
+        UHV,
         cellDuration,
         5
     );
 
-    // Cell 6 (Tier 3)
     addAssembler(
         [
             '2x solarflux:blazing_coating',
-            '1x solarflux:photovoltaic_cell_5',
+            'solarflux:photovoltaic_cell_5',
             '2x #gtceu:wires/end_steel',
-            'gtceu:ev_machine_hull',
-            '2x #forge:plates/diamond',            
+            '8x #forge:foils/cadmium_telluride',
+            'gtceu:uiv_machine_hull'
         ],
-        '#forge:polybenzimidazole 288',
-        '1x solarflux:photovoltaic_cell_6',
-        ZPM,
+        '#forge:polybenzimidazole 1152',
+        'solarflux:photovoltaic_cell_6',
+        UIV,
         cellDuration,
         6
     );
 
-    // Tier 1
     addAssembler(
         [
             'solarflux:photovoltaic_cell_1',
+            'gtceu:lv_machine_hull',
+            '#gtceu:circuits/lv',
+            '2x solarflux:mirror',
+            '2x #forge:plates/steel'
+        ],
+        '#forge:soldering_alloy 288',
+        'solarflux:sp_1',
+        LV,
+        panelDuration
+    );
+
+    addAssembler(
+        [
+            'solarflux:photovoltaic_cell_1',
+            '2x solarflux:sp_1',
             'gtceu:mv_machine_hull',
-            '2x #gtceu:circuits/mv',
+            '#gtceu:circuits/mv',
             '2x solarflux:mirror',
             '2x #forge:plates/aluminum'
         ],
         '#forge:soldering_alloy 288',
-        '2x solarflux:sp_1',
+        'solarflux:sp_2',
         MV,
         panelDuration
     );
-    
-    // Tier 2
+
     addAssembler(
         [
-            'solarflux:photovoltaic_cell_1',
-            '4x solarflux:sp_1',
-            'gtceu:mv_machine_hull',
-            '2x #gtceu:circuits/mv',
+            'solarflux:photovoltaic_cell_2',
+            '2x solarflux:sp_2',
+            'gtceu:hv_machine_hull',
+            '#gtceu:circuits/hv',
             '2x solarflux:mirror',
             '2x #forge:plates/signalum'
         ],
         '#forge:soldering_alloy 288',
-        '2x solarflux:sp_2',
+        'solarflux:sp_3',
         HV,
         panelDuration
     );
 
-    // Tier 3
     addAssembler(
         [
             'solarflux:photovoltaic_cell_2',
-            '4x solarflux:sp_2',
-            'gtceu:hv_machine_hull',
-            '2x #gtceu:circuits/hv',
-            '2x solarflux:mirror',
-            '2x #forge:plates/signalum'
-        ],
-        '#forge:soldering_alloy 288',
-        '2x solarflux:sp_3',
-        HV,
-        panelDuration
-    );
-
-    // Tier 4
-    addAssembler(
-        [
-            'solarflux:photovoltaic_cell_2',
-            '4x solarflux:sp_3',
-            'gtceu:hv_machine_hull',
-            '2x #gtceu:circuits/hv',
+            '2x solarflux:sp_3',
+            'gtceu:ev_machine_hull',
+            '#gtceu:circuits/ev',
             '2x solarflux:mirror',
             '2x #forge:plates/lumium'
         ],
         '#forge:soldering_alloy 288',
-        '2x solarflux:sp_4',
+        'solarflux:sp_4',
         EV,
         panelDuration
     );
 
-    // Tier 5
     addAssembler(
         [
             'solarflux:photovoltaic_cell_3',
-            '4x solarflux:sp_4',
-            'gtceu:ev_machine_hull',
-            '2x #gtceu:circuits/ev',
-            '2x solarflux:mirror',
+            '2x solarflux:sp_4',
+            'gtceu:iv_machine_hull',
+            '#gtceu:circuits/iv',
+            '2x solarflux:emerald_glass',
             '2x #forge:plates/enderium'
         ],
         '#forge:soldering_alloy 288',
-        '2x solarflux:sp_5',
-        EV,
+        'solarflux:sp_5',
+        IV,
         panelDuration
     );
 
-    // Tier 6
     addAssembler(
         [
             'solarflux:photovoltaic_cell_3',
-            '4x solarflux:sp_5',
-            'gtceu:ev_machine_hull',
-            '2x #gtceu:circuits/ev',
-            '2x solarflux:mirror',
+            '2x solarflux:sp_5',
+            'gtceu:luv_machine_hull',
+            '#gtceu:circuits/luv',
+            '2x solarflux:emerald_glass',
             '2x #forge:plates/draconium'
         ],
         '#forge:soldering_alloy 288',
-        '2x solarflux:sp_6',
-        IV,
-        panelDuration
-    );
-
-    // Tier 7
-    addAssembler(
-        [
-            'solarflux:photovoltaic_cell_4',
-            '4x solarflux:sp_6',
-            'gtceu:iv_machine_hull',
-            '2x #gtceu:circuits/iv',
-            '2x solarflux:emerald_glass',
-            '2x #forge:ingots/fiery'
-        ],
-        '#forge:soldering_alloy 288',
-        '2x solarflux:sp_7',
-        IV,
-        panelDuration
-    );
-
-    // Tier 8
-    addAssembler(
-        [
-            'solarflux:photovoltaic_cell_4',
-            '4x solarflux:sp_7',
-            'gtceu:iv_machine_hull',
-            '2x #gtceu:circuits/iv',
-            '2x solarflux:emerald_glass',
-            '2x #forge:ingots/knightmetal'
-        ],
-        '#forge:soldering_alloy 288',
-        '2x solarflux:sp_8',
+        'solarflux:sp_6',
         LuV,
         panelDuration
     );
 
-    // Wyvern
     addAssembler(
         [
-            'solarflux:photovoltaic_cell_5',
-            '4x solarflux:sp_8',
-            'gtceu:luv_machine_hull',
-            '2x #gtceu:circuits/luv',
+            'solarflux:photovoltaic_cell_4',
+            '2x solarflux:sp_6',
+            'gtceu:zpm_machine_hull',
+            '#gtceu:circuits/zpm',
             '2x solarflux:ender_glass',
-            'draconicevolution:wyvern_core',
-            '2x draconicevolution:wyvern_energy_core',
-            '2x gtceu:selenium_rectifier',
-            '8x #forge:foils/cadmium_telluride'
-        ],
-        '#forge:soldering_alloy 288',
-        '2x solarflux:sp_de.wyvern',
-        LuV,
-        panelDuration
-    );
-
-    /*
-    // cadmium
-    addAssembler(
-        [
-            'solarflux:photovoltaic_cell_5',
-            '4x solarflux:sp_8',
-            'gtceu:luv_machine_hull',
-            '2x #gtceu:circuits/luv',
-            '2x solarflux:ender_glass',
-            '4x #gtceu:wires/hex/cadmium_copper',            
+            '8x #forge:foils/cadmium_telluride',
             '2x gtceu:selenium_rectifier'
         ],
         '#forge:soldering_alloy 288',
-        '2x solarflux:sp_custom_cadmium_pannel',
-        LuV,
-        panelDuration
-    );*/
-
-
-    // Draconic
-    addAssembler(
-        [
-            'solarflux:photovoltaic_cell_5',
-            '4x solarflux:sp_de.wyvern',
-            'gtceu:luv_machine_hull',
-            '2x #gtceu:circuits/luv',
-            '2x solarflux:ender_glass',
-            'draconicevolution:awakened_core',
-            '2x draconicevolution:draconic_energy_core',
-            '2x gtceu:selenium_rectifier',
-            '8x #forge:foils/cadmium_telluride'
-        ],
-        '#forge:soldering_alloy 288',
-        '2x solarflux:sp_de.draconic',
+        'solarflux:sp_7',
         ZPM,
         panelDuration
     );
 
-    // Chaotic
+    addAssembler(
+        [
+            'solarflux:photovoltaic_cell_4',
+            '2x solarflux:sp_7',
+            'gtceu:uv_machine_hull',
+            '#gtceu:circuits/uv',
+            '2x solarflux:ender_glass',
+            '16x #forge:foils/cadmium_telluride',
+            '4x gtceu:germanium_diode'
+        ],
+        '#forge:soldering_alloy 288',
+        'solarflux:sp_8',
+        UV,
+        panelDuration
+    );
+
+    addAssembler(
+        [
+            'solarflux:photovoltaic_cell_5',
+            '2x solarflux:sp_8',
+            'gtceu:uhv_machine_hull',
+            '#gtceu:circuits/uhv',
+            '2x solarflux:blazing_coating',
+            'draconicevolution:wyvern_core',
+            '2x draconicevolution:wyvern_energy_core',
+            '16x #forge:foils/cadmium_telluride',
+            '2x gtceu:selenium_rectifier'
+        ],
+        '#forge:soldering_alloy 288',
+        'solarflux:sp_de.wyvern',
+        UHV,
+        panelDuration
+    );
+
+    addAssembler(
+        [
+            'solarflux:photovoltaic_cell_5',
+            '2x solarflux:sp_de.wyvern',
+            'gtceu:uev_machine_hull',
+            '#gtceu:circuits/uev',
+            '2x solarflux:blazing_coating',
+            'draconicevolution:awakened_core',
+            '2x draconicevolution:draconic_energy_core',
+            '32x #forge:foils/cadmium_telluride',
+            '2x gtceu:selenium_rectifier'
+        ],
+        '#forge:soldering_alloy 288',
+        'solarflux:sp_de.draconic',
+        UEV,
+        panelDuration
+    );
+
     addAssembler(
         [
             'solarflux:photovoltaic_cell_6',
-            '4x solarflux:sp_de.draconic',
-            'gtceu:zpm_machine_hull',
-            '2x #gtceu:circuits/zpm',
+            '2x solarflux:sp_de.draconic',
+            'gtceu:uiv_machine_hull',
+            '#gtceu:circuits/uiv',
             '2x solarflux:blazing_coating',
             'draconicevolution:chaotic_core',
-            '2x draconicevolution:chaotic_energy_core',            
-            '8x #forge:foils/cadmium_telluride',
+            '2x draconicevolution:chaotic_energy_core',
+            '64x #forge:foils/cadmium_telluride',
             '8x gtceu:germanium_diode'
         ],
         '#forge:soldering_alloy 288',
-        '2x solarflux:sp_de.chaotic',
-        ZPM,
+        'solarflux:sp_de.chaotic',
+        UIV,
         panelDuration
     );
 
@@ -586,7 +535,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(IV);
     
     allthemods.recipes.gtceu.assembler('gregification:perovskite/photovoltaic_cell')
-        .itemInputs('solarflux:photovoltaic_cell_4',
+        .itemInputs('solarflux:photovoltaic_cell_3',
             '2x gtceu:tempered_glass',
             '2x #forge:dusts/indium_tin_oxide',
             '2x #forge:dusts/caesium_lead_bromide',

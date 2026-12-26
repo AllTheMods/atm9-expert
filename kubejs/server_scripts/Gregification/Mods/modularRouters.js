@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-	const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
 	const addAssembler = (itemsIn, fluidIn, itemsOut, eu, duration) => {		
 		
 		const outputID = itemsOut.replace(/[^a-z0-9]/gi, '_');		
@@ -45,7 +44,7 @@ ServerEvents.recipes(allthemods => {
 		],
 		'gtceu:polytetrafluoroethylene 144',     
 		'modularrouters:modular_router',
-		EV,                                    
+		LuV,                                    
 		600
 	);
 	

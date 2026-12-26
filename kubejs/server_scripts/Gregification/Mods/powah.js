@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-	const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     //dielectric rod
     allthemods.shaped('8x powah:dielectric_rod', [
         'PBP', 
@@ -10,7 +9,7 @@ ServerEvents.recipes(allthemods => {
         'PBP'  
     ], {
         P: 'powah:dielectric_paste',
-        B: '#forge:plates/end_steel'
+        B: '#forge:plates/steel'
     });
 	
 	//dielectric rod
@@ -20,7 +19,7 @@ ServerEvents.recipes(allthemods => {
         'PPP'  
     ], {
         P: 'powah:dielectric_paste',
-        B: '#forge:plates/end_steel'
+        B: '#forge:plates/steel'
     });
 	
     //industrial energizer
@@ -29,10 +28,10 @@ ServerEvents.recipes(allthemods => {
 		'OHO',
 		'WCW'
 	], {
-		H: 'gtceu:iv_machine_hull',
-        O: 'gtceu:iv_voltage_coil',
-        C: '#gtceu:circuits/iv',
-        W: 'gtceu:enderium_quadruple_wire'
+		H: 'gtceu:hv_machine_hull',
+        O: 'gtceu:hv_voltage_coil',
+        C: '#gtceu:circuits/hv',
+        W: 'gtceu:gold_quadruple_wire'
 	}).id('gregification:powah/industrial_energizer')
 
     const tiers = ['starter', 'basic', 'hardened', 'blazing', 'niotic', 'spirited', 'nitro'];

@@ -13,12 +13,6 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         .recipeType('comb_centrifuge')
         .appearanceBlock(GTBlocks.CASING_STAINLESS_CLEAN)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK])
-        .tooltips(
-            Component.literal('§7An EV drum that spins Forestry combs into wax, drops, propolis and bits.'),
-            Component.literal('§7Runs every core Forestry comb and the pack bit combs in bulk.'),
-            Component.literal('§7Overclocks perfectly and accepts a parallel hatch.'),
-            Component.literal('§7Clean stainless steel body.')
-        )
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('  CCC  ', '  CCC  ', '  GGG  ', '  GGG  ', '  CCC  ', '       ', '       ')
             .aisle(' CCCCC ', ' C###C ', ' C###C ', ' C###C ', ' CCCCC ', ' XXXXX ', '       ')

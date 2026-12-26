@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const eut = ZPM;
     const eut2 = IV;
 
@@ -76,7 +75,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:oxygen 2000')
         .outputFluids('gtceu:sulfur_dioxide 1000')
         .duration(400)
-        .EUt(eut);
+        .EUt(LuV);
 
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:potassium_calcium_orthosilicate')
@@ -85,7 +84,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('2x gtceu:potassium_calcium_orthosilicate_dust','2x gtceu:calcium_sulfate_dust','3x gtceu:silicon_dioxide_dust')
         .outputFluids('gtceu:hydrofluoric_acid 4000')
         .duration(150)
-        .EUt(eut);    
+        .EUt(LuV);    
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

@@ -26,10 +26,6 @@ const basicPairs = [
 
 ServerEvents.recipes(allthemods => {
 
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
-
-
     allthemods.shaped('bloodmagic:altar', [
         'RBR',
         'PGP',

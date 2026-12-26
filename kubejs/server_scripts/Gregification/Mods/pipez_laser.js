@@ -3,8 +3,6 @@
 
 //@ts-check
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
     const addAssembler = (itemsIn, fluidIn, itemsOut, eu, duration, program) => {
         const outputID = itemsOut.replace(/[^a-z0-9]/gi, '_');
 
@@ -154,14 +152,13 @@ ServerEvents.recipes(allthemods => {
             'PFP',
             'GAG',
             'PCP'
-
         ],
         {
-            P: "#forge:plates/lumium",
+            P: "#forge:plates/aluminum",
             C: "laserio:logic_chip",
-            F: "gtceu:hv_field_generator",
-            A: "gtceu:hv_machine_hull",
-            G: "gtceu:laminated_glass"            
+            F: "gtceu:mv_emitter",
+            A: "gtceu:mv_machine_hull",
+            G: "gtceu:tempered_glass"
         }
     )
 
@@ -170,14 +167,12 @@ ServerEvents.recipes(allthemods => {
             'PDP',
             'WLW',
             'PWP'
-
         ],
         {
             L: "laserio:laser_connector",
-            P: "#forge:plates/enderium",
-            W: "#forge:foils/cadmium_selenide",
-            D: "#forge:lenses/praseodymium_doped_yttrium_aluminium_garnet"
-            
+            P: "#forge:plates/stainless_steel",
+            W: "#forge:foils/stainless_steel",
+            D: "gtceu:ruby_lens"
         }
     )
 
@@ -199,10 +194,9 @@ ServerEvents.recipes(allthemods => {
             'PBP',
             'GAG',
             'PBP'
-
         ],
         {
-            P: "#forge:plates/vibrant_alloy",                        
+            P: "#forge:plates/aluminum",
             A: "#gtceu:circuits/mv",
             G: "#forge:dusts/redstone",
             B: "#forge:plates/plastic"

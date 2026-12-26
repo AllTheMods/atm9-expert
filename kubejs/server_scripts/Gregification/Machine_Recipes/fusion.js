@@ -9,8 +9,6 @@
         3: 1048576
     }
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-    
     /**
      * Helper to add GTCEu Fusion Reactor Recipes 
      * @param {string[]} fluidIn - Array of fluid inputs (Fluid.of('mod:id', amount))

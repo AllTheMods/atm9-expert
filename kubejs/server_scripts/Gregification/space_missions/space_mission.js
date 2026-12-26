@@ -2,11 +2,10 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-    const VOLT = { HV: HV, EV: EV, IV: IV, LuV: LuV, ZPM: ZPM, UV: UV };
+    const VOLT = { HV: HV, EV: EV, IV: IV, LuV: LuV, ZPM: ZPM, UV: UV, UHV: UHV };
     const S = global.SPACE;
     const DEST = global.SPACE_DESTINATIONS;
-    const TIER_NAMES = ['', 'hv', 'ev', 'iv', 'luv', 'zpm', 'uv'];
+    const TIER_NAMES = ['', 'hv', 'ev', 'iv', 'luv', 'zpm', 'uhv'];
     const volt = (table, t) => VOLT[table[t]];
 
     const itemOk = id => Item.exists(id);
@@ -84,7 +83,7 @@ ServerEvents.recipes(allthemods => {
             if (f.tier < d.mk) return;
             const fuelAmount = Math.round(d.d * f.perDistance);
             const fluids = [f.fluid + ' ' + fuelAmount];
-            if (f.naquadria > 0) fluids.push(S.NAQUADRIA_FLUID + ' ' + f.naquadria);
+            if (f.naquadria > 0) fluids.push((f.naquadriaFluid || S.NAQUADRIA_FLUID) + ' ' + f.naquadria);
             if (f.darkMatter > 0) fluids.push(S.DARK_MATTER_FLUID + ' ' + f.darkMatter);
             const seconds = S.FLIGHT_BASE_SECONDS + (d.d * S.FLIGHT_SECONDS_PER_DISTANCE) / f.speed;
             allthemods.recipes.gtceu.launch_platform('gregification:space/launch/' + d.id + '/' + f.id)
@@ -110,10 +109,12 @@ ServerEvents.recipes(allthemods => {
                 console.warn('[space_mission] unresolved haul ' + h[0] + ' (' + h[2] + ') for ' + d.id);
                 return;
             }
+            var haulChance = h[3] ? h[3] : S.HAUL_CHANCE_BASE;
+            var haulBoost = h[3] ? 0 : S.HAUL_CHANCE_BOOST_PER_TIER;
             if (res.type === 'item') {
-                r.chancedOutput(Item.of(res.id, res.count), S.HAUL_CHANCE_BASE, S.HAUL_CHANCE_BOOST_PER_TIER);
+                r.chancedOutput(Item.of(res.id, res.count), haulChance, haulBoost);
             } else {
-                r.chancedFluidOutput(res.id + ' ' + res.amount, S.HAUL_CHANCE_BASE, S.HAUL_CHANCE_BOOST_PER_TIER);
+                r.chancedFluidOutput(res.id + ' ' + res.amount, haulChance, haulBoost);
             }
         });
 
@@ -238,7 +239,7 @@ ServerEvents.recipes(allthemods => {
 
     const ENGINE_EXTRAS = {
         3: { plate: 'enderium', rod: 'end_steel' },
-        4: { plate: 'rheni_zirconium_alloy', rod: 'desh' },
+        4: { plate: 'osmiridium', rod: 'desh' },
         5: { plate: 'scandium', rod: 'ostrum' },
         6: { plate: 'etrium', rod: 'etrium' }
     };
@@ -266,7 +267,7 @@ ServerEvents.recipes(allthemods => {
             engineInputs.push('4x #forge:gears/' + p.engine, '8x #forge:plates/' + x.plate, '4x #forge:rods/' + x.rod);
         }
         if (t >= 4) {
-            engineInputs.push('1x gtceu:beryllium_sphere', S.PART_CIRCUITS_PER_SHIP + 'x ' + circ);
+            engineInputs.push(t === 4 ? '1x gtceu:luv_field_generator' : '1x gtceu:beryllium_sphere', S.PART_CIRCUITS_PER_SHIP + 'x ' + circ);
         }
         addPart('engine_mk' + t, t, engineInputs, 'gtceu:ship_engine_mk' + t, rProp);
 
@@ -274,7 +275,7 @@ ServerEvents.recipes(allthemods => {
         var planetMats = [];
         if (t === 3) planetMats.push('hafnium');
         if (t === 4) planetMats.push('rhenium');
-        if (t === 5) planetMats.push('strontium', 'tellurium');
+        if (t === 5) planetMats.push('thallium', 'calorite');
         if (t === 6) planetMats.push('etrium');
         planetMats.forEach(m => { avInputs.push(S.COMPONENT_PLATES + 'x #forge:plates/' + m); });
         addPart('avionics_mk' + t, t, avInputs, 'gtceu:ship_avionics_mk' + t, rNav);

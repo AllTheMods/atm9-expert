@@ -3,8 +3,6 @@
 
 //@ts-check
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-    
     const replaceShaped = (recipeID, itemID, schema, ingredients) => {
         allthemods.remove({ id: recipeID });
         // @ts-ignore

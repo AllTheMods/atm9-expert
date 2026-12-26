@@ -2,11 +2,11 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const TIER = {
-        wyvern: IV,
-        draconic: LuV,
-        chaotic: ZPM
+        draconium: LuV,
+        wyvern: ZPM,
+        draconic: UV,
+        chaotic: UHV
     };
 
     const TIME = {
@@ -136,7 +136,7 @@ ServerEvents.recipes(allthemods => {
         [
             `4x #forge:gears/${ad_ters[2]}`,
             'gtceu:draconic_infuser_draconium',
-            '4x #gtceu:circuits/luv',
+            '4x #gtceu:circuits/zpm',
             '#forge:frames/draconium',
             '4x #forge:small_gears/hop_graphite',
             '6x #forge:plates/alloy_infused',
@@ -148,7 +148,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:liquid_dragon_breath 2000'
         ],
         TIME.medium,
-        LuV,
+        TIER.wyvern,
         'gtceu:draconic_infuser_draconium');
 
     //draconic controller
@@ -157,7 +157,7 @@ ServerEvents.recipes(allthemods => {
         [
             `4x #forge:gears/${ad_ters[3]}`,
             'gtceu:draconic_infuser_wyvern',
-            '4x #gtceu:circuits/luv',
+            '4x #gtceu:circuits/uv',
             '#forge:frames/draconium_awakened',
             '4x #forge:small_gears/hop_graphite',
             '6x #forge:plates/alloy_reinforced',
@@ -169,7 +169,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:liquid_dragon_breath 2000'
         ],
         TIME.medium,
-        LuV,
+        TIER.draconic,
         'gtceu:draconic_infuser_wyvern');
 
     //chaotic controller
@@ -178,7 +178,7 @@ ServerEvents.recipes(allthemods => {
         [
             `4x #forge:gears/${ad_ters[4]}`,
             'gtceu:draconic_infuser_draconic',
-            '4x #gtceu:circuits/luv',
+            '4x #gtceu:circuits/uhv',
             '#forge:frames/draconium_awakened',
             '4x #forge:small_gears/hop_graphite',
             '6x #forge:plates/alloy_atomic',
@@ -190,7 +190,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:liquid_dragon_breath 2000'
         ],
         TIME.medium,
-        ZPM,
+        TIER.chaotic,
         'gtceu:draconic_infuser_draconic');
 
 
@@ -230,7 +230,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:liquid_dragon_breath 2000'
         ],
         TIME.medium,
-        LuV,
+        TIER.wyvern,
         'gtceu:draconium_casing'
     );
 
@@ -249,7 +249,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:liquid_dragon_breath 2000'
         ],
         TIME.medium,
-        LuV,
+        TIER.draconic,
         'gtceu:wyvern_casing'
     );
 
@@ -268,7 +268,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:liquid_dragon_breath 2000'
         ],
         TIME.medium,
-        LuV,
+        TIER.chaotic,
         'gtceu:draconic_casing'
     )
 
@@ -541,7 +541,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .itemOutputs(['allthetweaks:dragon_soul'])
         .duration(1200)
-        .EUt(ZPM);
+        .EUt(TIER.draconic);
             
 
 
@@ -632,7 +632,7 @@ ServerEvents.recipes(allthemods => {
         [],
         ['draconicevolution:draconium_chest'],
         [],
-        TIER.draconic,
+        TIER.draconium,
         TIME.long,
         coils.draconium
     );
@@ -700,11 +700,11 @@ ServerEvents.recipes(allthemods => {
         [
             '#forge:gems/diamond',
             '4x #forge:ingots/draconium',
-            '4x #forge:plates/germanium'
+            '4x #forge:plates/osmiridium'
         ],
         [],
         TIME.medium,
-        TIER.wyvern,
+        TIER.draconium,
         '#forge:ingots/draconium'
     );
 
@@ -718,7 +718,7 @@ ServerEvents.recipes(allthemods => {
         [],
         ['draconicevolution:wyvern_core'],
         [],
-        TIER.wyvern,
+        TIER.draconium,
         TIME.medium,
         coils.draconium
     );

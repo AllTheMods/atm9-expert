@@ -14,6 +14,85 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.shapeless('simplemagnets:advanced_demagnetization_coil', ['simplemagnets:advancedmagnet', 'gtceu:ev_machine_hull']).id('gregification:advanced_demagnetization_coil');
 
+    allthemods.shapeless('9x allthemodium:piglich_heart', 'allthemodium:piglich_heart_block').id('allthemodium:piglich_heart_decompression');
+
+    allthemods.shapeless('9x deepresonance:resonating_plate', 'deepresonance:resonating_plate_block').id('allthemods:deepresonance/crafting/resonating_plate');
+
+    allthemods.shaped('minecraft:dragon_head', [
+        'AAA',
+        'BPB',
+        'AAA'
+    ], {
+        A: 'hostilenetworks:end_prediction',
+        P: Item.of('hostilenetworks:prediction', '{data_model:{id:"hostilenetworks:ender_dragon"}}').strongNBT(),
+        B: 'minecraft:dragon_breath'
+    }).id('gregification:dragon_head');
+
+    allthemods.custom({
+        type: 'create:filling',
+        ingredients: [
+            { tag: 'minecraft:planks' },
+            { fluidTag: 'forge:creosote', amount: 125 }
+        ],
+        results: [
+            { item: 'immersiveengineering:treated_wood_horizontal' }
+        ]
+    }).id('allthemods:create/filling/treated_wood');
+
+    allthemods.custom({
+        type: 'industrialforegoing:fluid_extractor',
+        input: { item: 'integrateddynamics:menril_log' },
+        result: 'integrateddynamics:menril_log_stripped',
+        breakChance: 0.010,
+        output: '{FluidName:"integrateddynamics:menril_resin",Amount:2}',
+        defaultRecipe: false
+    }).id('allthemods:industrialforegoing/fluid_extractor/menril');
+
+    allthemods.shaped('silentgear:salvager', [
+        ' M ',
+        'CDC',
+        'COC'
+    ], {
+        M: 'mininggadgets:upgrade_magnet',
+        C: 'silentgear:crimson_steel_ingot',
+        D: 'minecraft:diamond_block',
+        O: 'minecraft:obsidian'
+    }).id('gregification:silentgear_salvager');
+
+    allthemods.shaped('structurecompass:structure_compass', [
+        'NAN',
+        'ACA',
+        'NAN'
+    ], {
+        A: '#forge:ingots/lumium',
+        N: '#forge:ingots/netherite',
+        C: 'naturescompass:naturescompass'
+    }).id('gregification:structure_compass');
+
+    allthemods.shaped('tiab:time_in_a_bottle', [
+        'UUU',
+        'DCD',
+        'LBL'
+    ], {
+        U: '#forge:plates/unobtainium',
+        D: 'mysticalexpansion:divinium_essence',
+        L: '#forge:plates/radium',
+        C: 'gtceu:tachyon',
+        B: 'allthetweaks:atm_star'
+    }).id('gregification:time_in_a_bottle');
+
+    allthemods.shaped('justdirethings:time_wand', [
+        'UUU',
+        'DCD',
+        'LBL'
+    ], {
+        U: '#forge:plates/unobtainium',
+        D: 'mysticalexpansion:divinium_essence',
+        L: '#forge:ingots/eclipsealloy',
+        C: 'gtceu:tachyon',
+        B: 'allthetweaks:atm_star'
+    }).id('gregification:time_wand');
+
     allthemods.shaped('simplemagnets:basicmagnet', [
         'T L',
         'ERE',
@@ -89,19 +168,6 @@ ServerEvents.recipes(allthemods => {
         B: 'gtceu:element_blank'
     }).id('gregification:element_earth');
 
-    allthemods.shaped('projecte:philosophers_stone',
-        [
-            'PEP',
-            'EME',
-            'PEP'
-        ],
-        {
-            P: "#forge:plates/neutronium",
-            E: "#forge:plates/europium",
-            M: "mekanism:alloy_atomic"
-        }
-    ).id("projectge:gregificatrion/philosophers_stone")
-
     allthemods.shaped('itemcollectors:basic_collector',
         [
             'PEP',
@@ -111,7 +177,7 @@ ServerEvents.recipes(allthemods => {
         {
             O: "minecraft:obsidian",
             C: "gtceu:lv_item_collector",
-            E: "minecraft:ender_eye",
+            E: "#forge:gems/ender_eye",
             P: "#forge:plates/steel"
         }
 

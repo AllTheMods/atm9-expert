@@ -10,7 +10,6 @@ ServerEvents.recipes(allthemods => {
     //'ad_astra:steel_engine','ad_astra:desh_engine', 'ad_astra:ostrum_engine','ad_astra:calorite_engine', 
     //'ad_astra:steel_tank','ad_astra:desh_tank', 'ad_astra:ostrum_tank','ad_astra:calorite_tank', 
     
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const ivTier = IV;
     const luvTier = LuV;
     const zpmTier = ZPM;
