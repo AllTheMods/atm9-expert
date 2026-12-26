@@ -14,7 +14,8 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.antiproton_decelerator('gregification:antiproton_decelerator/antimatter')
         .chancedInput('#forge:rods/iridium', 500, 0)
-        .inputFluids('#forge:hydrogen 100', '#forge:positron 10', '#forge:liquid_helium 100')
+        .itemInputs('gtceu:positron')
+        .inputFluids('#forge:hydrogen 100', '#forge:liquid_helium 100')
         .outputFluids('gtceu:antimatter 10')
         .circuit(1)
         .duration(antimatterDuration)
@@ -23,7 +24,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.antiproton_decelerator('gregification:antiproton_decelerator/positron')
         .chancedInput('#forge:rods/tungsten', 500, 0)
         .inputFluids('#forge:liquid_helium 100')
-        .outputFluids('gtceu:positron 100')
+        .itemOutputs('10x gtceu:positron')
         .circuit(2)
         .duration(positronDuration)
         .EUt(positronEut);

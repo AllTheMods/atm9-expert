@@ -87,7 +87,7 @@ ItemEvents.tooltip(allthemods => {
     multi('subatomic_projectile_launcher', 1, [perfect, parallel]);
     multi('hyper_neuron_cultivator', 1, []);
     multi('bacterial_vat', 1, [modes, coils, perfect, parallel]);
-    multi('greenhouse', 1, [perfect, parallel]);
+    multi('greenhouse', 2, [perfect, parallel]);
     multi('seed_fabricator', 1, [parallel]);
     multi('awakening_altar', 1, [parallel]);
     multi('bio_electrical_infuser', 1, [parallel]);
@@ -111,6 +111,7 @@ ItemEvents.tooltip(allthemods => {
     multi('thorium_reactor', 1, []);
     multi('annihilation_reactor', 3, []);
     multi('antiproton_decelerator', 2, [perfect, parallel]);
+    multi('large_hadron_collider', 3, [perfect, parallel]);
     multi('peat_generator', 2, []);
     multi('geothermal_generator', 4, []);
     multi('industrial_spirit_infuser', 1, [parallel]);

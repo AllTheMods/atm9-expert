@@ -902,6 +902,9 @@ antiprotonDeceleratorFx.field(7, 2.7, 7, 7, 5.6, 7, 2, 0x8C7CFF).to(0xF0C0FF).co
 antiprotonDeceleratorFx.motes(7, 4.1, 7, 1.6, 0xFF5CA8).to(0x5CFF9A).count(16).speed(2.2).stretch(2)
 antiprotonDeceleratorFx.orb(7, 4.1, 7, 0.6, 0xE05CFF).dark().delay(0.2)
 
+const hadronColliderFx = MachineEffects.create('gtceu:large_hadron_collider', 15, 1, 30)
+hadronColliderFx.collide(15, 4, 15, 11, 0x5CC8FF, 15, 4, 26, 15, 4, 4, 4, 4, 15, 26, 4, 15).to(0xFF5C7A).taper(3.6).spread(3.4)
+
 const geothermalGeneratorFx = MachineEffects.create('gtceu:geothermal_generator', 6, 1, 3)
 geothermalGeneratorFx.rise(2, 1.55, 2, 1.2, 1.2, 0xFF8A2A).to(0xFFE08A).count(12).speed(0.5).width(0.045)
 geothermalGeneratorFx.rise(10, 1.55, 2, 1.2, 0.9, 0xBFE8FF).to(0xE8F8FF).count(8).speed(0.3).width(0.04).delay(0.3)

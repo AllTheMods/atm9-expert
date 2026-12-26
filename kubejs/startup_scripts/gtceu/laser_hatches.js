@@ -18,5 +18,6 @@ Java.loadClass('com.gtextras.api.GTX').laserInput(
     'alu',
     'subatomic_projectile_launcher',
     'magnetic_containment_chamber',
-    'antiproton_decelerator'
+    'antiproton_decelerator',
+    'large_hadron_collider'
 )

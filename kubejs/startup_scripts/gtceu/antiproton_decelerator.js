@@ -5,7 +5,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
     allthemods.create('antiproton_decelerator')
         .category('antiproton_decelerator')
         .setEUIO('in')
-        .setMaxIOSize(2, 0, 3, 1)
+        .setMaxIOSize(2, 1, 2, 1)
         .setProgressBar(GuiTextures.PROGRESS_BAR_FUSION, FillDirection.LEFT_TO_RIGHT)
         .setSound(GTSoundEntries.SCIENCE);
 })
