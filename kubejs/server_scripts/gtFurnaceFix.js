@@ -1,3 +1,5 @@
+# credit to https://github.com/alppp
+
 ServerEvents.recipes(event => {
     event.forEachRecipe({ id: 'minecraft:stone', type: 'minecraft:smelting' }, recipe => {
         let json = recipe.json
