@@ -348,7 +348,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('advgenerators:turbine_rotor_tier1')
-        .circuit(1)
+        .circuit(10)
         .duration(200)
         .EUt(LV);
 

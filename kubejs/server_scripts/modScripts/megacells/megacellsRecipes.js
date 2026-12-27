@@ -21,7 +21,7 @@ ServerEvents.recipes(allthemods => {
             'ae2:sky_stone_block',
             'ae2:charged_certus_quartz_crystal'
         ])
-        .inputFluids('industrialforegoing:ether_gas 1000')
+        .inputFluids('#forge:ether_gas 1000')
         .itemOutputs('2x megacells:sky_steel_ingot')
         .blastFurnaceTemp(3600)
         .duration(400)

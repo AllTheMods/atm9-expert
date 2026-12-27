@@ -54,7 +54,8 @@ ServerEvents.tags('item', allthemods => {
     'bloodmagic:magicianbloodorb',
     'bloodmagic:masterbloodorb',
     'bloodmagic:archmagebloodorb',
-    'gtceu:technomancy_orb'
+    'gtceu:technomancy_orb',
+    'gtceu:orb_of_the_ritual'
   ])
 
   allthemods.add('forge:dusts', 'alltheores:netherite_dust')

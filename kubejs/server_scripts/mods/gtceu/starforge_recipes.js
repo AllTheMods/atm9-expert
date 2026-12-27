@@ -16,8 +16,8 @@ ServerEvents.recipes(allthemods => {
 	// Gregstar Components with fluids
 	starForge('robust_star_housing', 4000, UEV, 'kubejs:star_housing', ['allthetweaks:patrick_star', '32x #forge:double_plates/alloy_atomic', '64x #forge:screws/infinity'], ['#forge:oxygen_plasma 2880', '#forge:nitrogen_plasma 2880', '#forge:argon_plasma 2880', '#forge:helium_plasma 2880', '#forge:antimatter_plasma 2880'])
 	starForge('absolute_reaction_plating', 4000, UEV, 'kubejs:absolute_reaction_plating', ['16x #forge:dense_plates/red_matter', '16x #forge:dense_plates/rheni_zirconium_alloy', '16x #forge:dense_plates/eternium', '16x #forge:dense_plates/infinity'], ['#forge:uranium_235 2880', '#forge:naquadria_awakened 2880'])
-	starForge('superthermal_transference_coil', 4000, UEV, 'kubejs:superthermal_transference_coil', ['16x gtceu:uiv_voltage_coil', '16x gtceu:infinity_coil_block', '16x gtceu:lapotron_singularity'], ['#forge:einsteinium 2880', '#forge:lawrencium 2880', 'gtceu:moscovium 2880'])
-	starForge('cable_of_hyperconductivity', 4000, UEV, 'kubejs:cable_of_hyperconductivity', ['8x #gtceu:wires/hex/manganese_phosphide', '8x #gtceu:wires/hex/magnesium_diboride', '8x #gtceu:wires/hex/mercury_barium_calcium_cuprate', '8x #gtceu:wires/hex/uranium_triplatinum', '8x #gtceu:wires/hex/samarium_iron_arsenic_oxide', '8x #gtceu:wires/hex/indium_tin_barium_titanium_cuprate', '8x #gtceu:wires/hex/uranium_rhodium_dinaquadide', '8x #gtceu:wires/hex/enriched_naquadah_trinium_europium_duranide', '8x #gtceu:wires/hex/ruthenium_trinium_americium_neutronate', '8x #gtceu:wires/hex/copernicium_dysprosium_alloy', '8x #gtceu:wires/hex/nihonium_bismuth_alloy'], ['#forge:styrene_butadiene_rubber 64000', 'gtceu:chaos_plastic 64000'])
+	starForge('superthermal_transference_coil', 4000, UEV, 'kubejs:superthermal_transference_coil', ['16x gtceu:uiv_voltage_coil', '16x gtceu:infinity_coil_block', '16x gtceu:lapotron_singularity'], ['#forge:einsteinium 2880', '#forge:lawrencium 2880', '#forge:moscovium 2880'])
+	starForge('cable_of_hyperconductivity', 4000, UEV, 'kubejs:cable_of_hyperconductivity', ['8x #gtceu:wires/hex/manganese_phosphide', '8x #gtceu:wires/hex/magnesium_diboride', '8x #gtceu:wires/hex/mercury_barium_calcium_cuprate', '8x #gtceu:wires/hex/uranium_triplatinum', '8x #gtceu:wires/hex/samarium_iron_arsenic_oxide', '8x #gtceu:wires/hex/indium_tin_barium_titanium_cuprate', '8x #gtceu:wires/hex/uranium_rhodium_dinaquadide', '8x #gtceu:wires/hex/enriched_naquadah_trinium_europium_duranide', '8x #gtceu:wires/hex/ruthenium_trinium_americium_neutronate', '8x #gtceu:wires/hex/copernicium_dysprosium_alloy', '8x #gtceu:wires/hex/nihonium_bismuth_alloy'], ['#forge:styrene_butadiene_rubber 64000', '#forge:chaos_plastic 64000'])
 	
 	// star compression module
 	allthemods.recipes.gtceu.star_forge('star_compression_module')
@@ -27,7 +27,7 @@ ServerEvents.recipes(allthemods => {
 		.EUt(ZPM)
 
 	// Micro Universe Catalyst
-	starForge('micro_universe_catalyst', 2000, UV, 'kubejs:micro_universe_catalyst', ['16x gtceu:naquadria_plate', '32x gtceu:uv_electric_piston', '8x gtceu:gravi_star'], [Fluid.of('gtceu:neutronium', 144 * 32), Fluid.of('gtceu:star_matter_plasma', 10000)])
+	starForge('micro_universe_catalyst', 2000, UV, 'kubejs:micro_universe_catalyst', ['16x gtceu:naquadria_plate', '32x gtceu:uv_electric_piston', '8x gtceu:gravi_star'], ['#forge:neutronium 4608', '#forge:star_matter_plasma 10000'])
 
 	// Gregstar
 	starForge('gregstar', 1280000, UXV, 'allthetweaks:greg_star', 
@@ -173,8 +173,8 @@ ServerEvents.recipes(allthemods => {
 			])
 		.inputFluids(
 			[
-				Fluid.of('gtceu:europium', 2592),
-				Fluid.of('gtceu:soldering_alloy', 1152)
+				'#forge:europium 2592',
+				'#forge:soldering_alloy 1152'
 			])
 		.itemOutputs('gtceu:star_forge')
         .stationResearch(b => b.researchStack(Item.of('gtceu:uv_field_generator')).CWUt(64).EUt(ZPM))

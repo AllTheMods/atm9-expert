@@ -6,7 +6,7 @@ ServerEvents.recipes(allthemods => {
     const energyTiers = [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ];
     
     allthemods.recipes.gtceu.air_compressor('gregification:mv_compressed_air')
-        .inputFluids('gtceu:air 1000')
+        .inputFluids('#forge:air 1000')
         .outputFluids('gtceu:compressed_air 1000')
         .circuit(5)
         .duration(20)
@@ -100,7 +100,7 @@ ServerEvents.recipes(allthemods => {
     addPC(
         '24x #forge:dusts/flour',
         '24x pneumaticcraft:sourdough',
-        'pneumaticcraft:yeast_culture 4000',
+        '#forge:yeast_culture 4000',
         null,
         1
     );
@@ -119,7 +119,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:gems/antimatter'
         ],
         'allthetweaks:pulsating_black_hole',
-        ['#forge:terrazine 4000','#forge:vibranium 14400', 'gtceu:super_critical_steam 2000'],
+        ['#forge:terrazine 4000','#forge:vibranium 14400', '#forge:super_critical_steam 2000'],
         null,
         5,
         null,

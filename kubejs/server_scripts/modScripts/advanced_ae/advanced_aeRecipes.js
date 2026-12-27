@@ -312,7 +312,7 @@ ServerEvents.recipes(allthemods => {
             '4x advanced_ae:shattered_singularity',
             '4x ae2:singularity'
         ])
-        .inputFluids('advanced_ae:quantum_infusion_source 1000')
+        .inputFluids('#forge:quantum_infusion_source 1000')
         .itemOutputs('advanced_ae:quantum_alloy')
         .blastFurnaceTemp(10800)
         .duration(800)
@@ -324,7 +324,7 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:plates/netherite',
             '#forge:plates/nether_star'
         ])
-        .inputFluids('advanced_ae:quantum_infusion_source 1000')
+        .inputFluids('#forge:quantum_infusion_source 1000')
         .itemOutputs('advanced_ae:quantum_alloy_plate')
         .duration(600)
         .EUt(UHV);

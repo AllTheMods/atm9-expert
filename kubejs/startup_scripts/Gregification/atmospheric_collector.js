@@ -30,7 +30,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle('      CCCCCCC      ', '                   ', '                   ', '                   ', '                   ', '                   ', '                   ', '                   ', '                   ', '                   ', '                   ', '                   ', '                   ')
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
             .where('L', Predicates.blocks('gtceu:rtm_alloy_coil_block'))
-            .where('C', Predicates.blocks('gtceu:robust_machine_casing')
+            .where('C', Predicates.blocks('gtceu:robust_machine_casing').setMinGlobalLimited(299)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1)))

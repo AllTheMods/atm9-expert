@@ -25,8 +25,8 @@ ServerEvents.recipes(allthemods => {
         else {
             configs = [
                 { id: "water", fluid: "minecraft:water 1000", dur: duration },
-                { id: "distilled", fluid: "gtceu:distilled_water 750", dur: duration - (offset) },
-                { id: "lubricant", fluid: "gtceu:lubricant 250", dur: duration - (offset * 2) }
+                { id: "distilled", fluid: "#forge:distilled_water 750", dur: duration - (offset) },
+                { id: "lubricant", fluid: "#forge:lubricant 250", dur: duration - (offset * 2) }
             ];
         }
         // 3. Register each recipe with a strictly unique ID

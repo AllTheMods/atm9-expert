@@ -10,6 +10,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:pgm/roast_chalcopyrite')
         .itemInputs('8x #forge:dusts/chalcopyrite')
         .inputFluids('#forge:oxygen 8000')
+        .circuit(1)
         .itemOutputs('8x gtceu:pgm_calcine_dust')
         .chancedOutput('2x gtceu:copper_dust', 5000, 500)
         .outputFluids('gtceu:sulfur_dioxide 8000')

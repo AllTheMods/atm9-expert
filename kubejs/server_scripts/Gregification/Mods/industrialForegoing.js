@@ -41,7 +41,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:gears/terrasteel',
             '2x #forge:rods/hellforged'
         ],
-        'gtceu:soldering_alloy 144',
+        '#forge:soldering_alloy 144',
         'gtceu:industrial_dissolution_chamber',
         HV,
         600
@@ -59,7 +59,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:plates/titanium',
             '4x #forge:gears/titanium'
         ],
-        'gtceu:soldering_alloy 288',
+        '#forge:soldering_alloy 288',
         'gtceu:latex_synthesizer',
         EV,
         600
@@ -91,7 +91,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:advanced_black_hole_unit'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:supreme_black_hole_unit',
         LuV,
@@ -110,7 +110,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:advanced_black_hole_tank'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:supreme_black_hole_tank',
         LuV,
@@ -131,7 +131,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:simple_black_hole_unit'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:advanced_black_hole_unit',
         IV,
@@ -150,7 +150,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:simple_black_hole_tank'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:advanced_black_hole_tank',
         IV,
@@ -171,7 +171,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:pity_black_hole_unit'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:simple_black_hole_unit',
         EV,
@@ -190,7 +190,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:pity_black_hole_tank'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:simple_black_hole_tank',
         EV,
@@ -211,7 +211,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:common_black_hole_unit'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:pity_black_hole_unit',
         HV,
@@ -230,7 +230,7 @@ ServerEvents.recipes(allthemods => {
             '2x industrialforegoing:common_black_hole_tank'
         ],
         [
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'industrialforegoing:pity_black_hole_tank',
         HV,
@@ -271,11 +271,11 @@ ServerEvents.recipes(allthemods => {
 
     const ifMachines = [
         // --- Pity -> HV ---
-        { name: 'industrialforegoing:fluid_extractor', components: ['2x pump', 'piston', '4x small_gear'], tier: 'hv' },
+        { name: 'industrialforegoing:fluid_extractor', components: ['2x pump', 'piston', '4x small_gear'], tier: 'hv', circuit: 1 },
         { name: 'industrialforegoing:latex_processing_unit', components: ['pump', 'piston', 'conveyor', '4x plastic'], tier: 'hv', circuit: 1 },
         //{ name: 'industrialforegoing:dissolution_chamber', components: [], tier: 'hv' },
         { name: 'industrialforegoing:plant_gatherer', components: ['generator', 'sensor', '4x gear', '4x small_gear', '4x plastic'], tier: 'hv' },
-        { name: 'industrialforegoing:sewer', components: ['4x pump', '8x plastic', '2x piston', '2x small_gear'], other: ['gtceu:steel_drum'], tier: 'hv' },
+        { name: 'industrialforegoing:sewer', components: ['4x pump', '8x plastic', '2x piston', '2x small_gear'], other: ['gtceu:steel_drum'], tier: 'hv', circuit: 3 },
         { name: 'industrialforegoing:sewage_composter', components: ['pump', 'conveyor', '4x plastic', '2x small_gear'], other: ['gtceu:steel_drum'], tier: 'hv' },
         { name: 'industrialforegoing:plant_sower', components: ['sensor', 'emitter', '4x small_gear', '2x piston', '2x conveyor'], tier: 'hv', circuit: 2 },
         { name: 'industrialforegoing:mob_slaughter_factory', components: ['4x gear', 'generator', 'frame', '2x pump'], tier: 'hv' },
@@ -298,7 +298,7 @@ ServerEvents.recipes(allthemods => {
         { name: 'industrialforegoing:plant_fertilizer', components: ['2x small_gear', '2x plastic', 'generator', '2x motor', 'pump'], other: ['gtceu:aluminium_drum'], tier: 'ev' },
         { name: 'industrialforegoing:hydroponic_bed', components: ['2x gear', '2x plastic', 'sensor', 'emitter', '4x motor', 'pump'], tier: 'ev' },        
         { name: 'industrialforegoing:marine_fisher', components: ['4x small_gear', '4x plastic', 'sensor'], other: ['aquaculture:diamond_fishing_rod'], tier: 'ev' },
-        { name: 'industrialforegoing:fermentation_station', components: ['4x pump', '2x small_gear', '4x plastic'], other: 'gtceu:aluminium_drum', tier: 'ev' },
+        { name: 'industrialforegoing:fermentation_station', components: ['4x pump', '2x small_gear', '4x plastic'], other: 'gtceu:aluminium_drum', tier: 'ev', circuit: 1 },
         { name: 'industrialforegoing:mob_detector', components: ['sensor', '6x plastic', '2x small_gear'], other: ['2x minecraft:observer'], tier: 'ev' },
 
         // --- Advanced -> IV ---
@@ -325,10 +325,10 @@ ServerEvents.recipes(allthemods => {
     ];
 
     const ifTierData = {
-        hv:  { base: 'industrialforegoing:machine_frame_pity', metal: 'stainless_steel', metal2: 'compressed_iron', magical: 'manasteel', polymer: 'gtceu:polyethylene', duration: 200, eu: HV },
-        ev:  { base: 'industrialforegoing:machine_frame_simple', metal: 'titanium', metal2: 'graphite', magical: 'hellforged', polymer: 'gtceu:polyvinyl_chloride', duration: 300, eu: EV },
-        iv:  { base: 'industrialforegoing:machine_frame_advanced', metal: 'tungsten_steel', metal2: 'draconium', magical: 'terrasteel', polymer: 'gtceu:polytetrafluoroethylene', duration: 400, eu: IV },
-        luv: { base: 'industrialforegoing:machine_frame_supreme', metal: 'rhodium_plated_palladium', metal2: 'draconium_awakened', magical: 'ferrognetic', polymer: 'gtceu:polybenzimidazole', duration: 500, eu: LuV },
+        hv:  { base: 'industrialforegoing:machine_frame_pity', metal: 'stainless_steel', metal2: 'compressed_iron', magical: 'manasteel', polymer: '#forge:polyethylene', duration: 200, eu: HV },
+        ev:  { base: 'industrialforegoing:machine_frame_simple', metal: 'titanium', metal2: 'graphite', magical: 'hellforged', polymer: '#forge:polyvinyl_chloride', duration: 300, eu: EV },
+        iv:  { base: 'industrialforegoing:machine_frame_advanced', metal: 'tungsten_steel', metal2: 'draconium', magical: 'terrasteel', polymer: '#forge:polytetrafluoroethylene', duration: 400, eu: IV },
+        luv: { base: 'industrialforegoing:machine_frame_supreme', metal: 'rhodium_plated_palladium', metal2: 'draconium_awakened', magical: 'ferrognetic', polymer: '#forge:polybenzimidazole', duration: 500, eu: LuV },
     };
 
     const generateIfRecipe = (allthemods, machine) => {

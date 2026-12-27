@@ -225,7 +225,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:soldering_alloy 2304', '#forge:honey 16000')
         .itemOutputs('gtceu:industrial_apiary')
         .duration(1200)
-        .EUt(ZPM);
+        .EUt(UV);
 
     allthemods.recipes.gtceu.assembly_line('gregification:craft_crystal_growth_chamber')
         .itemInputs(

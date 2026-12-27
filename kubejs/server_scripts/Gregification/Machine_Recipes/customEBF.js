@@ -27,7 +27,7 @@ ServerEvents.recipes(allthemods => {
     };
 
     addEBF('#forge:dusts/bismuth_strontium_calcium_copper_oxide', '#forge:terephthalic_acid 1000', 'gtceu:hot_bismuth_strontium_calcium_copper_oxide_ingot', null, COIL_TEMPS.RTM, 2400, IV);
-    addEBF(['#forge:dusts/neodymium_praseodymium', '14x #forge:dusts/iron', '1x #forge:dusts/boron'], 'industrialforegoing:ether_gas 1000', 'gtceu:hot_neodymium_praseodymium_iron_boron_ingot', null, COIL_TEMPS.NAQUADAH, 2400, LuV);
+    addEBF(['#forge:dusts/neodymium_praseodymium', '14x #forge:dusts/iron', '1x #forge:dusts/boron'], '#forge:ether_gas 1000', 'gtceu:hot_neodymium_praseodymium_iron_boron_ingot', null, COIL_TEMPS.NAQUADAH, 2400, LuV);
     addEBF('1x #forge:dusts/manganese', '#forge:bohrium 144', 'gtceu:hot_bohrium_ingot', null, COIL_TEMPS.DRACONIUM, 2400, UV);
     addEBF('1x #forge:dusts/flerovium', '#forge:hydrogen 1000', 'gtceu:flerovium_ingot', null, COIL_TEMPS.DRACONIUM, 2400, UV);
     addEBF('1x #forge:dusts/zirconium', '#forge:rutherfordium 144', 'gtceu:hot_rutherfordium_ingot', null, COIL_TEMPS.DRACONIUM_AWAKENED, 2400, UV);
@@ -39,10 +39,10 @@ ServerEvents.recipes(allthemods => {
     addEBF(['1x #forge:dusts/ytterbium_oxide', '2x #forge:dusts/lanthanum'], '#forge:argon 1000', ['2x gtceu:ytterbium_ingot', '1x gtceu:lanthanum_oxide_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);    
     addEBF(['1x #forge:dusts/lanthanum_oxide', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:lanthanum_dust', '3x gtceu:quicklime_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);
     addEBF(['2x #forge:dusts/curium_fluoride', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:curium_ingot', '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRITANIUM, 800, UV);    
-    addEBF(['#forge:dusts/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
+    addEBF(['#forge:ingots/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
 
     addEBF(['artifacts:everlasting_beef','bloodmagic:demonslate'], '#forge:meat 16000', 'artifacts:eternal_steak', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
-    addEBF('#forge:dusts/draconium', '#forge:liquid_dragon_breath 2000', 'gtceu:hot_draconium_ingot', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);              
+    addEBF('#forge:dusts/draconium', '#forge:liquid_dragon_breath 2000', 'gtceu:hot_draconium_ingot', null, COIL_TEMPS.HSS_G, 2400, ZPM);              
     addEBF('#forge:dusts/titanium_palladium_gold', '#forge:succinic_acid 1000', 'gtceu:hot_titanium_palladium_gold_ingot', null, COIL_TEMPS.HSS_G, 1200, IV);
 
     
@@ -132,7 +132,7 @@ ServerEvents.recipes(allthemods => {
     thermalExtra.forEach((material, index) => {
         addEBF(
             [`#forge:dusts/${material.name}`],
-            'industrialforegoing:ether_gas 1000',
+            '#forge:ether_gas 1000',
             `gtceu:hot_${material.name}_ingot`,
             null,
             material.temp,
@@ -174,7 +174,7 @@ ServerEvents.recipes(allthemods => {
 
     addEBF(
         ['4x #forge:dusts/cerium', '64x #forge:dusts/silicon'],
-        ['gtceu:germanium_tetrachloride 1000'],
+        ['#forge:germanium_tetrachloride 1000'],
         ['gtceu:germanium_boule', '6x gtceu:cerium_chloride_dust'],
         null,
         COIL_TEMPS.DRACONIUM,

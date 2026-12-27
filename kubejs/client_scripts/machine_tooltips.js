@@ -120,7 +120,7 @@ ItemEvents.tooltip(allthemods => {
     multi('soul_extractor', 1, [parallel]);
     multi('void_miner', 2, []);
     multi('ore_processing_plant', 2, [parallel]);
-    multi('rock_crusher', 4, [perfect, parallel]);
+    multi('rock_crusher', 5, [perfect, parallel]);
     multi('industrial_dissolution_chamber', 1, [parallel]);
     multi('latex_synthesizer', 1, [parallel]);
     multi('polymer_synthesizer', 1, [perfect, parallel]);

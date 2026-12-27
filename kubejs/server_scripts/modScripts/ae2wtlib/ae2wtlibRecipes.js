@@ -54,12 +54,14 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.assembler('gregification:ae2wtlib/quantum_bridge_card')
         .itemInputs([
             'ae2:advanced_card',
-            'ae2:wireless_receiver',
             '2x ae2:fluix_pearl',
-            'gtceu:uhv_field_generator'
+            'ae2:formation_core',
+            'ae2:annihilation_core',
+            '2x megacells:accumulation_processor',
+            'gtceu:luv_field_generator'
         ])
         .inputFluids('#forge:soldering_alloy 288')
         .itemOutputs('ae2wtlib:quantum_bridge_card')
         .duration(200)
-        .EUt(UHV);
+        .EUt(LuV);
 })

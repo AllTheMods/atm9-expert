@@ -38,7 +38,7 @@ ServerEvents.recipes(allthemods => {
 	//hexagonal casing
 	addBioInfuser ( 
 		['gtceu:magical_bio_composite', '4x #forge:plates/titanium', '2x gtceu:ev_electric_motor', '2x gtceu:ev_electric_pump', '2x #forge:plates/terrasteel', '2x #forge:plates/vibrant_alloy', '8x #forge:screws/soularium', '4x #forge:small_gears/hellforged'],
-		['gtceu:glue 1000', '#forge:blood 1000', '#forge:creosote 1000', '#forge:lubricant 1000', 'gtceu:saturated_tau 1000'],
+		['#forge:glue 1000', '#forge:blood 1000', '#forge:creosote 1000', '#forge:lubricant 1000', '#forge:saturated_tau 1000'],
 		'gtceu:hexagonal_bio_composite', null, IV, 1200);	
 		
 	allthemods.remove([
@@ -99,8 +99,8 @@ ServerEvents.recipes(allthemods => {
         [
 			'#forge:blood 2000',            
             '#forge:lubricant 2000',
-			'gtceu:soldering_alloy 288',
-			'pneumaticcraft:etching_acid 2000'
+			'#forge:soldering_alloy 288',
+			'#forge:etching_acid 2000'
         ],
         'productivebees:powered_centrifuge', 
         null, 
@@ -120,10 +120,10 @@ ServerEvents.recipes(allthemods => {
         ],
         [
             '#forge:blood 4000',
-            'gtceu:polytetrafluoroethylene 1000',
-            'gtceu:soldering_alloy 576',
+            '#forge:polytetrafluoroethylene 1000',
+            '#forge:soldering_alloy 576',
             '#forge:lubricant 4000',
-			'pneumaticcraft:etching_acid 4000'
+			'#forge:etching_acid 4000'
         ],
         'productivebees:heated_centrifuge', 
         null, 
@@ -145,7 +145,7 @@ ServerEvents.recipes(allthemods => {
         ],
         [
             '#forge:blood 2000',
-            'gtceu:soldering_alloy 288',
+            '#forge:soldering_alloy 288',
             '#forge:lubricant 1000'
         ],
         'productivebees:bottler', 
@@ -170,7 +170,7 @@ ServerEvents.recipes(allthemods => {
         [
             '#forge:blood 2000',
 			'#forge:lubricant 4000',            
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'productivebees:breeding_chamber', 
         null, 
@@ -191,7 +191,7 @@ ServerEvents.recipes(allthemods => {
         [
             '#forge:blood 4000',
 			'#forge:lubricant 4000',
-            'gtceu:soldering_alloy 288'
+            '#forge:soldering_alloy 288'
         ],
         'productivebees:incubator', 
         null, 
@@ -230,8 +230,8 @@ ServerEvents.recipes(allthemods => {
         [
             '#forge:blood 8000',
             '#forge:lubricant 8000',
-            'gtceu:soldering_alloy 576',
-            'gtceu:polytetrafluoroethylene 1000'
+            '#forge:soldering_alloy 576',
+            '#forge:polytetrafluoroethylene 1000'
         ],
         'productivebees:gene_indexer', 
         null, 
@@ -346,7 +346,7 @@ ServerEvents.recipes(allthemods => {
 		], 
 		[
 			'#forge:blood 2000',
-			'gtceu:saturated_tau 1000', 
+			'#forge:saturated_tau 1000', 
 			'#forge:lubricant 1000'
 		],
 		'gtceu:reinforced_rune_casing', 

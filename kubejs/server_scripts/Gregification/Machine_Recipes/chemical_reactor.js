@@ -191,9 +191,9 @@ ServerEvents.recipes(allthemods => {
     addChemical(
         'gtceu:atm_trio_dust',
         [
-            'gtceu:fluoroantimonic_acid 1000',
-            'gtceu:diethylenetriamine_pentaacetonitrile 1000',
-            'gtceu:liquid_chaos 1000'
+            '#forge:fluoroantimonic_acid 1000',
+            '#forge:diethylenetriamine_pentaacetonitrile 1000',
+            '#forge:liquid_chaos 1000'
         ],
         null,
         'gtceu:chaos_plastic 1000',
@@ -208,7 +208,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:dusts/germanium'
         ],
         [
-            'gtceu:chlorine 4000'
+            '#forge:chlorine 4000'
         ],
         null,
         [
@@ -237,11 +237,15 @@ ServerEvents.recipes(allthemods => {
     );
 
     addChemical('#forge:seeds', '#forge:seed_oil 1000', null, 'gtceu:refined_seed_oil 1000', EV, 600, 'seed_oil')
-    addChemical('gtceu:crystallized_seed', 'gtceu:refined_seed_oil 1000', null, 'gtceu:crystallized_oil 1000', EV, 600, 'refined_seed_oil')
-    addChemical('gtceu:empowered_seed', 'gtceu:crystallized_oil 1000', null, 'gtceu:empowered_oil 1000', LuV, 600, 'empowered_seed_oil')
+    addChemical('gtceu:crystallized_seed', '#forge:refined_seed_oil 1000', null, 'gtceu:crystallized_oil 1000', EV, 600, 'refined_seed_oil')
+    addChemical('gtceu:empowered_seed', '#forge:crystallized_oil 1000', null, 'gtceu:empowered_oil 1000', LuV, 600, 'empowered_seed_oil')
 
 
     addChemical('#forge:dusts/sodium_hydroxide', '#forge:sulfuric_acid 1000', '7x gtceu:sodium_bisulfate_dust', 'minecraft:water 1000' , LV, 60, 'sodium_bisulfate_from_hydroxide', 4)
+
+    addChemical(null, ['#forge:sulfur_dioxide 1000', '#forge:oxygen 1000'], null, 'gtceu:sulfur_trioxide 1000', ULV, 200, 'sulfur_trioxide', 1)
+    addChemical(null, ['#forge:sulfuric_acid 1000', '#forge:acetic_acid 1000'], null, ['gtceu:ethenone 1000', 'gtceu:diluted_sulfuric_acid 1000'], MV, 160, 'ethenone', 1)
+    addChemical(null, ['#forge:carbon_dioxide 1000', 'minecraft:water 1000'], null, ['gtceu:formic_acid 1000', 'gtceu:oxygen 1000'], LV, 100, 'formic_acid', 1)
 
     allthemods.recipes.gtceu.chemical_reactor('gregification:chemical_reactor/phosphor_phosphoric_acid')
         .itemInputs('forestry:phosphor')

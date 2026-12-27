@@ -93,7 +93,7 @@ ServerEvents.recipes(allthemods => {
         if (seed.hasOwnProperty('item')) {
             let input = recipe.seed.item // hope this is always an item
             let affix = input.split(':')            
-            if (affix[0].includes('mystical') || affix[0].includes('quark')) {
+            if (affix[0].includes('mystical') || affix[0].includes('quark') || input == 'gtceu:rubber_sapling') {
                 // do nothing, MA taken care of below
                 // console.log("skipping over MA " + input)
             } else {

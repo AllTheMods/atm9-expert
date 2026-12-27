@@ -13,21 +13,21 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.oil_processing_plant('oil_processing_plant/steam_severe')
         .inputFluids([
             '#forge:oil 10000',
-            '#forge:hydrogen 4600',  // desulfurization,
-            '#forge:steam 20000'  // cracking catalyst
+            '#forge:hydrogen 4590',
+            '#forge:steam 19900'
         ])
         .outputFluids([
-            'gtceu:sulfuric_gas 12000',
-            'gtceu:hydrogen_sulfide 2300',
-            'gtceu:ethylene 6380',
-            'gtceu:methane 11500',
-            'gtceu:propane 200',
-            'gtceu:propene 3600',
-            'gtceu:ethane 1000',
-            'gtceu:benzene 2500',
-            'gtceu:butene 825',
-            'gtceu:butadiene 715',
-            'gtceu:toluene 500'
+            'gtceu:refinery_gas 12000',
+            'gtceu:hydrogen_sulfide 2290',
+            'gtceu:ethylene 5970',
+            'gtceu:methane 5970',
+            'gtceu:propene 4680',
+            'gtceu:benzene 3620',
+            'gtceu:butene 1260',
+            'gtceu:butadiene 992',
+            'gtceu:ethane 946',
+            'gtceu:toluene 723',
+            'gtceu:propane 652'
         ])
         
         .addData('ebf_temp', 7100)
@@ -40,21 +40,21 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.oil_processing_plant('oil_processing_plant/steam_light')
         .inputFluids([
             '#forge:oil 10000',
-            '#forge:hydrogen 4600',  // desulfurization,
-            '#forge:steam 28500'  // cracking catalyst
+            '#forge:hydrogen 4590',
+            '#forge:steam 28400'
         ])
         .outputFluids([
-            'gtceu:sulfuric_gas 12000',
-            'gtceu:hydrogen_sulfide 2300',
-            'gtceu:ethylene 3700',
-            'gtceu:methane 12700',
-            'gtceu:propane 215',
-            'gtceu:propene 3230',
-            'gtceu:ethane 565',
-            'gtceu:benzene 2680',
-            'gtceu:butene 1200',
-            'gtceu:butadiene 2050',
-            'gtceu:toluene 670'
+            'gtceu:refinery_gas 12000',
+            'gtceu:hydrogen_sulfide 2290',
+            'gtceu:benzene 4770',
+            'gtceu:propene 4050',
+            'gtceu:ethylene 2850',
+            'gtceu:methane 2850',
+            'gtceu:butadiene 2300',
+            'gtceu:butene 1890',
+            'gtceu:toluene 1050',
+            'gtceu:ethane 494',
+            'gtceu:propane 423'
         ])
         
         .addData('ebf_temp', 7100)
@@ -66,22 +66,17 @@ ServerEvents.recipes(allthemods => {
     // Severe Hydro-Cracked, 10000mB Oil
     allthemods.recipes.gtceu.oil_processing_plant('oil_processing_plant/hydro_severe')
         .inputFluids([
-            '#forge:oil 10000',            
-            '#forge:hydrogen 127500'  // cracking catalyst
+            '#forge:oil 10000',
+            '#forge:hydrogen 128000'
         ])
         .outputFluids([
-            'gtceu:sulfuric_gas 12000',
-            'gtceu:hydrogen_sulfide 2300',
-            'gtceu:ethylene 750',
-            'gtceu:methane 27000',
-            'gtceu:propane 2350',
-            'gtceu:propene 750',
-            'gtceu:ethane 26350',
-            'gtceu:benzene 450',
-            'gtceu:butene 200',
-            'gtceu:butadiene 150',
-            'gtceu:toluene 90',
-            'gtceu:butane 2200'
+            'gtceu:refinery_gas 12000',
+            'gtceu:hydrogen_sulfide 2290',
+            'gtceu:ethane 26700',
+            'gtceu:methane 26700',
+            'gtceu:butane 3080',
+            'gtceu:propane 3080',
+            'gtceu:octane 212'
         ])
         .addData('ebf_temp', 7100)
         .duration(TIME.medium)
@@ -92,23 +87,17 @@ ServerEvents.recipes(allthemods => {
     // Light Hydro-Cracked, 10000mB Oil
     allthemods.recipes.gtceu.oil_processing_plant('oil_processing_plant/hydro_light')
         .inputFluids([
-            '#forge:oil 10000',            
-            '#forge:hydrogen 176000'  // cracking catalyst
+            '#forge:oil 10000',
+            '#forge:hydrogen 61700'
         ])
         .outputFluids([
-            'gtceu:sulfuric_gas 12000',
-            'gtceu:hydrogen_sulfide 2300',
-            'gtceu:ethylene 150',
-            'gtceu:methane 20100',
-            'gtceu:propane 4200',
-            'gtceu:propene 450',
-            'gtceu:ethane 3500',
-            'gtceu:benzene 600',
-            'gtceu:butene 225',
-            'gtceu:butadiene 180',
-            'gtceu:toluene 120',
-            'gtceu:butane 11000',
-            'gtceu:hydrogen 16000'
+            'gtceu:refinery_gas 12000',
+            'gtceu:hydrogen_sulfide 2290',
+            'gtceu:butane 13100',
+            'gtceu:propane 6780',
+            'gtceu:ethane 5140',
+            'gtceu:methane 5140',
+            'gtceu:octane 1180'
         ])
         .addData('ebf_temp', 7100)
         .duration(TIME.medium)

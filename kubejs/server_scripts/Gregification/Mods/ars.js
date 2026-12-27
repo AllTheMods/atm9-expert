@@ -24,6 +24,28 @@ ServerEvents.recipes(allthemods => {
     const mobJarDuration = 5000;
     const mobJarVoltage = IV;
 
+    const imbuementCircuits = {
+        'ars_nouveau:imbuement_amethyst': 8
+    };
+
+    const apparatusCircuits = {
+        'ars_nouveau:amulet_of_mana_boost': 2,
+        'ars_nouveau:magebloom_crop': 3
+    };
+
+    const scribeCircuits = {
+        'ars_nouveau:glyph_linger': 1,
+        'ars_nouveau:glyph_wall': 2,
+        'ars_nouveau:glyph_rotate': 3,
+        'ars_nouveau:glyph_touch': 4,
+        'ars_nouveau:rewind': 5,
+        'ars_nouveau:glyph_invisibility': 6,
+        'ars_nouveau:glyph_blink': 7,
+        'ars_nouveau:glyph_aoe': 8,
+        'ars_nouveau:glyph_summon_vex': 9,
+        'ars_nouveau:glyph_leap': 10
+    };
+
     const imbuementSkip = [
         'ars_nouveau:abjuration_essence', 'ars_nouveau:conjuration_essence', 'ars_nouveau:manipulation_essence',
         'ars_nouveau:air_essence', 'ars_nouveau:water_essence', 'ars_nouveau:earth_essence', 'ars_nouveau:fire_essence',
@@ -62,12 +84,14 @@ ServerEvents.recipes(allthemods => {
         let outputItem = count > 1 ? count + 'x ' + recipe.output : recipe.output;
         let safeID = rawRecipe.getId().toString().replace(/[^a-z0-9]/gi, '_');
 
-        allthemods.recipes.gtceu.imbument_chamber(safeID)
+        let gtRecipe = allthemods.recipes.gtceu.imbument_chamber(safeID)
             .itemInputs(inputItems)
             .inputFluids(`#forge:source ${recipe.source}`)
             .itemOutputs(outputItem)
             .duration(imbuementDuration)
             .EUt(imbuementVoltage);
+        let program = imbuementCircuits[rawRecipe.getId().toString()];
+        if (program) gtRecipe.circuit(program);
     });
 
     allthemods.forEachRecipe({ type: 'ars_nouveau:enchanting_apparatus' }, rawRecipe => {
@@ -114,6 +138,7 @@ ServerEvents.recipes(allthemods => {
         if (threadId.indexOf('thread_high_step') != -1 || threadId.indexOf('thread_immolation') != -1) {
             gtRecipe.circuit(1)
         }
+        if (apparatusCircuits[threadId]) gtRecipe.circuit(apparatusCircuits[threadId]);
     });
 
     allthemods.forEachRecipe({ type: 'ars_nouveau:glyph' }, rawRecipe => {
@@ -151,6 +176,8 @@ ServerEvents.recipes(allthemods => {
         if (recipe.exp > 0) {
             gtRecipe.inputFluids(`#forge:source ${recipe.exp * scribeSourcePerExp}`);
         }
+        let program = scribeCircuits[rawRecipe.getId().toString()];
+        if (program) gtRecipe.circuit(program);
     });
 
     allthemods.recipes.gtceu.imbument_chamber('gregification:craft_essence_abjuration')

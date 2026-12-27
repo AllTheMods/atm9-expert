@@ -76,7 +76,7 @@ ServerEvents.recipes(allthemods => {
             'gtceu:gravi_star',
             '2x gtceu:zpm_emitter'
         )
-        .inputFluids('industrialforegoing:ether_gas 1000', '#forge:enderium 36864', '#forge:meat 36864')
+        .inputFluids('#forge:ether_gas 1000', '#forge:enderium 36864', '#forge:meat 36864')
         .itemOutputs('allthetweaks:nexium_emitter')
         .duration(nexiumEmitterDuration)
         .EUt(nexiumEmitterEut);

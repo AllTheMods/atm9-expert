@@ -24,7 +24,7 @@ ServerEvents.recipes(allthemods => {
             'gtceu:advanced_soc_wafer',
             '4x #forge:dusts/promethium',
             '8x #forge:foils/draconium',
-            '8x #gtceu:wires/single/bismuth_strontium_calcium_copper_oxide'
+            '8x #gtceu:wires/single/indium_tin_barium_titanium_cuprate'
         ],
         '#forge:polyimide 288',
         '8x gtceu:betavoltaic_microcell',

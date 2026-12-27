@@ -36,7 +36,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_restonia_block',        
         null,
         LuV,
@@ -50,7 +50,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_palis_block',
         null,
         LuV,
@@ -64,7 +64,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_enori_block',
         null,
         LuV,
@@ -78,7 +78,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_void_crystal_block',
         null,
         LuV,
@@ -92,7 +92,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_diamatine_block',
         null,
         LuV,
@@ -106,7 +106,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_emeradic_block',
         null,
         LuV,

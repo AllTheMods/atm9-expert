@@ -19,7 +19,7 @@ allthemods.recipes.gtceu.mixer('gregification:mind_numbing_agent_synthesis')
 
 allthemods.recipes.gtceu.large_chemical_reactor('gregification:poison_agent_synthesis')
         .itemInputs('#forge:dusts/astatine')
-        .inputFluids('evilcraft:poison 1000')
+        .inputFluids('#forge:poison 1000')
         .outputFluids('gtceu:poison_agent 1000')
         .duration(1600)
         .EUt(EUComplex);
@@ -27,14 +27,14 @@ allthemods.recipes.gtceu.large_chemical_reactor('gregification:poison_agent_synt
 
 allthemods.recipes.gtceu.large_chemical_reactor('gregification:paralytic_agent_synthesis')
         .itemInputs('#forge:dusts/thorn_rose')
-        .inputFluids('gtceu:poison_agent 1000')
+        .inputFluids('#forge:poison_agent 1000')
         .outputFluids('gtceu:paralytic_agent 1000')
         .duration(1600)
         .EUt(EUComplex);
 
 allthemods.recipes.gtceu.large_chemical_reactor('gregification:mind_control_serum_synthesis')
         .itemInputs('#forge:dusts/mind_numbing_agent')
-        .inputFluids('gtceu:terrazine 1000', 'gtceu:paralytic_agent 1000')
+        .inputFluids('#forge:terrazine 1000', '#forge:paralytic_agent 1000')
         .outputFluids('gtceu:mind_control_serum 1000')
         .duration(1600)
         .EUt(EUComplex);

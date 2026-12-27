@@ -42,6 +42,12 @@ StartupEvents.registry('item', allthemods => {
         .fillRate(200)
         //.rarity('ie_masterwork')
 
+    allthemods.create('gtceu:orb_of_the_ritual', 'blood_orb')
+        .displayName('Orb of the Ritual')
+        .tier(7)
+        .capacity(120000000)
+        .fillRate(750)
+
     allthemods.create('gtceu:beryllium_sphere')
         .displayName('Beryllium Sphere')
         //.rarity('ie_masterwork')

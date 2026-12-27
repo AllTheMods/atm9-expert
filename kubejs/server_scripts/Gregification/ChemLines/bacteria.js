@@ -135,7 +135,7 @@ ServerEvents.recipes(allthemods => {
         //alternate
         allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/${strainName}_mutated_slime`)
             .itemInputs(speciesIn('gtceu:bacteria_matrix_dust', strain.nbt), '#forge:dusts/protactinium')
-            .inputFluids('#forge:mutation_fluid 100', 'gtceu:slime_slurry 250')
+            .inputFluids('#forge:mutation_fluid 100', '#forge:slime_slurry 250')
             .itemOutputs(pichia.mutatedBacterium)
             .duration(DUR)
             .EUt(LUV);
@@ -167,7 +167,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/microbial_biomass`)
         .itemInputs('5x #forge:dusts/bio_organic_pulp')
-        .inputFluids('pneumaticcraft:yeast_culture 1000')
+        .inputFluids('#forge:yeast_culture 1000')
         .outputFluids('gtceu:microbial_biomass 1000')
         .duration(DUR)
         .EUt(LUV);
@@ -179,7 +179,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(LUV);
 
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/concentrated_liquid_dna`)
-        .inputFluids('#forge:nucleic_acid_mixture 1000', '#forge:enzyme_solution 1000', 'gendustry:liquid_dna 1000')
+        .inputFluids('#forge:nucleic_acid_mixture 1000', '#forge:enzyme_solution 1000', '#forge:liquid_dna 1000')
         .outputFluids('gtceu:concentrated_liquid_dna 1000')
         .duration(DUR)
         .EUt(LUV);

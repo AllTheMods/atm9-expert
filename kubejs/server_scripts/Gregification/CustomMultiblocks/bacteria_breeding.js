@@ -114,7 +114,7 @@ ServerEvents.recipes(allthemods => {
             bTier: 1,
             parent: null,
             children: [],
-            origin: 'industrialforegoing:sewage',
+            origin: '#forge:sewage',
             originType: 'fluid',
             catalyst: '#forge:tetrachloroethylene',
             catalystType: 'fluid'

@@ -47,42 +47,6 @@ let atoore = ['iridium']
               {chance: 0.75, item: 'create:experience_nugget'}
             ]
         }).id(`allthemods:create/crushing/atm8_ore_${ato_ore}_dust`)
-        //Immersive
-        allthemods.custom({
-            type: 'immersiveengineering:arc_furnace',
-            additives: [],
-            energy: 25600,
-            input: {tag: `forge:raw_materials/${ato_ore}`},
-            results: [{base_ingredient: {item: `alltheores:${ato_ore}_ingot`}}],
-            secondaries: [{chance: 0.5, output: {item: `alltheores:${ato_ore}_ingot`}}],
-            time: 100
-        }).id(`allthemods:ie/arcfurnace/atm8_raw_${ato_ore}_ingot`)
-        allthemods.custom({
-            type: 'immersiveengineering:arc_furnace',
-            additives: [],
-            energy: 102400,
-            input: {tag: `forge:ores/${ato_ore}`},
-            results: [{base_ingredient: {item: `alltheores:${ato_ore}_ingot`},count: 2}],
-            slag: {tag: 'forge:slag'},
-            time: 200
-        }).id(`allthemods:ie/arcfurnace/atm8_ore_${ato_ore}_ingot`)
-        allthemods.custom({
-            type: 'immersiveengineering:arc_furnace',
-            additives: [],
-            energy: 230400,
-            input: {tag: `forge:storage_blocks/raw_${ato_ore}`},
-            results: [{base_ingredient: {item: `alltheores:${ato_ore}_ingot`},count: 13}],
-            secondaries: [{chance: 0.5, output: {item: `alltheores:${ato_ore}_ingot`}}],
-            time: 900
-        }).id(`allthemods:ie/arcfurnace/atm8_raw_block_${ato_ore}_ingot`)
-        allthemods.custom({
-            type: 'immersiveengineering:arc_furnace',
-            additives: [],
-            energy: 51200,
-            input: {tag: `forge:dusts/${ato_ore}`},
-            results: [{item: `alltheores:${ato_ore}_ingot`}],
-            time: 100
-        }).id(`allthemods:ie/arcfurnace/atm8_dust_${ato_ore}_ingot`)
         //Thermal Pulverizer
         allthemods.custom({
             type: 'thermal:pulverizer',

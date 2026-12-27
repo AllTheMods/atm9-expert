@@ -14,8 +14,8 @@ ServerEvents.recipes(allthemods => {
             '64x gtceu:uhpic_chip',
         ])
         .inputFluids([
-            Fluid.of('gtceu:soldering_alloy', 144 * 16),
-            Fluid.of('gtceu:yttrium_barium_cuprate', 144 * 16),
+            '#forge:soldering_alloy 2304',
+            '#forge:yttrium_barium_cuprate 2304',
         ])
         .itemOutputs('1x gtceu:mega_fusion_reactor')
         .stationResearch(b => b.researchStack(Item.of('gtceu:uv_fusion_reactor')).CWUt(128).EUt(UV))
@@ -23,10 +23,10 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.mega_fusion_reactor('star_matter')
         .inputFluids([
-            Fluid.of('gtceu:helium_plasma', 10000), 
-            Fluid.of('gtceu:nitrogen_plasma', 2500), 
-            Fluid.of('gtceu:oxygen_plasma', 1500), 
-            Fluid.of('gtceu:iron_plasma', 250)
+            '#forge:helium_plasma 10000', 
+            '#forge:nitrogen_plasma 2500', 
+            '#forge:oxygen_plasma 1500', 
+            '#forge:iron_plasma 250'
         ])
         .outputFluids(Fluid.of('gtceu:star_matter_plasma', 1000))
         .duration(64).EUt(UV)

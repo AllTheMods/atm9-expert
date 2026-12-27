@@ -31,7 +31,7 @@ ServerEvents.recipes(allthemods => {
 
 
     allthemods.recipes.gtceu.distillation_tower('cracker_lpg')
-        .inputFluids('gtceu:gt_cracked_lpg 1000')
+        .inputFluids('#forge:gt_cracked_lpg 1000')
         .outputFluids([
             'gtceu:ethylene 500',
             'gtceu:propene 400',
@@ -43,7 +43,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(HV);
 
     allthemods.recipes.gtceu.distillation_tower('cracker_kerosene')
-        .inputFluids('gtceu:gt_cracked_kerosene 1000')
+        .inputFluids('#forge:gt_cracked_kerosene 1000')
         .outputFluids([
             'gtceu:ethylene 450',
             'gtceu:propene 350',

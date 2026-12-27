@@ -11,7 +11,7 @@
     // Step 1: Perrhenate Synthesis
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:rhenium_perrhenate_synthesis')
         .itemInputs('2x #forge:dusts/rhenite', '#forge:dusts/soda_ash')
-        .inputFluids('#forge:peroxodisulfuric_acid 1000', 'gtceu:oxygen 12000')
+        .inputFluids('#forge:peroxodisulfuric_acid 1000', '#forge:oxygen 12000')
         .itemOutputs('2x gtceu:sodium_perrhenate_dust')
         .outputFluids('gtceu:carbon_dioxide 1000', 'gtceu:sulfur_dioxide 6000', 'minecraft:water 1000')
         .duration(400).EUt(RheniumEUComplex);
@@ -26,7 +26,7 @@
 
     // Step 3: Sulfide Precipitation
     allthemods.recipes.gtceu.chemical_reactor('gregification:rhenium_sulfide_precipitation')
-        .inputFluids('#forge:perrhenic_acid 2000', 'gtceu:hydrogen_sulfide 7000')
+        .inputFluids('#forge:perrhenic_acid 2000', '#forge:hydrogen_sulfide 7000')
         .itemOutputs('1x gtceu:rhenium_heptasulfide_dust')
         .outputFluids('minecraft:water 8000')
         .duration(300).EUt(RheniumEUComplex); 

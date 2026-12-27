@@ -183,6 +183,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.assembler('gregification:hyperneural_casing')
         .itemInputs('6x #forge:plates/naquadah_alloy', '#gtceu:circuits/zpm')
         .inputFluids('#forge:europium 72')
+        .circuit(1)
         .itemOutputs('2x gtceu:hyperneural_casing')
         .duration(200)
         .EUt(ZPM);
@@ -190,6 +191,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.assembler('gregification:neural_pillar_core')
         .itemInputs('gtceu:hyperneural_casing', '2x #gtceu:circuits/zpm', '4x #forge:plates/naquadah_alloy')
         .inputFluids('#forge:europium 144')
+        .circuit(2)
         .itemOutputs('gtceu:neural_pillar_core')
         .duration(200)
         .EUt(ZPM);

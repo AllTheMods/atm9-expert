@@ -3,22 +3,22 @@
 
 ServerEvents.recipes(allthemods => {
     const chalks = {
-        white: 'gtceu:white_chalk',
-        orange: 'gtceu:orange_chalk',
-        magenta: 'gtceu:magenta_chalk',
-        light_blue: 'gtceu:light_blue_chalk',
-        yellow: 'gtceu:yellow_chalk',
-        lime: 'gtceu:lime_chalk',
-        pink: 'gtceu:pink_chalk',
-        gray: 'gtceu:gray_chalk',
-        light_gray: 'gtceu:light_gray_chalk',
-        cyan: 'gtceu:cyan_chalk',
-        purple: 'gtceu:purple_chalk',
-        blue: 'gtceu:blue_chalk',
-        brown: 'gtceu:brown_chalk',
-        green: 'gtceu:green_chalk',
-        red: 'gtceu:red_chalk',
-        black: 'gtceu:black_chalk'
+        white: '#forge:white_chalk',
+        orange: '#forge:orange_chalk',
+        magenta: '#forge:magenta_chalk',
+        light_blue: '#forge:light_blue_chalk',
+        yellow: '#forge:yellow_chalk',
+        lime: '#forge:lime_chalk',
+        pink: '#forge:pink_chalk',
+        gray: '#forge:gray_chalk',
+        light_gray: '#forge:light_gray_chalk',
+        cyan: '#forge:cyan_chalk',
+        purple: '#forge:purple_chalk',
+        blue: '#forge:blue_chalk',
+        brown: '#forge:brown_chalk',
+        green: '#forge:green_chalk',
+        red: '#forge:red_chalk',
+        black: '#forge:black_chalk'
     };
 
     const regalia = {
@@ -397,6 +397,7 @@ ServerEvents.recipes(allthemods => {
         
         const eu = GTValues.VA[ritual.tier];
         const finalDuration = baseDuration * ritual.tier;
+        const programOffset = output == 'minecraft:skeleton_skull' || output == 'minecraft:phantom_membrane' ? 2 : 0;
 
         const baseID = customId
             ? customId
@@ -405,7 +406,7 @@ ServerEvents.recipes(allthemods => {
         // --- Program 1: normal recipe, uses the ritual's own liquid chalk costs ---
         {
             let recipe = allthemods.recipes.gtceu.industrial_ritual_machine(`gregification:ritual/${baseID}`)
-                .circuit(1)
+                .circuit(1 + programOffset)
                 .itemOutputs(output)
                 .itemInputs(customInputs)
                 .duration(finalDuration)
@@ -419,7 +420,7 @@ ServerEvents.recipes(allthemods => {
 
             if (ritual.fluids && ritual.fluids.length > 0) {
                 ritual.fluids.forEach(f => {
-                    let fluidAmount = f.fluid.charAt(0) === '#' ? f.amount : Math.round((f.amount / 100) * 4);
+                    let fluidAmount = f.fluid.indexOf('_chalk') === -1 ? f.amount : Math.round((f.amount / 100) * 4);
                     recipe.inputFluids(`${f.fluid} ${fluidAmount}`);
                 });
             }
@@ -429,7 +430,7 @@ ServerEvents.recipes(allthemods => {
         //     supplied as a non-consumed (reusable) first input instead ---
         {
             let recipe2 = allthemods.recipes.gtceu.industrial_ritual_machine(`gregification:ritual/${baseID}_rainbow`)
-                .circuit(2)
+                .circuit(2 + programOffset)
                 .itemOutputs(output)
                 .itemInputs(customInputs)
                 .duration(finalDuration)
@@ -667,7 +668,7 @@ ServerEvents.recipes(allthemods => {
     );
 
     addRitual(
-        ['6x #forge:dusts/amethyst'],
+        ['6x minecraft:amethyst_shard'],
         'minecraft:budding_amethyst',
         'osorins_unbound_calling',
         180

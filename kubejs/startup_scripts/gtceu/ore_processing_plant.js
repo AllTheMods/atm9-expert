@@ -48,7 +48,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('D', Predicates.blocks(GTBlocks.CASING_TUNGSTENSTEEL_PIPE.get()))
             .where('E', Predicates.blocks(GCYMBlocks.CASING_VIBRATION_SAFE.get()))
             .where('F', Predicates.blocks(GTBlocks.CASING_GRATE.get()))
-            .where('G', Predicates.blocks(GCYMBlocks.CASING_SECURE_MACERATION.get())
+            .where('G', Predicates.blocks(GCYMBlocks.CASING_SECURE_MACERATION.get()).setMinGlobalLimited(157)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1)))
