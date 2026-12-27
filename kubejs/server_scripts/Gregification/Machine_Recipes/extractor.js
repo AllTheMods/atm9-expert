@@ -5,12 +5,13 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.extractor('gregification:menril_from_plank')
         .itemInputs('integrateddynamics:menril_planks')
-        .outputFluids('integrateddynamics:menril_resin 250')
+        .outputFluids('integrateddynamics:menril_resin 144')
         .duration(150)
         .EUt(MV);
     allthemods.recipes.gtceu.extractor('gregification:menril_from_logs')
         .itemInputs('integrateddynamics:menril_log')
-        .outputFluids('integrateddynamics:menril_resin 1000')
+        .chancedOutput('gtceu:wood_dust', 3000, 0)
+        .outputFluids('integrateddynamics:menril_resin 576')
         .duration(150)
         .EUt(MV);
 

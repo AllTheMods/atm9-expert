@@ -128,6 +128,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/luv'
         ])
         .inputFluids('#forge:soldering_alloy 1440')
+        .circuit(1)
         .itemOutputs('mekanism:chemical_crystallizer')
         .duration(1000)
         .EUt(LuV);
@@ -142,6 +143,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/luv'
         ])
         .inputFluids('#forge:soldering_alloy 1440')
+        .circuit(2)
         .itemOutputs('mekanism:chemical_dissolution_chamber')
         .duration(1000)
         .EUt(LuV);

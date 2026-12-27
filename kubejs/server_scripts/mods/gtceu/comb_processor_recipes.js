@@ -12,6 +12,19 @@ ServerEvents.recipes(allthemods => {
             B: 'gtceu:stainless_steel_rotor'
         }).id('gtceu:shaped/comb_processor')
 
+    const itemFromTag = tag => {
+        if (tag == 'forge:wax') return 'productivebees:wax'
+        let first = null
+        let gt = null
+        Ingredient.of('#' + tag).getItemIds().forEach(entry => {
+            let id = String(entry)
+            if (id == 'minecraft:barrier' || id == 'minecraft:air') return
+            if (first == null) first = id
+            if (gt == null && id.startsWith('gtceu:')) gt = id
+        })
+        return gt || first
+    }
+
     allthemods.forEachRecipe({ type: 'productivebees:centrifuge' }, rawRecipe => {
         if (rawRecipe.getId() == 'productivebees:centrifuge/honeycomb_ender_integrateddynamics') return
         let recipe = JSON.parse(rawRecipe.json)
@@ -100,19 +113,21 @@ ServerEvents.recipes(allthemods => {
                 }
             } else if (output.hasOwnProperty('item')) {
                 if (output.item.hasOwnProperty('tag')) {
-                    let tagIng = IngredientHelper.tag(output.item.tag)
+                    let tagItemId = itemFromTag(output.item.tag)
+                    if (!tagItemId) return
+                    let tagItem = Item.of(tagItemId)
                     
                     if (chance != 10000) {
-                        let cTag = tagIng.withCount(count)
+                        let cTag = tagItem.withCount(count)
                         combRecipeBuilder.chancedOutput(cTag, chance, 0)
                         combBlockRecipeBuilder.chancedOutput(cTag, chance, 0)
                         combBlockRecipeBuilder.chancedOutput(cTag, chance, 0)
                         combBlockRecipeBuilder.chancedOutput(cTag, chance, 0)
                         combBlockRecipeBuilder.chancedOutput(cTag, chance, 0)
                     } else {
-                        combRecipeBuilder.itemOutputs(tagIng.withCount(count))
+                        combRecipeBuilder.itemOutputs(tagItem.withCount(count))
                         if (output.item.tag != 'forge:wax') {
-                            combBlockRecipeBuilder.itemOutputs(tagIng.withCount(count * 4))
+                            combBlockRecipeBuilder.itemOutputs(tagItem.withCount(count * 4))
                         }
                     }
                 } else if (output.item.hasOwnProperty('item')) {

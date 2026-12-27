@@ -9,6 +9,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:bec/sodium_vapor')
         .itemInputs('#forge:dusts/sodium')
+        .circuit(1)
         .outputFluids('gtceu:sodium_vapor 1000')
         .blastFurnaceTemp(vaporTemp)
         .duration(vaporDuration)

@@ -60,7 +60,7 @@ ServerEvents.recipes(allthemods => {
                 "#forge:aureal 1000",
                 "#forge:soul 10",
                 '#forge:blood 1000',
-                "gtceu:distilled_water 10000"
+                "#forge:distilled_water 10000"
             ],
             //"forbidden_arcanus:growing_edelwood",
             sapling,

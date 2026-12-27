@@ -75,7 +75,7 @@ ServerEvents.recipes(allthemods => {
             'gtceu:zpm_field_generator',
             '4x #forge:plates/naquadah_alloy'
         )
-        .inputFluids('advanced_ae:quantum_infusion_source 500')
+        .inputFluids('#forge:quantum_infusion_source 500')
         .itemOutputs('gtceu:quantum_tunnel_casing')
         .duration(quantumTunnelDuration)
         .EUt(quantumTunnelEut)

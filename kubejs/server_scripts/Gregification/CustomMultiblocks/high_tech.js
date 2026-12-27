@@ -357,7 +357,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.hydro_electromagnetic_separator('gregificatoion:hydro_electromagnetic_separator/chaos_shards')
         .itemInputs('#forge:dusts/chaotic')
-        .inputFluids('gtceu:water_stage_6 100')
+        .inputFluids('#forge:water_stage_6 100')
         .chancedOutput('draconicevolution:small_chaos_frag', 5000, 1000)
         .duration(400)
         .EUt(ZPM);
@@ -635,7 +635,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:small_gears/vibranium',
             '6x #forge:double_plates/cadmium_selenide'
         ],
-        ['#forge:polybenzimidazole 1000', 'industrialforegoing:ether_gas 1000'],
+        ['#forge:polybenzimidazole 1000', '#forge:ether_gas 1000'],
         6000,
         LuV, 8, null, 1
     );
@@ -667,7 +667,7 @@ ServerEvents.recipes(allthemods => {
             '64x gtceu:germanium_diode',
             '#forge:frames/strontium_aluminate'
         ],
-        ['advanced_ae:quantum_infusion_source 10000', '#forge:polybenzimidazole 1440'],
+        ['#forge:quantum_infusion_source 10000', '#forge:polybenzimidazole 1440'],
         6000,
         UHV, 8, null, 0
     );

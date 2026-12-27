@@ -13,14 +13,14 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.chemical_bath('kubejs:inert_star')
         .itemInputs('minecraft:wither_skeleton_skull')
-        .inputFluids(Fluid.of('gtceu:polyethylene', 1000))
+        .inputFluids('#forge:polyethylene 1000')
         .itemOutputs('kubejs:inert_nether_star')
         .duration(10)
         .EUt(IV)
 
     allthemods.recipes.gtceu.arc_furnace('nan/its_a_joke')
         .itemInputs(Item.of('productivebees:configurable_honeycomb', '{EntityTag:{type:"productivebees:neutronium"}}').strongNBT())
-        .inputFluids(Fluid.of('gtceu:oxygen_plasma', 100))
+        .inputFluids('#forge:oxygen_plasma 100')
         .chancedOutput('2x gtceu:neutronium_nugget', 200, 50)
         .chancedOutput('gtceu:neutronium_nugget', 50, 25)
         .chancedOutput('gtceu:neutronium_nugget', 50, 25)
@@ -34,10 +34,10 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('gtceu:large_chemical_reactor', '3x #gtceu:circuits/iv', '15x gtceu:nitinol_plate', '4x gtceu:platinum_single_cable')
         .itemOutputs('gtceu:advanced_large_chemical_reactor')
         .inputFluids(
-            Fluid.of('gtceu:copper', 4608),
-            Fluid.of('gtceu:tin', 4608),
-            Fluid.of('gtceu:soldering_alloy', 2304),
-            Fluid.of('gtceu:lubricant', 8000)
+            '#forge:copper 4608',
+            '#forge:tin 4608',
+            '#forge:soldering_alloy 2304',
+            '#forge:lubricant 8000'
         )
         .duration(500)
         .scannerResearch(Item.of('gtceu:large_chemical_reactor'))
@@ -48,8 +48,8 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('gtceu:assembly_line', '4x #gtceu:circuits/uv', '9x gtceu:naquadah_alloy_plate', '16x gtceu:enriched_naquadah_trinium_europium_duranide_single_wire', '2x gtceu:zpm_field_generator')
         .itemOutputs('gtceu:neocube')
         .inputFluids(
-            Fluid.of('gtceu:lubricant', 4000),
-            Fluid.of('gtceu:soldering_alloy', 2304)
+            '#forge:lubricant 4000',
+            '#forge:soldering_alloy 2304'
         )
         .duration(500)
         .stationResearch(b => b.researchStack(Item.of('gtceu:assembly_line')).CWUt(96).EUt(UV))
@@ -60,8 +60,8 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x gtceu:large_maceration_tower', 'gtceu:large_chemical_bath', 'gtceu:large_centrifuge', 'gtceu:large_sifting_funnel', '8x #gtceu:circuits/zpm', '4x gtceu:zpm_robot_arm', '8x gtceu:zpm_electric_piston', '16x gtceu:zpm_electric_motor', '4x gtceu:zpm_fluid_regulator')
         .itemOutputs('gtceu:ore_processing_plant')
         .inputFluids(
-            Fluid.of('gtceu:lubricant', 4000),
-            Fluid.of('gtceu:soldering_alloy', 2304)
+            '#forge:lubricant 4000',
+            '#forge:soldering_alloy 2304'
         )
         .duration(500)
         .stationResearch(b => b.researchStack(Item.of('gtceu:large_maceration_tower')).CWUt(16).EUt(LuV))
@@ -83,42 +83,42 @@ ServerEvents.recipes(allthemods => {
     // atmium vib unob alloys
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_allthemodium_alloy_ingot')
         .itemInputs(['allthemodium:allthemodium_ingot', 'allthemodium:unobtainium_ingot'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
+        .inputFluids('#forge:molten_piglich_heart 144')
         .itemOutputs('allthemodium:unobtainium_allthemodium_alloy_ingot')
         .duration(7800000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_allthemodium_alloy_block')
         .itemInputs(['allthemodium:allthemodium_block', 'allthemodium:unobtainium_block'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
+        .inputFluids('#forge:molten_piglich_heart 1296')
         .itemOutputs('allthemodium:unobtainium_allthemodium_alloy_block')
         .duration(63180000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_vibranium_alloy_ingot')
         .itemInputs(['allthemodium:vibranium_ingot', 'allthemodium:unobtainium_ingot'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
+        .inputFluids('#forge:molten_piglich_heart 144')
         .itemOutputs('allthemodium:unobtainium_vibranium_alloy_ingot')
         .duration(7800000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_vibranium_alloy_block')
         .itemInputs(['allthemodium:vibranium_block', 'allthemodium:unobtainium_block'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
+        .inputFluids('#forge:molten_piglich_heart 1296')
         .itemOutputs('allthemodium:unobtainium_vibranium_alloy_block')
         .duration(63180000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('vibranium_allthemodium_alloy_ingot')
         .itemInputs(['allthemodium:allthemodium_ingot', 'allthemodium:vibranium_ingot'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
+        .inputFluids('#forge:molten_piglich_heart 144')
         .itemOutputs('allthemodium:vibranium_allthemodium_alloy_ingot')
         .duration(7800000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('vibranium_allthemodium_alloy_block')
         .itemInputs(['allthemodium:allthemodium_block', 'allthemodium:vibranium_block'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
+        .inputFluids('#forge:molten_piglich_heart 1296')
         .itemOutputs('allthemodium:vibranium_allthemodium_alloy_block')
         .duration(63180000)
         .EUt(IV)

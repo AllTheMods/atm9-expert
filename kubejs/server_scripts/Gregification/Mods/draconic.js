@@ -23,28 +23,6 @@ ServerEvents.recipes(allthemods => {
         E: '#forge:plates/ender_pearl'
     }).id('gregification:dislocator');
 
-    allthemods.shaped('integrateddynamics:part_connector_omni_directional', [
-        'CEC',
-        'DWD',
-        'CEC'
-    ], {
-        W: 'waystones:warp_dust',
-        D: '#forge:plates/draconium_awakened',
-        E: '#forge:plates/ender_pearl',
-        C: 'integrateddynamics:cable'
-    }).id('gregification:part_connector_omni_directional');
-
-    allthemods.shaped('integrateddynamics:part_connector_mono_directional', [
-        'CDC',
-        'EWE',
-        'CDC'
-    ], {
-        W: 'waystones:warp_dust',
-        D: '#forge:plates/draconium_awakened',
-        E: '#forge:plates/ender_pearl',
-        C: 'integrateddynamics:cable'
-    }).id('gregification:part_connector_mono_directional');
-
     allthemods.shaped('projecte:relay_mk1', [
         'OGO',
         'OAO',

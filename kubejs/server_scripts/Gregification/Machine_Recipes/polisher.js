@@ -16,7 +16,7 @@ ServerEvents.recipes(allthemods => {
         allthemods.recipes.gtceu.gem_polisher(`${gem}_basic_to_flawless`)
             .itemInputs(`#forge:gems/${gem}`)
             .chancedInput('gtceu:polishing_wheel', magicWheelChanceFlawless, 0)
-            .inputFluids(`gtceu:distilled_water ${waterBase}`)
+            .inputFluids(`#forge:distilled_water ${waterBase}`)
             .itemOutputs(`gtceu:flawless_${gem}_gem`)
             .duration(magicDurationFlawless)
             .EUt(magicEnergyFlawless);
@@ -24,7 +24,7 @@ ServerEvents.recipes(allthemods => {
         allthemods.recipes.gtceu.gem_polisher(`${gem}_flawless_to_exquisite`)
             .itemInputs(`#forge:flawless_gems/${gem}`)
             .chancedInput('gtceu:polishing_wheel', magicWheelChanceExquisite, 0)
-            .inputFluids(`gtceu:distilled_water ${waterBase * 2}`)
+            .inputFluids(`#forge:distilled_water ${waterBase * 2}`)
             .itemOutputs(`gtceu:exquisite_${gem}_gem`)
             .duration(magicDurationExquisite)
             .EUt(magicEnergyExquisite);
@@ -42,14 +42,14 @@ ServerEvents.recipes(allthemods => {
         allthemods.recipes.gtceu.gem_polisher(`${gem}_essence_to_shard`)
             .itemInputs(`#forge:gems/${gem}_essence`)
             .chancedInput('gtceu:polishing_wheel', elementalWheelChance, 0)
-            .inputFluids(`gtceu:distilled_water ${waterBase}`)
+            .inputFluids(`#forge:distilled_water ${waterBase}`)
             .itemOutputs(`elementalcraft:${gem}_shard`)
             .duration(elementalDurationShard)
             .EUt(elementalEnergyShard);
 
         allthemods.recipes.gtceu.gem_polisher(`${gem}_shard_to_powerful`)            
             .itemInputs([`elementalcraft:${gem}_shard`, `elementalcraft:${gem}crystal`])
-            .inputFluids(`gtceu:distilled_water ${waterBase * 2}`)
+            .inputFluids(`#forge:distilled_water ${waterBase * 2}`)
             .itemOutputs(`elementalcraft:powerful_${gem}_shard`)
             .duration(elementalDurationPowerfulShard)
             .EUt(elementalEnergyPowerfulShard);        
@@ -88,7 +88,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.gem_polisher('amber_basic_to_flawless')
         .itemInputs('#forge:gems/amber')
         .chancedInput('gtceu:polishing_wheel', amberFlawlessWheelChance, 0)
-        .inputFluids(`gtceu:amber_oil ${amberFlawlessWater}`)
+        .inputFluids(`#forge:amber_oil ${amberFlawlessWater}`)
         .itemOutputs('gtceu:flawless_amber_gem')
         .duration(amberFlawlessDuration)
         .EUt(amberFlawlessEut);
@@ -96,7 +96,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.gem_polisher('amber_flawless_to_exquisite')
         .itemInputs('#forge:flawless_gems/amber')
         .chancedInput('gtceu:polishing_wheel', amberExquisiteWheelChance, 0)
-        .inputFluids(`gtceu:amber_oil ${amberExquisiteWater}`)
+        .inputFluids(`#forge:amber_oil ${amberExquisiteWater}`)
         .itemOutputs('gtceu:exquisite_amber_gem')
         .duration(amberExquisiteDuration)
         .EUt(amberExquisiteEut);

@@ -29,6 +29,17 @@ ServerEvents.tags('fluid', allthemods => {
 
 	allthemods.add('forge:mutation_fluid', ['gendustry:mutagen', 'gtceu:mutagen'])
 	allthemods.add('forge:growth_medium', ['gtceu:raw_growth_medium', 'gtceu:protein_growth_medium'])
+	allthemods.add('forge:lava', 'minecraft:lava')
+	allthemods.add('forge:soul_lava', 'allthemodium:soul_lava')
+	allthemods.add('forge:quantum_infusion_source', 'advanced_ae:quantum_infusion_source')
+	allthemods.add('forge:poison', 'evilcraft:poison')
+	allthemods.add('forge:liquid_dna', 'gendustry:liquid_dna')
+	allthemods.add('forge:protein', 'gendustry:protein')
+	allthemods.add('forge:ether_gas', 'industrialforegoing:ether_gas')
+	allthemods.add('forge:menril_resin', 'integrateddynamics:menril_resin')
+	allthemods.add('forge:liquid_chorus', 'integrateddynamics:liquid_chorus')
+	allthemods.add('forge:etching_acid', 'pneumaticcraft:etching_acid')
+	allthemods.add('forge:yeast_culture', 'pneumaticcraft:yeast_culture')
 
 	Object.keys(global.unifiedFluidTags || {}).forEach(name => {
 		allthemods.add(`forge:${name}`, global.unifiedFluidTags[name]);

@@ -64,7 +64,7 @@ ServerEvents.recipes(allthemods => {
         .duration(duration).EUt(EUComplex);
 
     allthemods.recipes.gtceu.chemical_reactor('gregification:cineole_phosphate_adduct')
-        .inputFluids('gtceu:eucalyptus_oil 1000', 'gtceu:phosphoric_acid 500')
+        .inputFluids('#forge:eucalyptus_oil 1000', '#forge:phosphoric_acid 500')
         .itemOutputs('gtceu:cineole_phosphate_dust')
         .outputFluids('gtceu:pinene 250')
         .duration(duration)
@@ -78,7 +78,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(EUComplex);
 
     allthemods.recipes.gtceu.distillation_tower('gregification:cineole_from_eucalyptus_oil')
-        .inputFluids('gtceu:eucalyptus_oil 1000')
+        .inputFluids('#forge:eucalyptus_oil 1000')
         .outputFluids('gtceu:cineole 750', 'gtceu:pinene 250')
         .duration(duration)
         .EUt(EUComplex);

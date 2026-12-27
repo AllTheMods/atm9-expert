@@ -527,7 +527,7 @@ ServerEvents.recipes(allthemods => {
             '4x gtceu:draconium_casing',
             '4x apotheosis:draconic_endshelf',
             '#forge:singularities/undeath',
-            'gtceu:technomancy_orb'
+            'gtceu:orb_of_the_ritual'
         ])
         .inputItemNbtPredicate(dragonModel, NBTPredicates.all(
             NBTPredicates.eqString('data_model.id', 'hostilenetworks:ender_dragon'),

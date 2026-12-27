@@ -654,7 +654,7 @@ ServerEvents.recipes(allthemods => {
 
     addImplosion(['1000x ae2:matter_ball'], 'ae2:singularity', 8, 400, EV, 'gregification:ae2/implosion_compressor/singularity')
 
-    addImplosion(['ae2:singularity', '2x gtceu:tachyon'], '2x ae2:quantum_entangled_singularity', 4, 400, UHV, 'gregification:ae2/implosion_compressor/quantum_entangled_singularity')
+    addImplosion(['ae2:singularity', '2x gtceu:quantum_star'], '2x ae2:quantum_entangled_singularity', 4, 400, LuV, 'gregification:ae2/implosion_compressor/quantum_entangled_singularity')
 
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:ae2/blasting/silicon_from_certus_quartz_dust')
         .itemInputs('#forge:dusts/certus_quartz')
@@ -892,13 +892,14 @@ ServerEvents.recipes(allthemods => {
     allthemods.shaped('ae2:quantum_link', [
         'PTP',
         'SNS',
-        'PBP'
+        'CBC'
     ], {
-        P: '#forge:plates/neutronium',
-        T: 'gtceu:uhv_field_generator',
+        P: '#forge:plates/rhodium_plated_palladium',
+        T: 'gtceu:luv_field_generator',
         S: 'ae2:fluix_pearl',
         N: 'gtceu:dimensional_casing',
-        B: 'gtceu:uhv_field_generator'
+        C: 'ae2:spatial_pylon',
+        B: 'gtceu:betavoltaic_microcell'
     }).id('gregification:ae2/network/blocks/quantum_link')
 
     allthemods.recipes.gtceu.assembly_line('gregification:ae2/network/blocks/me_pattern_buffer_proxy')
@@ -920,16 +921,19 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.assembler('gregification:ae2/network/blocks/quantum_ring')
         .itemInputs([
             'gtceu:dimensional_casing',
-            '4x #forge:plates/neutronium',
-            '2x #gtceu:circuits/uhv',
+            '4x #forge:plates/rhodium_plated_palladium',
+            '2x #gtceu:circuits/luv',
             '2x ae2:engineering_processor',
             '#ae2:smart_dense_cable',
-            'ae2:dense_energy_cell'
+            'ae2:dense_energy_cell',
+            'ae2:spatial_pylon',
+            '2x ae2:fluix_pearl',
+            'gtceu:betavoltaic_microcell'
         ])
         .inputFluids('#forge:soldering_alloy 288')
         .itemOutputs('4x ae2:quantum_ring')
         .duration(600)
-        .EUt(UHV);
+        .EUt(LuV);
 
     allthemods.shaped('ae2:spatial_anchor', [
         'PTP',
@@ -1784,9 +1788,9 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.assembler('gregification:integrateddynamics/assembler/variablestore')
         .itemInputs([
             'gtceu:network_casing',
-            '4x #forge:plates/titanium',
-            '2x gtceu:basic_data_access_hatch',
-            '4x integrateddynamics:crystalized_menril_chunk'
+            '4x #forge:plates/soularium',
+            '4x gtceu:ram_chip',
+            '4x #forge:plates/menril'
         ])
         .inputFluids('#forge:polyethylene 144')
         .itemOutputs('integrateddynamics:variablestore')
@@ -1797,7 +1801,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs([
             'gtceu:network_casing',
             'gtceu:computer_monitor_cover',
-            '2x gtceu:data_stick',
+            '4x gtceu:ilc_chip',
             '4x #forge:plates/aluminum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
@@ -1810,7 +1814,7 @@ ServerEvents.recipes(allthemods => {
             '3x #gtceu:wires/double/cadmium_copper',
             '2x #forge:foils/polyethylene'
         ])
-        .inputFluids('integrateddynamics:menril_resin 1000')
+        .inputFluids('#forge:menril_resin 576')
         .itemOutputs('6x integrateddynamics:cable')
         .duration(600)
         .EUt(MV);

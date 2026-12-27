@@ -36,7 +36,7 @@ GTCEuStartupEvents.registry('gtceu:machine', event => {
                 .where('A', Predicates.blocks('draconicevolution:crafting_core'))
                 .where('K', Predicates.controller(Predicates.blocks(definition.get())))
                 .where('G', Predicates.blocks('botania:bifrost_perm'))
-                .where('C', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get())
+                .where('C', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get()).setMinGlobalLimited(82)
                     .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                     .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                     .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))

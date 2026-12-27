@@ -27,7 +27,7 @@ ServerEvents.recipes(allthemods => {
         'gtceu:zpm_field_generator',
 		'bloodmagic:etherealslate'
     ],
-    'gtceu:polytetrafluoroethylene 576',
+    '#forge:polytetrafluoroethylene 576',
     'gtceu:flux_casing',
     LuV,
     800
@@ -45,7 +45,7 @@ ServerEvents.recipes(allthemods => {
 			'#forge:frames/hop_graphite'
 			
 		],
-		'gtceu:soldering_alloy 288',
+		'#forge:soldering_alloy 288',
 		'fluxnetworks:flux_controller',
 		ZPM,
 		600
@@ -62,7 +62,7 @@ ServerEvents.recipes(allthemods => {
 			'4x #forge:screws/draconium'
 			
 		],
-		'gtceu:polytetrafluoroethylene 144',
+		'#forge:polytetrafluoroethylene 144',
 		'fluxnetworks:flux_plug',
 		ZPM,
 		300
@@ -78,7 +78,7 @@ ServerEvents.recipes(allthemods => {
 			'4x #forge:rods/gadolinium',
 			'4x #forge:screws/draconium'
 		],
-		'gtceu:polytetrafluoroethylene 144',
+		'#forge:polytetrafluoroethylene 144',
 		'fluxnetworks:flux_point',
 		ZPM,
 		300
@@ -92,7 +92,7 @@ ServerEvents.recipes(allthemods => {
 			'2x #gtceu:batteries/zpm',
 			'4x botania:bifrost_perm'
 		],
-		'gtceu:polytetrafluoroethylene 144',
+		'#forge:polytetrafluoroethylene 144',
 		'fluxnetworks:basic_flux_storage',
 		ZPM,
 		200

@@ -58,9 +58,9 @@ ServerEvents.recipes(allthemods => {
             ],
             `industrialforegoing:laser_lens${index}`,
             [
-                'industrialforegoing:latex 1000',
-                'gtceu:sulfuric_acid 1000',
-                'gtceu:distilled_water 1000'
+                '#forge:latex 1000',
+                '#forge:sulfuric_acid 1000',
+                '#forge:distilled_water 1000'
             ],
             null,
             EV,
@@ -80,8 +80,8 @@ ServerEvents.recipes(allthemods => {
         //'industrialforegoing:speed_addon_1',
         Item.of('industrialforegoing:speed_addon_1', '{TitaniumAugment:{Speed:2.0f}}'),
         [
-            'industrialforegoing:latex 1000',
-            'gtceu:lubricant 1000'
+            '#forge:latex 1000',
+            '#forge:lubricant 1000'
         ],
         null,
         MV,
@@ -103,7 +103,7 @@ ServerEvents.recipes(allthemods => {
         Item.of('industrialforegoing:speed_addon_2', '{TitaniumAugment:{Speed:3.0f}}'),
         [
             '#forge:pink_slime 1000',
-            'gtceu:lubricant 1000'
+            '#forge:lubricant 1000'
         ],
         null,
         HV,
@@ -124,8 +124,8 @@ ServerEvents.recipes(allthemods => {
         //'mifa:speed_addon_3',
         Item.of('mifa:speed_addon_3', '{TitaniumAugment:{Speed:4.0f}}'),
         [
-            'industrialforegoing:ether_gas 1000',
-            'gtceu:lubricant 1000'
+            '#forge:ether_gas 1000',
+            '#forge:lubricant 1000'
         ],
         null,
         EV,
@@ -147,8 +147,8 @@ ServerEvents.recipes(allthemods => {
         //'mifa:speed_addon_4',
         Item.of('mifa:speed_addon_4', '{TitaniumAugment:{Speed:5.0f}}'),
         [
-            'gtceu:saturated_tau 1000',
-            'gtceu:lubricant 1000'
+            '#forge:saturated_tau 1000',
+            '#forge:lubricant 1000'
         ],
         null,
         IV,
@@ -167,8 +167,8 @@ ServerEvents.recipes(allthemods => {
         ],
         Item.of('industrialforegoing:efficiency_addon_1', '{TitaniumAugment:{Efficiency:0.9f}}'),
         [
-            'industrialforegoing:latex 1000',
-            'gtceu:nitrogen 1000'
+            '#forge:latex 1000',
+            '#forge:nitrogen 1000'
         ],
         null,
         MV,
@@ -190,7 +190,7 @@ ServerEvents.recipes(allthemods => {
         Item.of('industrialforegoing:efficiency_addon_2', '{TitaniumAugment:{Efficiency:0.8f}}'),
         [
             '#forge:pink_slime 1000',
-            'gtceu:nitrogen 1000'
+            '#forge:nitrogen 1000'
         ],
         null,
         HV,
@@ -211,8 +211,8 @@ ServerEvents.recipes(allthemods => {
         //'mifa:efficiency_addon_3',
         Item.of('mifa:efficiency_addon_3', '{TitaniumAugment:{Efficiency:0.7f}}'),
         [
-            'industrialforegoing:ether_gas 1000',
-            'gtceu:nitrogen 1000'
+            '#forge:ether_gas 1000',
+            '#forge:nitrogen 1000'
         ],
         null,
         EV,
@@ -234,8 +234,8 @@ ServerEvents.recipes(allthemods => {
         //'mifa:efficiency_addon_4',
         Item.of('mifa:efficiency_addon_4', '{TitaniumAugment:{Efficiency:0.6f}}'),
         [
-            'gtceu:saturated_tau 1000',
-            'gtceu:nitrogen 1000'
+            '#forge:saturated_tau 1000',
+            '#forge:nitrogen 1000'
         ],
         null,
         IV,
@@ -255,8 +255,8 @@ ServerEvents.recipes(allthemods => {
         //'industrialforegoing:processing_addon_1',
         Item.of('industrialforegoing:processing_addon_1', '{TitaniumAugment:{Processing:2.0f}}'),
         [
-            'industrialforegoing:latex 1000',
-            'gtceu:sulfuric_acid 1000'
+            '#forge:latex 1000',
+            '#forge:sulfuric_acid 1000'
         ],
         null,
         MV,
@@ -278,7 +278,7 @@ ServerEvents.recipes(allthemods => {
         Item.of('industrialforegoing:processing_addon_2', '{TitaniumAugment:{Processing:3.0f}}'),
         [
             '#forge:pink_slime 1000',
-            'gtceu:sulfuric_acid 1000'
+            '#forge:sulfuric_acid 1000'
         ],
         null,
         HV,
@@ -299,8 +299,8 @@ ServerEvents.recipes(allthemods => {
         //'mifa:processing_addon_3',
         Item.of('mifa:processing_addon_3', '{TitaniumAugment:{Processing:4.0f}}'),
         [
-            'industrialforegoing:ether_gas 1000',
-            'gtceu:sulfuric_acid 1000'
+            '#forge:ether_gas 1000',
+            '#forge:sulfuric_acid 1000'
         ],
         null,
         EV,
@@ -322,8 +322,8 @@ ServerEvents.recipes(allthemods => {
         //'mifa:processing_addon_4',
         Item.of('mifa:processing_addon_4', '{TitaniumAugment:{Processing:5.0f}}'),
         [
-            'gtceu:saturated_tau 1000',
-            'gtceu:sulfuric_acid 1000'
+            '#forge:saturated_tau 1000',
+            '#forge:sulfuric_acid 1000'
         ],
         null,
         IV,
@@ -358,7 +358,7 @@ ServerEvents.recipes(allthemods => {
         let duration = 0;
 
         if (index < 3) {        // Tiers 1-3
-            mainFluid = 'industrialforegoing:latex 1000';
+            mainFluid = '#forge:latex 1000';
             voltage = MV;
             tier = 'MV';
             duration = 2000;
@@ -368,12 +368,12 @@ ServerEvents.recipes(allthemods => {
             tier = 'HV';
             duration = 4000;
         } else if (index < 9) { // Tiers 7-9
-            mainFluid = 'industrialforegoing:ether_gas 1000';
+            mainFluid = '#forge:ether_gas 1000';
             voltage = EV;
             tier = 'EV';
             duration = 6000;
         } else {                // Tiers 10-12
-            mainFluid = 'gtceu:saturated_tau 1000';
+            mainFluid = '#forge:saturated_tau 1000';
             voltage = IV;
             tier = 'IV';
             duration = 8000;
@@ -396,8 +396,8 @@ ServerEvents.recipes(allthemods => {
             Item.of(outputID, dynamicNBT),
             [
                 mainFluid,
-                'gtceu:distilled_water 1000',
-                'gtceu:polyethylene 1000'
+                '#forge:distilled_water 1000',
+                '#forge:polyethylene 1000'
             ],
             null,
             voltage,
@@ -410,7 +410,7 @@ ServerEvents.recipes(allthemods => {
     addDissolution(
         'minecraft:glass_pane',
         'industrialforegoing:pink_slime',
-        'industrialforegoing:pink_slime 300',
+        '#forge:pink_slime 300',
         null,
         HV,
         200
@@ -438,8 +438,8 @@ ServerEvents.recipes(allthemods => {
         ],
         'industrialforegoing:mycelial_reactor',
         [
-            'industrialforegoing:ether_gas 1000',
-            'gtceu:polyethylene 2000' // High Plastic Cost
+            '#forge:ether_gas 1000',
+            '#forge:polyethylene 2000' // High Plastic Cost
         ],
         null,
         IV,
@@ -457,7 +457,7 @@ ServerEvents.recipes(allthemods => {
         ],
         //'industrialforegoing:infinity_drill',
         Item.of('industrialforegoing:infinity_drill', '{CanCharge:1b,Energy:0L,Fluid:{Amount:0,FluidName:"biofuel"},Selected:"POOR",Special:0b}'),
-        'industrialforegoing:ether_gas 1000',
+        '#forge:ether_gas 1000',
         null,
         IV,
         6000,
@@ -475,7 +475,7 @@ ServerEvents.recipes(allthemods => {
         ],
         //'industrialforegoing:infinity_saw',
         Item.of('industrialforegoing:infinity_saw', '{CanCharge:1b,Energy:0L,Fluid:{Amount:0,FluidName:"biofuel"},Selected:"POOR",Special:0b}'),
-        'industrialforegoing:ether_gas 1000',
+        '#forge:ether_gas 1000',
         null,
         IV,
         6000,
@@ -493,7 +493,7 @@ ServerEvents.recipes(allthemods => {
         ],
         //'industrialforegoing:infinity_hammer',
         Item.of('industrialforegoing:infinity_hammer', '{Beheading:0,CanCharge:1b,Energy:0L,Fluid:{Amount:0,FluidName:"biofuel"},Selected:"POOR",Special:0b}'),
-        'industrialforegoing:ether_gas 1000',
+        '#forge:ether_gas 1000',
         null,
         IV,
         6000,
@@ -511,7 +511,7 @@ ServerEvents.recipes(allthemods => {
         ],
         //'industrialforegoing:infinity_trident',
         Item.of('industrialforegoing:infinity_trident', '{CanCharge:1b,Channeling:0b,Energy:0L,Fluid:{Amount:0,FluidName:"biofuel"},Loyalty:0,Riptide:0,Selected:"POOR",Special:0b}'),
-        'industrialforegoing:ether_gas 1000',
+        '#forge:ether_gas 1000',
         null,
         IV,
         6000,
@@ -529,7 +529,7 @@ ServerEvents.recipes(allthemods => {
         ],
         //'industrialforegoing:infinity_backpack',
         Item.of('industrialforegoing:infinity_backpack', '{CanCharge:1b,Energy:0L,Selected:"POOR",Special:0b}'),
-        'industrialforegoing:ether_gas 1000',
+        '#forge:ether_gas 1000',
         null,
         IV,
         6000,
@@ -547,7 +547,7 @@ ServerEvents.recipes(allthemods => {
         ],
         //'industrialforegoing:infinity_launcher',
         Item.of('industrialforegoing:infinity_launcher', '{CanCharge:1b,Energy:0L,Fluid:{Amount:0,FluidName:"biofuel"},Plunger:0,Selected:"POOR",Special:0b}'),
-        'industrialforegoing:ether_gas 1000',
+        '#forge:ether_gas 1000',
         null,
         IV,
         6000,
@@ -565,8 +565,8 @@ ServerEvents.recipes(allthemods => {
         //'industrialforegoing:infinity_nuke',
         Item.of('industrialforegoing:infinity_nuke', '{CanCharge:1b,Energy:0L,Fluid:{Amount:0,FluidName:"biofuel"},Selected:"POOR",Special:0b}'),
         [
-            'industrialforegoing:ether_gas 2000',
-            'gtceu:nitrobenzene 1000'            // Explosive Fluid
+            '#forge:ether_gas 2000',
+            '#forge:nitrobenzene 1000'            // Explosive Fluid
         ],
         null,
         IV,
@@ -583,8 +583,8 @@ ServerEvents.recipes(allthemods => {
             '10x thermal:phytogro'
         ],
         'industrialforegoing:mechanical_dirt',
-        ['industrialforegoing:sludge 1000',
-            'industrialforegoing:meat 1000'],
+        ['#forge:sludge 1000',
+            '#forge:meat 1000'],
         null,
         HV,
         200
@@ -631,7 +631,7 @@ ServerEvents.recipes(allthemods => {
             '#gtceu:circuits/ev'
         ],
         'industrialforegoing:machine_frame_advanced',
-        'industrialforegoing:ether_gas 1000',      // Fluid: Pink Slime
+        '#forge:ether_gas 1000',      // Fluid: Pink Slime
         null,
         EV,
         800
@@ -648,7 +648,7 @@ ServerEvents.recipes(allthemods => {
             '#gtceu:circuits/iv'
         ],
         'industrialforegoing:machine_frame_supreme',
-        'gtceu:saturated_tau 1000',       // Fluid: Ether Gas
+        '#forge:saturated_tau 1000',       // Fluid: Ether Gas
         null,
         IV,
         1000

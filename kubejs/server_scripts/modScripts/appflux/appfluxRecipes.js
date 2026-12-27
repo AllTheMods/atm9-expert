@@ -8,7 +8,7 @@ ServerEvents.recipes(allthemods => {
             'ae2:sky_stone_block',
             'appflux:harden_insulating_resin'
         ])
-        .inputFluids('minecraft:lava 1000')
+        .inputFluids('#forge:lava 1000')
         .itemOutputs('2x appflux:sky_harden_insulating_resin')
         .blastFurnaceTemp(3600)
         .duration(400)

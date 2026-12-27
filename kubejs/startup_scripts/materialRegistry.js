@@ -634,10 +634,14 @@ const materials = [
         .color(0x7FC2C0).iconSet('DIAMOND')
         .unify({ gem: 'rftoolsbase:dimensionalshard', block: true, ore: 'rftoolsbase:dimensionalshard_overworld', oreNetherrack: 'rftoolsbase:dimensionalshard_nether', oreEndstone: 'rftoolsbase:dimensionalshard_end' }),
 
-    new MaterialDef('resonating').dust().ore(7)
+    new MaterialDef('resonating').dust().ingot().ore(7)
         .byproducts(['redstone', 'uraninite', 'glowstone'])
-        .color(0x975858).iconSet('SHINY').noSmelting().flags(GTMaterialFlags.GENERATE_PLATE)
+        .color(0x975858).iconSet('SHINY').flags(GTMaterialFlags.GENERATE_PLATE)
+        .blast({ temp: 1700, eut: MV, duration: 400 })
         .unify({ plate: 'deepresonance:resonating_plate', ore: 'deepresonance:resonating_ore_stone', oreDeepslate: 'deepresonance:resonating_ore_deepslate', oreNetherrack: 'deepresonance:resonating_ore_nether', oreEndstone: 'deepresonance:resonating_ore_end' }),
+
+    new MaterialDef('menril').color(0x71C6DD).iconSet('SHINY').ingot().fluid().flags(GTMaterialFlags.GENERATE_PLATE)
+        .unify({ ingot: 'integrateddynamics:crystalized_menril_chunk', block: 'integrateddynamics:crystalized_menril_block', fluid: 'integrateddynamics:menril_resin' }),
 
     new MaterialDef('bitumen').dust().color(0x1F1A16).iconSet('DULL')
         .unify({ dust: 'thermal:bitumen', block: 'thermal:bitumen_block', dustSmall: true, dustTiny: true }),
@@ -1611,19 +1615,19 @@ const materials = [
         .unify({ ingot: 'silentgear:crimson_iron_ingot', block: 'silentgear:crimson_iron_block', nugget: 'silentgear:crimson_iron_nugget', dust: 'silentgear:crimson_iron_dust', rawOre: 'silentgear:raw_crimson_iron', oreNetherrack: 'silentgear:crimson_iron_ore' })
         .byproducts(['iron', 'redstone', 'nether_quartz']),
 
-    new MaterialDef('ferricore').ingot().ore().color(0xb1e5db).iconSet('METALLIC')
+    new MaterialDef('ferricore').ingot().ore().materialsBasic().color(0xb1e5db).iconSet('METALLIC')
         .unify({ ingot: 'justdirethings:ferricore_ingot', block: 'justdirethings:ferricore_block', rawOre: 'justdirethings:raw_ferricore', ore: 'justdirethings:raw_ferricore_ore' })
         .byproducts(['iron', 'nickel', 'ferricore']),
 
-    new MaterialDef('blazegold').ingot().ore().flags(GTMaterialFlags.GENERATE_PLATE).color(0xe68e52).iconSet('SHINY')
+    new MaterialDef('blazegold').ingot().ore().materialsBasic().color(0xe68e52).iconSet('SHINY')
         .unify({ ingot: 'justdirethings:blazegold_ingot', block: 'justdirethings:blazegold_block', rawOre: 'justdirethings:raw_blazegold', ore: 'justdirethings:raw_blazegold_ore' })
         .byproducts(['gold', 'blaze', 'ferricore']),
 
-    new MaterialDef('eclipsealloy').ingot().ore().color(0x586e75).iconSet('SHINY')
+    new MaterialDef('eclipsealloy').ingot().ore().materialsBasic().color(0x586e75).iconSet('SHINY')
         .unify({ ingot: 'justdirethings:eclipsealloy_ingot', block: 'justdirethings:eclipsealloy_block', rawOre: 'justdirethings:raw_eclipsealloy', ore: 'justdirethings:raw_eclipsealloy_ore' })
         .byproducts(['blazegold', 'ender_pearl', 'obsidian']),
 
-    new MaterialDef('celestigem').gem().ore().color(0x53dfcf).iconSet('diamond').flags(GTMaterialFlags.HIGH_SIFTER_OUTPUT)
+    new MaterialDef('celestigem').gem().ore().color(0x53dfcf).iconSet('diamond').flags(GTMaterialFlags.HIGH_SIFTER_OUTPUT, GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_DENSE, GTMaterialFlags.GENERATE_ROD, GTMaterialFlags.GENERATE_LONG_ROD, GTMaterialFlags.GENERATE_GEAR, GTMaterialFlags.GENERATE_FRAME)
         .unify({ gem: 'justdirethings:celestigem', block: 'justdirethings:celestigem_block', ore: 'justdirethings:raw_celestigem_ore' })
         .byproducts(['diamond', 'apatite', 'celestigem']),
 
@@ -1729,6 +1733,15 @@ const materials = [
 
     new MaterialDef('manyullyn').dust().ingot().fluid().color(0xC097F0).iconSet('METALLIC').formula('DbrCo3').components('1x debris, 3x cobalt')
         .unify({ ingot: 'tconstruct:manyullyn_ingot', block: 'tconstruct:manyullyn_block', nugget: 'tconstruct:manyullyn_nugget', fluid: 'tconstruct:molten_manyullyn' }),
+
+    new MaterialDef('pewter').dust().ingot().fluid().color(0x999483).iconSet('METALLIC').formula('FePb').components('1x iron, 1x lead')
+        .flags(GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_ROD, GTMaterialFlags.GENERATE_BOLT_SCREW)
+        .unify({ dust: 'eidolon:pewter_blend', ingot: 'eidolon:pewter_ingot', block: 'eidolon:pewter_block', nugget: 'eidolon:pewter_nugget', fluid: 'tconstruct:molten_pewter' }),
+
+    new MaterialDef('nicrosil').dust().ingot().fluid().color(0xD9E6DC).iconSet('METALLIC').formula('Ni4CrSi').components('4x nickel, 1x chromium, 1x silicon')
+        .flags(GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_ROD, GTMaterialFlags.GENERATE_BOLT_SCREW)
+        .blast({ temp: COIL_TEMPS.KANTHAL, eut: HV, duration: 400 })
+        .unify({ fluid: 'tconstruct:molten_nicrosil' }),
 
     new MaterialDef('core').color(0x989CAB).iconSet('METALLIC').singularity(),
 

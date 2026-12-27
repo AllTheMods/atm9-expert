@@ -33,7 +33,7 @@ GTCEuStartupEvents.registry("gtceu:machine", allthemods => {
                 .aisle('  XXXXXXXXX  ', '  X  XXX  X  ', '     XBX     ', '      P      ', '      P      ', '      P      ', '      P      ', '      P      ', '      B      ')
                 .aisle('   XXXXXXX   ', '   XXXSXXX   ', '             ', '             ', '             ', '             ', '             ', '             ', '             ')
                 .where("S", Predicates.controller(Predicates.blocks(definition.get())))
-                .where('X', Predicates.blocks("gtceu:robust_machine_casing")
+                .where('X', Predicates.blocks("gtceu:robust_machine_casing").setMinGlobalLimited(209)
                     .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                     .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1)))
                 .where('F', Predicates.blocks('gtceu:tungsten_steel_frame'))

@@ -177,7 +177,7 @@ ServerEvents.recipes(allthemods => {
         {
             O: "minecraft:obsidian",
             C: "gtceu:lv_item_collector",
-            E: "#forge:gems/ender_eye",
+            E: "#forge:plates/ender_pearl",
             P: "#forge:plates/steel"
         }
 

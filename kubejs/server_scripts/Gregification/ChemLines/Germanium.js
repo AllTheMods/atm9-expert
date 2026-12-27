@@ -65,6 +65,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:germanium_reduction')
         .itemInputs('#forge:dusts/germanium_dioxide', '2x #forge:dusts/sodium')
         .inputFluids('#forge:hydrogen 2000')
+        .circuit(2)
         .itemOutputs('gtceu:germanium_ingot', '2x gtceu:sodium_hydroxide_dust')
         .blastFurnaceTemp(7200)
         .duration(800).EUt(GermaniumEUComplex);

@@ -118,8 +118,8 @@ ServerEvents.recipes(allthemods => {
 
     const cutterFluids = [
         { id: 'water', fluid: 'minecraft:water 1000', duration: 800 },
-        { id: 'distilled', fluid: 'gtceu:distilled_water 750', duration: 600 },
-        { id: 'lubricant', fluid: 'gtceu:lubricant 250', duration: 400 }
+        { id: 'distilled', fluid: '#forge:distilled_water 750', duration: 600 },
+        { id: 'lubricant', fluid: '#forge:lubricant 250', duration: 400 }
     ]
 
     allthemods.recipes.gtceu.mixer('gregification:envirotech/litherite_crystal')

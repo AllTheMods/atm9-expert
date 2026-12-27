@@ -153,9 +153,9 @@ ServerEvents.recipes(allthemods => {
     })
 
     const intelligentComb = [
-        { eu: LV, tier: 'lv', duration: 200, circuit: 1, chance: 500, bonus: 100 },
-        { eu: MV, tier: 'mv', duration: 200, circuit: 2, chance: 400, bonus: 100 },
-        { eu: HV, tier: 'hv', duration: 200, circuit: 3, chance: 300, bonus: 100 }
+        { eu: LV, tier: 'lv', duration: 200, circuit: 1, chance: 500, bonus: 250 },
+        { eu: MV, tier: 'mv', duration: 200, circuit: 2, chance: 400, bonus: 250 },
+        { eu: HV, tier: 'hv', duration: 200, circuit: 3, chance: 300, bonus: 250 }
     ];
     intelligentComb.forEach((r) => {
         allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/' + r.tier + '_universal_circuit')
@@ -167,9 +167,9 @@ ServerEvents.recipes(allthemods => {
     });
 
     const hyperIntelligentComb = [
-        { eu: EV, tier: 'ev', duration: 200, circuit: 1, chance: 400, bonus: 500 },
-        { eu: IV, tier: 'iv', duration: 200, circuit: 2, chance: 300, bonus: 500 },
-        { eu: LuV, tier: 'luv', duration: 200, circuit: 3, chance: 200, bonus: 500 }
+        { eu: EV, tier: 'ev', duration: 200, circuit: 1, chance: 400, bonus: 250 },
+        { eu: IV, tier: 'iv', duration: 200, circuit: 2, chance: 300, bonus: 250 },
+        { eu: LuV, tier: 'luv', duration: 200, circuit: 3, chance: 200, bonus: 250 }
     ];
     hyperIntelligentComb.forEach((r) => {
         allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/' + r.tier + '_universal_circuit')

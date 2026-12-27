@@ -68,7 +68,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:frames/terrasteel'
         ],
         [            
-            'gtceu:polytetrafluoroethylene 576'
+            '#forge:polytetrafluoroethylene 576'
         ],
         'gtceu:empowerer',
         IV,
@@ -96,7 +96,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:screws/draconium_awakened',
             '8x #forge:dusts/gadolinium'
         ],
-        'gtceu:polybenzimidazole 288',
+        '#forge:polybenzimidazole 288',
         '2x gtceu:adamantium_casing',
         ZPM, 200
     );
@@ -151,16 +151,14 @@ ServerEvents.recipes(allthemods => {
             "gtceu:magical_bio_composite",
             "enderchests:ender_pouch",
             "#forge:frames/terrasteel",
-            "4x #forge:plates/pink_slime",
-            "4x minecraft:blaze_rod",
-            "#minecraft:wool",
-            "3x minecraft:obsidian",
-            "gtceu:aluminium_crate"
-
+            "gtceu:tungsten_steel_crate",
+            "4x #forge:plates/enderium",
+            "gtceu:iv_field_generator",
+            "2x #gtceu:circuits/luv"
         ],
-        null,
+        "#forge:soldering_alloy 576",
         "enderchests:ender_chest",
-        EV,
+        LuV,
         600,
         1
     );
@@ -188,17 +186,16 @@ ServerEvents.recipes(allthemods => {
     addAssembler(
         [
             "gtceu:magical_bio_composite",
-            "2x gtceu:aluminium_drum",
             "#forge:frames/terrasteel",
-            "4x #forge:plates/pink_slime",
-            "4x minecraft:blaze_rod",
-            "#minecraft:wool",
-            "3x minecraft:obsidian"
-
+            "gtceu:tungsten_steel_drum",
+            "4x #forge:plates/enderium",
+            "gtceu:iv_emitter",
+            "gtceu:iv_sensor",
+            "2x #gtceu:circuits/iv"
         ],
-        null,
+        "#forge:soldering_alloy 576",
         "endertanks:ender_tank",
-        EV,
+        IV,
         600,
         3
     );
@@ -233,7 +230,7 @@ ServerEvents.recipes(allthemods => {
             '4x #gtceu:wires/octal/bismuth_strontium_calcium_copper_oxide'
 
         ],
-        'gtceu:polyethylene 144',
+        '#forge:polyethylene 144',
         'hostilenetworks:sim_chamber',
         EV,
         600
@@ -248,7 +245,7 @@ ServerEvents.recipes(allthemods => {
             '2x bloodmagic:infusedslate',
             'bloodmagic:daggerofsacrifice'
         ],
-        'gtceu:polyethylene 144',
+        '#forge:polyethylene 144',
         'sanguine_networks:virtual_sacrificer',
         HV,                                        // HV Voltage
         600
@@ -275,7 +272,7 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:gears/selenium',
             '#forge:frames/hafnium',
         ],
-        'gtceu:polyethylene 144',
+        '#forge:polyethylene 144',
         'industrialforegoingsouls:soul_surge',
         IV,                                        // IV Voltage
         600
@@ -289,7 +286,7 @@ ServerEvents.recipes(allthemods => {
             '6x #forge:plates/hafnium',
             '2x #forge:small_gears/selenium'
         ],
-        'gtceu:polyethylene 144',
+        '#forge:polyethylene 144',
         '8x industrialforegoingsouls:soul_network_pipe',
         IV,
         60
@@ -307,7 +304,7 @@ ServerEvents.recipes(allthemods => {
             'minecraft:sculk_catalyst',
             '4x #gtceu:circuits/iv'
         ],
-        'gtceu:polytetrafluoroethylene 288',
+        '#forge:polytetrafluoroethylene 288',
         'industrialforegoingsouls:soul_laser_base',
         IV,
         600
@@ -326,7 +323,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:frames/iesnium'
 
         ],
-        'gtceu:polyethylene 288',
+        '#forge:polyethylene 288',
         'hostilenetworks:loot_fabricator',
         HV,
         600
@@ -341,7 +338,7 @@ ServerEvents.recipes(allthemods => {
             '2x powah:dielectric_rod_horizontal',
             '2x #gtceu:circuits/hv'
         ],
-        'gtceu:rubber 144',
+        '#forge:rubber 144',
         'powah:dielectric_casing',
         HV,
         400
@@ -357,7 +354,7 @@ ServerEvents.recipes(allthemods => {
             '2x gtceu:quantum_eye',
             '2x #gtceu:circuits/hv'
         ],
-        'gtceu:rubber 576',
+        '#forge:rubber 576',
         'powah:energizing_orb',
         HV,
         1200
@@ -375,7 +372,7 @@ ServerEvents.recipes(allthemods => {
             '8x #forge:screws/hafnium',
             '4x gtceu:selenium_rectifier'
         ],
-        'gtceu:soldering_alloy 288',
+        '#forge:soldering_alloy 288',
         'gtceu:industrial_pylon_casing',
         IV,
         400
@@ -391,7 +388,7 @@ ServerEvents.recipes(allthemods => {
             'forbidden_arcanus:terrastomp_prism'
 
         ],
-        'gtceu:soldering_alloy 288',           // IV Tier Soldering
+        '#forge:soldering_alloy 288',           // IV Tier Soldering
         'pylons:harvester_pylon',
         IV,                                  // IV Voltage
         600                                    // 30 Seconds
@@ -406,7 +403,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/iv',
             'forbidden_arcanus:whirlwind_prism'
         ],
-        'gtceu:soldering_alloy 288',
+        '#forge:soldering_alloy 288',
         'pylons:expulsion_pylon',
         IV,
         600
@@ -421,7 +418,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/iv',
             'forbidden_arcanus:sea_prism'
         ],
-        'gtceu:soldering_alloy 288',
+        '#forge:soldering_alloy 288',
         'pylons:infusion_pylon',
         IV,
         600
@@ -436,7 +433,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/iv',
             'forbidden_arcanus:smelter_prism'
         ],
-        'gtceu:soldering_alloy 288',
+        '#forge:soldering_alloy 288',
         'pylons:interdiction_pylon',
         IV,
         600
@@ -479,7 +476,7 @@ ServerEvents.recipes(allthemods => {
             "16x #forge:plates/dark_steel",
             "4x #gtceu:circuits/iv"
         ],
-        "gtceu:polytetrafluoroethylene 576",
+        "#forge:polytetrafluoroethylene 576",
         "quarryplus:solid_fuel_quarry",
         IV,
         1200
@@ -495,7 +492,7 @@ ServerEvents.recipes(allthemods => {
             "16x mekanism:alloy_atomic",
             "4x #gtceu:circuits/luv"
         ],
-        "gtceu:polybenzimidazole 576",
+        "#forge:polybenzimidazole 576",
         "quarryplus:quarry",
         LuV,
         1200
@@ -524,7 +521,7 @@ ServerEvents.recipes(allthemods => {
             "16x #forge:plates/dark_steel",
             "4x #gtceu:circuits/iv"
         ],
-        "gtceu:polytetrafluoroethylene 576",
+        "#forge:polytetrafluoroethylene 576",
         "quarryplus:adv_pump",
         IV,
         1200
@@ -541,7 +538,7 @@ ServerEvents.recipes(allthemods => {
             "4x #gtceu:circuits/luv",
             "4x thermal:redstone_servo"
         ],
-        "gtceu:polybenzimidazole 576",
+        "#forge:polybenzimidazole 576",
         "quarryplus:exp_pump",
         LuV,
         1200
@@ -618,7 +615,7 @@ ServerEvents.recipes(allthemods => {
             "4x minecraft:obsidian",
             "8x #forge:gems/lapis"
         ],
-        "gtceu:polytetrafluoroethylene 288",
+        "#forge:polytetrafluoroethylene 288",
         'quarryplus:status_checker',
         EV,
         600
@@ -632,7 +629,7 @@ ServerEvents.recipes(allthemods => {
             "gtceu:ev_emitter",
             "2x #gtceu:circuits/ev"
         ],
-        "gtceu:polytetrafluoroethylene 288",
+        "#forge:polytetrafluoroethylene 288",
         "quarryplus:y_setter",
         EV,
         600
@@ -664,7 +661,7 @@ ServerEvents.recipes(allthemods => {
             "48x #forge:plates/redstone",
             "forbidden_arcanus:eternal_stella"
         ],
-        "gtceu:polybenzimidazole 576",
+        "#forge:polybenzimidazole 576",
         "quarryplus:mover",
         IV,
         1200
@@ -677,7 +674,7 @@ ServerEvents.recipes(allthemods => {
             '1x #forge:dusts/selenium',
             '8x #forge:foils/aluminium'
         ],
-        'gtceu:soldering_alloy 144',
+        '#forge:soldering_alloy 144',
         'gtceu:selenium_rectifier',
         IV,
         200
@@ -701,33 +698,6 @@ ServerEvents.recipes(allthemods => {
         ['3x minecraft:glass'], ['minecraft:water 1000'], '16x croptopia:water_bottle', LV, 360);
 
 
-    const dynamos = [
-        { name: "thermal:dynamo_stirling", gear: "#forge:gears/steel" },
-        { name: "thermal:dynamo_compression", gear: "#forge:gears/compressed_iron" },
-        { name: "thermal:dynamo_magmatic", gear: "#forge:gears/dark_steel" },
-        { name: "thermal:dynamo_numismatic", gear: "#forge:gears/signalum" },
-        { name: "thermal:dynamo_lapidary", gear: "#forge:gears/elementium" },
-        { name: "thermal:dynamo_disenchantment", gear: "#forge:gears/gold" },
-        { name: "thermal:dynamo_gourmand", gear: "#forge:gears/end_steel" },
-        { name: "thermal_extra:dynamo_frost", gear: "#forge:gears/enderium" }]
-
-    dynamos.forEach((dynamo, index) => {
-        addAssembler(
-            [
-                "gtceu:hv_machine_hull",
-                `2x ${dynamo.gear}`,
-                "gtceu:lpic_chip",
-                "2x #forge:rods/long/stainless_steel",
-                "4x #forge:plates/redstone"
-            ],
-            "#forge:lubricant 1000",
-            dynamo.name,
-            HV,
-            1200,
-            index + 1
-        );
-    });
-
     //thermal machine frame
     addAssembler([
         "gtceu:thermal_spark",
@@ -736,7 +706,7 @@ ServerEvents.recipes(allthemods => {
         "8x #forge:small_gears/plastic",
         "2x #gtceu:circuits/iv",
         "2x gtceu:iv_electric_piston"],
-        "gtceu:polytetrafluoroethylene 144",
+        "#forge:polytetrafluoroethylene 144",
         "thermal:machine_frame",
         IV, 600
     );
@@ -769,7 +739,7 @@ ServerEvents.recipes(allthemods => {
                 `3x ${conduit.material}`,
                 '1x gtceu:polyvinyl_chloride_foil'
             ],
-            'gtceu:conduit_binder 864',
+            '#forge:conduit_binder 864',
             `8x enderio:${conduit.conduit}_conduit`,
             MV,
             100
@@ -836,7 +806,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:plates/cadmium_selenide'
 
         ],
-        'gtceu:polytetrafluoroethylene 144',
+        '#forge:polytetrafluoroethylene 144',
         'rftoolsutility:screen_controller',
         EV, 200);
 
@@ -844,10 +814,10 @@ ServerEvents.recipes(allthemods => {
         [
             '2x integrateddynamics:part_static_light_panel',
             '2x integrateddynamics:variable_transformer_output',
-            '4x #forge:foils/cadmium_selenide'
+            '4x #forge:foils/vibrant_alloy'
 
         ],
-        'gtceu:polytetrafluoroethylene 144',
+        '#forge:polytetrafluoroethylene 144',
         'integrateddynamics:part_display_panel',
         EV, 200);
 
@@ -861,7 +831,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/iv'
 
         ],
-        'gtceu:polytetrafluoroethylene 288',
+        '#forge:polytetrafluoroethylene 288',
         'industrialforegoing:hydroponic_simulation_processor',
         IV, 200);
 
@@ -941,86 +911,6 @@ ServerEvents.recipes(allthemods => {
         '#forge:soldering_alloy 288',
         'thermal:redstone_servo',
         IV,
-        200
-    );
-
-    addAssembler(
-        [
-            '2x gtceu:ev_electric_motor',
-            '4x #forge:gears/signalum',
-            '4x #forge:plates/invar',
-            'gtceu:tempered_glass',
-            '4x #forge:plates/blazing_crystal',
-            '2x #gtceu:circuits/ev'
-        ],
-        '#forge:soldering_alloy 288',
-        'thermal:upgrade_augment_1',
-        HV,
-        200
-    );
-
-    addAssembler(
-        [
-            '2x gtceu:iv_electric_motor',
-            '4x #forge:gears/lumium',
-            '4x #forge:plates/electrum',
-            'gtceu:laminated_glass',
-            '4x #forge:plates/niotic_crystal',
-            '2x #gtceu:circuits/iv',
-            'thermal:upgrade_augment_1'
-        ],
-        '#forge:soldering_alloy 288',
-        'thermal:upgrade_augment_2',
-        EV,
-        200
-    );
-
-    addAssembler(
-        [
-            '2x gtceu:luv_electric_motor',
-            '4x #forge:gears/enderium',
-            '4x #forge:plates/osmiridium',
-            'gtceu:fusion_glass',
-            '4x #forge:plates/spirited_crystal',
-            '2x #gtceu:circuits/luv',
-            'thermal:upgrade_augment_2'
-        ],
-        '#forge:soldering_alloy 288',
-        'thermal:upgrade_augment_3',
-        IV,
-        200
-    );
-
-    addAssembler(
-        [
-            '2x gtceu:zpm_electric_motor',
-            '4x #forge:gears/dragonsteel',
-            '4x thermal_extra:ancient_dust',
-            'gtceu:fusion_glass',
-            '4x #forge:plates/nitro_crystal',
-            '2x #gtceu:circuits/zpm',
-            'thermal:upgrade_augment_3'
-        ],
-        '#forge:soldering_alloy 288',
-        'thermal_extra:upgrade_augment',
-        LuV,
-        200
-    );
-
-    addAssembler(
-        [
-            '2x gtceu:zpm_electric_motor',
-            '4x #forge:gears/abyssal',
-            '4x thermal_extra:ancient_dust',
-            'gtceu:fusion_glass',
-            '4x #forge:plates/nitro_crystal',
-            '2x #gtceu:circuits/zpm',
-            'thermal_extra:upgrade_augment',
-            'gtceu:thermal_spark'
-        ],
-        '#forge:soldering_alloy 288',
-        'thermal_extra:abyssal_upgrade_augment',
-        ZPM,
         200
     );
 

@@ -4892,7 +4892,7 @@
 	"atm9.quest.gregtech.lv.subt.electricEel": "Shock me like an electric eel",
 	"atm9.quest.gregtech.lv.desc.chemicalReactorOperation.1": "Oxygen and sulfur dust in your &eChemical Reactor&r on &aprogram 2&r will make some sulfur dioxide",
 	"atm9.quest.gregtech.lv.desc.chemicalReactorOperation.2": "If you're having trouble keeping up with the sulfur requirements, you could start centrifuging 2 blaze powder to make sulfur dust",
-	"atm9.quest.gregtech.lv.desc.sulfurDioxideProcessing.1": "Chemical react sulfur dioxide with more oxygen to make sulfur trioxide",
+	"atm9.quest.gregtech.lv.desc.sulfurDioxideProcessing.1": "React sulfur dioxide with more oxygen in your &eChemical Reactor&r on &aprogram 1&r to make sulfur trioxide",
 	"atm9.quest.gregtech.lv.desc.sulfurDioxideProcessing.2": "Oxygen is very important, you may want to go back and dedicate an entire setup to passively produce it if you haven't already",
 	"atm9.quest.gregtech.lv.desc.sulfuricAcidProduction.1": "Chemical react water with sulfur trioxide to get sulfuric acid",
 	"atm9.quest.gregtech.lv.desc.sulfuricAcidProduction.2": "You can get infinite water in your digital storage system by connecting to a Kitchen Sink - just make sure it is set to extract only! Otherwise it will void fluids on insert",

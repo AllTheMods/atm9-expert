@@ -146,7 +146,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.hydro_electromagnetic_separator('gregificatoion:hydro_electromagnetic_separator/liquid_air_separation')
         .itemInputs()
-        .inputFluids('gtceu:liquid_air 13000')
+        .inputFluids('#forge:liquid_air 13000')
         .itemOutputs()
         .outputFluids('gtceu:ionized_oxygen 3000', 'gtceu:inert_gas_mixture 10000')
         .duration(duration)
@@ -164,7 +164,7 @@ ServerEvents.recipes(allthemods => {
     // Step 2: Fractional Gas Separator (Inert Gas Mixture -> Component Gases)
     allthemods.recipes.gtceu.fractional_gas_separator('gregificatoion:fractional_gas_separator/inert_gas_fractionation')
         .itemInputs()
-        .inputFluids('gtceu:inert_gas_mixture 10000')
+        .inputFluids('#forge:inert_gas_mixture 10000')
         .itemOutputs()
         .outputFluids('gtceu:nitrogen 9000', 'gtceu:carbon_dioxide 500', 'gtceu:helium 250', 'gtceu:argon 125')
         .duration(duration)

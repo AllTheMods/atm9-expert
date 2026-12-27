@@ -166,7 +166,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
             .where('T', Predicates.blocks('gtceu:tempered_glass'))
             .where('P', Predicates.blocks(GTBlocks.CASING_TUNGSTENSTEEL_PIPE.get()))
-            .where('C', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get())
+            .where('C', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get()).setMinGlobalLimited(64)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1)))

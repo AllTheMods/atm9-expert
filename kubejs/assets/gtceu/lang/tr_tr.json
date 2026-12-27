@@ -1304,7 +1304,7 @@
     "gtceu.sanguine_synthesizer.tooltip.0": "§c§oKan girer. İrade girer. Sorular dışarıda kalır.",
     "gtceu.sanguine_synthesizer.tooltip.1": "§7§fSimya masası, tartarik ocak, simya dizisi ve reaksiyon odasının§7 işini yapar.",
     "gtceu.sanguine_ritual.tooltip.0": "§c§oSunak asla doymaz.",
-    "gtceu.sanguine_ritual.tooltip.1": "§7§6Borulanmış kanla§7 §c6. kademeye kadar§7 §fKan Sunağı tariflerini§7 çalıştırır.",
+    "gtceu.sanguine_ritual.tooltip.1": "§7§6Borulanmış kanla§7 §c7. kademeye kadar§7 §fKan Sunağı tariflerini§7 çalıştırır.",
     "gtceu.sanguine_feeder.tooltip.0": "§c§oÜssün için düzenli bir kalp atışı.",
     "gtceu.sanguine_feeder.tooltip.1": "§7§6Yakındaki kanla§7 dolar ve §fKan Çıkış Kapağından§7 dağıtır.",
     "gtceu.will_feeder.tooltip.0": "§c§oYardım etmek istiyor. Sayılır.",
@@ -1537,6 +1537,7 @@
     "gtceu.rock_crusher.tooltip.2": "§7Bir ULV Giriş Yolu ve her sıvı için bir tane olmak üzere §6iki ULV Giriş Kapağı§7 gerekir.",
     "gtceu.rock_crusher.tooltip.3": "§7Kapaklarda duran sıvılar §ada harcanmaz§7.",
     "gtceu.rock_crusher.tooltip.4": "§7Arkanın üst kısmında §6bir Susturucu Kapağı§7 gerekir.",
+    "gtceu.rock_crusher.tooltip.5": "§7Seviye: §6IV§7. Merdaneler §6Crushing Wheels§7 bloklarıdır.",
     "gtceu.industrial_dissolution_chamber.tooltip.0": "§b§oEklentiler, ama birlikte eritilmiş.",
     "gtceu.industrial_dissolution_chamber.tooltip.1": "§7§fIndustrial Foregoing eklentilerini§7 ve diğer §flateks tariflerini§7 yapar.",
     "gtceu.latex_synthesizer.tooltip.0": "§b§oHer ağacın en sevmediği makine.",
@@ -1565,4 +1566,4 @@
     "gtceu.me_fabricator.tooltip.0": "§d§oAğınız kendi kendini inşa ediyor.",
     "gtceu.me_fabricator.tooltip.1": "§fKasaları, gövdeleri, veri yollarını, terminalleri ve ağ bloklarını§7 dörtte bir daha az işlemci ve GregTech parçasıyla dörder dörder yapar.",
     "gtceu.me_fabricator.tooltip.2": "§6Her fluix kablosunu tek adımda§7, iki kat çıktıyla yapar."
-}
+}

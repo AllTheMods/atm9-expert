@@ -53,7 +53,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:berkelium_osmium_phosphate_precursor')
         .itemInputs('#forge:dusts/berkelium', '2x #forge:dusts/osmium')
-        .inputFluids('#forge:phosphoric_acid 1000', 'gtceu:chlorine 6000', 'minecraft:water 5000')
+        .inputFluids('#forge:phosphoric_acid 1000', '#forge:chlorine 6000', 'minecraft:water 5000')
         .itemOutputs('gtceu:berkelium_osmium_phosphate_dust')
         .outputFluids('gtceu:acidic_osmium_solution 1000', 'gtceu:hydrochloric_acid 5000', 'gtceu:hydrogen 5000') // 5000mB for byproduct HCl
         .duration(400)

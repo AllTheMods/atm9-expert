@@ -74,7 +74,7 @@ ServerEvents.recipes(allthemods => {
     //hafnian zircon
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:hafnian_zircon_reactor')
         .itemInputs('#forge:dusts/hafnian_zircon')
-        .inputFluids(['gtceu:hydrofluoric_acid 6000', 'gtceu:carbon_monoxide 2000'])
+        .inputFluids(['#forge:hydrofluoric_acid 6000', '#forge:carbon_monoxide 2000'])
         .itemOutputs(['gtceu:fluorozirconic_composite_dust', 'gtceu:hafnium_silicide_dust'])
         .outputFluids('gtceu:hydrogen_peroxide 3000')        
         .duration(Duration)
