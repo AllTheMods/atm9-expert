@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "amplification_modifiers",
+  "name": {
+    "translate": "collapsible_groups.group.amplification_modifiers",
+    "fallback": "Amplification Modifiers"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:amplification_modifier"
+  }
+}

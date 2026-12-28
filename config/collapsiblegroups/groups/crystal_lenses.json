@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "crystal_lenses",
+  "name": {
+    "translate": "collapsible_groups.group.crystal_lenses",
+    "fallback": "Crystal Lenses"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:crystal_lens"
+  }
+}

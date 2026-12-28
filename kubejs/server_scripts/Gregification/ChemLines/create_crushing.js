@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA;
-
     const stoneInputs = [
         {stone: 'minecraft:deepslate', eu: EV},
         {stone: 'minecraft:mossy_cobblestone', eu: EV},
@@ -98,8 +96,7 @@ ServerEvents.recipes(allthemods => {
         ],
         results: [
             { 'count': 1, 'item': 'gtceu:hot_blazing_soularium_ingot' }            
-        ],
-        processingTime: 150
+        ]
     }).id('gregification:haunting/hot_blazing_soularium')
 
     allthemods.custom({
@@ -109,8 +106,7 @@ ServerEvents.recipes(allthemods => {
         ],
         results: [
             { 'count': 1, 'item': 'gtceu:hot_blazing_energetic_alloy_ingot' }            
-        ],
-        processingTime: 150
+        ]
     }).id('gregification:haunting/hot_blazing_energetic_alloy')
 
 });

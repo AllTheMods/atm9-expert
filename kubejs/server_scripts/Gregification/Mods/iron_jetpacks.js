@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
     const $SizedIngredient = Java.loadClass('com.gregtechceu.gtceu.api.recipe.ingredient.SizedIngredient');
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const tiers = [
         { level: 1, tier: 'wood', volts: LV, prefix: 'lv', fluid: '#forge:soldering_alloy', coil: 'ironjetpacks:basic_coil', wire: 'red_alloy' },
         { level: 1, tier: 'stone', volts: LV, prefix: 'lv', fluid: '#forge:soldering_alloy', coil: 'ironjetpacks:basic_coil', wire: 'red_alloy' },

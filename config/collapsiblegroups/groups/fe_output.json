@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "fe_output",
+  "name": {
+    "translate": "collapsible_groups.group.fe_output",
+    "fallback": "FE Output"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:fe_output"
+  }
+}

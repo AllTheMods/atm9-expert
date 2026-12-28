@@ -3,15 +3,21 @@
 
 ServerEvents.recipes(allthemods => {
 
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     allthemods.recipes.gtceu.extractor('gregification:menril_from_plank')
         .itemInputs('integrateddynamics:menril_planks')
-        .outputFluids('integrateddynamics:menril_resin 250')
+        .outputFluids('integrateddynamics:menril_resin 144')
         .duration(150)
         .EUt(MV);
     allthemods.recipes.gtceu.extractor('gregification:menril_from_logs')
         .itemInputs('integrateddynamics:menril_log')
-        .outputFluids('integrateddynamics:menril_resin 1000')
+        .chancedOutput('gtceu:wood_dust', 3000, 0)
+        .outputFluids('integrateddynamics:menril_resin 576')
+        .duration(150)
+        .EUt(MV);
+
+    allthemods.recipes.gtceu.extractor('gregification:wax_extraction')
+        .itemInputs('#forge:wax')
+        .outputFluids('gtceu:wax 144')
         .duration(150)
         .EUt(MV);
 
@@ -43,6 +49,10 @@ ServerEvents.recipes(allthemods => {
         .outputFluids('mysticalagradditions:molten_soulium 144')
         .duration(extractDuration)
         .EUt(extractEut);    
+
+    
+
+        
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const EUSimple = IV;
     const duration = 300;
     const EUComplex = LuV;
@@ -13,40 +12,40 @@ ServerEvents.recipes(allthemods => {
     // Rows WITHOUT ash: leaves/saplings/fruit -> one step in `machine` straight to the product.
     const phytomining = [
         // --- Hard materials (end-of-line trees) ---
-        { tree: 'star_fruit', fruit: 'productivetrees:star_fruit', ash: 'pgm_bio_ash', leach: 'gtceu:aqua_regia 1000', outItem: 'gtceu:platinum_group_sludge_dust', eu: IV },
-        { tree: 'carob', fruit: 'productivetrees:carob', ash: 'rare_earth_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outFluid: ['gtceu:mixed_rare_earth_sulfate 500'], eu: IV },
-        { tree: 'salak', fruit: 'productivetrees:snake_fruit', ash: 'radium_bio_ash', leach: 'gtceu:acetic_acid 1000', outFluid: ['gtceu:radium_acetate 300', 'gtceu:astatine_acetate 300'], machine: 'chemical_reactor', eu: LuV },
-        { tree: 'logwood', ash: 'indium_bio_ash', leach: 'gtceu:sulfuric_acid 4000', outFluid: ['gtceu:indium_concentrate 1000'], eu: LuV },
-        { tree: 'purpleheart', ash: 'iodine_bio_ash', leach: 'gtceu:peroxodisulfuric_acid 1000', outItem: 'gtceu:iodine_dust', eu: LuV },
-        { tree: 'pomegranate', fruit: 'productivetrees:pomegranate', ash: 'strontium_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:celestite_dust', eu: ZPM },
-        { tree: 'sandalwood', ash: 'rhenium_bio_ash', leach: 'gtceu:nitric_acid 1000', outFluid: ['gtceu:perrhenic_acid 100'], eu: ZPM },
-        { tree: 'tangerine', fruit: 'productivetrees:tangerine', ash: 'tantalum_bio_ash', leach: 'gtceu:hydrofluoric_acid 1000', outItem: 'gtceu:niobium_tantalum_residue_dust', eu: IV },
-        { tree: 'monkey_puzzle', ash: 'caesium_bio_ash', leach: 'gtceu:hydrochloric_acid 1000', outItem: 'gtceu:caesium_potassium_carbonate_dust', eu: IV },
+        { tree: 'star_fruit', fruit: 'productivetrees:star_fruit', ash: 'pgm_bio_ash', leach: '#forge:aqua_regia 1000', outItem: 'gtceu:platinum_group_sludge_dust', eu: IV },
+        { tree: 'carob', fruit: 'productivetrees:carob', ash: 'rare_earth_bio_ash', leach: '#forge:sulfuric_acid 1000', outFluid: ['gtceu:mixed_rare_earth_sulfate 500'], eu: IV },
+        { tree: 'salak', fruit: 'productivetrees:snake_fruit', ash: 'radium_bio_ash', leach: '#forge:acetic_acid 1000', outFluid: ['gtceu:radium_acetate 300', 'gtceu:astatine_acetate 300'], machine: 'chemical_reactor', eu: LuV },
+        { tree: 'logwood', ash: 'indium_bio_ash', leach: '#forge:sulfuric_acid 4000', outFluid: ['gtceu:indium_concentrate 1000'], eu: LuV },
+        { tree: 'purpleheart', ash: 'iodine_bio_ash', leach: '#forge:peroxodisulfuric_acid 1000', outItem: 'gtceu:iodine_dust', eu: LuV },
+        { tree: 'pomegranate', fruit: 'productivetrees:pomegranate', ash: 'strontium_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:celestite_dust', eu: ZPM },
+        { tree: 'sandalwood', ash: 'rhenium_bio_ash', leach: '#forge:nitric_acid 1000', outFluid: ['gtceu:perrhenic_acid 100'], eu: ZPM },
+        { tree: 'tangerine', fruit: 'productivetrees:tangerine', ash: 'tantalum_bio_ash', leach: '#forge:hydrofluoric_acid 1000', outItem: 'gtceu:niobium_tantalum_residue_dust', eu: IV },
+        { tree: 'monkey_puzzle', ash: 'caesium_bio_ash', leach: '#forge:hydrochloric_acid 1000', outItem: 'gtceu:caesium_potassium_carbonate_dust', eu: IV },
         { tree: 'myrtle_ebony', ash: 'antimony_bio_ash', leach: null, outItem: 'gtceu:antimony_trioxide_dust', eu: EV },
 
         // --- Space materials (gated above their space tier) ---
-        { tree: 'pistachio', fruit: 'productivetrees:pistachio', ash: 'selenium_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:clausthalite_dust', eu: ZPM }, // space IV
-        { tree: 'pink_ivory', ash: 'hafnium_bio_ash', leach: 'gtceu:fluoroantimonic_acid 250', outItem: 'gtceu:hafnon_dust', outFluid: ['gtceu:hexafluorozirconic_acid 500'], eu: ZPM }, // space IV
-        { tree: 'nutmeg', fruit: 'productivetrees:nutmeg', ash: 'lutetium_bio_ash', leach: 'gtceu:nitric_acid 1000', outItem: 'gtceu:raw_yttrialite', eu: UV }, // space LuV
-        { tree: 'satsuma', fruit: 'productivetrees:satsuma', ash: 'samarium_bio_ash', leach: 'gtceu:hydrochloric_acid 1000', outItem: 'gtceu:samarskite_dust', eu: UV }, // space LuV
-        { tree: 'juniper', fruit: 'productivetrees:juniper_berry', ash: 'scandium_bio_ash', leach: 'gtceu:phosphoric_acid 1000', outItem: 'gtceu:thortveitite_dust', eu: UV }, // space LuV
-        { tree: 'buddhas_hand', fruit: 'productivetrees:buddhas_hand', ash: 'tellurium_bio_ash', leach: 'gtceu:aqua_regia 1000', outItem: 'gtceu:calaverite_dust', eu: UV }, // space ZPM
+        { tree: 'pistachio', fruit: 'productivetrees:pistachio', ash: 'selenium_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:clausthalite_dust', eu: ZPM }, // space IV
+        { tree: 'pink_ivory', ash: 'hafnium_bio_ash', leach: '#forge:fluoroantimonic_acid 250', outItem: 'gtceu:hafnon_dust', outFluid: ['gtceu:hexafluorozirconic_acid 500'], eu: ZPM }, // space IV
+        { tree: 'nutmeg', fruit: 'productivetrees:nutmeg', ash: 'lutetium_bio_ash', leach: '#forge:nitric_acid 1000', outItem: 'gtceu:raw_yttrialite', eu: UV }, // space LuV
+        { tree: 'satsuma', fruit: 'productivetrees:satsuma', ash: 'samarium_bio_ash', leach: '#forge:hydrochloric_acid 1000', outItem: 'gtceu:samarskite_dust', eu: UV }, // space LuV
+        { tree: 'juniper', fruit: 'productivetrees:juniper_berry', ash: 'scandium_bio_ash', leach: '#forge:phosphoric_acid 1000', outItem: 'gtceu:thortveitite_dust', eu: UV }, // space LuV
+        { tree: 'buddhas_hand', fruit: 'productivetrees:buddhas_hand', ash: 'tellurium_bio_ash', leach: '#forge:aqua_regia 1000', outItem: 'gtceu:calaverite_dust', eu: UV }, // space ZPM
 
         // --- Low-end materials (IV) ---
-        { tree: 'grapefruit', fruit: 'productivetrees:grapefruit', ash: 'boron_bio_ash', leach: 'gtceu:hydrochloric_acid 1000', outItem: 'gtceu:borax_dust', eu: IV },
-        { tree: 'osange_orange', fruit: 'productivetrees:osange_orange', ash: 'uranium_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:uraninite_dust', eu: IV },
-        { tree: 'cinnamon', ash: 'manganese_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:pyrolusite_dust', eu: IV },
-        { tree: 'lime', fruit: 'productivetrees:lime', ash: 'magnesium_bio_ash', leach: 'gtceu:hydrochloric_acid 1000', outItem: 'gtceu:magnesite_dust', eu: IV },
-        { tree: 'finger_lime', fruit: 'productivetrees:finger_lime', ash: 'lithium_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:spodumene_dust', eu: IV },
-        { tree: 'greenheart', ash: 'nickel_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:garnierite_dust', eu: IV },
-        { tree: 'boxwood', ash: 'zinc_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:sphalerite_dust', eu: IV },
-        { tree: 'asai_palm', fruit: 'productivetrees:asai_berry', ash: 'tin_bio_ash', leach: 'gtceu:hydrochloric_acid 1000', outItem: 'gtceu:cassiterite_dust', eu: IV },
-        { tree: 'douglas_fir', ash: 'cobalt_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:cobaltite_dust', eu: IV },
-        { tree: 'cedar', ash: 'copper_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:chalcopyrite_dust', eu: IV },
-        { tree: 'flowering_crabapple', fruit: 'productivetrees:flowering_crabapple', ash: 'lead_bio_ash', leach: 'gtceu:nitric_acid 1000', outItem: 'gtceu:galena_dust', eu: IV },
-        { tree: 'socotra_dragon', ash: 'chromium_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:chromite_dust', eu: IV },
-        { tree: 'hawthorn', fruit: 'productivetrees:haw', ash: 'silver_bio_ash', leach: 'gtceu:nitric_acid 1000', outItem: 'gtceu:silver_dust', eu: IV },
-        { tree: 'grandidiers_baobab', fruit: 'productivetrees:baobab_fruit', ash: 'titanium_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:ilmenite_dust', eu: IV },
+        { tree: 'grapefruit', fruit: 'productivetrees:grapefruit', ash: 'boron_bio_ash', leach: '#forge:hydrochloric_acid 1000', outItem: 'gtceu:borax_dust', eu: IV },
+        { tree: 'osange_orange', fruit: 'productivetrees:osange_orange', ash: 'uranium_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:uraninite_dust', eu: IV },
+        { tree: 'cinnamon', ash: 'manganese_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:pyrolusite_dust', eu: IV },
+        { tree: 'lime', fruit: 'productivetrees:lime', ash: 'magnesium_bio_ash', leach: '#forge:hydrochloric_acid 1000', outItem: 'gtceu:magnesite_dust', eu: IV },
+        { tree: 'finger_lime', fruit: 'productivetrees:finger_lime', ash: 'lithium_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:spodumene_dust', eu: IV },
+        { tree: 'greenheart', ash: 'nickel_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:garnierite_dust', eu: IV },
+        { tree: 'boxwood', ash: 'zinc_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:sphalerite_dust', eu: IV },
+        { tree: 'asai_palm', fruit: 'productivetrees:asai_berry', ash: 'tin_bio_ash', leach: '#forge:hydrochloric_acid 1000', outItem: 'gtceu:cassiterite_dust', eu: IV },
+        { tree: 'douglas_fir', ash: 'cobalt_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:cobaltite_dust', eu: IV },
+        { tree: 'cedar', ash: 'copper_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:chalcopyrite_dust', eu: IV },
+        { tree: 'flowering_crabapple', fruit: 'productivetrees:flowering_crabapple', ash: 'lead_bio_ash', leach: '#forge:nitric_acid 1000', outItem: 'gtceu:galena_dust', eu: IV },
+        { tree: 'socotra_dragon', ash: 'chromium_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:chromite_dust', eu: IV },
+        { tree: 'hawthorn', fruit: 'productivetrees:haw', ash: 'silver_bio_ash', leach: '#forge:nitric_acid 1000', outItem: 'gtceu:silver_dust', eu: IV },
+        { tree: 'grandidiers_baobab', fruit: 'productivetrees:baobab_fruit', ash: 'titanium_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:ilmenite_dust', eu: IV },
 
         // --- Direct products from other mods (no ash, one step) ---
         { tree: 'water_wonder', machine: 'extractor', outFluid: ['gtceu:mana_essence 1000'], eu: EV },
@@ -59,10 +58,10 @@ ServerEvents.recipes(allthemods => {
         { tree: 'slimy_delight', machine: 'extractor', outFluid: ['industrialforegoing:pink_slime 250'], eu: IV },
 
         // --- Phytomining (ash route) ---
-        { tree: 'hornbeam', ash: 'iron_bio_ash', leach: 'gtceu:sulfuric_acid 1000', outItem: 'gtceu:magnetite_dust', eu: EV },
+        { tree: 'hornbeam', ash: 'iron_bio_ash', leach: '#forge:sulfuric_acid 1000', outItem: 'gtceu:magnetite_dust', eu: EV },
 
         // --- Direct products ---
-        { tree: 'time_traveller', machine: 'electromagnetic_separator', chanced: [{ item: 'gtceu:tachyon', chance: 100 }], eu: UV },
+        { tree: 'time_traveller', machine: 'electromagnetic_separator', chanced: [{ item: 'gtceu:tachyon', chance: 100 }], eu: UEV },
         { tree: 'blue_yonder', machine: 'vacuum_freezer', fruit: 'productivetrees:planet_peach', outItem: '2x thermal:blizz_powder', eu: IV },
         { tree: 'black_ember', machine: 'macerator', outItem: '2x thermal:basalz_powder', eu: IV },
         { tree: 'aquilaria', machine: 'centrifuge', outItem: 'gtceu:agarwood', eu: HV },
@@ -109,14 +108,16 @@ ServerEvents.recipes(allthemods => {
             return;
         }
 
-        // Step 1: CO2-assisted pyrolysis to bio-ash
+        // Step 1: CO2-assisted pyrolysis to bio-ash, consuming a dose of the metal
+        let base = p.ash.replace('_bio_ash', '');
+        let seed = { pgm: 'platinum', rare_earth: 'gadolinium' }[base] || base;
+
         inputs.forEach(i => {
             allthemods.recipes.gtceu.pyrolyse_oven(`gregification:${p.ash}_${i.id}`)
-                .itemInputs(i.item)
-                .inputFluids('gtceu:carbon_dioxide 500')
+                .itemInputs([i.item, `#forge:dusts/${seed}`])
+                .inputFluids('#forge:carbon_dioxide 500')
                 .outputFluids('gtceu:carbon_monoxide 1000')
-                .itemOutputs(`gtceu:${p.ash}_dust`)
-                .circuit(i.circuit)
+                .itemOutputs(`3x gtceu:${p.ash}_dust`)
                 .duration(duration).EUt(eu);
         });
 
@@ -139,7 +140,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.chemical_reactor('gregification:poison_from_amygdalin')
         .itemInputs('#forge:dusts/amygdalin')
-        .inputFluids('gtceu:enzyme_solution 250')
+        .inputFluids('#forge:enzyme_solution 250')
         .outputFluids('evilcraft:poison 50')
         .duration(duration).EUt(EUSimple);
 });

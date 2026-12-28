@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "gt_meteors",
+  "name": {
+    "translate": "collapsible_groups.group.gt_meteors",
+    "fallback": "GT Meteors"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "gtceu:meteor_catalyst"
+  }
+}

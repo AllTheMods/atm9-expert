@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA;
-
     const dusts = obj => Object.keys(obj).map(k => obj[k] > 1 ? `${obj[k]}x #forge:dusts/${k}` : `#forge:dusts/${k}`);
 
     
@@ -30,7 +28,7 @@ ServerEvents.recipes(allthemods => {
     
     mix('bismuth_selenide', { bismuth: 2, selenium: 3 }, 5, EV, 200);
     mix('indium_antimonide', { indium: 1, antimony: 1 }, 2, EV, 200);
-    mix('bismuth_antimony_telluride', { bismuth: 1, antimony: 1, tellurium: 3 }, 5, IV, 200);
+    mix('bismuth_antimony_telluride', { bismuth: 1, antimony: 1, tellurium: 3 }, 5, IV, 200, 5);
     mix('tungsten_diselenide', { tungsten: 1, selenium: 2 }, 3, IV, 200);
     mix('indium_selenide', { indium: 1, selenium: 1 }, 2, EV, 200);
     mix('cadmium_zinc_telluride', { cadmium: 1, zinc: 1, tellurium: 2 }, 4, LuV, 200, 2);

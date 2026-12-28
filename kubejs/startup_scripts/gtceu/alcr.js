@@ -46,7 +46,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
                 // .or(Predicates.blocks(GTBlocks.COIL_RTMALLOY.get()))
             )
             .where(' ', Predicates.any())
-            .where('c', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get())
+            .where('c', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get()).setMinGlobalLimited(58)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))

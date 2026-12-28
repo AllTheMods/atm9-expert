@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "radiant_modifier",
+  "name": {
+    "translate": "collapsible_groups.group.radiant_modifier",
+    "fallback": "Radiant Modifier"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:radiant_modifier"
+  }
+}

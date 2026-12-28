@@ -41,7 +41,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('C', Predicates.blocks("gtceu:fusion_casing_mk3"))
             .where('G', Predicates.blocks("gtceu:fusion_glass"))
             .where('S', Predicates.blocks("mekanism:supercharged_coil"))
-            .where('A', Predicates.blocks('gtceu:atomic_casing').setMinGlobalLimited(35)
+            .where('A', Predicates.blocks('gtceu:atomic_casing').setMinGlobalLimited(160)
                 .or(Predicates.autoAbilities(definition.recipeTypes))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
             )

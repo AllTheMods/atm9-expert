@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "lenses",
+  "name": {
+    "translate": "collapsible_groups.group.lenses",
+    "fallback": "Lenses"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:lens"
+  }
+}

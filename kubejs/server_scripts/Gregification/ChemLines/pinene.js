@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const EUSimple = HV;
     const duration = 300;
     const EUComplex = IV;
@@ -65,7 +64,7 @@ ServerEvents.recipes(allthemods => {
         .duration(duration).EUt(EUComplex);
 
     allthemods.recipes.gtceu.chemical_reactor('gregification:cineole_phosphate_adduct')
-        .inputFluids('gtceu:eucalyptus_oil 1000', 'gtceu:phosphoric_acid 500')
+        .inputFluids('#forge:eucalyptus_oil 1000', '#forge:phosphoric_acid 500')
         .itemOutputs('gtceu:cineole_phosphate_dust')
         .outputFluids('gtceu:pinene 250')
         .duration(duration)
@@ -79,7 +78,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(EUComplex);
 
     allthemods.recipes.gtceu.distillation_tower('gregification:cineole_from_eucalyptus_oil')
-        .inputFluids('gtceu:eucalyptus_oil 1000')
+        .inputFluids('#forge:eucalyptus_oil 1000')
         .outputFluids('gtceu:cineole 750', 'gtceu:pinene 250')
         .duration(duration)
         .EUt(EUComplex);

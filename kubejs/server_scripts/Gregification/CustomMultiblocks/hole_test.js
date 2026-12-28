@@ -2,7 +2,6 @@
 
 ServerEvents.recipes(allthemods => {
     const GTX = Java.loadClass('com.gtextras.api.GTX');
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
 
     const feedEBCDuration = 100;
 
@@ -26,7 +25,7 @@ ServerEvents.recipes(allthemods => {
             packet1: {Out: 1, circuit: 3},
             packet2: {Out: 1024, circuit: 4},
             final: 'gtceu:stabilized_tesseract',
-            additional: ['#forge:frames/infinity', '4x #forge:plates/adamantium', '4x #forge:plates/sunnarium', '4x #forge:plates/neutronium', '4x #forge:plates/lunarium']
+            additional: ['#forge:singularities/infinity', '64x #forge:dense_plates/adamantium', '64x #forge:dense_plates/sunnarium', '64x #forge:dense_plates/neutronium', '64x #forge:dense_plates/lunarium', '64x gtceu:naquadric_processor_mainframe', '64x #gtceu:wires/hex/moscovium_roentgenium_alloy']
         }
     ]
     holeLoop.forEach(loop => {
@@ -72,19 +71,14 @@ ServerEvents.recipes(allthemods => {
     const whiteHoleCasingDuration = 200
     const whiteHoleCasingEut = UXV
 
-    const whiteHoleJetUpDuration = 200
-    const whiteHoleJetUpEut = UXV
-
-    const whiteHoleJetDownDuration = 200
-    const whiteHoleJetDownEut = UXV
-
     allthemods.recipes.gtceu.assembler('gregification:casings/black_hole_casing')
         .itemInputs(
             'gtceu:uxv_machine_hull',
             '6x #forge:plates/neutronium',
             '4x #forge:plates/roentgenium',
             '1x #forge:frames/neutronium',
-            '2x #gtceu:circuits/uxv'
+            '2x #gtceu:circuits/uxv',
+            '2x #forge:plates/divinium'
         )
         .inputFluids('#forge:dark_matter 576')
         .itemOutputs('2x gtceu:black_hole_casing')
@@ -112,41 +106,14 @@ ServerEvents.recipes(allthemods => {
             '6x #forge:plates/mendelevium',
             '4x #forge:plates/lawrencium',
             '1x #forge:frames/mendelevium',
-            '2x #gtceu:circuits/uxv'
+            '2x #gtceu:circuits/uxv',
+            '2x #forge:plates/divinium'
         )
         .inputFluids('#forge:red_matter 576')
         .itemOutputs('2x gtceu:white_hole_casing')
         .circuit(1)
         .duration(whiteHoleCasingDuration)
         .EUt(whiteHoleCasingEut);
-
-    allthemods.recipes.gtceu.assembler('gregification:casings/white_hole_jet_up')
-        .itemInputs(
-            'gtceu:uxv_machine_hull',
-            '2x gtceu:white_hole_casing',
-            '4x #forge:rods/long/lawrencium',
-            '2x #forge:plates/nobelium',
-            '8x #forge:plates/scandium'
-        )
-        .inputFluids('#forge:red_matter 288')
-        .itemOutputs('2x gtceu:white_hole_jet_up')
-        .circuit(2)
-        .duration(whiteHoleJetUpDuration)
-        .EUt(whiteHoleJetUpEut);
-
-    allthemods.recipes.gtceu.assembler('gregification:casings/white_hole_jet_down')
-        .itemInputs(
-            'gtceu:uxv_machine_hull',
-            '2x gtceu:white_hole_casing',
-            '4x #forge:rods/long/lawrencium',
-            '2x #forge:plates/nobelium',
-            '8x #forge:plates/scandium'
-        )
-        .inputFluids('#forge:red_matter 288')
-        .itemOutputs('2x gtceu:white_hole_jet_down')
-        .circuit(3)
-        .duration(whiteHoleJetDownDuration)
-        .EUt(whiteHoleJetDownEut);
 
     const blackHoleDuration = 12000
     const blackHoleEut = OpV
@@ -178,8 +145,7 @@ ServerEvents.recipes(allthemods => {
             '4x #gtceu:circuits/opv',
             '16x gtceu:true_infinity',
             '16x gtceu:white_hole_casing',
-            '4x gtceu:white_hole_jet_up',
-            '4x gtceu:white_hole_jet_down',
+            '8x gtceu:accretion_disk_casing',
             '16x #forge:plates/mendelevium',
             '16x #forge:plates/lawrencium'
         )
@@ -188,8 +154,4 @@ ServerEvents.recipes(allthemods => {
         .stationResearch(b => b.researchStack('gtceu:black_hole').EUt(whiteHoleEut / 4).CWUt(whiteHoleCwut))
         .duration(whiteHoleDuration)
         .EUt(whiteHoleEut);
-
-
-    allthemods.shapeless('gtceu:white_hole_jet_down', ['gtceu:white_hole_jet_up']).id('gregification:release_white_hole_flip1')
-    allthemods.shapeless('gtceu:white_hole_jet_up', ['gtceu:white_hole_jet_down']).id('gregification:release_white_hole_flip2')
 })

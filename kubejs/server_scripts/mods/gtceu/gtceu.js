@@ -6,21 +6,21 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'gtceu:extruder/nan_certificate' })
 
     allthemods.recipes.gtceu.extruder('nan_certificate_modified')
-        .itemInputs(['64x gtceu:neutronium_block', '64x gtceu:neutronium_block'])
+        .itemInputs(['16x #forge:storage_blocks/infinity', '16x #forge:storage_blocks/alloy_atomic'])
         .itemOutputs('gtceu:nan_certificate')
         .duration(16400)
-        .EUt(UHV)
+        .EUt(UEV)
 
     allthemods.recipes.gtceu.chemical_bath('kubejs:inert_star')
         .itemInputs('minecraft:wither_skeleton_skull')
-        .inputFluids(Fluid.of('gtceu:polyethylene', 1000))
+        .inputFluids('#forge:polyethylene 1000')
         .itemOutputs('kubejs:inert_nether_star')
         .duration(10)
         .EUt(IV)
 
     allthemods.recipes.gtceu.arc_furnace('nan/its_a_joke')
         .itemInputs(Item.of('productivebees:configurable_honeycomb', '{EntityTag:{type:"productivebees:neutronium"}}').strongNBT())
-        .inputFluids(Fluid.of('gtceu:oxygen_plasma', 100))
+        .inputFluids('#forge:oxygen_plasma 100')
         .chancedOutput('2x gtceu:neutronium_nugget', 200, 50)
         .chancedOutput('gtceu:neutronium_nugget', 50, 25)
         .chancedOutput('gtceu:neutronium_nugget', 50, 25)
@@ -34,10 +34,10 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('gtceu:large_chemical_reactor', '3x #gtceu:circuits/iv', '15x gtceu:nitinol_plate', '4x gtceu:platinum_single_cable')
         .itemOutputs('gtceu:advanced_large_chemical_reactor')
         .inputFluids(
-            Fluid.of('gtceu:copper', 4608),
-            Fluid.of('gtceu:tin', 4608),
-            Fluid.of('gtceu:soldering_alloy', 2304),
-            Fluid.of('gtceu:lubricant', 8000)
+            '#forge:copper 4608',
+            '#forge:tin 4608',
+            '#forge:soldering_alloy 2304',
+            '#forge:lubricant 8000'
         )
         .duration(500)
         .scannerResearch(Item.of('gtceu:large_chemical_reactor'))
@@ -48,8 +48,8 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('gtceu:assembly_line', '4x #gtceu:circuits/uv', '9x gtceu:naquadah_alloy_plate', '16x gtceu:enriched_naquadah_trinium_europium_duranide_single_wire', '2x gtceu:zpm_field_generator')
         .itemOutputs('gtceu:neocube')
         .inputFluids(
-            Fluid.of('gtceu:lubricant', 4000),
-            Fluid.of('gtceu:soldering_alloy', 2304)
+            '#forge:lubricant 4000',
+            '#forge:soldering_alloy 2304'
         )
         .duration(500)
         .stationResearch(b => b.researchStack(Item.of('gtceu:assembly_line')).CWUt(96).EUt(UV))
@@ -60,8 +60,8 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x gtceu:large_maceration_tower', 'gtceu:large_chemical_bath', 'gtceu:large_centrifuge', 'gtceu:large_sifting_funnel', '8x #gtceu:circuits/zpm', '4x gtceu:zpm_robot_arm', '8x gtceu:zpm_electric_piston', '16x gtceu:zpm_electric_motor', '4x gtceu:zpm_fluid_regulator')
         .itemOutputs('gtceu:ore_processing_plant')
         .inputFluids(
-            Fluid.of('gtceu:lubricant', 4000),
-            Fluid.of('gtceu:soldering_alloy', 2304)
+            '#forge:lubricant 4000',
+            '#forge:soldering_alloy 2304'
         )
         .duration(500)
         .stationResearch(b => b.researchStack(Item.of('gtceu:large_maceration_tower')).CWUt(16).EUt(LuV))
@@ -83,42 +83,42 @@ ServerEvents.recipes(allthemods => {
     // atmium vib unob alloys
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_allthemodium_alloy_ingot')
         .itemInputs(['allthemodium:allthemodium_ingot', 'allthemodium:unobtainium_ingot'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
+        .inputFluids('#forge:molten_piglich_heart 144')
         .itemOutputs('allthemodium:unobtainium_allthemodium_alloy_ingot')
         .duration(7800000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_allthemodium_alloy_block')
         .itemInputs(['allthemodium:allthemodium_block', 'allthemodium:unobtainium_block'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
+        .inputFluids('#forge:molten_piglich_heart 1296')
         .itemOutputs('allthemodium:unobtainium_allthemodium_alloy_block')
         .duration(63180000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_vibranium_alloy_ingot')
         .itemInputs(['allthemodium:vibranium_ingot', 'allthemodium:unobtainium_ingot'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
+        .inputFluids('#forge:molten_piglich_heart 144')
         .itemOutputs('allthemodium:unobtainium_vibranium_alloy_ingot')
         .duration(7800000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('unobtainium_vibranium_alloy_block')
         .itemInputs(['allthemodium:vibranium_block', 'allthemodium:unobtainium_block'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
+        .inputFluids('#forge:molten_piglich_heart 1296')
         .itemOutputs('allthemodium:unobtainium_vibranium_alloy_block')
         .duration(63180000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('vibranium_allthemodium_alloy_ingot')
         .itemInputs(['allthemodium:allthemodium_ingot', 'allthemodium:vibranium_ingot'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 144))
+        .inputFluids('#forge:molten_piglich_heart 144')
         .itemOutputs('allthemodium:vibranium_allthemodium_alloy_ingot')
         .duration(7800000)
         .EUt(IV)
 
     allthemods.recipes.gtceu.chemical_reactor('vibranium_allthemodium_alloy_block')
         .itemInputs(['allthemodium:allthemodium_block', 'allthemodium:vibranium_block'])
-        .inputFluids(Fluid.of('gtceu:molten_piglich_heart', 1296))
+        .inputFluids('#forge:molten_piglich_heart 1296')
         .itemOutputs('allthemodium:vibranium_allthemodium_alloy_block')
         .duration(63180000)
         .EUt(IV)
@@ -145,225 +145,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('ad_astra:calorite_plate')
         .duration(100)
         .EUt(24)
-
-    
-    // fluix, sky steel dust, and shattered singularity maceration
-    allthemods.recipes.gtceu.macerator('macerate_fluix')
-        .itemInputs('ae2:fluix_crystal')
-        .itemOutputs('ae2:fluix_dust')
-        .duration(80)
-        .EUt(ULV)
         */
-
-    allthemods.recipes.gtceu.macerator('macerate_sky_stone')
-        .itemInputs('ae2:sky_stone_block')
-        .itemOutputs('ae2:sky_dust')
-        .duration(80)
-        .EUt(ULV)
-
-    allthemods.recipes.gtceu.macerator('macerate_shattered_singularity')
-        .itemInputs('advanced_ae:shattered_singularity')
-        .itemOutputs('advanced_ae:quantum_infused_dust')
-        .duration(80)
-        .EUt(ULV)
-
-    // AE2 charger recipe for GT certus
-    allthemods.custom({
-        type: "ae2:charger",
-        ingredient: { item: "gtceu:certus_quartz_gem" },
-        result: { item: "ae2:charged_certus_quartz_crystal" }
-    })
-
-    allthemods.recipes.gtceu.polarizer('ae2/charged_certus')
-        .itemInputs('ae2:certus_quartz_crystal')
-        .itemOutputs('ae2:charged_certus_quartz_crystal')
-        .duration(100)
-        .EUt(LV)
-
-    // AE2 printed circuits in forming press
-    allthemods.recipes.gtceu.forming_press('ae2/printed_logic_circuit')
-        .itemInputs('minecraft:gold_ingot')
-        .notConsumable('ae2:logic_processor_press')
-        .itemOutputs('ae2:printed_logic_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/universal/printed_logic_circuit')
-        .itemInputs('minecraft:gold_ingot')
-        .notConsumable('kubejs:universal_press')
-        .itemOutputs('ae2:printed_logic_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/ultimate_universal/printed_logic_circuit')
-        .itemInputs('minecraft:gold_ingot')
-        .notConsumable('kubejs:ultimate_universal_press')
-        .itemOutputs('ae2:printed_logic_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/printed_silicon_circuit')
-        .itemInputs('ae2:silicon')
-        .notConsumable('ae2:silicon_press')
-        .itemOutputs('ae2:printed_silicon')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/universal/printed_silicon_circuit')
-        .itemInputs('ae2:silicon')
-        .notConsumable('kubejs:universal_press')
-        .itemOutputs('ae2:printed_silicon')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/ultimate_universal/printed_silicon_circuit')
-        .itemInputs('ae2:silicon')
-        .notConsumable('kubejs:ultimate_universal_press')
-        .itemOutputs('ae2:printed_silicon')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/printed_engineering_circuit')
-        .itemInputs('minecraft:diamond')
-        .notConsumable('ae2:engineering_processor_press')
-        .itemOutputs('ae2:printed_engineering_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/universal/printed_engineering_circuit')
-        .itemInputs('minecraft:diamond')
-        .notConsumable('kubejs:universal_press')
-        .itemOutputs('ae2:printed_engineering_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/ultimate_universal/printed_engineering_circuit')
-        .itemInputs('minecraft:diamond')
-        .notConsumable('kubejs:ultimate_universal_press')
-        .itemOutputs('ae2:printed_engineering_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/printed_calculation_circuit')
-        .itemInputs('ae2:certus_quartz_crystal')
-        .notConsumable('ae2:calculation_processor_press')
-        .itemOutputs('ae2:printed_calculation_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/universal/printed_calculation_circuit')
-        .itemInputs('ae2:certus_quartz_crystal')
-        .notConsumable('kubejs:universal_press')
-        .itemOutputs('ae2:printed_calculation_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/ultimate_universal/printed_calculation_circuit')
-        .itemInputs('ae2:certus_quartz_crystal')
-        .notConsumable('kubejs:ultimate_universal_press')
-        .itemOutputs('ae2:printed_calculation_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('megacells/printed_accumulation_circuit')
-        .itemInputs('megacells:sky_steel_ingot')
-        .notConsumable('megacells:accumulation_processor_press')
-        .itemOutputs('megacells:printed_accumulation_processor')
-        .duration(80)
-        .EUt(HV)
-
-    allthemods.recipes.gtceu.forming_press('megacells/universal/printed_accumulation_circuit')
-        .itemInputs('megacells:sky_steel_ingot')
-        .notConsumable('kubejs:universal_addon_press')
-        .itemOutputs('megacells:printed_accumulation_processor')
-        .duration(80)
-        .EUt(HV)
-
-    allthemods.recipes.gtceu.forming_press('megacells/ultimate_universal/printed_accumulation_circuit')
-        .itemInputs('megacells:sky_steel_ingot')
-        .notConsumable('kubejs:ultimate_universal_press')
-        .itemOutputs('megacells:printed_accumulation_processor')
-        .duration(80)
-        .EUt(HV)
-
-    allthemods.recipes.gtceu.forming_press('appflux/printed_energy_circuit')
-        .itemInputs('appflux:charged_redstone')
-        .notConsumable('appflux:energy_processor_press')
-        .itemOutputs('appflux:printed_energy_processor')
-        .duration(80)
-        .EUt(MV)
-
-    allthemods.recipes.gtceu.forming_press('appflux/universal/printed_energy_circuit')
-        .itemInputs('appflux:charged_redstone')
-        .notConsumable('kubejs:universal_addon_press')
-        .itemOutputs('appflux:printed_energy_processor')
-        .duration(80)
-        .EUt(MV)
-
-    allthemods.recipes.gtceu.forming_press('appflux/ultimate_universal/printed_energy_circuit')
-        .itemInputs('appflux:charged_redstone')
-        .notConsumable('kubejs:ultimate_universal_press')
-        .itemOutputs('appflux:printed_energy_processor')
-        .duration(80)
-        .EUt(MV)
-
-    allthemods.recipes.gtceu.forming_press('aae/printed_quantum_circuit')
-        .itemInputs('advanced_ae:quantum_alloy')
-        .notConsumable('advanced_ae:quantum_processor_press')
-        .itemOutputs('advanced_ae:printed_quantum_processor')
-        .duration(80)
-        .EUt(HV)
-
-    allthemods.recipes.gtceu.forming_press('aae/universal/printed_quantum_circuit')
-        .itemInputs('advanced_ae:quantum_alloy')
-        .notConsumable('kubejs:universal_addon_press')
-        .itemOutputs('advanced_ae:printed_quantum_processor')
-        .duration(80)
-        .EUt(HV)
-
-    allthemods.recipes.gtceu.forming_press('aae/ultimate_universal/printed_quantum_circuit')
-        .itemInputs('advanced_ae:quantum_alloy')
-        .notConsumable('kubejs:ultimate_universal_press')
-        .itemOutputs('advanced_ae:printed_quantum_processor')
-        .duration(80)
-        .EUt(HV)
-
-    // AE2 processors in forming press
-    allthemods.recipes.gtceu.forming_press('ae2/logic_circuit')
-        .itemInputs(['ae2:printed_logic_processor', 'minecraft:redstone', 'ae2:printed_silicon'])
-        .itemOutputs('ae2:logic_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/engineering_circuit')
-        .itemInputs(['ae2:printed_engineering_processor', 'minecraft:redstone', 'ae2:printed_silicon'])
-        .itemOutputs('ae2:engineering_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('ae2/calculation_circuit')
-        .itemInputs(['ae2:printed_calculation_processor', 'minecraft:redstone', 'ae2:printed_silicon'])
-        .itemOutputs('ae2:calculation_processor')
-        .duration(80)
-        .EUt(LV)
-
-    allthemods.recipes.gtceu.forming_press('megacells/accumulation_circuit')
-        .itemInputs(['megacells:printed_accumulation_processor', 'ae2:fluix_dust', 'ae2:printed_silicon'])
-        .itemOutputs('megacells:accumulation_processor')
-        .duration(80)
-        .EUt(HV)
-
-    allthemods.recipes.gtceu.forming_press('appflux/energy_circuit')
-        .itemInputs(['appflux:printed_energy_processor', 'minecraft:redstone', 'ae2:printed_silicon'])
-        .itemOutputs('appflux:energy_processor')
-        .duration(80)
-        .EUt(MV)
-
-    allthemods.recipes.gtceu.forming_press('aae/quantum_circuit')
-        .itemInputs(['advanced_ae:printed_quantum_processor', 'minecraft:redstone', 'ae2:printed_silicon'])
-        .itemOutputs('advanced_ae:quantum_processor')
-        .duration(80)
-        .EUt(HV)
 
     // ATO and vanilla silk touched ore maceration recipes
     // Minecraft stone/deepslate/nether ores

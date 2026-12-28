@@ -2,11 +2,10 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-    const stage1 = 'gtceu:water_stage_1'
-    const stage2 = 'gtceu:water_stage_2'
-    const stage3 = 'gtceu:water_stage_3'
-    const stage4 = 'gtceu:water_stage_4'
+    const stage1 = '#forge:water_stage_1'
+    const stage2 = '#forge:water_stage_2'
+    const stage3 = '#forge:water_stage_3'
+    const stage4 = '#forge:water_stage_4'
 
     const stages = [
         { water: stage1, n: 1 },
@@ -38,7 +37,7 @@ ServerEvents.recipes(allthemods => {
             .EUt(MV);
 
         allthemods.recipes.gtceu.mana_burner(`lava_to_liquid_mana_${s.n}`)
-            .inputFluids('minecraft:lava 1000')
+            .inputFluids('#forge:lava 1000')
             .inputFluids(`${s.water} 320`)
             .outputFluids(`gtceu:mana_essence ${320 * s.n}`)
             .addData('ebf_temp', 3600)
@@ -46,7 +45,7 @@ ServerEvents.recipes(allthemods => {
             .duration(400);
 
         allthemods.recipes.gtceu.mana_burner(`lava_to_source_${s.n}`)
-            .inputFluids('minecraft:lava 1000')
+            .inputFluids('#forge:lava 1000')
             .inputFluids(`${s.water} 50`)
             .outputFluids(`gtceu:source ${50 * s.n}`)
             .addData('ebf_temp', 3600)
@@ -166,12 +165,13 @@ ServerEvents.recipes(allthemods => {
         if (!reagent || reagent === '#botania:seed_apothecary_reagent') reagent = '#forge:seeds';
         inputItems.push(reagent);        
         let safeID = rawRecipe.getId().toString().replace(/[^a-z0-9]/gi, '_');
-        allthemods.recipes.gtceu.petal_apothecary(safeID)
+        let petalRecipe = allthemods.recipes.gtceu.petal_apothecary(safeID)
             .itemInputs(inputItems)
             .itemOutputs(readStack(recipe.output))
             .inputFluids(`${stage1} 1000`)
             .duration(petalDuration)
             .EUt(petalVoltage);
+        if (rawRecipe.getId().toString() == 'botania:petal_apothecary/hydroangeas') petalRecipe.circuit(1);
     });
 
     //runic altar
@@ -330,6 +330,14 @@ ServerEvents.recipes(allthemods => {
     });
     */
 
+    const plainInfusions = [
+        'botania:mana_infusion/grass_seeds',
+        'botania:mana_infusion/podzol_seeds',
+        'botania:mana_infusion/mana_powder_dust',
+        'botania:mana_infusion/mana_quartz',
+        'botania:mana_infusion/tiny_potato'
+    ];
+
     allthemods.forEachRecipe({ type: 'botania:mana_infusion' }, rawRecipe => {
         let baseSafeID = rawRecipe.getId().toString().replace(/[^a-z0-9]/gi, '_');
         try {
@@ -353,6 +361,8 @@ ServerEvents.recipes(allthemods => {
                     .inputFluids(`#forge:mana ${manaCost}`)
                     .duration(10)
                     .EUt(HV);
+
+                if (plainInfusions.indexOf(rawRecipe.getId().toString()) >= 0) builder.circuit(1);
 
                 if (recipe.catalyst && recipe.catalyst.block) {
                     let catalystItem = CATALYST_ITEM_IDS[recipe.catalyst.block];
@@ -473,12 +483,12 @@ ServerEvents.recipes(allthemods => {
         .duration(infusionDuration)
         .EUt(infusionVoltage);
     */
-    allthemods.recipes.gtceu.mana_infuser('alf_bee')
-        .itemInputs([elementiumBee, 'botania:pixie_dust', 'botania:dragonstone'])
-        .itemOutputs(alfBee)
-        .inputFluids('#forge:mana 500000')
-        .duration(infusionDuration)
-        .EUt(infusionVoltage);
+    //allthemods.recipes.gtceu.mana_infuser('alf_bee')
+        //.itemInputs([elementiumBee, 'botania:pixie_dust', 'botania:dragonstone'])
+        //.itemOutputs(alfBee)
+        //.inputFluids('#forge:mana 500000')
+        //.duration(infusionDuration)
+        //.EUt(infusionVoltage);
 
 
     allthemods.recipes.gtceu.mana_infuser('unobtainium_allthemodium_alloy_block')
@@ -530,18 +540,18 @@ ServerEvents.recipes(allthemods => {
         .duration(infusionDuration)
         .EUt(infusionVoltage);
 
-    allthemods.recipes.gtceu.mana_pool('bacteria_mana_pool_manasteel_bee')
-        .itemInputs(ironBee)
-        .itemOutputs(manaSteel)
-        .inputFluids('#forge:mana 10000')
-        .duration(10)
-        .EUt(HV);
+    //allthemods.recipes.gtceu.mana_pool('bacteria_mana_pool_manasteel_bee')
+        //.itemInputs(ironBee)
+        //.itemOutputs(manaSteel)
+        //.inputFluids('#forge:mana 10000')
+        //.duration(10)
+        //.EUt(HV);
 
 
     let alfheimRecipes =
         [
             { id: 'elementium_ingot', input: '2x #forge:ingots/manasteel', output: 'botania:elementium_ingot', cost: 100 },
-            { id: 'elementium_block', input: '2x #forge:storage_blocks/manasteel', output: 'botania:elementium_block', cost: 900 },
+            { id: 'elementium_block', input: '2x #forge:storage_blocks/manasteel', output: 'gtceu:elementium_block', cost: 900 },
             { id: 'dragonstone', input: '#forge:gems/mana_diamond', output: 'botania:dragonstone', cost: 100 },
             { id: 'dragonstone_block', input: '#forge:storage_blocks/mana_diamond', output: 'botania:dragonstone_block', cost: 900 },
             { id: 'pixie_dust', input: 'botania:mana_pearl', output: 'botania:pixie_dust', cost: 100 },
@@ -550,7 +560,7 @@ ServerEvents.recipes(allthemods => {
             { id: 'livingwood_log', input: 'botania:livingwood_log', output: 'botania:dreamwood_log', cost: 100 },
             { id: 'livingwood', input: 'botania:livingwood', output: 'botania:dreamwood', cost: 100 },
             { id: 'dreamwood_leaves', input: '#minecraft:leaves', output: 'mythicbotany:dreamwood_leaves', cost: 100 },
-            { id: 'elementium_bee', input: manaSteel, output: elementiumBee, cost: 10000 },
+            //{ id: 'elementium_bee', input: manaSteel, output: elementiumBee, cost: 10000 },
         ];
 
     alfheimRecipes.forEach(recipe => {
@@ -602,7 +612,7 @@ ServerEvents.recipes(allthemods => {
         .notConsumable('forbidden_arcanus:crimson_stone')
         .itemInputs('#forge:dusts/mithril', '64x irons_spellbooks:arcane_essence')
         .itemOutputs('irons_spellbooks:mithril_ingot')
-        .inputFluids('allthemodium:soul_lava 1000')
+        .inputFluids('#forge:soul_lava 1000')
         .duration(1000)
         .EUt(LuV);
 
@@ -610,7 +620,7 @@ ServerEvents.recipes(allthemods => {
         .notConsumable('forbidden_arcanus:crimson_stone')
         .itemInputs('#forge:dusts/adamantite', '64x #forge:dusts/tungsten_carbide', '64x #forge:dusts/netherite', '16x #forge:dusts/bedrockium', '16x #forge:dusts/mithril')
         .itemOutputs('gtceu:adamantium_dust')
-        .inputFluids('allthemodium:soul_lava 1000')
+        .inputFluids('#forge:soul_lava 1000')
         .duration(1000)
         .EUt(ZPM);
 
@@ -627,7 +637,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:plates/tenebrium'
         )
         .itemOutputs('allthetweaks:improbable_probability_device')
-        .inputFluids('allthemodium:soul_lava 10000', '#forge:hafnium 7200', '#forge:elementium 7200')
+        .inputFluids('#forge:soul_lava 10000', '#forge:hafnium 7200', '#forge:elementium 7200')
         .duration(4000)
         .EUt(ZPM);
 
@@ -774,12 +784,13 @@ ServerEvents.recipes(allthemods => {
         let outputItem = Item.of('botania:brew_vial', ('{brewKey:"' + recipe.brew + '"}').toString()).strongNBT();        
         let safeID = rawRecipe.getId().toString().replace(/[^a-z0-9]/gi, '_');
 
-        allthemods.recipes.gtceu.botanical_brewery(safeID)
+        let brewRecipe = allthemods.recipes.gtceu.botanical_brewery(safeID)
             .itemInputs(inputItems)
             .itemOutputs(outputItem)
             .inputFluids(`#forge:mana ${brewMana}`)
             .duration(brewDuration)
             .EUt(brewVoltage);
+        if (recipe.brew == 'botania:strength') brewRecipe.circuit(1);
     });
 
     const livingrockDuration = 1200

@@ -2,12 +2,11 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const tempTiers = [1800, 2700, 3600, 4500, 5400, 7200, 9001, 10800];
     const energyTiers = [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ];
     
     allthemods.recipes.gtceu.air_compressor('gregification:mv_compressed_air')
-        .inputFluids('gtceu:air 1000')
+        .inputFluids('#forge:air 1000')
         .outputFluids('gtceu:compressed_air 1000')
         .circuit(5)
         .duration(20)
@@ -86,22 +85,22 @@ ServerEvents.recipes(allthemods => {
     );
    
     //compressed bee
-    addPC(
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iron"}}').strongNBT(),
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:compressed_iron"}}').strongNBT(),
-        null,
-        null,        
-        4,
-        null,
-        'compressed_bee'
-    );
+    //addPC(
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:iron"}}').strongNBT(),
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:compressed_iron"}}').strongNBT(),
+        //null,
+        //null,        
+        //4,
+        //null,
+        //'compressed_bee'
+    //);
 
 
     //sourdough - using forge flour dust
     addPC(
         '24x #forge:dusts/flour',
         '24x pneumaticcraft:sourdough',
-        'pneumaticcraft:yeast_culture 4000',
+        '#forge:yeast_culture 4000',
         null,
         1
     );
@@ -120,7 +119,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:gems/antimatter'
         ],
         'allthetweaks:pulsating_black_hole',
-        ['#forge:terrazine 4000','#forge:vibranium 14400', 'gtceu:super_critical_steam 2000'],
+        ['#forge:terrazine 4000','#forge:vibranium 14400', '#forge:super_critical_steam 2000'],
         null,
         5,
         null,

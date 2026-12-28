@@ -13,12 +13,6 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         .recipeType('comb_centrifuge')
         .appearanceBlock(GTBlocks.CASING_STAINLESS_CLEAN)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK])
-        .tooltips(
-            Component.literal('§7An EV drum that spins Forestry combs into wax, drops, propolis and bits.'),
-            Component.literal('§7Runs every core Forestry comb and the pack bit combs in bulk.'),
-            Component.literal('§7Overclocks perfectly and accepts a parallel hatch.'),
-            Component.literal('§7Clean stainless steel body.')
-        )
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('  CCC  ', '  CCC  ', '  GGG  ', '  GGG  ', '  CCC  ', '       ', '       ')
             .aisle(' CCCCC ', ' C###C ', ' C###C ', ' C###C ', ' CCCCC ', ' XXXXX ', '       ')
@@ -36,7 +30,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('X', Predicates.blocks(GTBlocks.CASING_STAINLESS_CLEAN.get())
                 .or(Predicates.abilities(PartAbility.MUFFLER).setExactLimit(1))
             )
-            .where('C', Predicates.blocks(GTBlocks.CASING_STAINLESS_CLEAN.get()).setMinGlobalLimited(84)
+            .where('C', Predicates.blocks(GTBlocks.CASING_STAINLESS_CLEAN.get()).setMinGlobalLimited(81)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))

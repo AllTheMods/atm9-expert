@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "azulejos",
+  "name": {
+    "translate": "collapsible_groups.group.azulejos",
+    "fallback": "Azulejos"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "botania:azulejo_15"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_14"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_13"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_12"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_11"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_10"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_9"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_8"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_7"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_6"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_5"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_4"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_3"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_2"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_1"
+      },
+      {
+        "type": "item",
+        "id": "botania:azulejo_0"
+      }
+    ]
+  }
+}

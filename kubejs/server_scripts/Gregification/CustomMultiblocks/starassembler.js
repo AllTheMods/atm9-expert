@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const pipeCasingDuration = 200
     const pipeCasingEut = IV
 
@@ -91,6 +89,19 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('allthetweaks:atm_star')
         .duration(atmStarDuration)
         .EUt(atmStarEut)
+
+    const atmStarDustDuration = 2400
+    const atmStarDustEut = ZPM
+
+    allthemods.recipes.gtceu.star_assembler('gregification:star_assembler/atm_star_from_dust')
+        .itemInputs([
+            '#forge:dusts/atm_star',
+            '#forge:dusts/atm_trio'
+        ])
+        .inputFluids('#forge:antimatter 16')
+        .itemOutputs('allthetweaks:atm_star')
+        .duration(atmStarDustDuration)
+        .EUt(atmStarDustEut)
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

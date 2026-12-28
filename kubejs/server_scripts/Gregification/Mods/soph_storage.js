@@ -830,27 +830,23 @@ ServerEvents.recipes(allthemods => {
             'sophisticatedstorage:upgrade_base'
         ]
 
-        for (let yeet of sophstorageyeet) {
-            allthemods.remove(
-                [
-                    { type: 'minecraft:crafting_shaped', output: yeet },
-                    { id: 'sophisticatedstorage:advanced_pickup_upgrade' }, 
-                    { id: 'sophisticatedstorage:advanced_filter_upgrade' }, 
-                    { id: 'sophisticatedstorage:advanced_hopper_upgrade' }, 
-                    { id: 'sophisticatedstorage:magnet_upgrade' },
-                    { id: 'sophisticatedstorage:advanced_magnet_upgrade' }, 
-                    { id: 'sophisticatedstorage:advanced_magnet_upgrade_from_basic' }, 
-                    { id: 'sophisticatedstorage:advanced_feeding_upgrade' }, 
-                    { id: 'sophisticatedstorage:advanced_compacting_upgrade' }, 
-                    { id: 'sophisticatedstorage:advanced_void_upgrade' }, 
-                    { id: 'sophisticatedstorage:auto_smelting_upgrade' }, 
-                    { id: 'sophisticatedstorage:auto_smoking_upgrade' }, 
-                    { id: 'sophisticatedstorage:advanced_jukebox_upgrade' },
-                    { type: 'minecraft:crafting_shapeless', input: 'minecraft:netherite_ingot', mod: 'sophisticatedstorage'}
-                ]
-            )
-        }
-        
+        allthemods.remove({ type: 'minecraft:crafting_shaped', output: sophstorageyeet })
+        allthemods.remove({ type: 'minecraft:crafting_shapeless', input: 'minecraft:netherite_ingot', mod: 'sophisticatedstorage' })
+        allthemods.remove([
+            { id: 'sophisticatedstorage:advanced_pickup_upgrade' },
+            { id: 'sophisticatedstorage:advanced_filter_upgrade' },
+            { id: 'sophisticatedstorage:advanced_hopper_upgrade' },
+            { id: 'sophisticatedstorage:magnet_upgrade' },
+            { id: 'sophisticatedstorage:advanced_magnet_upgrade' },
+            { id: 'sophisticatedstorage:advanced_magnet_upgrade_from_basic' },
+            { id: 'sophisticatedstorage:advanced_feeding_upgrade' },
+            { id: 'sophisticatedstorage:advanced_compacting_upgrade' },
+            { id: 'sophisticatedstorage:advanced_void_upgrade' },
+            { id: 'sophisticatedstorage:auto_smelting_upgrade' },
+            { id: 'sophisticatedstorage:auto_smoking_upgrade' },
+            { id: 'sophisticatedstorage:advanced_jukebox_upgrade' }
+        ])
+
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "mekasuit_units",
+  "name": {
+    "translate": "collapsible_groups.group.mekasuit_units",
+    "fallback": "Mekasuit Units"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:module_energy_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_color_modulation_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_laser_dissipation_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_frost_walker_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_magnetic_attraction_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_hydraulic_propulsion_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_motorized_servo_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_locomotive_boosting_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_hydrostatic_repulsor_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_gyroscopic_stabilization_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_elytra_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_gravitational_modulating_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_charge_distribution_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_jetpack_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_geiger_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_dosimeter_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_nutritional_injection_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_vision_enhancement_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_inhalation_purification_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_electrolytic_breathing_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_teleportation_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_vein_mining_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_blasting_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_fortune_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_silk_touch_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_shearing_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_farming_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_attack_amplification_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_excavation_escalation_unit"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:module_radiation_shielding_unit"
+      }
+    ]
+  }
+}

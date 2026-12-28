@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "mob_filters",
+  "name": {
+    "translate": "collapsible_groups.group.mob_filters",
+    "fallback": "Mob Filters"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "darkutils:filter_player"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_undead"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_arthropod"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_illager"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_raider"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_hostile"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_animal"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_child"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_pet"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_slime"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_villager"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_fire_immune"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_golem"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_water"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_named"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_freeze_immune"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_equipment"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:filter_passenger"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "plates_2",
+  "name": {
+    "translate": "collapsible_groups.group.plates_2",
+    "fallback": "Plates"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "darkutils:frost_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:omen_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:slowfall_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:misfortune_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:levitation_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:alert_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:wither_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:poison_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:weakness_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:hunger_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:darkness_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:fatigue_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:slowness_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:flame_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:damage_plate_player"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:damage_plate_maim"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:damage_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:vector_plate_ultra"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:vector_plate_extreme"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:vector_plate_fast"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:vector_plate"
+      },
+      {
+        "type": "item",
+        "id": "darkutils:blank_plate"
+      }
+    ]
+  }
+}

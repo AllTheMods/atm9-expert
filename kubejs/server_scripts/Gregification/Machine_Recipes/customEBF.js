@@ -5,23 +5,6 @@
 // priority: -1000
 //search:ebf
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-    const COIL_TEMPS = {
-        CUPRONICKEL: 1800,
-        KANTHAL: 2700,
-        NICHROME: 3600,
-        RTM: 4500,
-        HSS_G: 5400,
-        NAQUADAH: 7200,
-        TRINIUM: 9000,
-        TRITANIUM: 10800,
-        DRACONIUM: 11200,
-        DRACONIUM_AWAKENED: 12800,
-        ETRIUM: 13500,
-        INFINITY: 15000
-    };
-
-
     function nextTier(base) {
         let VA_JS = Array.from(GTValues.VA);
         let next = VA_JS[VA_JS.indexOf(base) + 1];
@@ -44,8 +27,8 @@ ServerEvents.recipes(allthemods => {
     };
 
     addEBF('#forge:dusts/bismuth_strontium_calcium_copper_oxide', '#forge:terephthalic_acid 1000', 'gtceu:hot_bismuth_strontium_calcium_copper_oxide_ingot', null, COIL_TEMPS.RTM, 2400, IV);
-    addEBF(['#forge:dusts/neodymium_praseodymium', '14x #forge:dusts/iron', '1x #forge:dusts/boron'], 'industrialforegoing:ether_gas 1000', 'gtceu:hot_neodymium_praseodymium_iron_boron_ingot', null, COIL_TEMPS.NAQUADAH, 2400, LuV);
-    addEBF('1x #forge:dusts/manganese', '#forge:bohrium 144', 'gtceu:hot_bohrium_ingot', null, COIL_TEMPS.DRACONIUM_AWAKENED, 2400, UV);
+    addEBF(['#forge:dusts/neodymium_praseodymium', '14x #forge:dusts/iron', '1x #forge:dusts/boron'], '#forge:ether_gas 1000', 'gtceu:hot_neodymium_praseodymium_iron_boron_ingot', null, COIL_TEMPS.NAQUADAH, 2400, LuV);
+    addEBF('1x #forge:dusts/manganese', '#forge:bohrium 144', 'gtceu:hot_bohrium_ingot', null, COIL_TEMPS.DRACONIUM, 2400, UV);
     addEBF('1x #forge:dusts/flerovium', '#forge:hydrogen 1000', 'gtceu:flerovium_ingot', null, COIL_TEMPS.DRACONIUM, 2400, UV);
     addEBF('1x #forge:dusts/zirconium', '#forge:rutherfordium 144', 'gtceu:hot_rutherfordium_ingot', null, COIL_TEMPS.DRACONIUM_AWAKENED, 2400, UV);
     addEBF('1x #forge:dusts/niobium', '#forge:dubnium 144', 'gtceu:hot_dubnium_ingot', null, COIL_TEMPS.DRACONIUM_AWAKENED, 2400, UV);
@@ -56,11 +39,10 @@ ServerEvents.recipes(allthemods => {
     addEBF(['1x #forge:dusts/ytterbium_oxide', '2x #forge:dusts/lanthanum'], '#forge:argon 1000', ['2x gtceu:ytterbium_ingot', '1x gtceu:lanthanum_oxide_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);    
     addEBF(['1x #forge:dusts/lanthanum_oxide', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:lanthanum_dust', '3x gtceu:quicklime_dust'], null, COIL_TEMPS.TRINIUM, 800, ZPM);
     addEBF(['2x #forge:dusts/curium_fluoride', '3x #forge:dusts/calcium'], '#forge:argon 1000', ['2x gtceu:curium_ingot', '3x gtceu:calcium_fluoride_dust'], null, COIL_TEMPS.TRITANIUM, 800, UV);    
-    addEBF(['#forge:dusts/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
+    addEBF(['#forge:ingots/steel', '#forge:dusts/dark_gem'], null, 'gtceu:hot_umbral_steel_ingot', null, COIL_TEMPS.CUPRONICKEL, 400, LV);
 
-    addEBF(['#forge:dusts/atm_star', '#forge:dusts/atm_trio'], '#forge:antimatter 16', 'allthetweaks:atm_star', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
     addEBF(['artifacts:everlasting_beef','bloodmagic:demonslate'], '#forge:meat 16000', 'artifacts:eternal_steak', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);
-    addEBF('#forge:dusts/draconium', '#forge:liquid_dragon_breath 2000', 'gtceu:hot_draconium_ingot', null, COIL_TEMPS.NAQUADAH, 2400, ZPM);              
+    addEBF('#forge:dusts/draconium', '#forge:liquid_dragon_breath 2000', 'gtceu:hot_draconium_ingot', null, COIL_TEMPS.HSS_G, 2400, ZPM);              
     addEBF('#forge:dusts/titanium_palladium_gold', '#forge:succinic_acid 1000', 'gtceu:hot_titanium_palladium_gold_ingot', null, COIL_TEMPS.HSS_G, 1200, IV);
 
     
@@ -104,6 +86,14 @@ ServerEvents.recipes(allthemods => {
 
     addEBF('2x #forge:dusts/indium_hydroxide', null, '1x gtceu:indium_iii_oxide_dust', 'gtceu:steam 3000', COIL_TEMPS.HSS_G, 300, IV, 2, 'indium_oxide_calcination');
 
+    allthemods.recipes.gtceu.electric_blast_furnace('gregification:phosphorus_boule_phosphor')
+        .itemInputs('16x forestry:phosphor', '32x #forge:dusts/silicon', '2x #forge:small_dusts/gallium_arsenide')
+        .inputFluids('#forge:nitrogen 8000')
+        .itemOutputs('gtceu:phosphorus_boule')
+        .duration(8000)
+        .EUt(HV)
+        .blastFurnaceTemp(COIL_TEMPS.KANTHAL);
+
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:smelting/allthemodium_ingot')
         .notConsumable('forbidden_arcanus:artisan_relic')
         .itemInputs('#forge:dusts/allthemodium')
@@ -142,7 +132,7 @@ ServerEvents.recipes(allthemods => {
     thermalExtra.forEach((material, index) => {
         addEBF(
             [`#forge:dusts/${material.name}`],
-            'industrialforegoing:ether_gas 1000',
+            '#forge:ether_gas 1000',
             `gtceu:hot_${material.name}_ingot`,
             null,
             material.temp,
@@ -184,7 +174,7 @@ ServerEvents.recipes(allthemods => {
 
     addEBF(
         ['4x #forge:dusts/cerium', '64x #forge:dusts/silicon'],
-        ['gtceu:germanium_tetrachloride 1000'],
+        ['#forge:germanium_tetrachloride 1000'],
         ['gtceu:germanium_boule', '6x gtceu:cerium_chloride_dust'],
         null,
         COIL_TEMPS.DRACONIUM,
@@ -211,28 +201,6 @@ ServerEvents.recipes(allthemods => {
         COIL_TEMPS.DRACONIUM,
         9000,
         ZPM
-    );
-
-    //sky steel
-    addEBF(
-        ['#forge:ingots/iron', 'ae2:sky_stone_block', 'ae2:charged_certus_quartz_crystal'],
-        'industrialforegoing:ether_gas 1000',
-        '2x megacells:sky_steel_ingot',
-        null,
-        3600,
-        400,
-        HV
-    );
-
-    //sky insulated resin
-    addEBF(
-        ['appflux:redstone_crystal', 'ae2:sky_stone_block', 'appflux:harden_insulating_resin'],
-        'minecraft:lava 1000',
-        '2x appflux:sky_harden_insulating_resin',
-        null,
-        3600,
-        400,
-        HV
     );
 
     addEBF(['#forge:dusts/semi_stable_clathrate', 'evilcraft:vengeance_essence'],

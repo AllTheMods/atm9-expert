@@ -2,8 +2,7 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA;
-    const zEU = ZPM;
+    const zEU = IV;
     const zEU2 = IV;
     // Recipe 1: Zircon Roasting
     // Converts Zircon and Quicklime into Calcium Zirconate and Wollastonite

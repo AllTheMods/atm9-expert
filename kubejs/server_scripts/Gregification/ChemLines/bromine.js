@@ -2,19 +2,11 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA;
     const EUSimple = EV;
     const EUComplex = IV;
     const durationSimple = 200;
     const durationComplex = 400;
 
-    const COIL_TEMPS = {
-        CUPRONICKEL: 1800,
-        KANTHAL: 2700,
-        NICHROME: 3600,
-        RTM: 4500
-    };
-    
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:sea_brine/acidify')
         .inputFluids('#forge:salt_water 50000', '#forge:diluted_sulfuric_acid 1000')
         .outputFluids('gtceu:acidified_brine 50000')        

@@ -13,24 +13,6 @@ const TIME = {
 const $ResearchManager = Java.loadClass('com.gregtechceu.gtceu.utils.ResearchManager');
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-    const COIL_TEMPS = {
-        CUPRONICKEL: 1800,
-        KANTHAL: 2700,
-        NICHROME: 3600,
-        RTM: 4500,
-        HSS_G: 5400,
-        NAQUADAH: 7200,
-        TRINIUM: 9000,
-        TRITANIUM: 10800,
-        DRACONIUM: 11200,
-        DRACONIUM_AWAKENED: 12800,
-        ETRIUM: 13500,
-        INFINITY: 15000
-    };
-
-    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
-
     let t = GTRecipeTypes.get('prototype_assembler');
     if (t) {
         t.setHasResearchSlot(true);
@@ -68,20 +50,67 @@ ServerEvents.recipes(allthemods => {
 
 
     const elements = ['fire', 'water', 'air', 'earth'];
+    const gemDuration = 200;
     elements.forEach(element => {
-        gtRecipe('crystal_growth_chamber',
-            [
-                `4x #elementalcraft:shards/${element}`,
-                `elementalcraft:${element}crystal`,
-            ],
-            '#forge:water_stage_2 250',
-            `elementalcraft:crude_${element}_gem`,
-            null,
-            2048,
-            300,
-            3600,
-            `gregification:crude_${element}_gem`
-        );
+        allthemods.recipes.gtceu.crystal_growth_chamber(`gregification:crystal_growth/crude_${element}_gem`)
+            .itemInputs(`4x #elementalcraft:shards/${element}`, `elementalcraft:${element}crystal`)
+            .inputFluids('#forge:water_stage_2 250')
+            .circuit(1)
+            .stage(90, `elementalcraft:crude_${element}_gem`, true, null)
+            .addData('ebf_temp', COIL_TEMPS.NICHROME)
+            .duration(gemDuration)
+            .EUt(EV);
+
+        allthemods.recipes.gtceu.crystal_growth_chamber(`gregification:crystal_growth/crude_${element}_gem_boosted`)
+            .itemInputs(`6x #elementalcraft:shards/${element}`, `elementalcraft:${element}crystal`)
+            .inputFluids('#forge:water_stage_2 250')
+            .circuit(11)
+            .stage(100, `elementalcraft:crude_${element}_gem`, true, null)
+            .addData('ebf_temp', COIL_TEMPS.NICHROME)
+            .duration(gemDuration)
+            .EUt(EV);
+
+        allthemods.recipes.gtceu.crystal_growth_chamber(`gregification:crystal_growth/fine_${element}_gem`)
+            .itemInputs(`8x #elementalcraft:shards/${element}`, `elementalcraft:${element}crystal`)
+            .inputFluids('#forge:water_stage_2 250', '#forge:water_stage_3 250')
+            .circuit(2)
+            .stage(90, null, true, null)
+            .stage(75, `elementalcraft:fine_${element}_gem`, true, null)
+            .addData('ebf_temp', COIL_TEMPS.RTM)
+            .duration(gemDuration)
+            .EUt(EV);
+
+        allthemods.recipes.gtceu.crystal_growth_chamber(`gregification:crystal_growth/fine_${element}_gem_boosted`)
+            .itemInputs(`12x #elementalcraft:shards/${element}`, `elementalcraft:${element}crystal`)
+            .inputFluids('#forge:water_stage_2 250', '#forge:water_stage_3 250')
+            .circuit(12)
+            .stage(100, null, true, null)
+            .stage(95, `elementalcraft:fine_${element}_gem`, true, null)
+            .addData('ebf_temp', COIL_TEMPS.RTM)
+            .duration(gemDuration)
+            .EUt(EV);
+
+        allthemods.recipes.gtceu.crystal_growth_chamber(`gregification:crystal_growth/pristine_${element}_gem`)
+            .itemInputs(`12x #elementalcraft:shards/${element}`, `elementalcraft:${element}crystal`)
+            .inputFluids('#forge:water_stage_2 250', '#forge:water_stage_3 250', '#forge:water_stage_4 250')
+            .circuit(3)
+            .stage(90, null, true, null)
+            .stage(75, null, true, null)
+            .stage(60, `elementalcraft:pristine_${element}_gem`, true, null)
+            .addData('ebf_temp', COIL_TEMPS.HSS_G)
+            .duration(gemDuration)
+            .EUt(EV);
+
+        allthemods.recipes.gtceu.crystal_growth_chamber(`gregification:crystal_growth/pristine_${element}_gem_boosted`)
+            .itemInputs(`18x #elementalcraft:shards/${element}`, `elementalcraft:${element}crystal`)
+            .inputFluids('#forge:water_stage_2 250', '#forge:water_stage_3 250', '#forge:water_stage_4 250')
+            .circuit(13)
+            .stage(100, null, true, null)
+            .stage(95, null, true, null)
+            .stage(90, `elementalcraft:pristine_${element}_gem`, true, null)
+            .addData('ebf_temp', COIL_TEMPS.HSS_G)
+            .duration(gemDuration)
+            .EUt(EV);
 
         gtRecipe('crystal_growth_chamber',
             [
@@ -114,26 +143,71 @@ ServerEvents.recipes(allthemods => {
 
 
     allthemods.recipes.gtceu.crystal_growth_chamber('gregification:chemical_reactor/yag_dope')
-        .itemInputs('3x #forge:dusts/yttrium_oxide', '5x #forge:dusts/aluminium_oxide')        
-        .itemOutputs('gtceu:yttrium_aluminium_garnet_boule')
-        .inputFluids('#forge:oxygen 54000','#forge:aluminium 2592', '#forge:yttrium 2592')
+        .itemInputs('3x #forge:dusts/yttrium_oxide', '5x #forge:dusts/aluminium_oxide')
+        .inputFluids('#forge:oxygen 54000', '#forge:aluminium 2592', '#forge:yttrium 2592')
+        .circuit(1)
+        .stage(75, null, true, null)
+        .stage(60, null, true, null)
+        .stage(50, 'gtceu:yttrium_aluminium_garnet_boule', true, null)
         .addData('ebf_temp', COIL_TEMPS.NAQUADAH)
-        .EUt(LuV).duration(1200);
+        .duration(240)
+        .EUt(LuV);
+
+    allthemods.recipes.gtceu.crystal_growth_chamber('gregification:chemical_reactor/yag_dope_argon')
+        .itemInputs('3x #forge:dusts/yttrium_oxide', '5x #forge:dusts/aluminium_oxide')
+        .inputFluids('#forge:oxygen 54000', '#forge:aluminium 2592', '#forge:yttrium 2592', '#forge:argon 4000')
+        .circuit(2)
+        .stage(90, null, true, null)
+        .stage(80, null, true, null)
+        .stage(70, 'gtceu:yttrium_aluminium_garnet_boule', true, null)
+        .addData('ebf_temp', COIL_TEMPS.NAQUADAH)
+        .duration(240)
+        .EUt(LuV);
 
 
     allthemods.recipes.gtceu.crystal_growth_chamber('gregification:crystal_growth/nd_yag_boule')
         .itemInputs('#forge:dusts/neodymium_doped_yttrium_aluminium_garnet')
         .inputFluids('#forge:neodymium_doped_yttrium_aluminium_garnet 1296')
-        .itemOutputs('gtceu:neodymium_doped_yttrium_aluminium_garnet_boule')
+        .circuit(1)
+        .stage(75, null, true, null)
+        .stage(60, null, true, null)
+        .stage(50, 'gtceu:neodymium_doped_yttrium_aluminium_garnet_boule', true, null)
         .addData('ebf_temp', COIL_TEMPS.TRINIUM)
-        .EUt(ZPM).duration(1200)
+        .duration(240)
+        .EUt(ZPM);
+
+    allthemods.recipes.gtceu.crystal_growth_chamber('gregification:crystal_growth/nd_yag_boule_argon')
+        .itemInputs('#forge:dusts/neodymium_doped_yttrium_aluminium_garnet')
+        .inputFluids('#forge:neodymium_doped_yttrium_aluminium_garnet 1296', '#forge:argon 4000')
+        .circuit(2)
+        .stage(90, null, true, null)
+        .stage(80, null, true, null)
+        .stage(70, 'gtceu:neodymium_doped_yttrium_aluminium_garnet_boule', true, null)
+        .addData('ebf_temp', COIL_TEMPS.TRINIUM)
+        .duration(240)
+        .EUt(ZPM);
 
     allthemods.recipes.gtceu.crystal_growth_chamber('gregification:crystal_growth/pr_yag_boule')
         .itemInputs('#forge:dusts/praseodymium_doped_yttrium_aluminium_garnet')
         .inputFluids('#forge:praseodymium_doped_yttrium_aluminium_garnet 1296')
-        .itemOutputs('gtceu:praseodymium_doped_yttrium_aluminium_garnet_boule')
+        .circuit(1)
+        .stage(75, null, true, null)
+        .stage(60, null, true, null)
+        .stage(50, 'gtceu:praseodymium_doped_yttrium_aluminium_garnet_boule', true, null)
         .addData('ebf_temp', COIL_TEMPS.NAQUADAH)
-        .EUt(LuV).duration(1200);
+        .duration(240)
+        .EUt(LuV);
+
+    allthemods.recipes.gtceu.crystal_growth_chamber('gregification:crystal_growth/pr_yag_boule_argon')
+        .itemInputs('#forge:dusts/praseodymium_doped_yttrium_aluminium_garnet')
+        .inputFluids('#forge:praseodymium_doped_yttrium_aluminium_garnet 1296', '#forge:argon 4000')
+        .circuit(2)
+        .stage(90, null, true, null)
+        .stage(80, null, true, null)
+        .stage(70, 'gtceu:praseodymium_doped_yttrium_aluminium_garnet_boule', true, null)
+        .addData('ebf_temp', COIL_TEMPS.NAQUADAH)
+        .duration(240)
+        .EUt(LuV);
 
 
     allthemods.recipes.gtceu.environmental_accumulator('gregification:environmental_accumulator/sunnarium')
@@ -283,7 +357,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.hydro_electromagnetic_separator('gregificatoion:hydro_electromagnetic_separator/chaos_shards')
         .itemInputs('#forge:dusts/chaotic')
-        .inputFluids('gtceu:water_stage_6 100')
+        .inputFluids('#forge:water_stage_6 100')
         .chancedOutput('draconicevolution:small_chaos_frag', 5000, 1000)
         .duration(400)
         .EUt(ZPM);
@@ -329,13 +403,14 @@ ServerEvents.recipes(allthemods => {
                 if (i < createDisplayParts.length - 1) createDisplay += ' ';
             }
             //datastick from scanning the certificate
+            const creatureText = Text.translate(`atm9e.hnn.creature.${creature}`);
             const modelCertificate = Item.of('gtceu:stem_cells', `{certificate:{id:"hostilenetworks:${creature}"}}`)
-                .withName(Text.of(`${createDisplay} Neurons`).red())
+                .withName(Text.translate('atm9e.hnn.neurons.name', creatureText).red())
                 .withLore([
-                    Text.of(`Self-Aware ${createDisplay} Neurons`).gold(),
-                    Text.of('These neurons have been certified by the').white(),
-                    Text.of('Hostile Networks Corporation.').white(),
-                    Text.of('It is guaranteed to be self-aware').white(),
+                    Text.translate('atm9e.hnn.neurons.lore.1', creatureText).gold(),
+                    Text.translate('atm9e.hnn.neurons.lore.2').white(),
+                    Text.translate('atm9e.hnn.neurons.lore.3').white(),
+                    Text.translate('atm9e.hnn.neurons.lore.4').white(),
                 ]).strongNBT();
 
             //datastick from scanner
@@ -560,7 +635,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:small_gears/vibranium',
             '6x #forge:double_plates/cadmium_selenide'
         ],
-        ['#forge:polybenzimidazole 1000', 'industrialforegoing:ether_gas 1000'],
+        ['#forge:polybenzimidazole 1000', '#forge:ether_gas 1000'],
         6000,
         LuV, 8, null, 1
     );
@@ -592,9 +667,9 @@ ServerEvents.recipes(allthemods => {
             '64x gtceu:germanium_diode',
             '#forge:frames/strontium_aluminate'
         ],
-        ['advanced_ae:quantum_infusion_source 10000', '#forge:polybenzimidazole 1440'],
+        ['#forge:quantum_infusion_source 10000', '#forge:polybenzimidazole 1440'],
         6000,
-        LuV, 8, null, 0
+        UHV, 8, null, 0
     );
 
 
@@ -834,15 +909,16 @@ ServerEvents.recipes(allthemods => {
         [
             'allthetweaks:atm_star',
             Ingredient.of('mekanism:ultimate_energy_cube', 1),
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, 'mekanism_cube', 0
+        UIV, 32, 'mekanism_cube', 0
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'createaddition:creative_energy',
@@ -850,59 +926,63 @@ ServerEvents.recipes(allthemods => {
             'allthetweaks:atm_star',
             'createaddition:alternator',
             '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'ae2:creative_energy_cell',
         [
             'allthetweaks:atm_star',
             'ae2:energy_acceptor',
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'integrateddynamics:energy_battery_creative',
         [
             'allthetweaks:atm_star',
             'integrateddynamics:crystalized_menril_block',
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'powah:energy_cell_creative',
         [
             'allthetweaks:atm_star',
             'powah:energy_cell_nitro',
-            '4x #forge:singularities/lapotron',
-            '64x #gtceu:circuits/uv',
+            '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
             '16x gtceu:selenium_rectifier',
-            '64x gtceu:germanium_diode'
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
         '#forge:etrium 1024000',
         6000,
-        LuV, 32, null, 1
+        UIV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', 'ender_dragon', 'outworld', null,

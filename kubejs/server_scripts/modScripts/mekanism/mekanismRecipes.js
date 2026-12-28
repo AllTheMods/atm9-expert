@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     allthemods.shaped('mekanism:chargepad', [
         'P P',
         'PEP',
@@ -130,6 +128,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/luv'
         ])
         .inputFluids('#forge:soldering_alloy 1440')
+        .circuit(1)
         .itemOutputs('mekanism:chemical_crystallizer')
         .duration(1000)
         .EUt(LuV);
@@ -144,6 +143,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/luv'
         ])
         .inputFluids('#forge:soldering_alloy 1440')
+        .circuit(2)
         .itemOutputs('mekanism:chemical_dissolution_chamber')
         .duration(1000)
         .EUt(LuV);

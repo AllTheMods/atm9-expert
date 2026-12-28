@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const GermaniumEUSimple = MV;
     const GermaniumEUComplex = LuV; //LuV
 
@@ -66,6 +65,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:germanium_reduction')
         .itemInputs('#forge:dusts/germanium_dioxide', '2x #forge:dusts/sodium')
         .inputFluids('#forge:hydrogen 2000')
+        .circuit(2)
         .itemOutputs('gtceu:germanium_ingot', '2x gtceu:sodium_hydroxide_dust')
         .blastFurnaceTemp(7200)
         .duration(800).EUt(GermaniumEUComplex);

@@ -3,7 +3,6 @@
 
 //search:forestry
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
     function ing(s) {
         return s.charAt(0) === '#' ? { tag: s.substring(1) } : { item: s }
     }
@@ -339,6 +338,239 @@ ServerEvents.recipes(allthemods => {
         key: { W: '#forge:treated_wood', H: 'gtceu:ev_machine_casing', R: '#forge:rods/long/titanium', E: '#forge:plates/polyethylene' }
     }, 'gtceu:seed_oil 2000', ['forestry:impregnated_casing'], null, 50);
 
+    const impregnatedDuration = 50
+    const impregnatedEut = EV
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/impregnated_casing')
+        .itemInputs('gtceu:ev_machine_casing', '4x #forge:treated_wood', '2x #forge:rods/long/titanium', '2x #forge:plates/polyethylene')
+        .inputFluids('#forge:seed_oil 2000')
+        .itemOutputs('forestry:impregnated_casing')
+        .duration(impregnatedDuration)
+        .EUt(impregnatedEut)
+
+    const tubeDuration = 200
+    const tubeEut = LV
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_copper')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/copper', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_copper')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_tin')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/tin', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_tin')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_bronze')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/bronze', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_bronze')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_iron')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/iron', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_iron')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_gold')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/gold', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_gold')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_diamond')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/diamond', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_diamond')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_emerald')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/emerald', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_emerald')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_apatite')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:dusts/apatite', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_apatite')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_lapis')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:plates/lapis', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_lapis')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_amber')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:gems/amber', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_amber')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_silicon')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:silicon', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_silicon')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_obsidian')
+        .itemInputs('#gtceu:circuits/lv', '6x minecraft:obsidian', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_obsidian')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_blaze')
+        .itemInputs('#gtceu:circuits/lv', '6x #forge:dusts/blaze', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_blaze')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    allthemods.recipes.gtceu.circuit_assembler('gregification:circuit_assembler/electron_tube_ender')
+        .itemInputs('#gtceu:circuits/lv', '6x minecraft:end_stone', '2x #forge:plates/redstone')
+        .inputFluids('#forge:soldering_alloy 288')
+        .itemOutputs('forestry:electron_tube_ender')
+        .duration(tubeDuration)
+        .EUt(tubeEut)
+
+    const forestryDuration = 200
+    const forestryEut = LV
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/sturdy_machine')
+        .itemInputs('gtceu:lv_machine_casing', '4x #forge:plates/steel', '4x #forge:plates/bronze')
+        .itemOutputs('forestry:sturdy_machine')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/flexible_casing')
+        .itemInputs('gtceu:lv_machine_casing', '4x #forge:plates/bronze', '2x #forge:plates/emerald', '2x #forge:slimeballs')
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('forestry:flexible_casing')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/circuit_board_basic')
+        .itemInputs('gtceu:resin_printed_circuit_board', 'gtceu:vacuum_tube', '2x #gtceu:resistors', '#gtceu:transistors', '#gtceu:capacitors', '#gtceu:cables/single/red_alloy', '2x #forge:plates/copper')
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('forestry:circuit_board_basic')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/circuit_board_enhanced')
+        .itemInputs('gtceu:resin_printed_circuit_board', 'gtceu:vacuum_tube', '2x #gtceu:resistors', '#gtceu:transistors', '#gtceu:capacitors', '#gtceu:cables/single/red_alloy', '2x #forge:plates/bronze')
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('forestry:circuit_board_enhanced')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/circuit_board_refined')
+        .itemInputs('gtceu:resin_printed_circuit_board', 'gtceu:vacuum_tube', '2x #gtceu:resistors', '#gtceu:transistors', '#gtceu:capacitors', '#gtceu:cables/single/red_alloy', '2x #forge:plates/steel')
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('forestry:circuit_board_refined')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/circuit_board_intricate')
+        .itemInputs('gtceu:resin_printed_circuit_board', 'gtceu:vacuum_tube', '2x #gtceu:resistors', '#gtceu:transistors', '#gtceu:capacitors', '#gtceu:cables/single/red_alloy', '2x #forge:plates/electrum')
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('forestry:circuit_board_intricate')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/arboretum_managed')
+        .itemInputs('forestry:flexible_casing', 'forestry:circuit_board_basic', '3x forestry:electron_tube_gold', '4x #forge:glass')
+        .itemOutputs('forestry:arboretum_managed')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/peat_bog_managed')
+        .itemInputs('forestry:flexible_casing', 'forestry:circuit_board_basic', '3x forestry:electron_tube_obsidian', '4x #forge:glass')
+        .itemOutputs('forestry:peat_bog_managed')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/farm_crops_managed')
+        .itemInputs('forestry:flexible_casing', 'forestry:circuit_board_basic', '3x forestry:electron_tube_bronze', '4x #forge:glass')
+        .itemOutputs('forestry:farm_crops_managed')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/farm_ender_managed')
+        .itemInputs('forestry:flexible_casing', 'forestry:circuit_board_basic', '3x forestry:electron_tube_ender', '4x #forge:glass')
+        .itemOutputs('forestry:farm_ender_managed')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/farm_gourd_managed')
+        .itemInputs('forestry:flexible_casing', 'forestry:circuit_board_basic', '3x forestry:electron_tube_lapis', '4x #forge:glass')
+        .itemOutputs('forestry:farm_gourd_managed')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/farm_mushroom_managed')
+        .itemInputs('forestry:flexible_casing', 'forestry:circuit_board_basic', '3x forestry:electron_tube_apatite', '4x #forge:glass')
+        .itemOutputs('forestry:farm_mushroom_managed')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/farm_nether_managed')
+        .itemInputs('forestry:flexible_casing', 'forestry:circuit_board_basic', '3x forestry:electron_tube_blaze', '4x #forge:glass')
+        .itemOutputs('forestry:farm_nether_managed')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/frame_impregnated')
+        .itemInputs('8x forestry:impregnated_stick', '#forge:string')
+        .itemOutputs('forestry:frame_impregnated')
+        .duration(forestryDuration)
+        .EUt(forestryEut)
+
+    const hardenedDuration = 200
+    const hardenedEut = IV
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/hardened_machine')
+        .itemInputs('gtceu:iv_machine_casing', '4x #forge:plates/refractory_composite', '4x #forge:plates/arcane_wax_blend')
+        .inputFluids('#forge:soldering_alloy 576')
+        .itemOutputs('forestry:hardened_machine')
+        .duration(hardenedDuration)
+        .EUt(hardenedEut)
+
+    const wovenSilkDuration = 10
+    const wovenSilkEut = LV
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/woven_silk')
+        .itemInputs('4x forestry:silk_wisp')
+        .inputFluids('minecraft:water 500')
+        .itemOutputs('forestry:woven_silk')
+        .duration(wovenSilkDuration)
+        .EUt(wovenSilkEut)
+
+    const impregnatedStickDuration = 50
+    const impregnatedStickEut = LV
+
+    allthemods.recipes.gtceu.assembler('gregification:assembler/impregnated_stick')
+        .itemInputs('2x #minecraft:logs')
+        .inputFluids('#forge:seed_oil 100')
+        .itemOutputs('2x forestry:impregnated_stick')
+        .duration(impregnatedStickDuration)
+        .EUt(impregnatedStickEut)
+
     addRecipe('carpenter', null, {
         pattern: ['#  ', ' #R', ' RB'],
         key: { '#': '#forge:ingots/iron', B: '#forge:ingots/bronze', R: '#forge:plates/rubber' }
@@ -397,19 +629,18 @@ ServerEvents.recipes(allthemods => {
 
     //peat generator recipes
     const peatDuration = 720;
-    const peatEut = LV;
     const bituminousDuration = 2880;
-    const bituminousEut = LV;
+    const peatGeneratorFe = 2048;
 
     allthemods.recipes.gtceu.peat_generator('gregification:peat_generator/peat')
         .itemInputs('forestry:peat')
         .duration(peatDuration)
-        .EUt(-peatEut);
+        .outputFE(peatGeneratorFe);
 
     allthemods.recipes.gtceu.peat_generator('gregification:peat_generator/bituminous_peat')
         .itemInputs('forestry:bituminous_peat')
         .duration(bituminousDuration)
-        .EUt(-bituminousEut);
+        .outputFE(peatGeneratorFe);
 
     allthemods.recipes.gtceu.mixer('gregification:bacteria/contaminated_bacteria_fluid')
         .itemInputs('8x gtceu:bio_chaff', '4x #forge:dusts/meat')
@@ -594,7 +825,7 @@ ServerEvents.recipes(allthemods => {
     const eut = IV;
 
     allthemods.recipes.gtceu.chemical_reactor('gregification:growth_medium/acid_hydrolysis')
-        .inputFluids('gendustry:protein 6000', '#forge:hydrochloric_acid 6000')
+        .inputFluids('#forge:protein 6000', '#forge:hydrochloric_acid 6000')
         .outputFluids('gtceu:acid_hydrolysate 12000')
         .duration(duration)
         .EUt(eut);
@@ -660,6 +891,21 @@ ServerEvents.recipes(allthemods => {
         pattern: [' J ', '###', 'WPW'],
         key: { '#': '#minecraft:planks', J: 'forestry:royal_jelly', P: 'forestry:pollen_cluster_normal', W: 'forestry:beeswax' }
     }, 'productivebees:honey 500', ['forestry:scented_paneling'], null, 50, 'carpenter/scented_paneling_productive_honey');
+
+    const provingDuration = 600
+    const provingEut = ZPM
+
+    allthemods.recipes.gtceu.industrial_apiary('gregification:industrial_apiary/proven_frame')
+        .notConsumable({ type: 'gtceu:forestry_individual', species: 'forestry:bee_industrious', stage: 'queen' })
+        .notConsumable({ type: 'gtceu:forestry_individual', species: 'forestry:bee_imperial', stage: 'queen' })
+        .notConsumable({ type: 'gtceu:forestry_individual', species: 'forestry:bee_heroic', stage: 'queen' })
+        .itemInputs('forestry:frame_impregnated', '4x forestry:royal_jelly', '4x forestry:pollen_cluster_normal')
+        .inputFluids('#forge:honey 4000')
+        .stage(80, null, false, 'forestry:frame_untreated')
+        .stage(65, null, false, 'forestry:frame_impregnated')
+        .stage(50, 'forestry:frame_proven', false, 'forestry:frame_impregnated')
+        .duration(provingDuration)
+        .EUt(provingEut)
 
 })
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

@@ -3,14 +3,13 @@
 
 ServerEvents.recipes(allthemods => {
 
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
     const vaporEut = UEV
     const vaporDuration = 120
     const vaporTemp = 15000
 
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:bec/sodium_vapor')
         .itemInputs('#forge:dusts/sodium')
+        .circuit(1)
         .outputFluids('gtceu:sodium_vapor 1000')
         .blastFurnaceTemp(vaporTemp)
         .duration(vaporDuration)

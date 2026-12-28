@@ -1,0 +1,19 @@
+{
+    "name": "Livermorium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:divinium",
+    "ingredient": {
+        "item": "gtceu:livermorium_bucket"
+    },
+    "color": "5E9772",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

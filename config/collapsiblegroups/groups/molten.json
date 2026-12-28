@@ -207,6 +207,66 @@
       {
         "type": "fluid",
         "id": "tconstruct:molten_aluminum"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:scorched_stone"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:seared_stone"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:meat_soup"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:rabbit_stew"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:mushroom_stew"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:beetroot_soup"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:honey"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:ichor"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:magma"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:ender_slime"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:sky_slime"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:earth_slime"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:powdered_snow"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:venom"
+      },
+      {
+        "type": "fluid",
+        "id": "tconstruct:fiery_liquid"
       }
     ]
   }

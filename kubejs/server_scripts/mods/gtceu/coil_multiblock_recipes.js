@@ -10,7 +10,7 @@ ServerEvents.recipes(event => {
       '4x gtceu:osmiridium_gear',
       '2x gtceu:niobium_nitride_quadruple_cable'
      )
-     .inputFluids('gtceu:soldering_alloy 1152','gtceu:vanadium_gallium 1152')
+     .inputFluids('#forge:soldering_alloy 1152','#forge:vanadium_gallium 1152')
      .itemOutputs('gtceu:superheated_pyrolyzing_oven')
      .duration(750)
      .EUt(GTValues.VA[GTValues.ZPM]/2)
@@ -23,7 +23,7 @@ ServerEvents.recipes(event => {
       '8x gtceu:tungsten_carbide_huge_fluid_pipe',
       '4x gtceu:indium_tin_barium_titanium_cuprate_double_wire'
      )
-     .inputFluids('gtceu:soldering_alloy 1152','gtceu:light_fuel 6000')
+     .inputFluids('#forge:soldering_alloy 1152','#forge:light_fuel 6000')
      .itemOutputs('gtceu:advanced_cracking_unit')
      .duration(600)
      .EUt(GTValues.VA[GTValues.ZPM]/2)
@@ -39,7 +39,7 @@ ServerEvents.recipes(event => {
       '64x gtceu:fine_americium_wire',
       '12x gtceu:neutronium_frame'
      )
-     .inputFluids('gtceu:soldering_alloy 1152','gtceu:tritanium 1152', 'gtceu:naquadria 5000')
+     .inputFluids('#forge:soldering_alloy 1152','#forge:tritanium 1152', '#forge:naquadria 5000')
      .itemOutputs('gtceu:highly_reactive_molten_blast_smeltery')
      .duration(600)
      .EUt(GTValues.VA[GTValues.UHV]/2)

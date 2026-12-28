@@ -2,9 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA;
-
-    
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:stromeyerite/oxidative_leach')
         .itemInputs('4x #forge:dusts/stromeyerite')
         .inputFluids('#forge:sulfuric_acid 2000', '#forge:oxygen 18000')
@@ -34,7 +31,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(LuV);
 */
     allthemods.recipes.gtceu.electrolyzer('gregification:electrowinning/zinc')
-        .circuit(1)
+        .circuit(2)
         .itemInputs('2x #forge:dusts/zinc_sulfate')
         .inputFluids('minecraft:water 2000')
         .itemOutputs('2x gtceu:zinc_dust')

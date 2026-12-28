@@ -31,7 +31,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('P', Predicates.blocks('gtceu:ptfe_pipe_casing'))
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
             .where('G', Predicates.blocks('gtceu:cleanroom_glass'))
-            .where('C', Predicates.blocks('gtceu:inert_machine_casing')
+            .where('C', Predicates.blocks('gtceu:inert_machine_casing').setMinGlobalLimited(102)
 				.or(Predicates.autoAbilities(definition.getRecipeTypes()))	
 				.or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))				

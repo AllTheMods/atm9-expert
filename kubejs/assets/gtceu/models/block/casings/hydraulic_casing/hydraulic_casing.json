@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_end",
+    "side": "gtceu:block/casings/hydraulic_casing/hydraulic_casing"
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "primaryColor": "#4E5B3C",
+    "secondaryColor": "#6F7F58",
+    "tertiaryColor": "#2E3724",
+    "particleColor": "#5F7048",
+    "renderer": "default_shell",
+    "size": 1,
+    "flowerItem": "gtceu:adamantium_casing",
+    "description": "productivebees.ingredient.description.only_spawnegg",
+    "name": "Adamantium Bee",
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "gtceu"
+        }
+    ]
+}

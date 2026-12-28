@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "bandwidth_modifier",
+  "name": {
+    "translate": "collapsible_groups.group.bandwidth_modifier",
+    "fallback": "Bandwidth Modifier"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:bandwidth_modifier"
+  }
+}

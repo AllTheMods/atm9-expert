@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const EUMoon = IV;
     const EUMars = LuV;
     const EUMercuryVenus = ZPM;
@@ -75,7 +74,7 @@ ServerEvents.recipes(allthemods => {
     //hafnian zircon
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:hafnian_zircon_reactor')
         .itemInputs('#forge:dusts/hafnian_zircon')
-        .inputFluids(['gtceu:hydrofluoric_acid 6000', 'gtceu:carbon_monoxide 2000'])
+        .inputFluids(['#forge:hydrofluoric_acid 6000', '#forge:carbon_monoxide 2000'])
         .itemOutputs(['gtceu:fluorozirconic_composite_dust', 'gtceu:hafnium_silicide_dust'])
         .outputFluids('gtceu:hydrogen_peroxide 3000')        
         .duration(Duration)

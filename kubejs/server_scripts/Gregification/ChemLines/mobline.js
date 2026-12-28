@@ -4,9 +4,6 @@
 //@ts-check
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA;
-    const COIL_TEMPS = { CUPRONICKEL: 1800 };
-
     const addEBF = (itemsIn, fluidIn, itemsOut, fluidOut, temp, duration, eu, program, rID) => {
         let recipe = allthemods.recipes.gtceu.electric_blast_furnace(`gregification:mob_chemline/${rID}_blasting`)
             .itemInputs(itemsIn)

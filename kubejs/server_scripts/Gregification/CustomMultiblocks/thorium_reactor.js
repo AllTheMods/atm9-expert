@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
     const thoriumCells = [
         { id: 'thorium_single_cell',    input: 'gtceu:thorium_single',            outputCount: 1, gas: 'gtceu:radon', duration: 1050,  eu: ZPM },
         { id: 'thorium_double_cell',    input: 'gtceu:thorium_double',            outputCount: 2, gas: 'gtceu:radon', duration: 2915,  eu: ZPM },
@@ -25,7 +23,7 @@ ServerEvents.recipes(allthemods => {
         allthemods.recipes.gtceu.thorium_reactor(`allthemods:thorium_reactor/${cell.id}`)
             .itemInputs(cell.input)
             .itemOutputs(`${cell.outputCount}x gtceu:protactinium_dust`, depleted)
-            .inputFluids(`gtceu:distilled_water ${cell.outputCount * 4000}`)
+            .inputFluids(`#forge:distilled_water ${cell.outputCount * 4000}`)
             .outputFluids([`${cell.gas} ${gasAmount}`, `${wasteFluid} ${wasteAmount}`])
             .duration(cell.duration)
             .EUt(-cell.eu);

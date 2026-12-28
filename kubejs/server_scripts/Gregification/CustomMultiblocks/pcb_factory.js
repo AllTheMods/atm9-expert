@@ -2,9 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA;
-
-    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
     const lunarCaseousColony = colonyIn('LunarCaseous');
 
     const galalithDuration = 200;
@@ -176,7 +173,7 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:sulfuric_acid 3000', '#forge:sodium_persulfate 16000')
         .itemOutputs('4x gtceu:multilayer_fiber_reinforced_printed_circuit_board')
-        .circuit(1)
+        .circuit(3)
         .duration(multilayerDuration)
         .EUt(multilayerEut);
 
@@ -189,9 +186,34 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:sulfuric_acid 3000', '#forge:iron_iii_chloride 8000')
         .itemOutputs('4x gtceu:multilayer_fiber_reinforced_printed_circuit_board')
-        .circuit(2)
+        .circuit(4)
         .duration(multilayerDuration)
         .EUt(multilayerEut);
+
+    const wetwareDuration = 1800;
+    const wetwareEut = HV;
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/wetware_printed_circuit_board_sodium_persulfate')
+        .itemInputs(
+            'gtceu:wetware_circuit_board',
+            '32x #forge:foils/niobium_titanium'
+        )
+        .inputFluids('#forge:sodium_persulfate 10000')
+        .itemOutputs('gtceu:wetware_printed_circuit_board')
+        .circuit(1)
+        .duration(wetwareDuration)
+        .EUt(wetwareEut);
+
+    allthemods.recipes.gtceu.pcb_factory('gregification:pcb_factory/wetware_printed_circuit_board_iron_iii_chloride')
+        .itemInputs(
+            'gtceu:wetware_circuit_board',
+            '32x #forge:foils/niobium_titanium'
+        )
+        .inputFluids('#forge:iron_iii_chloride 5000')
+        .itemOutputs('gtceu:wetware_printed_circuit_board')
+        .circuit(2)
+        .duration(wetwareDuration)
+        .EUt(wetwareEut);
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

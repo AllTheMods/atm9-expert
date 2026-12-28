@@ -1,0 +1,19 @@
+{
+    "name": "Fermium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:etherium",
+    "ingredient": {
+        "item": "gtceu:fermium_bucket"
+    },
+    "color": "DECE8A",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

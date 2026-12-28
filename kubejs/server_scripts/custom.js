@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 	
-	const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
 	//atm star componenets
 	allthemods.shapeless(
         'kubejs:quantum_sentient_circuit', 
@@ -70,7 +69,7 @@ ServerEvents.recipes(allthemods => {
 
 		allthemods.recipes.gtceu.chemical_reactor(`gregification:chemical_reactor/${id}`)        
 			.itemInputs(`${itemIn}`)
-			.inputFluids(`${fluidIn} ${fluidInA}`)
+			.inputFluids(`#forge:${fluidIn.split(':')[1]} ${fluidInA}`)
 			.outputFluids(`${fluidOut} ${fluidOutA}`)
 			.duration(150)
 			.EUt(IV);
@@ -93,8 +92,8 @@ ServerEvents.recipes(allthemods => {
 		allthemods.recipes.gtceu.chemical_reactor(`gregification:chemical_reactor/${id}`)        
         .inputFluids(
             [
-                `${fluidIn1} ${fluidA1}`,
-				`${fluidIn2} ${fluidA2}`
+                `#forge:${fluidIn1.split(':')[1]} ${fluidA1}`,
+				`#forge:${fluidIn2.split(':')[1]} ${fluidA2}`
             ])
         .outputFluids(`${fluidOut} ${fAmount}`)
         .duration(150)

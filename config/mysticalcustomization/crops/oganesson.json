@@ -1,0 +1,19 @@
+{
+    "name": "Oganesson",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:etherium",
+    "ingredient": {
+        "item": "gtceu:oganesson_bucket"
+    },
+    "color": "7F3190",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

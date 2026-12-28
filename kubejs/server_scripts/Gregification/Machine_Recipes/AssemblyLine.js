@@ -2,9 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
-
     const mekLong = 400;
     
     const addAssemblyLine = (output, inputs, fluids, duration, eu, researchItem, CWUt) => {
@@ -84,8 +81,8 @@ ServerEvents.recipes(allthemods => {
             '8x #forge:plates/emerald'
         ],
         [
-            'gtceu:aetheric_sanguine_singularity 32000',
-            'gtceu:super_coolant 64000',
+            '#forge:aetheric_sanguine_singularity 32000',
+            '#forge:super_coolant 64000',
         ],
         mekLong,
         LuV,
@@ -142,7 +139,7 @@ ServerEvents.recipes(allthemods => {
             '12x #forge:plates/strontium_ferrite'
         ],
         [
-            'gtceu:polybenzimidazole 1440',
+            '#forge:polybenzimidazole 1440',
             '#forge:lubricant 1440',
             '#forge:soldering_alloy 1440'
         ],
@@ -162,7 +159,7 @@ ServerEvents.recipes(allthemods => {
             '8x #forge:rods/long/hafnium'
         ],
         [
-            'gtceu:polybenzimidazole 1440',
+            '#forge:polybenzimidazole 1440',
             '#forge:lubricant 1440',
             '#forge:soldering_alloy 1440'
         ],
@@ -187,7 +184,7 @@ ServerEvents.recipes(allthemods => {
         ],
         [
             '#forge:lubricant 1440',
-            'gtceu:soldering_alloy 1440'
+            '#forge:soldering_alloy 1440'
         ],
         2400,
         ZPM,
@@ -205,7 +202,7 @@ ServerEvents.recipes(allthemods => {
         ],
         [
             '#forge:mana 1296',
-            'gtceu:primordial_cosmic_soup 1000'
+            '#forge:primordial_cosmic_soup 1000'
 
         ],
         1200,
@@ -230,9 +227,9 @@ ServerEvents.recipes(allthemods => {
 
         ],
         [
-            "gtceu:europium 1152",
-            "gtceu:saturated_tau 2000",
-            "gtceu:primordial_cosmic_soup 2000"
+            "#forge:europium 1152",
+            "#forge:saturated_tau 2000",
+            "#forge:primordial_cosmic_soup 2000"
 
         ],
         1200,
@@ -253,9 +250,9 @@ ServerEvents.recipes(allthemods => {
             "12x #gtceu:circuits/luv"
         ],
         [
-            "gtceu:europium 1152",
-            "gtceu:saturated_tau 2000",
-            "gtceu:primordial_cosmic_soup 2000"
+            "#forge:europium 1152",
+            "#forge:saturated_tau 2000",
+            "#forge:primordial_cosmic_soup 2000"
 
         ],
         1200,
@@ -301,10 +298,10 @@ ServerEvents.recipes(allthemods => {
         [
             'gtceu:beryllium_singularity',
             '8x #forge:plates/potassium_calcium_orthosilicate',
-            '4x #forge:plates/rhenium_nickel_alloy',
+            '4x #forge:plates/rhenium',
             '4x #forge:plates/neptunium',
             '8x #forge:foils/actinium',
-            '4x #forge:rods/technetium'
+            '4x #forge:rods/osmiridium'
         ],
         [
             '#forge:sodium_potassium 1000'
@@ -325,8 +322,8 @@ ServerEvents.recipes(allthemods => {
             '4x #gtceu:circuits/luv'
         ],
         [
-            'gtceu:soldering_alloy 1152',
-            'gtceu:polybenzimidazole 1152'
+            '#forge:soldering_alloy 1152',
+            '#forge:polybenzimidazole 1152'
         ],
         1200,
         LuV,

@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const hephaestus = (inputs, fluids, outputs, duration, eu, nonConsumables, customID, program) => {
 
         let id
@@ -61,7 +60,7 @@ ServerEvents.recipes(allthemods => {
                 "#forge:aureal 1000",
                 "#forge:soul 10",
                 '#forge:blood 1000',
-                "gtceu:distilled_water 10000"
+                "#forge:distilled_water 10000"
             ],
             //"forbidden_arcanus:growing_edelwood",
             sapling,
@@ -177,7 +176,7 @@ ServerEvents.recipes(allthemods => {
         ],
         ['forbidden_arcanus:dark_nether_star'],
         600,
-        IV,
+        ZPM,
         null,
         'gregification:hephaestus_forge/dark_nether_star'
     )
@@ -202,7 +201,7 @@ ServerEvents.recipes(allthemods => {
         ],
         "allthetweaks:oblivion_shard",
         4800,
-        LuV,
+        ZPM,
         null
     )
 
@@ -229,23 +228,23 @@ ServerEvents.recipes(allthemods => {
     )
 
     //stellarite bee
-    hephaestus(
-        [
-            Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:diamond"}}').strongNBT(),
-            "4x forbidden_arcanus:xpetrified_orb",
-            "2x forbidden_arcanus:eternal_stella"
-        ],
-        [
-            "#forge:aureal 82",
-            "#forge:soul 1",
-            '#forge:blood 1000'
-        ],
-        Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:stellarite"}}').strongNBT(),
-        1200,
-        LuV,
-        null,
-        "stellarite_bee"
-    )
+    //hephaestus(
+        //[
+            //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:diamond"}}').strongNBT(),
+            //"4x forbidden_arcanus:xpetrified_orb",
+            //"2x forbidden_arcanus:eternal_stella"
+        //],
+        //[
+            //"#forge:aureal 82",
+            //"#forge:soul 1",
+            //'#forge:blood 1000'
+        //],
+        //Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:stellarite"}}').strongNBT(),
+        //1200,
+        //LuV,
+        //null,
+        //"stellarite_bee"
+    //)
 
 });
 

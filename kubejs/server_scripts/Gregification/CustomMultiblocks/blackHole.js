@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA   
     const blackHole = (inputs, fluidIn, outputs, fluidOut, eu, duration, customID, program) => {
 
     let id;
@@ -95,7 +94,6 @@ ServerEvents.recipes(allthemods => {
         blackHole(['#forge:singularities/core', `4000x #forge:ingots/${singularity}`], null, `gtceu:${singularity}_singularity`, null, ZPM, compressionDuration, `${singularity}_singularity`);
     });
 
-    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
     const cuproColony = colonyIn('CuproSymbiont');
     blackHole(
         [
@@ -115,10 +113,14 @@ ServerEvents.recipes(allthemods => {
     )
     
 
+    blackHole('#forge:dusts/bedrockium','#forge:vibranium','gtceu:bedrockium_ingot',null,LuV,400)
     //for alfheim trader    
     blackHole(['#forge:singularities/core', 'tombstone:essence_of_undeath', '1000x #forge:bones', '1000x #forge:ingots/rotten_flesh', 'minecraft:dragon_egg'], null, 'gtceu:undeath_singularity', null, LuV, compressionDuration, 'undeath_singularity')
     blackHole(['#forge:singularities/core', '4096x eidolon:tattered_cloth'], null, 'gtceu:tattered_singularity', null, LuV, compressionDuration, 'tattered_singularity')
     blackHole(['#forge:singularities/core', '4096x eidolon:wraith_heart'], null, 'gtceu:wraith_heart_singularity', null, LuV, compressionDuration, 'wraith_heart_singularity')
+
+    
+    blackHole(['#forge:singularities/core', '512x #forge:ingots/infinity'], null, 'gtceu:infinity_singularity', null, ZPM, compressionDuration, 'infinity_singularity')
 
     blackHole(['#forge:singularities/core', '512x #forge:gems/carminite'], null, 'gtceu:carminite_singularity', null, ZPM, compressionDuration, 'carminite_singularity')
     blackHole(['#forge:singularities/core', '512x #forge:ingots/steeleaf'], null, 'gtceu:steeleaf_singularity', null, ZPM, compressionDuration, 'steeleaf_singularity')

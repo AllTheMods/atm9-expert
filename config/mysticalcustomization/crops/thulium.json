@@ -1,0 +1,19 @@
+{
+    "name": "Thulium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:extremium",
+    "ingredient": {
+        "tag": "forge:storage_blocks/thulium"
+    },
+    "color": "84D5A6",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "name": "Moscovium",
+    "type": "mysticalagriculture:resource",
+    "tier": "mysticalcustomization:divinium",
+    "ingredient": {
+        "item": "gtceu:moscovium_bucket"
+    },
+    "color": "E93F49",
+    "textures": {
+        "flower": "mysticalagriculture:block/flower_ingot",
+        "essence": "mysticalagriculture:item/essence_ingot"
+    },
+    "crux": "gtceu:magical_soil",
+    "recipes": {
+        "crafting": false,
+        "infusion": false,
+        "reprocessor": false
+    }
+}

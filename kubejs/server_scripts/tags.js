@@ -37,6 +37,7 @@ ServerEvents.tags('item', allthemods => {
     'mysticalagriculture:crimson_iron_essence',
     'mysticalagriculture:unobtainium_essence',
     'mysticalagriculture:vibranium_essence',
+    /^mysticalagriculture:(?!prudentium_|tertium_|imperium_|supremium_|awakened_supremium_|fertilized_).+_essence$/,
   ])
   allthemods.add('mysticalagriculture:seeds', [
     'mysticalagriculture:allthemodium_seeds',
@@ -44,6 +45,7 @@ ServerEvents.tags('item', allthemods => {
     'mysticalagriculture:crimson_iron_seeds',
     'mysticalagriculture:unobtainium_seeds',
     'mysticalagriculture:vibranium_seeds',
+    /^mysticalagriculture:.+_seeds$/,
   ])
 
   allthemods.add('forge:blood_orb', [
@@ -52,7 +54,8 @@ ServerEvents.tags('item', allthemods => {
     'bloodmagic:magicianbloodorb',
     'bloodmagic:masterbloodorb',
     'bloodmagic:archmagebloodorb',
-    'gtceu:technomancy_orb'
+    'gtceu:technomancy_orb',
+    'gtceu:orb_of_the_ritual'
   ])
 
   allthemods.add('forge:dusts', 'alltheores:netherite_dust')
@@ -166,7 +169,8 @@ ServerEvents.tags('block', allthemods => {
     'mysticalagriculture:azure_silver_crop',
     'mysticalagriculture:crimson_iron_crop',
     'mysticalagriculture:unobtainium_crop',
-    'mysticalagriculture:vibranium_crop'
+    'mysticalagriculture:vibranium_crop',
+    /^mysticalagriculture:.+_crop$/
   ])
 
   allthemods.add('minecraft:beacon_base_blocks', [

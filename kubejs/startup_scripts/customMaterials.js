@@ -25,6 +25,7 @@ StartupEvents.registry('block', allthemods => {
         // Logistics & Networking
         { id: 'flux_casing', name: 'Flux Casing' },
         { id: 'network_casing', name: 'Network Casing'},
+        { id: 'mega_network_casing', name: 'Mega Network Casing' },
         { id: 'router_casing', name: 'Router Casing' },
 
         // Power & Processing        
@@ -46,6 +47,17 @@ StartupEvents.registry('block', allthemods => {
         { id: 'lithography_hull_casing', name: 'Lithography Hull Casing' },
         { id: 'optics_barrel_casing', name: 'Optics Barrel Casing' },
         { id: 'excimer_laser_casing', name: 'Excimer Laser Casing' },
+        { id: 'console_screen_casing', name: 'Console Screen Casing' },
+        { id: 'console_key_casing', name: 'Console Key Casing' },
+        { id: 'tape_reel_casing', name: 'Tape Reel Casing' },
+        { id: 'void_anchor_casing', name: 'Void Anchor Casing' },
+        { id: 'quantum_tunnel_casing', name: 'Quantum Tunnel Casing' },
+        { id: 'photomultiplier_casing', name: 'Photomultiplier Casing' },
+        { id: 'steel_basin_lining', name: 'Steel Basin Lining' },
+        { id: 'aluminium_basin_lining', name: 'Aluminium Basin Lining' },
+        { id: 'stainless_steel_basin_lining', name: 'Stainless Steel Basin Lining' },
+        { id: 'titanium_basin_lining', name: 'Titanium Basin Lining' },
+        { id: 'tungsten_steel_basin_lining', name: 'Tungstensteel Basin Lining' },
     ];
     const coils = [
         //'draconium', 'wyvern', 'draconic', 'chaotic'

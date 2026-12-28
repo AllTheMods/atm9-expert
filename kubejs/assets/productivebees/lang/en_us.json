@@ -1,4 +1,8 @@
 {
     "entity.productivebees.neutronium_bee": "Not a Neutronium Bee",
-	"entity.productivebees.infinite_bee": "Infinity Bee"
+	"entity.productivebees.infinite_bee": "Infinity Bee",
+	"entity.productivebees.adamantium_bee": "Adamantium Bee",
+	"entity.productivebees.etrium_bee": "Etrium Bee",
+	"entity.productivebees.sky_slime_bee": "Sky Slime Bee",
+	"entity.productivebees.scrapped_bee": "Scrapped Bee"
 }

@@ -3,7 +3,6 @@
 
 ServerEvents.recipes(allthemods => {
 
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const LUV = LuV; // matches your getVoltage() LuV tier
     const DUR = 200;
 /*
@@ -43,27 +42,28 @@ ServerEvents.recipes(allthemods => {
 
     const bacteriaStageItems = (strain) => {
         const nbtTag = `{bacteriaSpecies:"${strain.nbt}"}`;
+        const strainNameText = Text.translate(`atm9e.bacteria.strain.${strain.nbt.toLowerCase()}`);
 
         return {
             base: Item.of('gtceu:bacteria_gene_sample', `{bacteriaSpecies:"${strain.nbt}",speciesName:"${strain.name}",parentName:"${strain.parent}",parent2Name:""}`).strongNBT(),
 
             seedCulture: Item.of('gtceu:bacteria_seed_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Seed Culture`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.seed_culture', strainNameText).green()).strongNBT(),
 
             cultivatedBacteria: Item.of('gtceu:bacteria_cultivated_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Cultivated Bacteria`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.cultivated_bacteria', strainNameText).green()).strongNBT(),
 
             vegetativeCulture: Item.of('gtceu:bacteria_vegetative_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Vegetative Culture`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.vegetative_culture', strainNameText).green()).strongNBT(),
 
             bacterialMatrix: Item.of('gtceu:bacteria_matrix_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Bacterial Matrix`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.bacterial_matrix', strainNameText).green()).strongNBT(),
 
             mutatedBacterium: Item.of('gtceu:bacteria_mutated_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Mutated Bacterium`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.mutated_bacterium', strainNameText).green()).strongNBT(),
 
             colony: Item.of('gtceu:bacteria_colony_dust', nbtTag)
-                .withName(Text.of(`${strain.name} Colony`).green()).strongNBT(),
+                .withName(Text.translate('atm9e.bacteria.stage.colony', strainNameText).green()).strongNBT(),
         };
     };
 
@@ -135,7 +135,7 @@ ServerEvents.recipes(allthemods => {
         //alternate
         allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/${strainName}_mutated_slime`)
             .itemInputs(speciesIn('gtceu:bacteria_matrix_dust', strain.nbt), '#forge:dusts/protactinium')
-            .inputFluids('#forge:mutation_fluid 100', 'gtceu:slime_slurry 250')
+            .inputFluids('#forge:mutation_fluid 100', '#forge:slime_slurry 250')
             .itemOutputs(pichia.mutatedBacterium)
             .duration(DUR)
             .EUt(LUV);
@@ -167,7 +167,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/microbial_biomass`)
         .itemInputs('5x #forge:dusts/bio_organic_pulp')
-        .inputFluids('pneumaticcraft:yeast_culture 1000')
+        .inputFluids('#forge:yeast_culture 1000')
         .outputFluids('gtceu:microbial_biomass 1000')
         .duration(DUR)
         .EUt(LUV);
@@ -179,7 +179,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(LUV);
 
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/concentrated_liquid_dna`)
-        .inputFluids('#forge:nucleic_acid_mixture 1000', '#forge:enzyme_solution 1000', 'gendustry:liquid_dna 1000')
+        .inputFluids('#forge:nucleic_acid_mixture 1000', '#forge:enzyme_solution 1000', '#forge:liquid_dna 1000')
         .outputFluids('gtceu:concentrated_liquid_dna 1000')
         .duration(DUR)
         .EUt(LUV);
@@ -199,7 +199,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.gene_sequencer(`gregification:sequencer`)
         .itemInputs('#forge:tiny_dusts/platinum')
-        .inputFluids('#forge:concentrated_liquid_dna 10')
+        .inputFluids('#forge:concentrated_liquid_dna 100')
         .chancedOutput('gtceu:dna', 500, 100)
         .chancedFluidOutput('gtceu:dna_tolerance 100', 50, 50)
         .chancedFluidOutput('gtceu:dna_productivity 100', 50, 50)
@@ -304,9 +304,9 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.chemical_reactor(`gregification:bacteria/slime_waste_water_treatment`)
         .itemInputs(colonyIn('Dehalococcoides'))
         .inputFluids('#forge:water_stage_4 50', '#forge:slime_waste_water 15950')
-        .outputFluids('gtceu:water_stage_5 400')
+        .outputFluids('gtceu:water_stage_5 2000')
         .duration(200)
-        .EUt(IV);
+        .EUt(ZPM);
 
     allthemods.recipes.gtceu.large_chemical_reactor(`gregification:bacteria/bacterial_cake_mana`)
         .itemInputs('minecraft:cake', colonyIn('Rhodoferax'))

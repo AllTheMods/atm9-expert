@@ -8,15 +8,15 @@ ServerEvents.recipes((event) => {
         .itemInputs("gtceu:lv_miner",
             "gtceu:mv_miner",
             "gtceu:hv_miner",
-            "4x gtceu:lv_field_generator",
-            "4x gtceu:mv_field_generator",
-            "4x gtceu:hv_field_generator",
-            "4x #gtceu:circuits/ev",
-            "gtceu:long_titanium_rod",
-            "4x gtceu:titanium_plate")
-        .inputFluids("gtceu:soldering_alloy 1440")
+            "4x gtceu:ev_field_generator",
+            "4x gtceu:iv_field_generator",
+            "4x #gtceu:circuits/iv",
+            "8x gtceu:void_anchor_casing",
+            "2x #forge:rods/long/tungsten_steel",
+            "8x #forge:plates/tungsten_steel")
+        .inputFluids("#forge:soldering_alloy 1440")
         .itemOutputs("gtceu:void_miner")
-        .EUt(GTValues.VA[GTValues.HV])
+        .EUt(IV)
         .duration(800)
 
     const world_data_scanner = [
@@ -44,7 +44,7 @@ ServerEvents.recipes((event) => {
 
     gtr.world_data_scanner("kubejs:overworld_data")
         .itemInputs("gtceu:data_stick", "64x gtceu:stone_dust")
-        .inputFluids("gtceu:pcb_coolant 100", "gtceu:air 64000")
+        .inputFluids("#forge:pcb_coolant 100", "#forge:air 64000")
         .itemOutputs("kubejs:overworld_data")
         .EUt(LV)
         .duration(4000)
@@ -52,7 +52,7 @@ ServerEvents.recipes((event) => {
 
     gtr.world_data_scanner("kubejs:nether_data")
         .itemInputs("2x gtceu:data_stick", "64x gtceu:netherrack_dust")
-        .inputFluids("gtceu:pcb_coolant 200", "gtceu:nether_air 64000")
+        .inputFluids("#forge:pcb_coolant 200", "#forge:nether_air 64000")
         .itemOutputs("2x kubejs:nether_data")
         .EUt(MV)
         .duration(4000)
@@ -60,7 +60,7 @@ ServerEvents.recipes((event) => {
 
     gtr.world_data_scanner("kubejs:end_data")
         .itemInputs("4x gtceu:data_stick", "64x gtceu:endstone_dust")
-        .inputFluids("gtceu:pcb_coolant 400", "gtceu:ender_air 64000")
+        .inputFluids("#forge:pcb_coolant 400", "#forge:ender_air 64000")
         .itemOutputs("4x kubejs:end_data")
         .EUt(HV)
         .duration(4000)
@@ -166,7 +166,7 @@ ServerEvents.recipes((event) => {
 
     overworld_raw_ores.forEach((overworld_ore) => {
         let recipe = gtr.void_miner("overworld_void_ore_" + overworld_ore[1])
-            .inputFluids("gtceu:drilling_fluid 1000")
+            .inputFluids("#forge:drilling_fluid 1000")
             .notConsumable("kubejs:overworld_data")
             .circuit(overworld_ore[1])
             .EUt(GTValues.VA[GTValues.EV])
@@ -230,7 +230,7 @@ ServerEvents.recipes((event) => {
 
     nether_raw_ores.forEach((nether_ore) => {
         let recipe = gtr.void_miner("nether_void_ore_" + nether_ore[1])
-            .inputFluids("gtceu:drilling_fluid 1000")
+            .inputFluids("#forge:drilling_fluid 1000")
             .notConsumable("2x kubejs:nether_data")
             .circuit(nether_ore[1])
             .EUt(2 * GTValues.VA[GTValues.EV])
@@ -268,7 +268,7 @@ ServerEvents.recipes((event) => {
 
     end_raw_ores.forEach((end_ore) => {
         let recipe = gtr.void_miner("end_void_ore_" + end_ore[1])
-            .inputFluids("gtceu:drilling_fluid 1000")
+            .inputFluids("#forge:drilling_fluid 1000")
             .notConsumable("4x kubejs:end_data")
             .circuit(end_ore[1])
             .EUt(GTValues.VA[GTValues.IV])

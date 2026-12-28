@@ -12,8 +12,6 @@ function dataModel(mob) {
 }
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const TIERS = {
         1: {
             eut: MV, fluid: 8000, duration: 600, orb: 'bloodmagic:apprenticebloodorb', items: ['hostilenetworks:blank_data_model'],

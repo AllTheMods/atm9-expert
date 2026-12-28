@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const TelluriumEUSimple = HV;
     const TelluriumEUComplex = LuV;
 
@@ -53,7 +52,7 @@ ServerEvents.recipes(allthemods => {
 
     // Step 5: Electrolyzer
     allthemods.recipes.gtceu.chemical_reactor('gregification:tellurium_recovery')
-        .inputFluids('#forge:sodium_tellurite_solution 2000', 'gtceu:acetic_acid 1000') 
+        .inputFluids('#forge:sodium_tellurite_solution 2000', '#forge:acetic_acid 1000') 
         .outputFluids('gtceu:carbon_dioxide 2000')
         .itemOutputs('2x gtceu:tellurium_dust', '4x gtceu:sodium_hydroxide_dust')
         .duration(300).EUt(TelluriumEUComplex);

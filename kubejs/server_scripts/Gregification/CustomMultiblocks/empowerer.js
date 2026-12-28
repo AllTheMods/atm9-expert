@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const empowerer = (inputs, fluidIn, outputs, fluidOut, eu, duration, customID, program) => {
         let id;
         if (customID) {
@@ -37,7 +36,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_restonia_block',        
         null,
         LuV,
@@ -51,7 +50,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_palis_block',
         null,
         LuV,
@@ -65,7 +64,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_enori_block',
         null,
         LuV,
@@ -79,7 +78,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_void_crystal_block',
         null,
         LuV,
@@ -93,7 +92,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_diamatine_block',
         null,
         LuV,
@@ -107,7 +106,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/enderium',
             '4x #forge:storage_blocks/elementium'
         ],
-        'gtceu:empowered_oil 4000',
+        '#forge:empowered_oil 4000',
         'gtceu:empowered_emeradic_block',
         null,
         LuV,

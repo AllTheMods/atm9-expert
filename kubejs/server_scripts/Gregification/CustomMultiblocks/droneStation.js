@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 (function () {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA;
-
     const droneDuration = 10000;
     const droneFuelAmount = 4000;
     const droneEut = EV;
@@ -79,7 +77,7 @@
             }
             ingredient = { item: item };
         } else if (item.drone) {
-            ingredient = { type: 'gtextras:forestry_individual', species: item.drone, stage: 'drone' };
+            ingredient = { type: 'gtceu:forestry_individual', species: item.drone, stage: 'drone' };
         } else {
             ingredient = { type: 'forge:nbt', item: 'productivebees:spawn_egg_configurable_bee', count: 1, nbt: '{EntityTag:{type:"' + item.egg + '"}}' };
         }

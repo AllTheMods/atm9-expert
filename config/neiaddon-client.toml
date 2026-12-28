@@ -1,7 +1,7 @@
 #Show the name of the block under the crosshair (NEI 'highlight tips'). Toggle in game with Numpad 0.
 hudEnabled = false
 
-#Horizontal position of the highlight tip, 0 (left) to 10000 (right). NEI default 5000.
+#Horizontal position of the highlight tip, 0 (left) to 10000 (right). NEI uses 5000; the default sits on the left so it stays clear of Jade.
 #Range: 0 ~ 10000
 hudX = 5000
 
@@ -44,16 +44,24 @@ hotkeysHelpText = true
 #Allow autocrafting of bookmarked recipes and craftables (NEI autocrafting).
 autocrafting = true
 
-#Faster Autocrafting: when a full crafting grid would make more than is wanted, click the result once per wanted craft instead of crafting one set at a time. Every click waits for the server and is checked; anything unexpected stops autocrafting and puts the cursor and grid back into the inventory. Extra (not in NEI).
-autocraftingFast = false
+#Autocrafting Speed: the most crafts autocrafting asks for in one tick. 0 = no limit. Lower it to go easier on a busy server. Extra (not in NEI).
+#Range: 0 ~ 4096
+autocraftingCraftsPerTick = 0
 
 #After autocrafting, move the items that were in the inventory back to the slots they were in before (one checked click at a time). Crafted items stay in the slots they landed in.
 autocraftingRestoreLayout = false
 
-#NEI's collapsible item groups: families of items (wool colours, spawn eggs, ...) show as one entry in JEI's list; Alt + click opens or closes a group. Groups are in config/neiaddon/collapsibleitems.cfg. Takes the members out of JEI's list while closed.
+#NEI's collapsible item groups: families of items (wool colours, spawn eggs, ...) show as one entry in JEI's list; Alt + click opens or closes a group, also during a search. Groups are in config/neiaddon/collapsibleitems.cfg. While closed, all members but the shown one are out of JEI's list. During a search the shown entry is the first item of the group that matches the search; the group shows open only while all of the search's results are its members.
 collapsibleItems = false
 
-#Mouse wheel over a recipe's heart picks which result to favorite (as NEI does). Off: the heart uses the first result, and Shift+F over a result slot favorites that result.
+#The Subsets button and menu next to the N button (or at the top of the screen). Off hides both.
+subsets = true
+
+#Where the Subsets button is: 0 Bottom (the S button next to N, default), 1 Top (an Item Subsets button at the top centre of the screen, when the window leaves room above it; otherwise the S button).
+#Range: 0 ~ 1
+subsetsPosition = 0
+
+#Mouse wheel over a recipe's heart picks which result to favorite. Off: the heart uses the first result, and Shift+F over a result slot favorites that result.
 heartScrollResult = true
 
 #Short fluid amounts in slots: 500mB, then buckets from 1000 mB (2.5B). Off: millibuckets up to 9999 (2500mB), which can run into the next slot.
@@ -82,6 +90,9 @@ highlightChainItems = true
 #Range: 0 ~ 50
 bookmarkTooltipRows = 5
 
+#Show vertical named lists in a group's crafting chain tooltip (missing items and ingredients while holding Shift, and single-output chain results) instead of icon grids.
+bookmarkTooltipVertical = true
+
 #Internal: set once the addon has put its unbound keys back on their defaults (done once per version of that fix).
 #Range: 0 ~ 100
 keyDefaultsDone = 1
@@ -91,6 +102,12 @@ releaseNote = false
 
 #With EMI installed, on joining a world a chat message asks to report anything missing or off with EMI on GitHub.
 emiNote = true
+
+#Draw FTB's sidebar buttons (quests, teams, chunk map) left of the inventory, beside the bookmark panel, instead of in the top left corner. The panel keeps its width: when the gap is too small the buttons stay in the corner.
+ftbSidebarLeftOfInventory = false
+
+#Hide FTB's own cheat buttons (time, weather, game mode) while this addon's cheat buttons are on, since they do the same.
+ftbCheatButtonsHidden = true
 
 #On joining a world, say in chat that JEI++ (when installed) clashes with this addon.
 warnJeiPlusPlus = true
@@ -120,6 +137,10 @@ showHotkeys = true
 #Range: 0 ~ 2
 cheatMode = 0
 
+#Give: the most stacks of one item a single give hands out. A safety ceiling against a runaway amount sending millions of packets.
+#Range: 1 ~ 100000
+giveMaxStacks = 1000
+
 #Utility mode: the four time of day buttons.
 utilityTime = false
 
@@ -143,6 +164,12 @@ itemUntranslator = true
 
 #Show a search field under JEI's recipe screen that filters the recipes shown (NEI recipe search syntax).
 recipeSearch = true
+
+#Show the favorite recipes first in JEI's recipe screen (NEI recipe sort button).
+recipeSortFavorites = true
+
+#Show the recipes you can fill in now first in JEI's recipe screen, then the ones missing the fewest ingredients (NEI recipe sort button).
+recipeSortCraftable = true
 
 #Draw the hovered item large beside the inventory (NEI itemzoom.enabled). Shift+Z toggles it in game.
 itemZoomEnabled = false

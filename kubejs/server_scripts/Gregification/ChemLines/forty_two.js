@@ -14,8 +14,6 @@ ServerEvents.tags('item', allthemods => {
 })
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const digitalGeneratorDuration = 600
     const digitalGeneratorEut = UXV
 
@@ -117,6 +115,7 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:tennessine 576')
         .itemOutputs('2x gtceu:segment_casing')
+        .circuit(1)
         .duration(segmentCasingDuration)
         .EUt(segmentCasingEut);
 
@@ -146,6 +145,7 @@ ServerEvents.recipes(allthemods => {
         )
         .inputFluids('#forge:tennessine 576')
         .itemOutputs('2x gtceu:display_casing')
+        .circuit(2)
         .duration(displayCasingDuration)
         .EUt(displayCasingEut);
 
@@ -361,7 +361,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(trueInfinityEut);
 
     allthemods.recipes.gtceu.deep_thought('gregification:deep_thought/forty_two')
-        .itemInputs(fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon')
+        .itemInputs(fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', fortyTwoTachyons + 'x gtceu:tachyon', '42x #forge:storage_blocks/alloy_atomic')
         .itemOutputs('gtceu:forty_two')
         .duration(fortyTwoDuration)
         .EUt(fortyTwoEut);

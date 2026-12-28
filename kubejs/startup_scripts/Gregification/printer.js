@@ -54,7 +54,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('E', Predicates.blocks('gtceu:emitter_coil_casing'))
             .where('B', Predicates.blocks('gtceu:print_bed_casing'))
             .where('H', Predicates.blocks('gtceu:emitter_head_casing'))
-            .where('C', Predicates.blocks('gtceu:lattice_casing')
+            .where('C', Predicates.blocks('gtceu:lattice_casing').setMinGlobalLimited(61)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))

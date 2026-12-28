@@ -23,8 +23,6 @@ const ToolProperty = Java.loadClass('com.gregtechceu.gtceu.api.data.chemical.mat
 const FluidPipeProperties = Java.loadClass('com.gregtechceu.gtceu.api.data.chemical.material.properties.FluidPipeProperties');
 const AlloyBlastPropertyAddition = Java.loadClass('com.gregtechceu.gtceu.forge.AlloyBlastPropertyAddition');
 
-const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
 const SingularityFlagBuilder = Java.loadClass('com.gregtechceu.gtceu.api.data.chemical.material.info.MaterialFlag$Builder');
 const SingularityIconType = Java.loadClass('com.gregtechceu.gtceu.api.data.chemical.material.info.MaterialIconType');
 
@@ -42,38 +40,6 @@ GTCEuStartupEvents.registry('gtceu:tag_prefix', allthemods => {
         .generateItem(true)
         .generationCondition(material => material.hasFlag(SINGULARITY_FLAG));
 });
-
-MaterialDef.COIL_TEMPS = {
-    CUPRONICKEL: 1800,
-    KANTHAL: 2700,
-    NICHROME: 3600,
-    RTM: 4500,
-    HSS_G: 5400,
-    NAQUADAH: 7200,
-    TRINIUM: 9000,
-    TRITANIUM: 10800,
-    DRACONIUM: 11200,
-    DRACONIUM_AWAKENED: 12800,
-    ETRIUM: 13500,
-    INFINITY: 15000
-};
-
-const COIL_TEMPS = {
-    CUPRONICKEL: 1800,
-    KANTHAL: 2700,
-    NICHROME: 3600,
-    RTM: 4500,
-    HSS_G: 5400,
-    NAQUADAH: 7200,
-    TRINIUM: 9000,
-    TRITANIUM: 10800,
-    DRACONIUM: 11200,
-    DRACONIUM_AWAKENED: 12800,
-    ETRIUM: 13500,
-    INFINITY: 15000
-};
-
-
 
 function overwriteToolStats(materialName, speed, damage, durability, harvestLevel, unbreakable) {
     let mat = GTMaterials.get(materialName);
@@ -165,11 +131,12 @@ MaterialDef.prototype.gas = function () { this.traits.gas = true; return this; }
 MaterialDef.prototype.molten = function () { this.traits.molten = true; return this; };
 MaterialDef.prototype.fluid = function (customStill) { this.traits.fluid = true; if (customStill) this.traits.fluidStill = true; return this; };
 MaterialDef.prototype.plasma = function (customStill) { this.traits.plasma = true; if (customStill) this.traits.plasmaStill = true; return this; };
+MaterialDef.prototype.placeable = function () { this.traits.fluid = true; this.traits.fluidBlock = true; return this; };
 //MaterialDef.prototype.fluid = function () { this.traits.fluid = true; return this; };
 //MaterialDef.prototype.plasma = function () { this.traits.plasma = true; return this; };
 MaterialDef.prototype.ore = function (oreMultiplier, byproductMultiplier) {
 
-    this.traits.ore = { oreMultiplier: oreMultiplier || 2, byproductMultiplier: byproductMultiplier || 1 };
+    this.traits.ore = { oreMultiplier: oreMultiplier || 2, byproductMultiplier: byproductMultiplier || 1, keepMultiplier: oreMultiplier !== undefined };
     return this;
 };
 MaterialDef.prototype.element = function (e) { this.traits.element = e; return this; };
@@ -315,6 +282,7 @@ MaterialDef.prototype.register = function (event) {
     if (this.traits.gem) b.gem();
     if (this.traits.fluid) {
         if (this.traits.fluidStill) b.liquid(new GTFluidBuilder().state(GTFluidState.LIQUID).customStill().block());
+        else if (this.traits.fluidBlock) b.liquid(new GTFluidBuilder().state(GTFluidState.LIQUID).block());
         else b.fluid();
     }
     if (this.traits.gas) b.gas();
@@ -470,7 +438,9 @@ MaterialDef.prototype.applyModification = function () {
             if (!mat.hasProperty(PropertyKey.ORE)) mat.setProperty(PropertyKey.ORE, oreProp);
         } else {
             if (mat.hasProperty(PropertyKey.ORE)) mat.removeProperty(PropertyKey.ORE);
-            let oreProp = new OreProperty();
+            let oreProp = this.traits.ore && this.traits.ore.keepMultiplier
+                ? new OreProperty(this.traits.ore.oreMultiplier, this.traits.ore.byproductMultiplier)
+                : new OreProperty();
             oreProp['setOreByProducts(java.util.Collection)'](javaList);
             mat.setProperty(PropertyKey.ORE, oreProp);
         }
@@ -530,7 +500,7 @@ const materials = [
     new MaterialDef('etrium')
         .cable({ voltage: 8388608, loss: 2 })
         .dust().ingot().fluid().element('etrium').color(0x5ABFB5).iconSet('SHINY').materialsAll()//.noSmelting()
-        .blast({ temp: COIL_TEMPS.DRACONIUM, eut: UEV, duration: 800 })
+        .blast({ temp: COIL_TEMPS.DRACONIUM, eut: UHV, duration: 800 })
         .unify({ ingot: 'ad_astra:etrium_ingot', nugget: 'ad_astra:etrium_nugget', plate: 'ad_astra:etrium_plate', block: 'ad_astra:etrium_block', rod: 'ad_astra:etrium_rod' })
         .byproducts(['blue_ice', 'lapis', 'etrium']),
 
@@ -635,8 +605,43 @@ const materials = [
                     
     new MaterialDef('dark_gem').ore().gem()
         .byproducts(['coagulite', 'dark_gem','iron'])
-        .color(0x262626).iconSet('NETHERSTAR').gem()
+        .color(0x262626).iconSet('NETHERSTAR').gem().flags(GTMaterialFlags.HIGH_SIFTER_OUTPUT)
         .unify({ gem: 'evilcraft:dark_gem', dust: 'evilcraft:dark_gem_crushed', block: 'evilcraft:dark_block', ore: 'evilcraft:dark_ore' }),
+    
+    new MaterialDef('bort').gem().ore().color(0x7C95B0).iconSet('DIAMOND')
+        .components('1x carbon').formula('C').noDecomp()
+        .flags(GTMaterialFlags.HIGH_SIFTER_OUTPUT)
+        .byproducts(['graphite', 'diamond', 'pyrope'])
+        .unify({ gem: 'silentgear:bort', block: 'silentgear:bort_block', ore: 'silentgear:bort_ore', oreDeepslate: 'silentgear:deepslate_bort_ore' }),
+
+    new MaterialDef('arcane_crystal').gem().ore()
+        .byproducts(['diamond', 'lapis', 'source'])
+        .color(0x83A3F9).iconSet('DIAMOND').flags(GTMaterialFlags.HIGH_SIFTER_OUTPUT)
+        .unify({ gem: 'forbidden_arcanus:arcane_crystal', dust: 'forbidden_arcanus:arcane_crystal_dust', block: 'forbidden_arcanus:arcane_crystal_block', ore: 'forbidden_arcanus:arcane_crystal_ore', oreDeepslate: 'forbidden_arcanus:deepslate_arcane_crystal_ore' }),
+
+    new MaterialDef('stellarite').gem().ore()
+        .byproducts(['nickel', 'cobalt', 'cooperite'])
+        .color(0x6A6C5C).iconSet('NETHERSTAR')
+        .unify({ gem: 'forbidden_arcanus:stellarite_piece', block: 'forbidden_arcanus:stellarite_block', ore: 'forbidden_arcanus:stella_arcanum' }),
+
+    new MaterialDef('xpetrified').gem().ore()
+        .byproducts(['lapis', 'amber', 'sculk'])
+        .color(0xB7E45A).iconSet('EMERALD')
+        .unify({ gem: 'forbidden_arcanus:xpetrified_orb', block: true, ore: 'forbidden_arcanus:xpetrified_ore' }),
+
+    new MaterialDef('dimensional_shard').gem().ore(4)
+        .byproducts(['ender_pearl', 'diamond', 'glowstone'])
+        .color(0x7FC2C0).iconSet('DIAMOND')
+        .unify({ gem: 'rftoolsbase:dimensionalshard', block: true, ore: 'rftoolsbase:dimensionalshard_overworld', oreNetherrack: 'rftoolsbase:dimensionalshard_nether', oreEndstone: 'rftoolsbase:dimensionalshard_end' }),
+
+    new MaterialDef('resonating').dust().ingot().ore(7)
+        .byproducts(['redstone', 'uraninite', 'glowstone'])
+        .color(0x975858).iconSet('SHINY').flags(GTMaterialFlags.GENERATE_PLATE)
+        .blast({ temp: 1700, eut: MV, duration: 400 })
+        .unify({ plate: 'deepresonance:resonating_plate', ore: 'deepresonance:resonating_ore_stone', oreDeepslate: 'deepresonance:resonating_ore_deepslate', oreNetherrack: 'deepresonance:resonating_ore_nether', oreEndstone: 'deepresonance:resonating_ore_end' }),
+
+    new MaterialDef('menril').color(0x71C6DD).iconSet('SHINY').ingot().fluid().flags(GTMaterialFlags.GENERATE_PLATE)
+        .unify({ ingot: 'integrateddynamics:crystalized_menril_chunk', block: 'integrateddynamics:crystalized_menril_block', fluid: 'integrateddynamics:menril_resin' }),
 
     new MaterialDef('bitumen').dust().color(0x1F1A16).iconSet('DULL')
         .unify({ dust: 'thermal:bitumen', block: 'thermal:bitumen_block', dustSmall: true, dustTiny: true }),
@@ -837,23 +842,25 @@ const materials = [
 
     new MaterialDef('activated_carbon_slurry').noDecomp().fluid().color(0x1A1A1A).iconSet('DULL').formula('CZnHCl').components('1x activated_carbon, 1x zinc, 1x hydrochloric_acid'),
 
-    new MaterialDef('water_stage_1').noDecomp().fluid().color(0x33A1DE).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_1').noDecomp().fluid().color(0x33A1DE).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_2').noDecomp().fluid().color(0x3366FF).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_2').noDecomp().fluid().color(0x3366FF).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_3').noDecomp().fluid().color(0x4682B4).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_3').noDecomp().fluid().color(0x4682B4).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_4').noDecomp().fluid().color(0x5F9EA0).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_4').noDecomp().fluid().color(0x5F9EA0).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_5').noDecomp().fluid().color(0xAFEEEE).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_5').noDecomp().fluid().color(0xAFEEEE).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
-    new MaterialDef('water_stage_6').noDecomp().fluid().color(0x87CEEB).iconSet('FLUID').formula('H2O').components('1x water'),
+    new MaterialDef('water_stage_6').noDecomp().fluid().color(0x87CEEB).iconSet('FLUID').formula('H2O').components('1x water').placeable(),
 
     new MaterialDef('polyaluminium_chloride').fluid().color(0xCCCCCC).iconSet('DULL').noDecomp().formula('Al2(OH)3Cl3').components('2x aluminium_hydroxide, 3x hydrochloric_acid'),
 
     new MaterialDef('spent_flocculant_slurry').fluid().color(0x555555).iconSet('DULL').noDecomp().formula('Al2(OH)3Cl3').components('1x polyaluminium_chloride'),
 
-    new MaterialDef('super_coolant').fluid().color(0x82C4E5).iconSet('FLUID'),
+    new MaterialDef('super_coolant').fluid().color(0x82C4E5).iconSet('FLUID').placeable(),
+
+    new MaterialDef('hydraulic_fluid').fluid().color(0xD9822B).iconSet('FLUID').noDecomp(),
 
     new MaterialDef('purest_water').noDecomp().fluid().color(0x00BFFF).iconSet('FLUID').formula('H2O').components('1x water'),
 
@@ -922,7 +929,7 @@ const materials = [
 
     new MaterialDef('cyclohexanone').fluid().color(0xE0D8C0).iconSet('FLUID').noDecomp().formula('C6H12O').components('1x cyclohexane, 1x oxygen'),
 
-    new MaterialDef('thermal_coolant').noDecomp().fluid().color(0x8EE3F0).iconSet('FLUID').formula('H2OGc').components('1x water_stage_4, 1x gelid_cryotheum'),
+    new MaterialDef('thermal_coolant').noDecomp().fluid().color(0x8EE3F0).iconSet('FLUID').formula('H2OGc').components('1x water_stage_4, 1x gelid_cryotheum').placeable(),
 
     new MaterialDef('aniline').noDecomp().fluid().color(0xC9A876).iconSet('FLUID').formula('C6H5NH2').components('1x nitrobenzene, 3x hydrogen'),
 
@@ -1389,21 +1396,9 @@ const materials = [
         .cable({ voltage: 524288, loss: 2 })
         .unify({ ingot: 'mekanism:alloy_atomic' }),
 
-    new MaterialDef('rhenium_nickel_alloy').color(0xEAEAEA).iconSet('METALLIC').formula('Re3Ni2').components('3x rhenium, 2x nickel').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
-        .rotor({ speed: 800, power: 500, efficiency: 10.0, durability: 163840 }),
-
-    new MaterialDef('rheni_zirconium_alloy').color(0x7B1FA2).iconSet('METALLIC').formula('Re3Ni2Zr').components('1x rhenium_nickel_alloy, 1x zirconium').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
-        .rotor({ speed: 1000, power: 750, efficiency: 15.0, durability: 327680 }),
-
     new MaterialDef('thorium_berkelium_alloy').color(0x7B1FA2).iconSet('METALLIC').formula('Th2Bk').components('2x thorium, 1x berkelium').ingot().fluid().materialsAll()
         .cable({ voltage: 131072, superconductor: true })
-        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: ZPM, duration: 1200 }),
-
-    new MaterialDef('potassium_calcium_orthosilicate').color(0xDAA520).iconSet('METALLIC').formula('K2CaSiO4').components('2x potassium, 1x calcium, 1x silicon, 4x oxygen').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: ZPM, duration: 1200 })
-        .rotor({ speed: 1200, power: 850, efficiency: 17.0, durability: 400000 }),
+        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: ZPM, duration: 1200 }),    
 
     new MaterialDef('signalum').pipe().color(0xFF5500).iconSet('METALLIC').formula('AgCu3Si4Fe20S40Cr4Al8O12Hg12').components('1x silver, 3x copper, 4x redstone').ingot().fluid().materialsAll()
         .cable({ voltage: 128, loss: 2 })
@@ -1620,19 +1615,19 @@ const materials = [
         .unify({ ingot: 'silentgear:crimson_iron_ingot', block: 'silentgear:crimson_iron_block', nugget: 'silentgear:crimson_iron_nugget', dust: 'silentgear:crimson_iron_dust', rawOre: 'silentgear:raw_crimson_iron', oreNetherrack: 'silentgear:crimson_iron_ore' })
         .byproducts(['iron', 'redstone', 'nether_quartz']),
 
-    new MaterialDef('ferricore').ingot().ore().color(0xb1e5db).iconSet('METALLIC')
+    new MaterialDef('ferricore').ingot().ore().materialsBasic().color(0xb1e5db).iconSet('METALLIC')
         .unify({ ingot: 'justdirethings:ferricore_ingot', block: 'justdirethings:ferricore_block', rawOre: 'justdirethings:raw_ferricore', ore: 'justdirethings:raw_ferricore_ore' })
         .byproducts(['iron', 'nickel', 'ferricore']),
 
-    new MaterialDef('blazegold').ingot().ore().color(0xe68e52).iconSet('SHINY')
+    new MaterialDef('blazegold').ingot().ore().materialsBasic().color(0xe68e52).iconSet('SHINY')
         .unify({ ingot: 'justdirethings:blazegold_ingot', block: 'justdirethings:blazegold_block', rawOre: 'justdirethings:raw_blazegold', ore: 'justdirethings:raw_blazegold_ore' })
         .byproducts(['gold', 'blaze', 'ferricore']),
 
-    new MaterialDef('eclipsealloy').ingot().ore().color(0x586e75).iconSet('SHINY')
+    new MaterialDef('eclipsealloy').ingot().ore().materialsBasic().color(0x586e75).iconSet('SHINY')
         .unify({ ingot: 'justdirethings:eclipsealloy_ingot', block: 'justdirethings:eclipsealloy_block', rawOre: 'justdirethings:raw_eclipsealloy', ore: 'justdirethings:raw_eclipsealloy_ore' })
         .byproducts(['blazegold', 'ender_pearl', 'obsidian']),
 
-    new MaterialDef('celestigem').gem().ore().color(0x53dfcf).iconSet('diamond')
+    new MaterialDef('celestigem').gem().ore().color(0x53dfcf).iconSet('diamond').flags(GTMaterialFlags.HIGH_SIFTER_OUTPUT, GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_DENSE, GTMaterialFlags.GENERATE_ROD, GTMaterialFlags.GENERATE_LONG_ROD, GTMaterialFlags.GENERATE_GEAR, GTMaterialFlags.GENERATE_FRAME)
         .unify({ gem: 'justdirethings:celestigem', block: 'justdirethings:celestigem_block', ore: 'justdirethings:raw_celestigem_ore' })
         .byproducts(['diamond', 'apatite', 'celestigem']),
 
@@ -1738,6 +1733,15 @@ const materials = [
 
     new MaterialDef('manyullyn').dust().ingot().fluid().color(0xC097F0).iconSet('METALLIC').formula('DbrCo3').components('1x debris, 3x cobalt')
         .unify({ ingot: 'tconstruct:manyullyn_ingot', block: 'tconstruct:manyullyn_block', nugget: 'tconstruct:manyullyn_nugget', fluid: 'tconstruct:molten_manyullyn' }),
+
+    new MaterialDef('pewter').dust().ingot().fluid().color(0x999483).iconSet('METALLIC').formula('FePb').components('1x iron, 1x lead')
+        .flags(GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_ROD, GTMaterialFlags.GENERATE_BOLT_SCREW)
+        .unify({ dust: 'eidolon:pewter_blend', ingot: 'eidolon:pewter_ingot', block: 'eidolon:pewter_block', nugget: 'eidolon:pewter_nugget', fluid: 'tconstruct:molten_pewter' }),
+
+    new MaterialDef('nicrosil').dust().ingot().fluid().color(0xD9E6DC).iconSet('METALLIC').formula('Ni4CrSi').components('4x nickel, 1x chromium, 1x silicon')
+        .flags(GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_ROD, GTMaterialFlags.GENERATE_BOLT_SCREW)
+        .blast({ temp: COIL_TEMPS.KANTHAL, eut: HV, duration: 400 })
+        .unify({ fluid: 'tconstruct:molten_nicrosil' }),
 
     new MaterialDef('core').color(0x989CAB).iconSet('METALLIC').singularity(),
 
@@ -1905,8 +1909,8 @@ const materials = [
         .unify({ gear: 'alltheores:osmium_gear',rawOre: 'alltheores:raw_osmium' })
         .ignoreAllOrePrefixes(),
     
-    new MaterialDef('constantan').color(0xD39A6A).components('1x copper, 1x nickel').iconSet('METALLIC').formula('CuNi').components('1x copper, 1x nickel').ingot().fluid().materialsAll()
-        .blast({ temp: COIL_TEMPS.CUPRONICKEL, eut: HV, duration: 400 })
+    new MaterialDef('constantan').color(0xD39A6A).components('1x copper, 1x nickel').iconSet('METALLIC').formula('CuNi').components('1x copper, 1x nickel').ingot().fluid().materialsBasic()
+        //.blast({ temp: COIL_TEMPS.CUPRONICKEL, eut: HV, duration: 400 })
         .unify({ dust: 'alltheores:constantan_dust', nugget: 'alltheores:constantan_nugget', ingot: 'alltheores:constantan_ingot', block: 'alltheores:constantan_block', plate: 'alltheores:constantan_plate', gear: 'alltheores:constantan_gear', rod: 'alltheores:constantan_rod', fluid: 'tconstruct:molten_constantan' }),
     
     new MaterialDef('aluminium').modify().flags(GTMaterialFlags.GENERATE_GEAR).unify({ gear: 'alltheores:aluminum_gear' }),
@@ -2203,31 +2207,42 @@ const materials = [
 
     //UEV UIV UXV OPV MAX structural and conductive alloys    
 
+    new MaterialDef('rhenium_nickel_alloy').color(0xEAEAEA).iconSet('METALLIC').formula('Re3Ni2').components('3x rhenium, 2x nickel').ingot().fluid().materialsAll()
+        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
+        .rotor({ speed: 900, power: 300, efficiency: 10.0, durability: 65536 }),
+
+    new MaterialDef('rheni_zirconium_alloy').color(0x7B1FA2).iconSet('METALLIC').formula('Re3Ni2Zr').components('1x rhenium_nickel_alloy, 1x zirconium').ingot().fluid().materialsAll()
+        .blast({ temp: COIL_TEMPS.HSS_G, eut: UV, duration: 1200 })
+        .rotor({ speed: 1000, power: 400, efficiency: 11.0, durability: 131072 }),
+
+    new MaterialDef('potassium_calcium_orthosilicate').color(0xDAA520).iconSet('METALLIC').formula('K2CaSiO4').components('2x potassium, 1x calcium, 1x silicon, 4x oxygen').ingot().fluid().materialsAll()
+        .blast({ temp: COIL_TEMPS.NAQUADAH, eut: LuV, duration: 1200 })
+        .rotor({ speed: 1100, power: 500, efficiency: 12.0, durability: 262144 }),
 
     new MaterialDef('corrosive_etrium_alloy').pipe().components('4x etrium, 3x eternal, 2x corrosive, 1x bohrium')
         .color(0x0B5CFE).iconSet('METALLIC').formula('Et7⚝C2Bh').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.TRITANIUM, eut: UHV, duration: 1200 })
-        .rotor({ speed: 1200, power: 300, efficiency: 13.0, durability: 655360 }),
+        .rotor({ speed: 1200, power: 600, efficiency: 13.0, durability: 524288 }),
 
     new MaterialDef('destructive_scandozirconium').pipe().components('4x zirconium, 3x scandium, 2x destructive, 1x hassium')
         .color(0x914E91).iconSet('METALLIC').formula('Zr4Sc3⚝E2Hs').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.DRACONIUM, eut: UEV, duration: 1500 })
-        .rotor({ speed: 1400, power: 400, efficiency: 14.0, durability: 2621440 }),
+        .rotor({ speed: 1400, power: 700, efficiency: 14.0, durability: 1048576 }),
 
     new MaterialDef('vengeful_gadomeitnerium_alloy').pipe().components('4x gadolinium, 3x vengeful, 2x meitnerium, 1x rutherfordium')
         .color(0x488748).iconSet('METALLIC').formula('Gd4⚝V3Mt2Rf').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.DRACONIUM_AWAKENED, eut: UIV, duration: 2000 })
-        .rotor({ speed: 1600, power: 500, efficiency: 16.0, durability: 10485760 }),
+        .rotor({ speed: 1600, power: 800, efficiency: 15.0, durability: 2097152 }),
 
     new MaterialDef('steadfast_rhenobedrock_alloy').pipe().components('4x bedrockium, 3x rhenium, 2x steadfast, 1x seaborgium')
         .color(0x8C0000).iconSet('METALLIC').formula('Bdk4Re3⚝S2Sg').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.ETRIUM, eut: UXV, duration: 2500 })
-        .rotor({ speed: 1800, power: 600, efficiency: 18.0, durability: 41943040 }),
+        .rotor({ speed: 1800, power: 900, efficiency: 16.0, durability: 4194304 }),
 
     new MaterialDef('demonic_antimatter_alloy').pipe().components('4x antimatter, 3x dubnium, 2x demon, 1x fermium').noDecomp()
         .color(0x2828F5).iconSet('METALLIC').formula('-4Db3⚝D2Fm').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.INFINITY, eut: OpV, duration: 3000 })
-        .rotor({ speed: 2000, power: 800, efficiency: 20.0, durability: 167772160 }),
+        .rotor({ speed: 2000, power: 1000, efficiency: 17.0, durability: 8388608 }),
 
     new MaterialDef('infused_star').pipe().components('4x alloy_infused, 1x atm_star')
         .color(0xE61940).iconSet('METALLIC').formula('Fe4ATM*').ingot().fluid().materialsAll()
@@ -2238,7 +2253,7 @@ const materials = [
         .blast({ temp: COIL_TEMPS.DRACONIUM, eut: UEV, duration: 1500 }),
 
     new MaterialDef('atomic_star').pipe().components('2x alloy_atomic, 3x atm_star')
-        .color(0xBF40FF).iconSet('METALLIC').formula('Fe2ATM*3').ingot().fluid().materialsAll()
+        .color(0xBF40FF).iconSet('METALLIC').formula('PrY2SiO5·Bi2Sr2CaCu2(CO3)2O6·Ni4Ti6·Ct·SmCo5·Yb·Cs·Rb·ATM*3').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.DRACONIUM_AWAKENED, eut: UIV, duration: 2000 }),
 
     new MaterialDef('copernicium_dysprosium_alloy').pipe().components('3x dysprosium, 3x cadmium, 2x technetium, 2x copernicium')
@@ -2510,6 +2525,11 @@ const materials = [
     new MaterialDef('inferium')
         .color(0x6E8400).iconSet('SHINY').ingot().dust().materialsBasic()
         .unify({ ingot: 'mysticalagriculture:inferium_ingot', nugget: 'mysticalagriculture:inferium_nugget', block: 'mysticalagriculture:inferium_ingot_block' }),
+
+    new MaterialDef('inferium_essence')
+        .dust().ore(2).color(0x6E8400).iconSet('SHINY').noSmelting()
+        .byproducts(['inferium_essence', 'apatite', 'prosperity'])
+        .unify({ dust: 'mysticalagriculture:inferium_essence', ore: 'mysticalagriculture:inferium_ore', oreDeepslate: 'mysticalagriculture:deepslate_inferium_ore', oreNetherrack: 'mysticalagradditions:nether_inferium_ore', oreEndstone: 'mysticalagradditions:end_inferium_ore' }),
 
 
     new MaterialDef('tertium')

@@ -11,7 +11,7 @@ ServerEvents.recipes(event => {
      */
     let registerFuelGas = (fluid, euPerMb, tierVoltage) => {
         event.recipes.gtceu.gas_turbine(`burn_${fluid.split(':')[1]}`)
-            .inputFluids(`${fluid} 1`)
+            .inputFluids(`#forge:${fluid.split(':')[1]} 1`)
             .duration(euPerMb / tierVoltage) // Duration = Total Energy / Voltage
             .EUt(-tierVoltage) // Generate power
     }
@@ -25,7 +25,7 @@ ServerEvents.recipes(event => {
      */
     let registerFuelCombustion = (fluid, euPerMb, tierVoltage) => {
         event.recipes.gtceu.combustion_generator(`burn_${fluid.split(':')[1]}`)
-            .inputFluids(`${fluid} 1`)
+            .inputFluids(`#forge:${fluid.split(':')[1]} 1`)
             .duration(euPerMb / tierVoltage) // Duration = Total Energy / Voltage
             .EUt(-tierVoltage) // Generate power
     }
@@ -36,7 +36,7 @@ ServerEvents.recipes(event => {
         { fluid: 'gtceu:terpene_jet_fuel',  eu: 65536,  volt: 8192 }, // IV: above crystallized
         { fluid: 'gtceu:empowered_oil',     eu: 81920,  volt: 2048 }, // LuV-made: ~1.3x over burning the crystallized oil
         { fluid: 'gtceu:boron_slurry_fuel', eu: 98304,  volt: 8192 }, // LuV: ~1.5x over burning its inputs
-        { fluid: 'gtceu:xylene',            eu: 259686, volt: 8192 }  // unchanged
+        { fluid: 'gtceu:xylene',            eu: 163840, volt: 8192 }
     ];
 
     const BATCH = 10;
@@ -45,7 +45,7 @@ ServerEvents.recipes(event => {
         let ticks = Math.round(f.eu * BATCH / f.volt);
         let actual = ticks * f.volt / BATCH;
         event.recipes.gtceu.combustion_generator(`burn_${f.fluid.split(':')[1]}`)
-            .inputFluids(`${f.fluid} ${BATCH}`)
+            .inputFluids(`#forge:${f.fluid.split(':')[1]} ${BATCH}`)
             .duration(ticks)
             .EUt(-f.volt);
         console.info(`[fuels] ${f.fluid}: ${actual} EU/mB`);

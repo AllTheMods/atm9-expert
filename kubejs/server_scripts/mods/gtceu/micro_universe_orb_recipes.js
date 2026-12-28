@@ -13,8 +13,8 @@ ServerEvents.recipes(allthemods => {
             '32x gtceu:ruthenium_trinium_americium_neutronate_single_wire'
         ])
         .inputFluids([
-            Fluid.of('gtceu:naquadria', 1296),
-            Fluid.of('gtceu:soldering_alloy', 1152)
+            '#forge:naquadria 1296',
+            '#forge:soldering_alloy 1152'
         ])
         .itemOutputs('1x kubejs:micro_universe_drill_ship')
         .stationResearch(b => b.researchStack(Item.of('gtceu:advanced_power_thruster')).CWUt(144).EUt(UHV))
@@ -31,8 +31,8 @@ ServerEvents.recipes(allthemods => {
             '1x kubejs:absolute_reaction_plating'
         ])
         .inputFluids([
-            Fluid.of('gtceu:europium', 1296),
-            Fluid.of('gtceu:soldering_alloy', 6912)
+            '#forge:europium 1296',
+            '#forge:soldering_alloy 6912'
         ])
         .itemOutputs('1x kubejs:micro_universe_energy_transmitter')
         .stationResearch(b => b.researchStack(Item.of('gtceu:fusion_coil')).CWUt(96).EUt(UV))
@@ -48,8 +48,8 @@ ServerEvents.recipes(allthemods => {
             '1x kubejs:absolute_reaction_plating'
         ])
         .inputFluids([
-            Fluid.of('gtceu:neutronium', 1296),
-            Fluid.of('gtceu:soldering_alloy', 6912)
+            '#forge:neutronium 1296',
+            '#forge:soldering_alloy 6912'
         ])
         .itemOutputs('1x kubejs:micro_universe_focus_lens')
         .stationResearch(b => b.researchStack(Item.of('kubejs:superthermal_transference_coil')).CWUt(128).EUt(UV))
@@ -68,10 +68,10 @@ ServerEvents.recipes(allthemods => {
             '64x gtceu:uhpic_chip'
         ])
         .inputFluids([
-            Fluid.of('gtceu:neutronium', 144 * 32),
-            Fluid.of('gtceu:europium', 2592),
-            Fluid.of('gtceu:soldering_alloy', 4608),
-            Fluid.of('gtceu:naquadria', 2304)
+            '#forge:neutronium 4608',
+            '#forge:europium 2592',
+            '#forge:soldering_alloy 4608',
+            '#forge:naquadria 2304'
         ])
         .itemOutputs('1x gtceu:micro_universe_orb')
         .stationResearch(b => b.researchStack(Item.of('gtceu:star_forge')).CWUt(144).EUt(UHV))
@@ -81,7 +81,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.micro_universe_collector('otherworldy_ore')
         .notConsumable('16x kubejs:micro_universe_catalyst')
         .itemInputs(['1x kubejs:micro_universe_drill_ship', '16x #forge:ingots/uranium_235'])
-        .inputFluids([Fluid.of('gtceu:rocket_fuel', 10000), Fluid.of('gtceu:nether_star', 144 * 16)])
+        .inputFluids(['#forge:rocket_fuel 10000', '#forge:nether_star 2304'])
         .itemOutputs(['288x gtceu:neutronium_ingot', '126x allthemodium:allthemodium_ingot', '126x allthemodium:unobtainium_ingot', '126x gtceu:naquadria_ingot'])
         .outputFluids([Fluid.of('gtceu:samarium', 12960), Fluid.of('gtceu:darmstadtium', 4608)])
         .duration(1200 * 8).EUt(UV)
@@ -89,7 +89,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.micro_universe_collector('end_ore')
         .notConsumable('16x kubejs:micro_universe_catalyst')
         .itemInputs(['1x kubejs:micro_universe_drill_ship', '1024x minecraft:end_stone'])
-        .inputFluids([Fluid.of('gtceu:rocket_fuel', 10000), Fluid.of('gtceu:ender_air', 1000000), Fluid.of('gtceu:nether_star', 144 * 64)])
+        .inputFluids(['#forge:rocket_fuel 10000', '#forge:ender_air 1000000', '#forge:nether_star 9216'])
         .itemOutputs(['8192x gtceu:endstone_naquadah_ore', '8192x gtceu:endstone_trinium_ore', '512x gtceu:endstone_plutonium_ore', '8192x gtceu:endstone_tungstate_ore'])
         .outputFluids([Fluid.of('gtceu:liquid_ender_air', 640000), Fluid.of('gtceu:tritium', 32000)])
         .duration(1800 * 8).EUt(UV)
@@ -97,7 +97,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.micro_universe_collector('overworld_ore')
         .notConsumable('16x kubejs:micro_universe_catalyst')
         .itemInputs(['1x kubejs:micro_universe_drill_ship', '1024x minecraft:stone'])
-        .inputFluids([Fluid.of('gtceu:rocket_fuel', 10000), Fluid.of('gtceu:air', 1000000), Fluid.of('gtceu:nether_star', 144 * 16)])
+        .inputFluids(['#forge:rocket_fuel 10000', '#forge:air 1000000', '#forge:nether_star 2304'])
         .itemOutputs(['8192x gtceu:redstone_ore', '4096x gtceu:tantalite_ore', '8192x gtceu:salt_ore', '4096x gtceu:galena_ore', '4096x gtceu:cobaltite_ore'])
         .outputFluids([Fluid.of('gtceu:liquid_air', 640000), Fluid.of('gtceu:oil', 1000000)])
         .duration(1200 * 2).EUt(UV)
@@ -111,7 +111,7 @@ ServerEvents.recipes(allthemods => {
 */
     allthemods.recipes.gtceu.micro_universe_collector('creative_energy')
         .itemInputs(['1x allthetweaks:greg_star_block', '32x gtceu:uhv_16a_energy_converter', '1x kubejs:micro_universe_drill_ship', '16x kubejs:micro_universe_catalyst'])
-        .inputFluids([Fluid.of('gtceu:nether_star', 1574640)])
+        .inputFluids(['#forge:nether_star 1574640'])
         .itemOutputs(['1x gtceu:creative_energy'])
         .duration(2400 * 16).EUt(UV)
 
@@ -139,13 +139,13 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.micro_universe_reactor('uhv_power')
         .notConsumable('16x kubejs:micro_universe_catalyst')
         .itemInputs(['1x kubejs:micro_universe_drill_ship', '256x gtceu:naquadria_ingot', '128x gtceu:neutronium_ingot', '1x #gtceu:batteries/uv'])
-        .inputFluids(Fluid.of('gtceu:nether_star', 144 * 16))
+        .inputFluids('#forge:nether_star 2304')
         .duration(18000 * 256).EUt(-(GTValues.V[GTValues.UV]))
 
     allthemods.recipes.gtceu.micro_universe_reactor('uev_power')
         .notConsumable('16x kubejs:micro_universe_catalyst')
         .itemInputs(['1x kubejs:micro_universe_drill_ship', '256x gtceu:tritanium_ingot', '128x gtceu:neutronium_ingot', '1x #gtceu:batteries/uhv'])
-        .inputFluids(Fluid.of('gtceu:nether_star', 144 * 16))
+        .inputFluids('#forge:nether_star 2304')
         .duration(18000 * 1024).EUt(-(GTValues.V[GTValues.UV]))
 })
 

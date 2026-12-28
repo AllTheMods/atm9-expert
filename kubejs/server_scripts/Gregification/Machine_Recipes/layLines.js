@@ -2,25 +2,38 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
-
     const laylineDuration = 1200;
     const laylineEut = IV;
 
-    const colonyIn = (nbt, n) => Item.of('gtceu:bacteria_colony_dust', `{bacteriaSpecies:"${nbt}"}`).weakNBT().withCount(n || 1);
     const acidoColony = colonyIn('AcidithiobacillusFerrooxidans');
+    const rhodoferaxColony = colonyIn('Rhodoferax');
+    const cuproColony = colonyIn('CuproSymbiont');
+    const desulfoColony = colonyIn('Desulfovibrio');
+    const cauloColony = colonyIn('CaulobacterCrescentus');
+    const arcaneColony = colonyIn('ArcaneMycelial');
 
     const laylineOres = [
-        { bacteria: acidoColony, ore: 'alltheores:raw_uranium', amount: 128, consumeChance: 10, circuit: 1 },        
-        { bacteria: acidoColony, ore: 'gtceu:raw_thorium', amount: 128, consumeChance: 20, circuit: 2 },
-        { bacteria: acidoColony, ore: 'gtceu:raw_radio_thoric_phosphate', amount: 128, consumeChance: 30, circuit: 3 },
+        { bacteria: acidoColony, ore: 'alltheores:raw_uranium', amount: [64, 64], consumeChance: 25, circuit: 1 },
+        { bacteria: acidoColony, ore: 'gtceu:raw_thorium', amount: [64, 64], consumeChance: 35, circuit: 2 },
+        { bacteria: acidoColony, ore: 'gtceu:raw_radio_thoric_phosphate', amount: [64, 64], consumeChance: 50, circuit: 3 },
+        { bacteria: rhodoferaxColony, ore: 'gtceu:raw_magnetite', amount: [64, 64], consumeChance: 25, circuit: 1 },
+        { bacteria: rhodoferaxColony, ore: 'gtceu:raw_vanadium_magnetite', amount: [64, 64], consumeChance: 25, circuit: 2 },
+        { bacteria: cuproColony, ore: 'gtceu:raw_chalcopyrite', amount: [64, 64], consumeChance: 25, circuit: 1 },
+        { bacteria: cuproColony, ore: 'gtceu:raw_bornite', amount: [64, 64], consumeChance: 25, circuit: 2 },
+        { bacteria: desulfoColony, ore: 'gtceu:raw_sphalerite', amount: [64, 64], consumeChance: 25, circuit: 1 },
+        { bacteria: desulfoColony, ore: 'gtceu:raw_galena', amount: [64, 64], consumeChance: 25, circuit: 2 },
+        { bacteria: desulfoColony, ore: 'gtceu:raw_pentlandite', amount: [64, 64], consumeChance: 35, circuit: 3 },
+        { bacteria: cauloColony, ore: 'gtceu:raw_monazite', amount: [64], consumeChance: 50, circuit: 1 },
+        { bacteria: cauloColony, ore: 'gtceu:raw_bastnasite', amount: [64], consumeChance: 50, circuit: 2 },
+        { bacteria: arcaneColony, ore: 'twilightforest:carminite', amount: [16], consumeChance: 50, circuit: 1 },
+        { bacteria: arcaneColony, ore: 'twilightforest:fiery_blood', amount: [16], consumeChance: 50, circuit: 2 },
     ];
 
     const addLaylineOre = (row) => {
         const oreName = row.ore.split(':').pop();
         allthemods.recipes.gtceu.twilight_layline(`gregification:twilight_layline/${oreName}`)
             .chancedInput(row.bacteria, row.consumeChance * 100, 0)
-            .itemOutputs(`${row.amount}x ${row.ore}`)
+            .itemOutputs(row.amount.map(count => `${count}x ${row.ore}`))
             .duration(laylineDuration)
             .EUt(laylineEut)
             .circuit(row.circuit)

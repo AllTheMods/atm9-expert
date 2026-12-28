@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "petal_apothecaries",
+  "name": {
+    "translate": "collapsible_groups.group.petal_apothecaries",
+    "fallback": "Petal Apothecaries"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "botania:apothecary_plains"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_mountain"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_fungal"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_swamp"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_forest"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_desert"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_taiga"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_mesa"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_mossy"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_livingrock"
+      },
+      {
+        "type": "item",
+        "id": "botania:apothecary_deepslate"
+      }
+    ]
+  }
+}

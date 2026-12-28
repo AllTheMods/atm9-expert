@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
 allthemods.recipes.gtceu.macerator('gregification:macerate_slime_block')
         .itemInputs('minecraft:slime_block')
         .itemOutputs('4x gtceu:green_slime_dust')
@@ -34,23 +32,11 @@ allthemods.recipes.gtceu.macerator('gregification:macerate_apatite')
         .duration(80)
         .EUt(LV);
 
-allthemods.recipes.gtceu.macerator('gregification:macerate_certus_quartz')
-        .itemInputs('#forge:gems/certus_quartz')
-        .itemOutputs('ae2:certus_quartz_dust')
-        .duration(80)
-        .EUt(LV);
-
 allthemods.recipes.gtceu.macerator('gregification:macerate_niter')
         .itemInputs('thermal:niter')
         .itemOutputs('2x thermal:niter_dust')
         .duration(80)
         .EUt(LV);
-
-allthemods.recipes.gtceu.macerator('gregification:arcane_crystal_dust')
-        .itemInputs('forbidden_arcanus:arcane_crystal')
-        .itemOutputs('2x forbidden_arcanus:arcane_crystal_dust')
-        .duration(100)
-        .EUt(MV);
 
 allthemods.recipes.gtceu.macerator('gregification:thorn_rose_dust')
         .itemInputs('twilightforest:thorn_rose')

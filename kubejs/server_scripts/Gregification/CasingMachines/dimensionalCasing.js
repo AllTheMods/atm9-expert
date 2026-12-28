@@ -11,7 +11,6 @@ const quarryCards = [
 ]
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     const addAssembler = (itemsIn, fluidIn, itemsOut, eu, duration, program) => {
         const outputID = itemsOut.replace(/[^a-z0-9]/gi, '_');
         let recipe = allthemods.recipes.gtceu.assembler(`allthemods:assembler/${outputID}`)
@@ -38,7 +37,7 @@ ServerEvents.recipes(allthemods => {
             '2x bloodmagic:demonslate',
             'occultism:otherworld_essence'
         ],
-        'gtceu:reinforced_epoxy_resin 288',
+        '#forge:reinforced_epoxy_resin 288',
         'gtceu:dimensional_casing',
         EV,
         400
@@ -53,7 +52,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:plates/compressed_iron',
             '2x pneumaticcraft:printed_circuit_board'
         ],
-        'gtceu:soldering_alloy 144',
+        '#forge:soldering_alloy 144',
         'rftoolsbase:machine_frame',
         EV,
         200
@@ -70,7 +69,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:rods/hop_graphite'
 
         ],
-        'gtceu:lubricant 1000',
+        '#forge:lubricant 1000',
         'rftoolsbuilder:builder',
         EV,
         600
@@ -88,7 +87,7 @@ ServerEvents.recipes(allthemods => {
                 '2x pneumaticcraft:printed_circuit_board',
                 '2x bloodmagic:etherealslate'
             ],
-            'gtceu:polybenzimidazole 576',
+            '#forge:polybenzimidazole 576',
             `rftoolsbuilder:${card.shape}`,
             IV,
             1200,

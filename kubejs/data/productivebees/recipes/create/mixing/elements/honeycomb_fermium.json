@@ -14,8 +14,8 @@
   ],
   "results": [
     {
-      "fluid": "gtceu:fermium",
-      "amount": 100
+      "item": "gtceu:tiny_fermium_dust",
+      "chance": 0.4
     },
     {
       "item": "productivebees:wax"
@@ -33,6 +33,10 @@
     {
       "type": "forge:mod_loaded",
       "modid": "create"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "gtceu:tiny_fermium_dust"
     }
   ]
 }

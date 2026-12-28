@@ -3,7 +3,6 @@
 
 //search:mixer
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     // Resolves a voltage from a number, a numeric string ('2048'), or a tier name in any case ('LuV', 'luv', 'LUV')
     const resolveVoltage = (tierOrEu, id) => {
         if (typeof tierOrEu === 'number') return tierOrEu;
@@ -33,10 +32,11 @@ ServerEvents.recipes(allthemods => {
     addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/terbium'], '4x gtceu:neodymium_terbium_dopant_dust', ZPM, 400,1 );
     addMixer(['3x #forge:dusts/neodymium', '#forge:dusts/dysprosium'], '4x gtceu:neodymium_dysprosium_dopant_dust', ZPM, 400, 1 );
     addMixer(['2x #forge:dusts/neodymium', '#forge:dusts/terbium', '#forge:dusts/dysprosium'], '4x gtceu:neodymium_terbium_dysprosium_dopant_dust', ZPM, 400, 2);
-    addMixer(['2x #forge:dusts/neodymium', '#forge:dusts/praseodymium', '#forge:dusts/promethium', '#forge:dusts/terbium', '#forge:dusts/dysprosium'], '6x gtceu:neodymium_rare_earth_dopant_dust', ZPM, 400, 2);
+    addMixer(['2x #forge:dusts/neodymium', '#forge:dusts/praseodymium', '#forge:dusts/promethium', '#forge:dusts/terbium', '#forge:dusts/dysprosium'], '6x gtceu:neodymium_rare_earth_dopant_dust', ZPM, 400, 3);
     addMixer(['5x #forge:dusts/cobalt', '2x #forge:dusts/chromium', '#forge:dusts/molybdenum'], '8x gtceu:vitallium_dust', HV, 800, 2);
     addMixer(['6x #forge:dusts/copper', '#forge:dusts/beryllium'], '7x gtceu:beryllium_copper_dust', HV, 400);
     addMixer(['3x #forge:dusts/gold', '#forge:dusts/bismuth'], '4x gtceu:bismuth_gold_dust', HV, 300);
+    addMixer(['4x #forge:dusts/steel', '#forge:dusts/vanadium', '#forge:dusts/carbon', '#forge:dusts/nickel'], '7x gtceu:damascus_steel_dust', MV, 300, 7);
 
     allthemods.recipes.gtceu.mixer('gregification:arcane_wax_blend')
         .itemInputs('#forge:dusts/soul_wax', '#forge:dusts/arcane_wax', '#forge:dusts/netherite', '#forge:dusts/source')
@@ -215,8 +215,8 @@ ServerEvents.recipes(allthemods => {
     addMixer(['2x #forge:dusts/ancient', '#forge:dusts/cinnabar', '#forge:dusts/enderium'], '4x thermal_extra:dragonsteel_dust', LuV, 600);
     addMixer(['2x #forge:dusts/ancient', '#forge:dusts/netherite', '#forge:dusts/echo_shard'], '4x thermal_extra:abyssal_dust', ZPM, 600);
 
-    addMixer(['2x #forge:dusts/bismuth', '3x #forge:dusts/tellurium'],'5x gtceu:bismuth_telluride_dust',ZPM,600);
-    addMixer(['2x #forge:dusts/antimony', '#forge:dusts/tellurium'],'3x gtceu:antimony_telluride_dust',ZPM,600);
+    addMixer(['2x #forge:dusts/bismuth', '3x #forge:dusts/tellurium'],'5x gtceu:bismuth_telluride_dust',ZPM,600, 7);
+    addMixer(['2x #forge:dusts/antimony', '#forge:dusts/tellurium'],'3x gtceu:antimony_telluride_dust',ZPM,600, 6);
     addMixer(['2x #forge:dusts/bismuth_oxide', '3x #forge:dusts/germanium_dioxide'],'5x gtceu:bismuth_germanate_dust',IV,600);    
     addMixer(['#forge:dusts/bismuth_oxide','2x #forge:dusts/strontium_carbonate','#forge:dusts/quicklime','2x #forge:dusts/copper_oxide'], '6x gtceu:bismuth_strontium_calcium_copper_oxide_dust', IV, 600);
 
@@ -566,7 +566,7 @@ ServerEvents.recipes(allthemods => {
         addMixer(
             dust.components,
             `4x ${dust.name}`,
-            IV,
+            EV,
             400
         );
     });
@@ -585,10 +585,10 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:dusts/clay',              // Ceramic base
             '2x #forge:dusts/obsidian'           // Dielectric reinforcement
         )
-        .inputFluids('gtceu:rubber 144')    // EV Binder
+        .inputFluids('#forge:rubber 144')    // EV Binder
         .itemOutputs('24x powah:dielectric_paste')
         .duration(200)
-        .EUt(HV);
+        .EUt(LV);
 
     //cadmium telluride
     allthemods.recipes.gtceu.mixer('gregification:cadmium_telluride_dust')
@@ -671,7 +671,20 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/refractory_wax', '2x #forge:dusts/brick', '2x #forge:dusts/blazing_pyrotheum')
         .itemOutputs('6x gtceu:refractory_composite_dust')
         .duration(400)
-        .EUt(IV)
+        .EUt(MV)
+
+    allthemods.recipes.gtceu.mixer('gregification:hydraulic_fluid_from_buckets')
+        .itemInputs('minecraft:water_bucket', 'gtceu:creosote_bucket', '#forge:dusts/soapstone')
+        .itemOutputs('2x gtceu:hydraulic_fluid_bucket')
+        .duration(200)
+        .EUt(ULV)
+
+    allthemods.recipes.gtceu.mixer('gregification:hydraulic_fluid')
+        .itemInputs('#forge:dusts/soapstone')
+        .inputFluids('minecraft:water 1000', '#forge:creosote 1000')
+        .outputFluids('gtceu:hydraulic_fluid 2000')
+        .duration(200)
+        .EUt(LV)
 
 });
 

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "petal_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.petal_blocks",
+    "fallback": "Petal Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "botania:white_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:pink_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:magenta_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:light_blue_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:purple_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:blue_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:light_gray_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:gray_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:black_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:brown_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:red_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:orange_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:yellow_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:lime_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:green_petal_block"
+      },
+      {
+        "type": "item",
+        "id": "botania:cyan_petal_block"
+      }
+    ]
+  }
+}

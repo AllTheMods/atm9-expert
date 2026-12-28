@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "electrostatic_modifier",
+  "name": {
+    "translate": "collapsible_groups.group.electrostatic_modifier",
+    "fallback": "Electrostatic Modifier"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "envirocore:electrostatic_modifier"
+  }
+}

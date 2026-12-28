@@ -3,7 +3,6 @@
 
 //search:centrifuge
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     allthemods.recipes.gtceu.centrifuge('terraria_dust')
         .itemInputs('#forge:dusts/sanguine_terraria')
         .itemOutputs('gtceu:terrasteel_dust')
@@ -23,6 +22,15 @@ ServerEvents.recipes(allthemods => {
         .chancedOutput('#forge:dusts/samarium', 250, 250)
         .duration(600)
         .EUt(ZPM);
+
+    allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/phosphor')
+        .itemInputs('forestry:phosphor')
+        .chancedOutput('gtceu:sulfur_dust', 2000, 500)
+        .chancedOutput('gtceu:phosphorus_dust', 3000, 500)
+        .chancedOutput('gtceu:calcium_dust', 1000, 500)
+        .chancedOutput('gtceu:netherrack_dust', 4000, 500)
+        .duration(200)
+        .EUt(HV)
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

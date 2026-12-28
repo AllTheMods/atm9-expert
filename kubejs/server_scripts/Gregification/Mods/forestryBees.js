@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     const bitDuration = 400
     const combCentrifugeDuration = 320
     const combCentrifugeEut = MV
@@ -155,9 +153,9 @@ ServerEvents.recipes(allthemods => {
     })
 
     const intelligentComb = [
-        { eu: LV, tier: 'lv', duration: 200, circuit: 1, chance: 500, bonus: 100 },
-        { eu: MV, tier: 'mv', duration: 200, circuit: 2, chance: 400, bonus: 100 },
-        { eu: HV, tier: 'hv', duration: 200, circuit: 3, chance: 300, bonus: 100 }
+        { eu: LV, tier: 'lv', duration: 200, circuit: 1, chance: 500, bonus: 250 },
+        { eu: MV, tier: 'mv', duration: 200, circuit: 2, chance: 400, bonus: 250 },
+        { eu: HV, tier: 'hv', duration: 200, circuit: 3, chance: 300, bonus: 250 }
     ];
     intelligentComb.forEach((r) => {
         allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/' + r.tier + '_universal_circuit')
@@ -169,9 +167,9 @@ ServerEvents.recipes(allthemods => {
     });
 
     const hyperIntelligentComb = [
-        { eu: EV, tier: 'ev', duration: 200, circuit: 1, chance: 400, bonus: 500 },
-        { eu: IV, tier: 'iv', duration: 200, circuit: 2, chance: 300, bonus: 500 },
-        { eu: LuV, tier: 'luv', duration: 200, circuit: 3, chance: 200, bonus: 500 }
+        { eu: EV, tier: 'ev', duration: 200, circuit: 1, chance: 400, bonus: 250 },
+        { eu: IV, tier: 'iv', duration: 200, circuit: 2, chance: 300, bonus: 250 },
+        { eu: LuV, tier: 'luv', duration: 200, circuit: 3, chance: 200, bonus: 250 }
     ];
     hyperIntelligentComb.forEach((r) => {
         allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/' + r.tier + '_universal_circuit')
@@ -199,7 +197,7 @@ ServerEvents.highPriorityData(event => {
         duration: sentientDuration,
         inputs: {
             item: [
-                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtextras:forestry_individual', species: 'forestry:bee_hyper_intelligent', stage: 'drone' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 },
+                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtceu:forestry_individual', species: 'forestry:bee_hyper_intelligent', stage: 'drone' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 },
                 { content: { type: 'gtceu:sized', count: 1, ingredient: { item: 'gtceu:hyper_intelligent_neuron' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }
             ],
             fluid: [
@@ -210,7 +208,7 @@ ServerEvents.highPriorityData(event => {
         tickInputs: { eu: [{ content: sentientEut, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }] },
         outputs: {
             item: [
-                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtextras:forestry_individual', species: 'forestry:bee_sentient', stage: 'queen' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }
+                { content: { type: 'gtceu:sized', count: 1, ingredient: { type: 'gtceu:forestry_individual', species: 'forestry:bee_sentient', stage: 'queen' } }, chance: 10000, maxChance: 10000, tierChanceBoost: 0 }
             ]
         }
     })

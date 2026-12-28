@@ -17,14 +17,6 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         .recipeTypes('component_assembler', 'circuit_assembler')
         .appearanceBlock(() => Block.getBlock('gtceu:lithography_hull_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT])
-        .tooltips(
-            Component.literal('§7A lithography scanner that prints circuit components in bulk.'),
-            Component.literal('§7Also runs circuit assembler recipes. Use a screwdriver to switch recipe type.'),
-            Component.literal('§7Accepts any energy hatch, the recipe decides the voltage it needs.'),
-            Component.literal('§7Overclocks perfectly: each tier is four times faster for four times the power.'),
-            Component.literal('§7Recipes need a sterile cleanroom: fit a sterile cleaning maintenance hatch.'),
-            Component.literal('§7Computer and mainframe circuits need research: fit a data access hatch.')
-        )
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('          CCCCC ', '          CCCCC ', '          CCCCC ', '          CCCCC ', '          CCCCC ', '                ', '                ', '                ', '                ', '                ', '                ', '                ', '                ')
             .aisle('CCCCCC   CCCCCCC', 'CCCCCC   CC###CC', '         CC###CC', '         CC###CC', '         CCCCCCC', '          C   C ', '          C   C ', '          C   C ', '          G   G ', '                ', '                ', '                ', '                ')
@@ -37,7 +29,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle('          CCCCC ', '          CCCCC ', '          CCKCC ', '          CCCCC ', '          CCCCC ', '                ', '                ', '                ', '                ', '                ', '                ', '                ', '                ')
             .where('K', Predicates.controller(Predicates.blocks(definition.get())))
             .where('#', Predicates.air())
-            .where('C', Predicates.blocks('gtceu:lithography_hull_casing').setMinGlobalLimited(382)
+            .where('C', Predicates.blocks('gtceu:lithography_hull_casing').setMinGlobalLimited(379)
                 .or(Predicates.autoAbilities(definition.getRecipeTypes()))
                 .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates.abilities(PartAbility.DATA_ACCESS, PartAbility.OPTICAL_DATA_RECEPTION).setExactLimit(1))

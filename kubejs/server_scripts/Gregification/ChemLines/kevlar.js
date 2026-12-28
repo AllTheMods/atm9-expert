@@ -2,7 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX ] = GTValues.VA
     // ================= ANILINE BRANCH =================
 
     // Benzene + Sulfuric Acid + Nitric Acid + Water -> Nitrobenzene + Diluted Sulfuric Acid
@@ -198,7 +197,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:propene 1000', '#forge:carbon_monoxide 1000', '#forge:hydrogen 2000')
         .outputFluids('gtceu:butyraldehyde 1000')
         .duration(200)
-        .circuit(3)
+        .circuit(4)
         .EUt(HV); // HV
 
 

@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "axis=x,part=single": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,part=single": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing"
+    },
+    "axis=z,part=single": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing",
+      "x": 90,
+      "y": 180
+    },
+    "axis=x,part=bottom": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_bottom",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,part=bottom": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_bottom"
+    },
+    "axis=z,part=bottom": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_bottom",
+      "x": 90,
+      "y": 180
+    },
+    "axis=x,part=middle": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_middle",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,part=middle": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_middle"
+    },
+    "axis=z,part=middle": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_middle",
+      "x": 90,
+      "y": 180
+    },
+    "axis=x,part=top": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_top",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,part=top": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_top"
+    },
+    "axis=z,part=top": {
+      "model": "gtceu:block/casings/hydraulic_casing/hydraulic_casing_top",
+      "x": 90,
+      "y": 180
+    }
+  }
+}

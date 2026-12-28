@@ -2,8 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const [ULV, LV, MV, HV, EV, IV, LuV, ZPM, UV, UHV, UEV, UIV, UXV, OpV, MAX] = GTValues.VA
-
     allthemods.shaped('pneumaticcraft:aerial_interface', [
         'SAS',
         'EHE',
@@ -55,9 +53,11 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             '#forge:plates/compressed_iron',
-            '4x #forge:gems/diamond'
+            'botania:rune_earth',
+            '2x #forge:plates/blue_steel'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(2)
         .itemOutputs('pneumaticcraft:armor_upgrade')
         .duration(200)
         .EUt(MV);
@@ -119,8 +119,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            'minecraft:fermented_spider_eye',
-            '4x pneumaticcraft:pressure_chamber_wall'
+            'occultism:divination_rod',
+            '4x pneumaticcraft:pressure_chamber_wall',
+            '4x #forge:fine_wires/conductive_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:block_tracker_upgrade')
@@ -143,7 +144,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'pneumaticcraft:charging_module',
-            '4x pneumaticcraft:pressure_tube'
+            '4x pneumaticcraft:pressure_tube',
+            'powah:capacitor_basic',
+            '2x #forge:foils/copper_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:charging_upgrade')
@@ -155,9 +158,11 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             '4x pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            '2x minecraft:ender_eye'
+            'botania:mana_pearl',
+            '2x #forge:rings/manasteel'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(1)
         .itemOutputs('pneumaticcraft:chunkloader_upgrade')
         .duration(200)
         .EUt(MV);
@@ -174,7 +179,9 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/ev',
             'gtceu:titanium_crate',
             '4x #forge:gears/plastic',
-            '#gtceu:batteries/ev'
+            '#gtceu:batteries/ev',
+            'botania:magnet_ring',
+            '2x #forge:rings/enderium'
         ])
         .inputFluids('#forge:lubricant 1000')
         .itemOutputs('pneumaticcraft:collector_drone')
@@ -222,7 +229,8 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'pneumaticcraft:gps_tool',
-            '4x #forge:dusts/redstone'
+            'railcraft:receiver_circuit',
+            '4x #forge:fine_wires/copper_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:coordinate_tracker_upgrade')
@@ -251,8 +259,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            'minecraft:dispenser',
-            '4x #forge:gems/quartz'
+            'create:smart_chute',
+            '4x #forge:gems/quartz',
+            '2x #forge:rings/copper_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:dispenser_upgrade')
@@ -274,7 +283,9 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/ev',
             'gtceu:titanium_crate',
             '4x #forge:gears/plastic',
-            '#gtceu:batteries/ev'
+            '#gtceu:batteries/ev',
+            'ae2:logic_processor',
+            '2x #forge:gears/enderium'
         ])
         .inputFluids('#forge:lubricant 1000')
         .itemOutputs('pneumaticcraft:drone')
@@ -334,9 +345,11 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'minecraft:elytra',
-            '4x minecraft:end_rod'
+            'ars_nouveau:air_essence',
+            '2x #forge:foils/energetic_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(1)
         .itemOutputs('pneumaticcraft:elytra_upgrade')
         .duration(200)
         .EUt(MV);
@@ -347,7 +360,8 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'minecraft:carved_pumpkin',
-            '4x minecraft:chorus_flower'
+            'reliquary:nebulous_heart',
+            '2x #forge:rings/hellforged'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:ender_visor_upgrade')
@@ -359,8 +373,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            'minecraft:fermented_spider_eye',
-            '4x #forge:bones'
+            'ars_nouveau:dowsing_rod',
+            '4x #forge:bones',
+            '4x #forge:fine_wires/signalum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:entity_tracker_upgrade')
@@ -383,8 +398,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            'minecraft:black_wool',
-            '4x #forge:plastic'
+            'thermal:diving_fabric',
+            '4x #forge:plastic',
+            '2x #forge:screws/compressed_iron'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:flippers_upgrade')
@@ -433,7 +449,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'minecraft:gilded_blackstone',
-            '4x #forge:plates/gold'
+            '4x #forge:plates/gold',
+            'eidolon:gold_inlay',
+            '2x #forge:rings/deorum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:gilded_upgrade')
@@ -463,7 +481,9 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/ev',
             'gtceu:titanium_crate',
             '4x #forge:gears/plastic',
-            '#gtceu:batteries/ev'
+            '#gtceu:batteries/ev',
+            'immersiveengineering:turret_gun',
+            '2x #forge:screws/ferrognetic'
         ])
         .inputFluids('#forge:lubricant 1000')
         .itemOutputs('pneumaticcraft:guard_drone')
@@ -539,7 +559,9 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/ev',
             'gtceu:titanium_crate',
             '4x #forge:gears/plastic',
-            '#gtceu:batteries/ev'
+            '#gtceu:batteries/ev',
+            'create:mechanical_harvester',
+            '#forge:rotors/enderium'
         ])
         .inputFluids('#forge:lubricant 1000')
         .itemOutputs('pneumaticcraft:harvesting_drone')
@@ -593,8 +615,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            '#forge:chests/wooden',
-            '4x #minecraft:planks'
+            'create:item_vault',
+            '4x #minecraft:planks',
+            '2x #forge:plates/steeleaf'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:inventory_upgrade')
@@ -606,8 +629,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            'minecraft:clock',
-            '4x minecraft:apple'
+            'create:cuckoo_clock',
+            '4x minecraft:apple',
+            '2x #forge:springs/compressed_iron'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:item_life_upgrade')
@@ -634,7 +658,9 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:plastic',
             'pneumaticcraft:advanced_air_compressor',
             '2x pneumaticcraft:advanced_pressure_tube',
-            '2x pneumaticcraft:vortex_cannon'
+            '2x pneumaticcraft:vortex_cannon',
+            'bloodmagic:reagentair',
+            '2x #forge:rings/compressed_iron'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jet_boots_upgrade_1')
@@ -647,9 +673,10 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             '2x pneumaticcraft:pneumatic_cylinder',
-            '4x minecraft:feather',
+            'botania:cloud_pendant',
             'pneumaticcraft:jet_boots_upgrade_1',
-            '2x pneumaticcraft:vortex_cannon'
+            '2x pneumaticcraft:vortex_cannon',
+            '2x #forge:rings/soularium'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jet_boots_upgrade_2')
@@ -662,9 +689,10 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             '2x minecraft:blaze_rod',
-            '4x minecraft:ghast_tear',
+            'reliquary:molten_core',
             'pneumaticcraft:jet_boots_upgrade_2',
-            '2x pneumaticcraft:vortex_cannon'
+            '2x pneumaticcraft:vortex_cannon',
+            '2x #forge:gears/signalum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jet_boots_upgrade_3')
@@ -676,10 +704,11 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            '4x minecraft:phantom_membrane',
+            'eidolon:gravity_belt',
             'minecraft:nether_star',
             'pneumaticcraft:jet_boots_upgrade_3',
-            '2x pneumaticcraft:vortex_cannon'
+            '2x pneumaticcraft:vortex_cannon',
+            '2x #forge:rings/energetic_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jet_boots_upgrade_4')
@@ -698,6 +727,7 @@ ServerEvents.recipes(allthemods => {
             '2x pneumaticcraft:vortex_cannon'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(2)
         .itemOutputs('pneumaticcraft:jet_boots_upgrade_5')
         .duration(200)
         .EUt(MV);
@@ -708,9 +738,10 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'pneumaticcraft:pneumatic_cylinder',
-            'minecraft:piston',
+            'create:mechanical_piston',
             'pneumaticcraft:pressure_tube',
-            '2x pneumaticcraft:vortex_cannon'
+            '2x pneumaticcraft:vortex_cannon',
+            '#forge:springs/compressed_iron'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jumping_upgrade_1')
@@ -724,8 +755,9 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:plastic',
             'pneumaticcraft:pneumatic_cylinder',
             '2x minecraft:piston',
-            '2x minecraft:slime_block',
-            'pneumaticcraft:jumping_upgrade_1'
+            'reliquary:slime_pearl',
+            'pneumaticcraft:jumping_upgrade_1',
+            '#forge:springs/soularium'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jumping_upgrade_2')
@@ -738,9 +770,10 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'pneumaticcraft:pneumatic_cylinder',
-            '3x minecraft:rabbit_foot',
+            'botania:rune_spring',
             '2x minecraft:piston',
-            'pneumaticcraft:jumping_upgrade_2'
+            'pneumaticcraft:jumping_upgrade_2',
+            '#forge:springs/signalum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jumping_upgrade_3')
@@ -753,9 +786,10 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'pneumaticcraft:pneumatic_cylinder',
-            '6x minecraft:rabbit_foot',
+            'mysticalagriculture:jump_boost_i_augment',
             '2x minecraft:piston',
-            'pneumaticcraft:jumping_upgrade_3'
+            'pneumaticcraft:jumping_upgrade_3',
+            '#forge:springs/energetic_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:jumping_upgrade_4')
@@ -823,7 +857,9 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:circuits/ev',
             'gtceu:titanium_crate',
             '4x #forge:gears/plastic',
-            '#gtceu:batteries/ev'
+            '#gtceu:batteries/ev',
+            'ae2:formation_core',
+            '4x #forge:fine_wires/ferrognetic'
         ])
         .inputFluids('#forge:lubricant 1000')
         .itemOutputs('pneumaticcraft:logistics_drone')
@@ -897,9 +933,12 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             '#forge:plastic',
-            '4x #forge:plates/compressed_iron'
+            '4x #forge:plates/compressed_iron',
+            'bloodmagic:reagentmagnetism',
+            '2x #forge:rings/soularium'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(1)
         .itemOutputs('pneumaticcraft:magnet_upgrade')
         .duration(200)
         .EUt(MV);
@@ -1030,7 +1069,8 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             '2x pneumaticcraft:pressure_chamber_glass',
-            '3x minecraft:golden_carrot'
+            'ars_nouveau:jar_of_light',
+            '2x #forge:foils/energetic_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:night_vision_upgrade')
@@ -1038,12 +1078,11 @@ ServerEvents.recipes(allthemods => {
         .EUt(MV);
 
     allthemods.shaped('pneumaticcraft:omnidirectional_hopper', [
-        'IBI',
+        'I I',
         'ICI',
         ' I '
     ], {
         I: '#forge:plates/compressed_iron',
-        B: '#forge:storage_blocks/compressed_iron',
         C: '#forge:chests/wooden'
     }).id('gregification:pneumaticcraft/omnidirectional_hopper')
 
@@ -1247,6 +1286,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 30000')
         .itemOutputs('4x minecraft:blue_ice')
         .duration(1200)
+        .addData('ebf_temp', 3600)
         .EUt(HV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/capacitor')
@@ -1259,6 +1299,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 10000')
         .itemOutputs('8x pneumaticcraft:capacitor')
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/coal_to_diamond')
@@ -1268,6 +1309,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 30000')
         .itemOutputs('minecraft:diamond')
         .duration(1200)
+        .addData('ebf_temp', 3600)
         .EUt(HV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/compressed_iron_block')
@@ -1278,6 +1320,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('4x pneumaticcraft:compressed_iron_block')
         .circuit(1)
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/compressed_iron_ingot')
@@ -1288,6 +1331,7 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('36x pneumaticcraft:ingot_iron_compressed')
         .circuit(1)
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/compressed_stone')
@@ -1297,6 +1341,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('32x pneumaticcraft:compressed_stone')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/empty_pcb')
@@ -1308,15 +1353,17 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('8x pneumaticcraft:empty_pcb')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/etching_acid')
         .itemInputs([
             '#forge:dusts/gunpowder'
         ])
-        .inputFluids(['#forge:compressed_air 20000', 'gtceu:iron_iii_chloride 1000', '#forge:plastic 2000', 'gtceu:hydrochloric_acid 2000'])
+        .inputFluids(['#forge:compressed_air 20000', '#forge:iron_iii_chloride 1000', '#forge:plastic 2000', '#forge:hydrochloric_acid 2000'])
         .outputFluids('pneumaticcraft:etching_acid 1000')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/ice')
@@ -1326,6 +1373,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('16x minecraft:ice')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/milk_to_slime_balls')
@@ -1335,6 +1383,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids(['#forge:compressed_air 20000', '#forge:milk 100'])
         .itemOutputs('4x minecraft:slime_ball')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/packed_ice')
@@ -1344,6 +1393,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('16x minecraft:packed_ice')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/solar_wafer')
@@ -1354,6 +1404,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('pneumaticcraft:solar_wafer')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/transistor')
@@ -1366,6 +1417,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 10000')
         .itemOutputs('8x pneumaticcraft:transistor')
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/turbine_blade')
@@ -1377,6 +1429,7 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:compressed_air 20000')
         .itemOutputs('pneumaticcraft:turbine_blade')
         .duration(800)
+        .addData('ebf_temp', 2700)
         .EUt(MV);
 
     allthemods.recipes.gtceu.industrial_pressure_chamber('gregification:pneumaticcraft/pressure_chamber/wheat_flour')
@@ -1385,7 +1438,9 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('#forge:compressed_air 10000')
         .itemOutputs('24x pneumaticcraft:wheat_flour')
+        .circuit(1)
         .duration(400)
+        .addData('ebf_temp', 1800)
         .EUt(LV);
 
     allthemods.shapeless('pneumaticcraft:pressure_chamber_glass', [
@@ -1505,8 +1560,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            'minecraft:bow',
-            '4x #minecraft:arrows'
+            'botania:livingwood_bow',
+            '4x #minecraft:arrows',
+            '#forge:springs/signalum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:range_upgrade')
@@ -1585,6 +1641,20 @@ ServerEvents.recipes(allthemods => {
         I: '#forge:plates/compressed_iron'
     }).id('gregification:pneumaticcraft/reinforced_stone')
 
+    allthemods.recipes.gtceu.assembler('gregification:pneumaticcraft/safety_tube_module')
+        .itemInputs([
+            'pneumaticcraft:pressure_tube',
+            'pneumaticcraft:pressure_gauge',
+            '#create:valve_handles',
+            '#forge:small_springs/steel',
+            '#forge:rings/rubber',
+            '2x #forge:screws/steel'
+        ])
+        .inputFluids('#forge:soldering_alloy 144')
+        .itemOutputs('pneumaticcraft:safety_tube_module')
+        .duration(200)
+        .EUt(LV);
+
     allthemods.recipes.gtceu.assembler('gregification:pneumaticcraft/scuba_upgrade')
         .itemInputs([
             'pneumaticcraft:upgrade_matrix',
@@ -1592,7 +1662,9 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:plastic',
             '3x #forge:plastic',
             'pneumaticcraft:regulator_tube_module',
-            'pneumaticcraft:advanced_pressure_tube'
+            'pneumaticcraft:advanced_pressure_tube',
+            'mekanism:scuba_tank',
+            '2x #forge:rings/compressed_iron'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:scuba_upgrade')
@@ -1604,10 +1676,12 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            'minecraft:golden_carrot',
-            '4x minecraft:ender_eye'
+            'occultism:infused_lenses',
+            '4x minecraft:ender_eye',
+            '2x #forge:foils/conductive_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(2)
         .itemOutputs('pneumaticcraft:search_upgrade')
         .duration(200)
         .EUt(MV);
@@ -1630,7 +1704,8 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'pneumaticcraft:safety_tube_module',
-            '4x #forge:obsidian'
+            'supplementaries:key',
+            '2x #forge:screws/blue_steel'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:security_upgrade')
@@ -1736,7 +1811,8 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            '4x minecraft:sugar'
+            'create:sequenced_gearshift',
+            '2x #forge:gears/signalum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:speed_upgrade')
@@ -1760,8 +1836,9 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:upgrade_matrix',
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
-            '#minecraft:beds',
-            '4x minecraft:redstone_torch'
+            'botania:rune_sloth',
+            '4x minecraft:redstone_torch',
+            '2x #forge:springs/soularium'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:standby_upgrade')
@@ -1774,7 +1851,8 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'minecraft:tnt',
-            '4x minecraft:piston'
+            'create:mechanical_press',
+            '2x #forge:springs/energetic_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('pneumaticcraft:stomp_upgrade')
@@ -1895,9 +1973,12 @@ ServerEvents.recipes(allthemods => {
             'pneumaticcraft:printed_circuit_board',
             '2x #forge:plastic',
             'pneumaticcraft:air_canister',
-            '4x #forge:plates/compressed_iron'
+            '4x #forge:plates/compressed_iron',
+            'create:fluid_tank',
+            '2x #forge:rings/conductive_alloy'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(3)
         .itemOutputs('pneumaticcraft:volume_upgrade')
         .duration(200)
         .EUt(MV);
