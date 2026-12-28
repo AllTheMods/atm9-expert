@@ -168,6 +168,60 @@
 			x: 27.5d
 			y: 4.9d
 		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_gate.png"
+			order: -3
+			rotation: 0.0d
+			width: 2.5d
+			x: 24.0d
+			y: -8.0d
+		}
+		{
+			color: 16733525
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_gate_tier.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 24.0d
+			y: -8.0d
+		}
+		{
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_gate.png"
+			order: -3
+			rotation: 0.0d
+			width: 2.5d
+			x: 28.0d
+			y: -8.0d
+		}
+		{
+			color: 11141120
+			height: 2.5d
+			image: "atm:textures/questpics/ae2/plates/plate_gate_tier.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.5d
+			x: 28.0d
+			y: -8.0d
+		}
+		{
+			height: 4.635d
+			image: "atm:textures/questpics/ae2/pics/amd_multiblock.png"
+			rotation: 0.0d
+			width: 7.175d
+			x: 33.84d
+			y: -5.0d
+		}
+		{
+			height: 4.381d
+			image: "atm:textures/questpics/ae2/pics/me_fabricator_multiblock.png"
+			rotation: 0.0d
+			width: 5.143d
+			x: 17.42d
+			y: -9.7d
+		}
 	]
 	order_index: 1
 	quest_links: [ ]
@@ -175,11 +229,9 @@
 		{
 			dependencies: ["4D6885EFA4EE272F"]
 			description: [
-				"Tired of walls of chests? &bApplied Energistics 2&r turns your storage into one network you can search from a single screen."
-				""
-				"In this pack it starts in the &6MV&r age. You need an &bMV Mixer&r for the soularium and energetic alloy dusts, an &bMV Assembler&r and an &bLV Forming Press&r."
-				""
-				"Two roads lead from here: quartz along the top, alloys along the bottom. They meet at your first network."
+				"{atm9e.quest.ae2.intro.info}"
+				"{atm9e.quest.ae2.intro.info_two}"
+				"{atm9e.quest.ae2.intro.info_three}"
 			]
 			icon: "gtceu:mv_mixer"
 			id: "0B11F5A69AD86AF5"
@@ -191,23 +243,21 @@
 			}]
 			shape: "hexagon"
 			size: 1.5d
-			subtitle: "One search bar, whole base"
+			subtitle: "{atm9e.quest.ae2.intro.sub}"
 			tasks: [{
 				id: "08ED3A5D62E6050D"
 				type: "checkmark"
 			}]
-			title: "Getting Started With AE2"
+			title: "{atm9e.quest.ae2.intro.title}"
 			x: 0.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["0B11F5A69AD86AF5"]
 			description: [
-				"Put &bQuartzite&r and distilled water in an &bLV Autoclave&r and out comes &bCertus Quartz&r. Macerate a few into dust, keep the rest as crystals, and charge some in an &bLV Polarizer&r."
-				""
-				"Quartzite comes from the Quartzite Vein in the Mining Dimension. There's a Certus Quartz Vein there too, so you can also mine certus straight out of the ground. Both veins have a quest in GregTech's Getting Started chapter."
-				""
-				"&aTip:&r meteorites hold budding certus, which grows crystals on its own. Lesser ones wear out; a Flawless one never does. Breaking one downgrades it, so harvest it where it sits; later, an &6EV&r Gem Polisher can polish one back up to Flawless."
+				"{atm9e.quest.ae2.certus.info}"
+				"{atm9e.quest.ae2.certus.info_two}"
+				"{atm9e.quest.ae2.certus.info_three}"
 			]
 			id: "6AB5852438270315"
 			rewards: [{
@@ -217,7 +267,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Quartzite, meet water"
+			subtitle: "{atm9e.quest.ae2.certus.sub}"
 			tasks: [
 				{
 					id: "32EFC6B0DB3C4C02"
@@ -245,16 +295,16 @@
 					type: "item"
 				}
 			]
-			title: "Certus Quartz"
+			title: "{atm9e.quest.ae2.certus.title}"
 			x: 0.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["6AB5852438270315"]
 			description: [
-				"Drop &bCharged Certus&r, redstone and Nether Quartz together into water, and they turn into two &bFluix Crystals&r."
-				""
-				"Macerate a few into &bFluix Dust&r and keep plenty of crystals. Your cables are made from Fluix wire later, so you'll get through a lot of it."
+				"{atm9e.quest.ae2.fluix.info}"
+				"{atm9e.quest.ae2.fluix.info_two}"
+				"{atm9e.quest.ae2.fluix.info_three}"
 			]
 			id: "0AEE046C4F56BFF6"
 			rewards: [{
@@ -264,7 +314,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Toss it in the pond"
+			subtitle: "{atm9e.quest.ae2.fluix.sub}"
 			tasks: [
 				{
 					id: "4CDBB1EB32AC4C49"
@@ -276,19 +326,23 @@
 					item: "ae2:fluix_dust"
 					type: "item"
 				}
+				{
+					id: "4A8946EB447F4337"
+					item: "gtceu:mv_autoclave"
+					type: "item"
+				}
 			]
-			title: "Fluix"
+			title: "{atm9e.quest.ae2.fluix.title}"
 			x: 1.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["0AEE046C4F56BFF6"]
 			description: [
-				"Road trip! Find a &bSky Stone&r meteorite and break the &bMysterious Cube&r in its middle, without Silk Touch."
-				""
-				"Inside are the four processor presses you'll use forever. Bring some Sky Stone home too, and look around for budding certus while you're there."
-				""
-				"Can't find one? Charge a compass in a &bCharger&r for a &bMeteorite Compass&r: it points at the nearest Cube."
+				"{atm9e.quest.ae2.meteorite.info}"
+				"{atm9e.quest.ae2.meteorite.info_two}"
+				"{atm9e.quest.ae2.meteorite.info_three}"
+				"{atm9e.quest.ae2.meteorite.info_four}"
 			]
 			id: "5DA43982BEF25D59"
 			rewards: [{
@@ -298,7 +352,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Space rocks, free presses"
+			subtitle: "{atm9e.quest.ae2.meteorite.sub}"
 			tasks: [
 				{
 					id: "7FDDB22FAD728DA8"
@@ -326,18 +380,17 @@
 					type: "item"
 				}
 			]
-			title: "Find a Meteorite"
+			title: "{atm9e.quest.ae2.meteorite.title}"
 			x: 3.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["5DA43982BEF25D59"]
 			description: [
-				"Put each meteorite press in an &bLV Forming Press&r with its material: silicon, gold, a Certus crystal or a diamond. Out comes the matching print, and the press is never used up."
-				""
-				"Silicon is the odd one out. Smelt Certus Quartz Dust in a furnace and you've got it."
-				""
-				"You don't need an Inscriber in this pack; the Forming Press does the whole job."
+				"{atm9e.quest.ae2.prints.info}"
+				"{atm9e.quest.ae2.prints.info_two}"
+				"{atm9e.quest.ae2.prints.info_three}"
+				"{atm9e.quest.ae2.prints.info_four}"
 			]
 			id: "6EBD66FA608CA42A"
 			rewards: [{
@@ -347,7 +400,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Press to impress"
+			subtitle: "{atm9e.quest.ae2.prints.sub}"
 			tasks: [
 				{
 					id: "5E4B9AB9856C9C91"
@@ -375,16 +428,17 @@
 					type: "item"
 				}
 			]
-			title: "Circuit Prints"
+			title: "{atm9e.quest.ae2.prints.title}"
 			x: 4.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["6EBD66FA608CA42A"]
 			description: [
-				"Back to the &bLV Forming Press&r: a print, redstone and &bPrinted Silicon&r make a processor. Gold prints give Logic, Certus gives Calculation and diamond gives Engineering Processors."
-				""
-				"Make a small batch of all three. You'll use every one of them on this page, starting with your terminal. At &6HV&r there's a faster way: Bulk Processors makes four per craft."
+				"{atm9e.quest.ae2.processors.info}"
+				"{atm9e.quest.ae2.processors.info_two}"
+				"{atm9e.quest.ae2.processors.info_three}"
+				"{atm9e.quest.ae2.processors.info_four}"
 			]
 			id: "44BE165B7D2FB441"
 			rewards: [{
@@ -394,7 +448,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Three flavours of brain"
+			subtitle: "{atm9e.quest.ae2.processors.sub}"
 			tasks: [
 				{
 					id: "0F6AF02EB1E9902A"
@@ -412,51 +466,16 @@
 					type: "item"
 				}
 			]
-			title: "Processors"
+			title: "{atm9e.quest.ae2.processors.title}"
 			x: 6.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["6AB5852438270315"]
 			description: [
-				"Rather not wait on a Polarizer? A &bCharger&r charges certus too, and it's a plain crafting-table recipe from iron and copper."
-				""
-				"Power it with FE, or put a &bCrank&r on its top or bottom and right-click the Crank to turn it."
-				""
-				"Keep it around: later it refills your wireless tools."
-			]
-			id: "022811931E4835BF"
-			optional: true
-			rewards: [{
-				id: "47B3712159A6E5C0"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "Elbow grease included"
-			tasks: [
-				{
-					id: "70D8DF5A9DB854E7"
-					item: "ae2:charger"
-					type: "item"
-				}
-				{
-					id: "296A5D21F1C7ACAA"
-					item: "ae2:crank"
-					type: "item"
-				}
-			]
-			title: "Charger"
-			x: 1.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["022811931E4835BF"]
-			description: [
-				"Want the instructions with diagrams? Charge a plain &bBook&r in your Charger and it becomes the &bAE2 Guide&r."
-				""
-				"It covers AE2 and many of its addons, with pictures showing how to place and connect devices. Open it whenever something on this page doesn't click."
+				"{atm9e.quest.ae2.guide.info}"
+				"{atm9e.quest.ae2.guide.info_two}"
+				"{atm9e.quest.ae2.guide.info_three}"
 			]
 			id: "718675A8BDC9A5A9"
 			optional: true
@@ -467,24 +486,21 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "The manual, with pictures"
 			tasks: [{
 				id: "2D3903F706CE8EC9"
 				item: "ae2:guide"
 				type: "item"
 			}]
-			title: "The AE2 Guide"
-			x: 3.0d
+			title: "{atm9e.quest.ae2.guide.title}"
+			x: 1.5d
 			y: -2.0d
 		}
 		{
 			dependencies: ["0B11F5A69AD86AF5"]
 			description: [
-				"Mix gold dust and soul sand dust in an &bMV Mixer&r to make &bSoularium Dust&r. The MV Mixer is required: there's no other recipe for it."
-				""
-				"Soul sand dust is Nether soul sand put through a &bMacerator&r."
-				""
-				"No Mixer yet? The Medium Voltage chapter has an MV Mixer quest that walks you through it."
+				"{atm9e.quest.ae2.soularium_dust.info}"
+				"{atm9e.quest.ae2.soularium_dust.info_two}"
+				"{atm9e.quest.ae2.soularium_dust.info_three}"
 			]
 			id: "433A4E647A63BD04"
 			rewards: [{
@@ -494,22 +510,22 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Gold, with a soul"
+			subtitle: "{atm9e.quest.ae2.soularium_dust.sub}"
 			tasks: [{
 				id: "68B9AA6A98C5F42A"
 				item: "gtceu:soularium_dust"
 				type: "item"
 			}]
-			title: "Soularium Dust"
+			title: "{atm9e.quest.ae2.soularium_dust.title}"
 			x: 1.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["0B11F5A69AD86AF5"]
 			description: [
-				"Mix gold, redstone and glowstone dust in your &bMV Mixer&r for &bEnergetic Alloy Dust&r. The MV Mixer is required here too; nothing else makes it."
-				""
-				"This is the easier of the two alloys. Its blast furnace step only needs MV power and Cupronickel coils, so it won't hold you up."
+				"{atm9e.quest.ae2.energetic_dust.info}"
+				"{atm9e.quest.ae2.energetic_dust.info_two}"
+				"{atm9e.quest.ae2.energetic_dust.info_three}"
 			]
 			id: "39BDF367309AFE18"
 			rewards: [{
@@ -519,24 +535,22 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Shiny, a bit spicy"
+			subtitle: "{atm9e.quest.ae2.energetic_dust.sub}"
 			tasks: [{
 				id: "19A076D92EC58030"
 				item: "gtceu:energetic_alloy_dust"
 				type: "item"
 			}]
-			title: "Energetic Alloy Dust"
+			title: "{atm9e.quest.ae2.energetic_dust.title}"
 			x: 1.5d
 			y: 5.0d
 		}
 		{
 			dependencies: ["3DCCEDC5A817EBEB"]
 			description: [
-				"You need two &bMV Energy Input Hatches&r on your &bElectric Blast Furnace&r to overclock it to &6HV&r for the soularium and energetic alloy dusts."
-				""
-				"Soularium is the one that really needs it: it blasts at 2700 K, so fit &bKanthal coils&r as well. Energetic Alloy is happy at MV with Cupronickel coils."
-				""
-				"The Medium Voltage chapter's EBF Upgrades quest asks for exactly these two hatches."
+				"{atm9e.quest.ae2.hv_ebf.info}"
+				"{atm9e.quest.ae2.hv_ebf.info_two}"
+				"{atm9e.quest.ae2.hv_ebf.info_three}"
 			]
 			icon: "gtceu:mv_energy_input_hatch"
 			id: "255925F833DC77CC"
@@ -547,12 +561,12 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Overclock time"
+			subtitle: "{atm9e.quest.ae2.hv_ebf.sub}"
 			tasks: [{
 				id: "646DEE958A87FE34"
 				type: "checkmark"
 			}]
-			title: "HV EBF"
+			title: "{atm9e.quest.ae2.hv_ebf.title}"
 			x: 3.0d
 			y: 3.5d
 		}
@@ -562,11 +576,10 @@
 				"255925F833DC77CC"
 			]
 			description: [
-				"Blast your Soularium Dust in the &bElectric Blast Furnace&r at &6HV&r with Kanthal coils (2700 K). It comes out as a hot ingot, too hot to work with yet."
-				""
-				"Make a good stack. The soularium wire in your Network Casings comes from these."
-				""
-				"&aTip:&r no Vacuum Freezer? You don't need one. Create and Blood Magic can cool these, and the quests just ahead show how."
+				"{atm9e.quest.ae2.hot_soularium.info}"
+				"{atm9e.quest.ae2.hot_soularium.info_two}"
+				"{atm9e.quest.ae2.hot_soularium.info_three}"
+				"{atm9e.quest.ae2.hot_soularium.info_four}"
 			]
 			id: "192CFC59739E5930"
 			rewards: [{
@@ -576,13 +589,13 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Careful, it's hot"
+			subtitle: "{atm9e.quest.ae2.hot_soularium.sub}"
 			tasks: [{
 				id: "7BE1B8135D750B4B"
 				item: "gtceu:hot_soularium_ingot"
 				type: "item"
 			}]
-			title: "Hot Soularium Ingot"
+			title: "{atm9e.quest.ae2.hot_soularium.title}"
 			x: 3.0d
 			y: 2.0d
 		}
@@ -592,9 +605,9 @@
 				"255925F833DC77CC"
 			]
 			description: [
-				"Blast Energetic Alloy Dust in the &bElectric Blast Furnace&r. This one only needs &6MV&r power and Cupronickel coils (1800 K)."
-				""
-				"It comes out hot as well. Cooling both kinds of hot ingot is the next step."
+				"{atm9e.quest.ae2.hot_energetic.info}"
+				"{atm9e.quest.ae2.hot_energetic.info_two}"
+				"{atm9e.quest.ae2.hot_energetic.info_three}"
 			]
 			id: "63513725C2EDFB1B"
 			rewards: [{
@@ -604,13 +617,13 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Also hot, less fussy"
+			subtitle: "{atm9e.quest.ae2.hot_energetic.sub}"
 			tasks: [{
 				id: "4B8CA45EE2E3E5AA"
 				item: "gtceu:hot_energetic_alloy_ingot"
 				type: "item"
 			}]
-			title: "Hot Energetic Alloy Ingot"
+			title: "{atm9e.quest.ae2.hot_energetic.title}"
 			x: 3.0d
 			y: 5.0d
 		}
@@ -620,11 +633,9 @@
 				"63513725C2EDFB1B"
 			]
 			description: [
-				"You have 2 options for turning the hot ingots into ones you can use, and you only need one of them."
-				""
-				"The first one you can reach uses &bCreate&r and &bBlood Magic&r: haunt the ingots with an Encased Fan, then finish them in a tier 2 Blood Altar."
-				""
-				"The second is a &bVacuum Freezer&r, which needs EV circuits. The Create and Blood Magic road gets you to the Network Casing long before that."
+				"{atm9e.quest.ae2.cooling.info}"
+				"{atm9e.quest.ae2.cooling.info_two}"
+				"{atm9e.quest.ae2.cooling.info_three}"
 			]
 			id: "7C559E345298B96B"
 			rewards: [{
@@ -634,24 +645,22 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Two ways to chill"
+			subtitle: "{atm9e.quest.ae2.cooling.sub}"
 			tasks: [{
 				id: "4AFD00BD54083820"
-				title: "Cooling down the ingots"
+				title: "{atm9e.quest.ae2.cooling.task}"
 				type: "checkmark"
 			}]
-			title: "Cooling down the ingots"
+			title: "{atm9e.quest.ae2.cooling.title}"
 			x: 4.5d
 			y: 3.5d
 		}
 		{
 			dependencies: ["7C559E345298B96B"]
 			description: [
-				"Set up a Create &bEncased Fan&r blowing through soul fire, and send your hot Soularium and Energetic Alloy ingots through its air. That's bulk haunting: they come out as hot blazing ingots."
-				""
-				"Soul fire is fire burning on soul sand."
-				""
-				"They still aren't usable. The Blood Altar finishes them next."
+				"{atm9e.quest.ae2.haunting.info}"
+				"{atm9e.quest.ae2.haunting.info_two}"
+				"{atm9e.quest.ae2.haunting.info_three}"
 			]
 			icon: "create:encased_fan"
 			id: "7DD9599C807F94FD"
@@ -662,23 +671,21 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Spooky air conditioning"
+			subtitle: "{atm9e.quest.ae2.haunting.sub}"
 			tasks: [{
 				id: "198622D4B0267E92"
 				type: "checkmark"
 			}]
-			title: "Bulk Haunting with Create"
+			title: "{atm9e.quest.ae2.haunting.title}"
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7DD9599C807F94FD"]
 			description: [
-				"Put each hot blazing ingot into a &bBlood Altar&r of tier 2 or higher. It comes out as a normal, usable ingot, for 2000 LP each."
-				""
-				"Heads up: this pack changes the altar's own recipe. It takes umbral steel plates, compressed bricks, gold plates and polished rose quartz, so check it before you start."
-				""
-				"A tier 2 altar is the altar with eight Blank Runes in the ring one block below it. The Blood Magic chapter's Tier 2 Blood Altar quest shows the build."
+				"{atm9e.quest.ae2.blood_cooling.info}"
+				"{atm9e.quest.ae2.blood_cooling.info_two}"
+				"{atm9e.quest.ae2.blood_cooling.info_three}"
 			]
 			icon: "bloodmagic:altar"
 			id: "4F12B23496E598EE"
@@ -689,21 +696,22 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Cooled in blood"
+			subtitle: "{atm9e.quest.ae2.blood_cooling.sub}"
 			tasks: [{
 				id: "7AD441FF4B8E6F4D"
 				type: "checkmark"
 			}]
-			title: "Cooling with Blood Magic"
+			title: "{atm9e.quest.ae2.blood_cooling.title}"
 			x: 7.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7C559E345298B96B"]
 			description: [
-				"Want the other cooling road? You need EV circuits to make a &bVacuum Freezer&r, so that branch starts here."
-				""
-				"The Extreme Voltage chapter walks you through EV circuits and the Freezer. Until you get there, Create and Blood Magic do the cooling just fine."
+				"{atm9e.quest.ae2.ev_circuits.info}"
+				"{atm9e.quest.ae2.ev_circuits.info_two}"
+				"{atm9e.quest.ae2.ev_circuits.info_three}"
+				"{atm9e.quest.ae2.ev_circuits.info_four}"
 			]
 			id: "68BD4FE6226575E4"
 			optional: true
@@ -714,22 +722,23 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "The long way round"
+			subtitle: "{atm9e.quest.ae2.ev_circuits.sub}"
 			tasks: [{
 				id: "443AECE140A6534F"
-				item: "gtceu:micro_processor_mainframe"
+				item: "gtceu:micro_processor_computer"
 				type: "item"
 			}]
-			title: "EV Circuits"
+			title: "{atm9e.quest.ae2.ev_circuits.title}"
 			x: 6.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["68BD4FE6226575E4"]
 			description: [
-				"Build a &bVacuum Freezer&r, the multiblock that cools hot ingots straight into usable ones. No fan, no blood."
-				""
-				"It replaces the Create and Blood Magic chain here, and you'll need it anyway: the 4k, 16k and 64k storage components need superconductor wires cooled in it. The Extreme Voltage chapter has its own quest for it."
+				"{atm9e.quest.ae2.vacuum_freezer.info}"
+				"{atm9e.quest.ae2.vacuum_freezer.info_two}"
+				"{atm9e.quest.ae2.vacuum_freezer.info_three}"
+				"{atm9e.quest.ae2.vacuum_freezer.info_four}"
 			]
 			id: "64544A626AABEE74"
 			optional: true
@@ -740,13 +749,13 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "It cools things down"
+			subtitle: "{atm9e.quest.ae2.vacuum_freezer.sub}"
 			tasks: [{
 				id: "61C7AE220E0F7EE3"
 				item: "gtceu:vacuum_freezer"
 				type: "item"
 			}]
-			title: "Vacuum Freezer"
+			title: "{atm9e.quest.ae2.vacuum_freezer.title}"
 			x: 7.5d
 			y: 5.0d
 		}
@@ -757,9 +766,9 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"Hand in a &bSoularium Ingot&r and an &bEnergetic Alloy Ingot&r, cooled by whichever road you took."
-				""
-				"Keep making both. The Network Casing needs Energetic Alloy plates and Soularium wire, and most AE2 machines in this pack start with a casing."
+				"{atm9e.quest.ae2.cooled_ingots.info}"
+				"{atm9e.quest.ae2.cooled_ingots.info_two}"
+				"{atm9e.quest.ae2.cooled_ingots.info_three}"
 			]
 			id: "288588BC822DA6BC"
 			rewards: [{
@@ -769,7 +778,7 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Finally, touchable"
+			subtitle: "{atm9e.quest.ae2.cooled_ingots.sub}"
 			tasks: [
 				{
 					id: "1E86DE30E4E3F9FA"
@@ -782,16 +791,16 @@
 					type: "item"
 				}
 			]
-			title: "Cooled Ingots"
+			title: "{atm9e.quest.ae2.cooled_ingots.title}"
 			x: 9.0d
 			y: 3.5d
 		}
 		{
 			dependencies: ["4D6885EFA4EE272F"]
 			description: [
-				"You will need an &bMV Assembler&r to craft Network Casings."
-				""
-				"It stays busy after that: it also makes your Fluix Cable, the ME Controller and the two cores inside your terminal. The Medium Voltage chapter has a quest for it, \"Greggers, ASSEMBLE\"."
+				"{atm9e.quest.ae2.mv_assembler.info}"
+				"{atm9e.quest.ae2.mv_assembler.info_two}"
+				"{atm9e.quest.ae2.mv_assembler.info_three}"
 			]
 			icon: "gtceu:mv_assembler"
 			id: "33EAB032A668D927"
@@ -802,12 +811,12 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Greggers, assemble"
+			subtitle: "{atm9e.quest.ae2.mv_assembler.sub}"
 			tasks: [{
 				id: "47F89AFDBDB409FD"
 				type: "checkmark"
 			}]
-			title: "MV Assembler"
+			title: "{atm9e.quest.ae2.mv_assembler.title}"
 			x: 10.5d
 			y: 3.5d
 		}
@@ -817,9 +826,10 @@
 				"33EAB032A668D927"
 			]
 			description: [
-				"Make a &bNetwork Casing&r in your &bMV Assembler&r. It's the base of many AE2 and addon machines, so you'll make a lot of them."
-				""
-				"Into it go an MV machine casing, MV circuits, Energetic Alloy plates, an LV emitter and sensor, solder and two Soularium quadruple wires. The wire is the new part: draw it from your cooled Soularium ingots in a &bWiremill&r."
+				"{atm9e.quest.ae2.network_casing.info}"
+				"{atm9e.quest.ae2.network_casing.info_two}"
+				"{atm9e.quest.ae2.network_casing.info_three}"
+				"{atm9e.quest.ae2.network_casing.info_four}"
 			]
 			id: "7B993223B09C65DD"
 			rewards: [{
@@ -829,22 +839,22 @@
 			}]
 			shape: "diamond"
 			size: 1.5d
-			subtitle: "Every machine's backbone"
+			subtitle: "{atm9e.quest.ae2.network_casing.sub}"
 			tasks: [{
 				id: "026BFA7057C85FEB"
 				item: "gtceu:network_casing"
 				type: "item"
 			}]
-			title: "Network Casing"
+			title: "{atm9e.quest.ae2.network_casing.title}"
 			x: 10.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7B993223B09C65DD"]
 			description: [
-				"With Network Casings in hand, &6MV&r opens your first storage network: power, a Drive and a terminal."
-				""
-				"The ME Drive, ME Controller, ME Interface and Molecular Assembler all hang off this gear. Start at Fluix Cable up top and work round the ring to your first setup."
+				"{atm9e.quest.ae2.gate_mv.info}"
+				"{atm9e.quest.ae2.gate_mv.info_two}"
+				"{atm9e.quest.ae2.gate_mv.info_three}"
 			]
 			icon: "gtceu:good_electronic_circuit"
 			id: "2EC6F87EFFDCA3FF"
@@ -855,21 +865,21 @@
 			}]
 			shape: "gear"
 			size: 1.5d
-			subtitle: "The network opens up"
+			subtitle: "{atm9e.quest.ae2.gate_mv.sub}"
 			tasks: [{
 				id: "241EC9C7FEDFE763"
 				type: "checkmark"
 			}]
-			title: "Notable MV Unlocks"
+			title: "{atm9e.quest.ae2.gate_mv.title}"
 			x: 10.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["2EC6F87EFFDCA3FF"]
 			description: [
-				"&6HV&r circuits, emitters and sensors unlock the &bPattern Provider&r, and with it, autocrafting."
-				""
-				"HV also brings processors four at a time (Making an SoC, then Bulk Processors) and the Sky Steel route into MEGA Cells. Everything around this gear is now open, starting with the Pattern Provider."
+				"{atm9e.quest.ae2.gate_hv.info}"
+				"{atm9e.quest.ae2.gate_hv.info_two}"
+				"{atm9e.quest.ae2.gate_hv.info_three}"
 			]
 			hide_dependency_lines: true
 			icon: "gtceu:advanced_integrated_circuit"
@@ -881,21 +891,22 @@
 			}]
 			shape: "gear"
 			size: 1.5d
-			subtitle: "Things start running themselves"
+			subtitle: "{atm9e.quest.ae2.gate_hv.sub}"
 			tasks: [{
 				id: "2F71DDB346448787"
 				type: "checkmark"
 			}]
-			title: "Notable HV Unlocks"
+			title: "{atm9e.quest.ae2.gate_hv.title}"
 			x: 18.5d
 			y: 1.0d
 		}
 		{
 			dependencies: ["3BB51D5973BFA818"]
 			description: [
-				"&6EV&r is where the storage ladder climbs. The 4k, 16k and 64k components on the right all wait on a Vacuum Freezer for their wires."
-				""
-				"EV parts also open Advanced AE's Reaction Chamber and Quantum Crafter and GregTech's ME parts for multiblocks, all hanging off this gear. The Circuit Slicer hangs here too, but needs only HV parts, so you can build it sooner."
+				"{atm9e.quest.ae2.gate_ev.info}"
+				"{atm9e.quest.ae2.gate_ev.info_two}"
+				"{atm9e.quest.ae2.gate_ev.info_three}"
+				"{atm9e.quest.ae2.gate_ev.info_four}"
 			]
 			hide_dependency_lines: true
 			icon: "gtceu:micro_processor_computer"
@@ -907,21 +918,21 @@
 			}]
 			shape: "gear"
 			size: 1.5d
-			subtitle: "Bigger everything"
+			subtitle: "{atm9e.quest.ae2.gate_ev.sub}"
 			tasks: [{
 				id: "7BA092FCB9B38231"
 				type: "checkmark"
 			}]
-			title: "Notable EV Unlocks"
+			title: "{atm9e.quest.ae2.gate_ev.title}"
 			x: 24.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["559B69B967730811"]
 			description: [
-				"&6IV&r circuits, emitters and sensors unlock the &bWireless Receiver&r, so your terminal can finally leave the desk."
-				""
-				"The IV Circuit Assembler also makes processors eight at a time. The 256k component's recipe runs at IV too, but its wire has its own material gates. The Wireless Terminal and ME Stocking Busses hang off this gear."
+				"{atm9e.quest.ae2.gate_iv.info}"
+				"{atm9e.quest.ae2.gate_iv.info_two}"
+				"{atm9e.quest.ae2.gate_iv.info_three}"
 			]
 			icon: "gtceu:micro_processor_mainframe"
 			id: "6E988F7FAD1E25EC"
@@ -932,21 +943,21 @@
 			}]
 			shape: "gear"
 			size: 1.5d
-			subtitle: "Cut the cord"
+			subtitle: "{atm9e.quest.ae2.gate_iv.sub}"
 			tasks: [{
 				id: "0EE67C5BC8A536BE"
 				type: "checkmark"
 			}]
-			title: "Notable IV Unlocks"
+			title: "{atm9e.quest.ae2.gate_iv.title}"
 			x: 24.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["6E988F7FAD1E25EC"]
 			description: [
-				"Hand in the circuit shown to open the last gear on this page."
-				""
-				"&6LuV&r is where the LuV superconductor wire comes within reach, and with it the 256k storage component and the biggest cells. GregTech's ME Pattern Buffer opens here too."
+				"{atm9e.quest.ae2.gate_luv.info}"
+				"{atm9e.quest.ae2.gate_luv.info_two}"
+				"{atm9e.quest.ae2.gate_luv.info_three}"
 			]
 			icon: "gtceu:nano_processor_mainframe"
 			id: "74707175481B8EDA"
@@ -957,13 +968,13 @@
 			}]
 			shape: "gear"
 			size: 1.5d
-			subtitle: "The top shelf"
+			subtitle: "{atm9e.quest.ae2.gate_luv.sub}"
 			tasks: [{
 				id: "2F910038DD59B5B2"
 				item: "gtceu:nano_processor_computer"
 				type: "item"
 			}]
-			title: "Notable LuV Unlocks"
+			title: "{atm9e.quest.ae2.gate_luv.title}"
 			x: 24.0d
 			y: -5.0d
 		}
@@ -973,9 +984,10 @@
 				"44BE165B7D2FB441"
 			]
 			description: [
-				"Make &bFluix Glass Cable&r in your &bMV Assembler&r. It joins AE2 devices together; it isn't a pipe and won't move items on its own."
-				""
-				"This pack replaces the usual recipe with 16 fine Fluix wire and rubber. Draw the fine wire from your Fluix in a &bWiremill&r."
+				"{atm9e.quest.ae2.cable.info}"
+				"{atm9e.quest.ae2.cable.info_two}"
+				"{atm9e.quest.ae2.cable.info_three}"
+				"{atm9e.quest.ae2.cable.info_four}"
 			]
 			id: "448453884BAD7E76"
 			rewards: [{
@@ -985,22 +997,23 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "The roads meet"
+			subtitle: "{atm9e.quest.ae2.cable.sub}"
 			tasks: [{
 				id: "458AC2DC5CB7A499"
 				item: "ae2:fluix_glass_cable"
 				type: "item"
 			}]
-			title: "Fluix Cable"
+			title: "{atm9e.quest.ae2.cable.title}"
 			x: 7.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["448453884BAD7E76"]
 			description: [
-				"Craft an &bEnergy Acceptor&r and feed it FE from your base. It turns FE into AE2's own energy."
-				""
-				"It's a crafting-table recipe: MV circuits, Fluix Cable, a Network Casing and double Energetic Alloy plates. Press those plates from your cooled Energetic Alloy ingots."
+				"{atm9e.quest.ae2.power.info}"
+				"{atm9e.quest.ae2.power.info_two}"
+				"{atm9e.quest.ae2.power.info_three}"
+				"{atm9e.quest.ae2.power.info_four}"
 			]
 			id: "160D72CC12898CB9"
 			rewards: [{
@@ -1010,24 +1023,23 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Plug it in"
+			subtitle: "{atm9e.quest.ae2.power.sub}"
 			tasks: [{
 				id: "3DD84278B3C47420"
 				item: "ae2:energy_acceptor"
 				type: "item"
 			}]
-			title: "Power In"
+			title: "{atm9e.quest.ae2.power.title}"
 			x: 7.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["160D72CC12898CB9"]
 			description: [
-				"Craft an &bItem Cell Housing&r from &bQuartz Glass&r, redstone and iron. It's only the shell; the storage part goes inside next."
-				""
-				"Quartz Glass is pressed in an &bMV Forming Press&r from Tempered Glass, Certus Quartz Dust and cadmium dust. Make extra: your terminal's screen and the Molecular Assembler need it too."
-				""
-				"Tempered Glass is a Glass block blasted with a little Oxygen in your Electric Blast Furnace. Cadmium comes from your copper ores: put crushed Chalcopyrite or Tetrahedrite through a Thermal Centrifuge, then macerate the refined ore. Both veins have a quest in Getting Started."
+				"{atm9e.quest.ae2.housing.info}"
+				"{atm9e.quest.ae2.housing.info_two}"
+				"{atm9e.quest.ae2.housing.info_three}"
+				"{atm9e.quest.ae2.housing.info_four}"
 			]
 			id: "73AF5FBC0633C08C"
 			rewards: [{
@@ -1037,7 +1049,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Shell first, brains later"
+			subtitle: "{atm9e.quest.ae2.housing.sub}"
 			tasks: [
 				{
 					id: "373B4DBECE8918C4"
@@ -1055,7 +1067,7 @@
 					type: "item"
 				}
 			]
-			title: "Cell Housing"
+			title: "{atm9e.quest.ae2.housing.title}"
 			x: 9.0d
 			y: -2.5d
 		}
@@ -1065,9 +1077,10 @@
 				"20DB4CA089EDAD5F"
 			]
 			description: [
-				"Combine your housing with a &b1k ME Storage Component&r in a crafting grid. That's your first storage cell."
-				""
-				"The component comes from the &bLV Circuit Assembler&r quests just above. Its tricky ingredient is manganese phosphide wire, a wire you make yourself; the 1k component quest walks you through it."
+				"{atm9e.quest.ae2.first_cell.info}"
+				"{atm9e.quest.ae2.first_cell.info_two}"
+				"{atm9e.quest.ae2.first_cell.info_three}"
+				"{atm9e.quest.ae2.first_cell.info_four}"
 			]
 			id: "484645078E98C3DD"
 			rewards: [{
@@ -1077,24 +1090,30 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Small, but yours"
-			tasks: [{
-				id: "44A1D5CA247F3386"
-				item: "ae2:item_storage_cell_1k"
-				type: "item"
-			}]
-			title: "Your First Storage Cell"
+			subtitle: "{atm9e.quest.ae2.first_cell.sub}"
+			tasks: [
+				{
+					id: "44A1D5CA247F3386"
+					item: "ae2:item_storage_cell_1k"
+					type: "item"
+				}
+				{
+					id: "5D88F0488F374830"
+					item: "gtceu:mv_canner"
+					type: "item"
+				}
+			]
+			title: "{atm9e.quest.ae2.first_cell.title}"
 			x: 10.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["484645078E98C3DD"]
 			description: [
-				"Make a &bFormation Core&r and an &bAnnihilation Core&r in your MV Assembler. Then craft the &bME Terminal&r from both cores, an illuminated panel and a Logic Processor."
-				""
-				"Each core takes a Logic Processor, fine Fluix wire, solder, and an LV emitter for formation or an LV sensor for annihilation. The illuminated panel is built from your Quartz Glass."
-				""
-				"Place the Terminal on your cable with the screen facing you."
+				"{atm9e.quest.ae2.terminal.info}"
+				"{atm9e.quest.ae2.terminal.info_two}"
+				"{atm9e.quest.ae2.terminal.info_three}"
+				"{atm9e.quest.ae2.terminal.info_four}"
 			]
 			id: "6DD2E7026C5E70EF"
 			rewards: [{
@@ -1104,7 +1123,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Your window in"
+			subtitle: "{atm9e.quest.ae2.terminal.sub}"
 			tasks: [
 				{
 					id: "2491CD3862744FEB"
@@ -1122,7 +1141,7 @@
 					type: "item"
 				}
 			]
-			title: "ME Terminal"
+			title: "{atm9e.quest.ae2.terminal.title}"
 			x: 12.0d
 			y: -2.5d
 		}
@@ -1132,11 +1151,10 @@
 				"73FF87CD67E05EA1"
 			]
 			description: [
-				"Place an &bEnergy Acceptor&r and an &bME Drive&r, join them with &bFluix Cable&r, and put the &bME Terminal&r on the cable."
-				""
-				"Feed the Acceptor FE, slide your 1k cell into the Drive and open the Terminal."
-				""
-				"Put something in. Take it back out. That's a working network, and you don't need a Controller yet!"
+				"{atm9e.quest.ae2.first_setup.info}"
+				"{atm9e.quest.ae2.first_setup.info_two}"
+				"{atm9e.quest.ae2.first_setup.info_three}"
+				"{atm9e.quest.ae2.first_setup.info_four}"
 			]
 			icon: "ae2:drive"
 			id: "3B06C4138570B12A"
@@ -1147,7 +1165,7 @@
 			}]
 			shape: "diamond"
 			size: 1.5d
-			subtitle: "Lights on, items in"
+			subtitle: "{atm9e.quest.ae2.first_setup.sub}"
 			tasks: [
 				{
 					id: "5864CE75236BC6AD"
@@ -1175,16 +1193,16 @@
 					type: "item"
 				}
 			]
-			title: "Your First AE2 Setup"
+			title: "{atm9e.quest.ae2.first_setup.title}"
 			x: 14.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["2EC6F87EFFDCA3FF"]
 			description: [
-				"Craft an &bME Drive&r from aluminium plates, MV circuits, Fluix Cable and a Network Casing. This is where your digital storage lives."
-				""
-				"A Drive holds ten cells and stores nothing until you slide one in. Each item cell takes up to 63 different item types, then only more of what it already holds."
+				"{atm9e.quest.ae2.drive.info}"
+				"{atm9e.quest.ae2.drive.info_two}"
+				"{atm9e.quest.ae2.drive.info_three}"
 			]
 			icon: "ae2:drive"
 			id: "73FF87CD67E05EA1"
@@ -1195,22 +1213,22 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Digital storage"
+			subtitle: "{atm9e.quest.ae2.drive.sub}"
 			tasks: [{
 				id: "1E2625EFEE5988A5"
 				item: "ae2:drive"
 				type: "item"
 			}]
-			title: "ME Drive"
+			title: "{atm9e.quest.ae2.drive.title}"
 			x: 14.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["246882DD125868EC"]
 			description: [
-				"Build an &bLV Circuit Assembler&r. In this pack every ME storage component is made in a Circuit Assembler, starting with the 1k."
-				""
-				"Bigger components need higher-tier Circuit Assemblers and their own superconductor wires. The Medium Voltage chapter has a quest for this machine, \"Cheaper circuits\"."
+				"{atm9e.quest.ae2.lv_circuit_assembler.info}"
+				"{atm9e.quest.ae2.lv_circuit_assembler.info_two}"
+				"{atm9e.quest.ae2.lv_circuit_assembler.info_three}"
 			]
 			icon: "gtceu:lv_circuit_assembler"
 			id: "10BB301F2B07B4C7"
@@ -1221,12 +1239,12 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Cells start here"
+			subtitle: "{atm9e.quest.ae2.lv_circuit_assembler.sub}"
 			tasks: [{
 				id: "326CF7E8E4D336F0"
 				type: "checkmark"
 			}]
-			title: "LV Circuit Assembler"
+			title: "{atm9e.quest.ae2.lv_circuit_assembler.title}"
 			x: 9.0d
 			y: -4.0d
 		}
@@ -1236,13 +1254,10 @@
 				"10BB301F2B07B4C7"
 			]
 			description: [
-				"Make the &b1k ME Storage Component&r in your &bLV Circuit Assembler&r. These need the LV superconductor, &bManganese Phosphide&r, as one double wire."
-				""
-				"You make the wire yourself. Mix Manganese and Phosphorus dust in a &bMixer&r, then smelt it in your Electric Blast Furnace; Cupronickel coils are enough and it comes out cool, so no Vacuum Freezer. Wiremill the ingot into wires."
-				""
-				"Every storage component wants a double wire: craft two single wires together."
-				""
-				"For Phosphorus, macerate Apatite and electrolyse the dust in an &6MV&r Electrolyzer: nine dust give three. GregTech's Getting Started chapter has an Apatite Vein quest, and its Grossular Vein quest points to manganese."
+				"{atm9e.quest.ae2.comp_1k.info}"
+				"{atm9e.quest.ae2.comp_1k.info_two}"
+				"{atm9e.quest.ae2.comp_1k.info_three}"
+				"{atm9e.quest.ae2.comp_1k.info_four}"
 			]
 			hide_dependency_lines: true
 			id: "20DB4CA089EDAD5F"
@@ -1253,22 +1268,23 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Your first superconductor"
+			subtitle: "{atm9e.quest.ae2.comp_1k.sub}"
 			tasks: [{
 				id: "0DB0B8C6C06A2DD3"
 				item: "ae2:cell_component_1k"
 				type: "item"
 			}]
-			title: "1k ME Storage Component"
+			title: "{atm9e.quest.ae2.comp_1k.title}"
 			x: 10.5d
 			y: -4.0d
 		}
 		{
 			dependencies: ["3B06C4138570B12A"]
 			description: [
-				"Craft your ME Terminal with a crafting table and a Calculation Processor to get a &bCrafting Terminal&r."
-				""
-				"Its grid crafts straight from your stored items, so there's no fetching. You're still doing the crafting yourself; the network learns to do it at HV."
+				"{atm9e.quest.ae2.crafting_terminal.info}"
+				"{atm9e.quest.ae2.crafting_terminal.info_two}"
+				"{atm9e.quest.ae2.crafting_terminal.info_three}"
+				"{atm9e.quest.ae2.crafting_terminal.info_four}"
 			]
 			id: "5B11BAC555FE1B42"
 			rewards: [{
@@ -1278,24 +1294,23 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Crafting, minus the chests"
+			subtitle: "{atm9e.quest.ae2.crafting_terminal.sub}"
 			tasks: [{
 				id: "03EB490CD6C5DDED"
 				item: "ae2:crafting_terminal"
 				type: "item"
 			}]
-			title: "Crafting Terminal"
+			title: "{atm9e.quest.ae2.crafting_terminal.title}"
 			x: 15.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["5B11BAC555FE1B42"]
 			description: [
-				"Most AE2 devices use a &echannel&r: think of it as one lane on the cable."
-				""
-				"Without a Controller your whole network gets 8. A normal cable carries 8 as well, even later on."
-				""
-				"Wrap 8 Fluix Cable with wool in the MV Assembler for &bCovered Cable&r, then add redstone and glowstone for &bSmart Cable&r. It lights up to show the lanes in use. Add your Controller before device number nine."
+				"{atm9e.quest.ae2.channels.info}"
+				"{atm9e.quest.ae2.channels.info_two}"
+				"{atm9e.quest.ae2.channels.info_three}"
+				"{atm9e.quest.ae2.channels.info_four}"
 			]
 			id: "7B66C59B30774AB7"
 			rewards: [{
@@ -1305,7 +1320,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Every device needs a lane"
+			subtitle: "{atm9e.quest.ae2.channels.sub}"
 			tasks: [
 				{
 					id: "4C2CCBADAB71DEC8"
@@ -1318,18 +1333,17 @@
 					type: "item"
 				}
 			]
-			title: "Channels"
+			title: "{atm9e.quest.ae2.channels.title}"
 			x: 15.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["2EC6F87EFFDCA3FF"]
 			description: [
-				"The &bME Controller&r is the heart of it all: it lifts your network past the 8-channel limit. Make it in your &bMV Assembler&r."
-				""
-				"It takes a Network Casing, four Engineering Processors, MV circuits, solder and two Fluix hex wires."
-				""
-				"Each face of the Controller supplies 32 channels, but normal cable still carries only 8. Dense cable, next door, fixes that."
+				"{atm9e.quest.ae2.controller.info}"
+				"{atm9e.quest.ae2.controller.info_two}"
+				"{atm9e.quest.ae2.controller.info_three}"
+				"{atm9e.quest.ae2.controller.info_four}"
 			]
 			id: "5276B634E8088AA6"
 			rewards: [{
@@ -1339,13 +1353,13 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "The heart of it all"
+			subtitle: "{atm9e.quest.ae2.controller.sub}"
 			tasks: [{
 				id: "4903BC6C13576605"
 				item: "ae2:controller"
 				type: "item"
 			}]
-			title: "ME Controller"
+			title: "{atm9e.quest.ae2.controller.title}"
 			x: 12.0d
 			y: 1.0d
 		}
@@ -1355,9 +1369,10 @@
 				"5276B634E8088AA6"
 			]
 			description: [
-				"Craft four Covered Cables into &bDense Cable&r, and add redstone and glowstone for the smart version. Run it straight from a Controller face to carry 32 channels."
-				""
-				"Branch into normal cable for terminals and buses: they can't sit on dense cable. Don't run the trunk through a Drive, or that path drops back to 8."
+				"{atm9e.quest.ae2.dense_cable.info}"
+				"{atm9e.quest.ae2.dense_cable.info_two}"
+				"{atm9e.quest.ae2.dense_cable.info_three}"
+				"{atm9e.quest.ae2.dense_cable.info_four}"
 			]
 			id: "57130A360F6D9D54"
 			rewards: [{
@@ -1367,7 +1382,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Thirty-two lanes wide"
+			subtitle: "{atm9e.quest.ae2.dense_cable.sub}"
 			tasks: [
 				{
 					id: "347395FD097B8175"
@@ -1380,16 +1395,17 @@
 					type: "item"
 				}
 			]
-			title: "Dense Cable"
+			title: "{atm9e.quest.ae2.dense_cable.title}"
 			x: 13.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["57130A360F6D9D54"]
 			description: [
-				"An &bImport Bus&r against a machine's output pulls items or fluids into your network. An &bExport Bus&r against a machine's input sends out whatever you set in its filter."
-				""
-				"Both are crafting-table recipes with a little iron: an Annihilation Core and a sticky piston for import, a Formation Core and a plain piston for export. Make sure you have storage for what the Import Bus pulls in."
+				"{atm9e.quest.ae2.buses.info}"
+				"{atm9e.quest.ae2.buses.info_two}"
+				"{atm9e.quest.ae2.buses.info_three}"
+				"{atm9e.quest.ae2.buses.info_four}"
 			]
 			id: "6F7AA9F60E9AB39B"
 			rewards: [{
@@ -1399,7 +1415,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Pull in, push out"
+			subtitle: "{atm9e.quest.ae2.buses.sub}"
 			tasks: [
 				{
 					id: "304CE41D77707EA9"
@@ -1412,16 +1428,17 @@
 					type: "item"
 				}
 			]
-			title: "Import and Export"
+			title: "{atm9e.quest.ae2.buses.title}"
 			x: 13.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["2EC6F87EFFDCA3FF"]
 			description: [
-				"Craft an &bME Interface&r from a Network Casing, an aluminium plate, both AE2 cores and two Fluix quadruple wires."
-				""
-				"It accepts deliveries into your network and can keep chosen supplies ready for machines. It's also useful for subnets: small, separate networks that each do one job."
+				"{atm9e.quest.ae2.interface.info}"
+				"{atm9e.quest.ae2.interface.info_two}"
+				"{atm9e.quest.ae2.interface.info_three}"
+				"{atm9e.quest.ae2.interface.info_four}"
 			]
 			icon: "ae2:interface"
 			id: "7EDDDBFCBCEBB5FA"
@@ -1432,22 +1449,22 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "The network's front door"
+			subtitle: "{atm9e.quest.ae2.interface.sub}"
 			tasks: [{
 				id: "7F62FED89D8713AE"
 				item: "ae2:interface"
 				type: "item"
 			}]
-			title: "ME Interface"
+			title: "{atm9e.quest.ae2.interface.title}"
 			x: 9.0d
 			y: 1.0d
 		}
 		{
 			dependencies: ["2EC6F87EFFDCA3FF"]
 			description: [
-				"Craft a &bMolecular Assembler&r from a Network Casing, Quartz Glass, an aluminium plate and both AE2 cores. Then set it aside: it's your automated crafting at HV."
-				""
-				"Placed against a Pattern Provider, it runs crafting-table recipes from that Provider's patterns."
+				"{atm9e.quest.ae2.molecular_assembler.info}"
+				"{atm9e.quest.ae2.molecular_assembler.info_two}"
+				"{atm9e.quest.ae2.molecular_assembler.info_three}"
 			]
 			hide_dependency_lines: true
 			icon: "ae2:molecular_assembler"
@@ -1459,22 +1476,22 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Tiny robot crafter"
+			subtitle: "{atm9e.quest.ae2.molecular_assembler.sub}"
 			tasks: [{
 				id: "0A81AA4146E79D2F"
 				item: "ae2:molecular_assembler"
 				type: "item"
 			}]
-			title: "Molecular Assembler"
+			title: "{atm9e.quest.ae2.molecular_assembler.title}"
 			x: 20.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["7B66C59B30774AB7"]
 			description: [
-				"Network struggling when it gets busy? An &bEnergy Cell&r stores AE2 energy to cover sudden demand. It holds power, not items."
-				""
-				"It's certus, Fluix dust and Quartz Glass in a crafting table. Eight of them around a Calculation Processor make a &bDense Energy Cell&r, which wireless terminals want later."
+				"{atm9e.quest.ae2.energy_cells.info}"
+				"{atm9e.quest.ae2.energy_cells.info_two}"
+				"{atm9e.quest.ae2.energy_cells.info_three}"
 			]
 			id: "66DDBD663C909308"
 			optional: true
@@ -1485,29 +1502,23 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Batteries, not boxes"
-			tasks: [
-				{
-					id: "4CEA3B6561F13A05"
-					item: "ae2:energy_cell"
-					type: "item"
-				}
-				{
-					id: "5FE8C2E522FC2A97"
-					item: "ae2:dense_energy_cell"
-					type: "item"
-				}
-			]
-			title: "Energy Cells"
+			subtitle: "{atm9e.quest.ae2.energy_cells.sub}"
+			tasks: [{
+				id: "4CEA3B6561F13A05"
+				item: "ae2:energy_cell"
+				type: "item"
+			}]
+			title: "{atm9e.quest.ae2.energy_cells.title}"
 			x: 17.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["3B06C4138570B12A"]
 			description: [
-				"Already got a big chest or drawer setup? Put a &bStorage Bus&r against it and connect it with cable."
-				""
-				"Everything inside shows up in your Terminal, without moving a single item."
+				"{atm9e.quest.ae2.storage_bus.info}"
+				"{atm9e.quest.ae2.storage_bus.info_two}"
+				"{atm9e.quest.ae2.storage_bus.info_three}"
+				"{atm9e.quest.ae2.storage_bus.info_four}"
 			]
 			id: "486170A635C73AA6"
 			optional: true
@@ -1518,22 +1529,23 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Keep the chest"
+			subtitle: "{atm9e.quest.ae2.storage_bus.sub}"
 			tasks: [{
 				id: "4AAE31433FB7CA8F"
 				item: "ae2:storage_bus"
 				type: "item"
 			}]
-			title: "Storage Bus"
+			title: "{atm9e.quest.ae2.storage_bus.title}"
 			x: 15.5d
 			y: -4.0d
 		}
 		{
 			dependencies: ["484645078E98C3DD"]
 			description: [
-				"Got fluids to store? Item cells won't take them, so craft a &bFluid Cell Housing&r from Quartz Glass, redstone and copper and add a 1k component."
-				""
-				"The finished fluid cell goes in your Drive like any other cell and holds up to five kinds of fluid."
+				"{atm9e.quest.ae2.fluid_cells.info}"
+				"{atm9e.quest.ae2.fluid_cells.info_two}"
+				"{atm9e.quest.ae2.fluid_cells.info_three}"
+				"{atm9e.quest.ae2.fluid_cells.info_four}"
 			]
 			id: "49DE7797C123E857"
 			optional: true
@@ -1544,7 +1556,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Buckets not required"
+			subtitle: "{atm9e.quest.ae2.fluid_cells.sub}"
 			tasks: [
 				{
 					id: "71A4C6C446458A56"
@@ -1557,16 +1569,17 @@
 					type: "item"
 				}
 			]
-			title: "Fluid Cells"
+			title: "{atm9e.quest.ae2.fluid_cells.title}"
 			x: 12.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["3B06C4138570B12A"]
 			description: [
-				"Moving things around a lot? A &bCertus Quartz Wrench&r rotates or removes AE2 devices, and a &bNetwork Tool&r lets you look inside your network."
-				""
-				"A &bMemory Card&r copies a device's settings. Save them to one before you tear down any automation."
+				"{atm9e.quest.ae2.network_tools.info}"
+				"{atm9e.quest.ae2.network_tools.info_two}"
+				"{atm9e.quest.ae2.network_tools.info_three}"
+				"{atm9e.quest.ae2.network_tools.info_four}"
 			]
 			id: "1D3735E2BEE36269"
 			optional: true
@@ -1577,7 +1590,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Tools of the trade"
+			subtitle: "{atm9e.quest.ae2.network_tools.sub}"
 			tasks: [
 				{
 					id: "7427BBAD0B91E4CF"
@@ -1595,18 +1608,17 @@
 					type: "item"
 				}
 			]
-			title: "Network Tools"
+			title: "{atm9e.quest.ae2.network_tools.title}"
 			x: 16.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["5276B634E8088AA6"]
 			description: [
-				"Need channels somewhere far away? &eP2P&r means point-to-point: a linked pair of tunnels carries up to 32 channels between two places."
-				""
-				"Put the ME P2P input on a Controller face. Shift-right-click it with a Memory Card, then right-click the output tunnel to link them. Each end uses a channel, and never send ME P2P through another ME P2P."
-				""
-				"Got a few? Combine a Memory Card and a &bNetwork Tool&r into an &bAdvanced Memory Card&r. Its screen lists your tunnels and where they are, and binds them from there."
+				"{atm9e.quest.ae2.p2p.info}"
+				"{atm9e.quest.ae2.p2p.info_two}"
+				"{atm9e.quest.ae2.p2p.info_three}"
+				"{atm9e.quest.ae2.p2p.info_four}"
 			]
 			id: "76DC1202F5DFC14E"
 			optional: true
@@ -1617,31 +1629,23 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Point A, meet point B"
-			tasks: [
-				{
-					id: "085EEF28E9B957E4"
-					item: "ae2:me_p2p_tunnel"
-					type: "item"
-				}
-				{
-					id: "0B3706BFF0DE3D17"
-					item: "betterp2p:advanced_memory_card"
-					type: "item"
-				}
-			]
-			title: "P2P Tunnels"
+			subtitle: "{atm9e.quest.ae2.p2p.sub}"
+			tasks: [{
+				id: "085EEF28E9B957E4"
+				item: "ae2:me_p2p_tunnel"
+				type: "item"
+			}]
+			title: "{atm9e.quest.ae2.p2p.title}"
 			x: 12.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["3BB51D5973BFA818"]
 			description: [
-				"The &bME Pattern Provider&r lets you automate anything. Craft it from an aluminium plate, a Network Casing, HV circuits, an HV emitter and an HV sensor."
-				""
-				"Those HV parts are the real gate. The High Voltage chapter, starting at \"Buckle Up for HV\", teaches HV circuits."
-				""
-				"Your patterns go inside it, and it sits right against the machine or Molecular Assembler that does the work."
+				"{atm9e.quest.ae2.pattern_provider.info}"
+				"{atm9e.quest.ae2.pattern_provider.info_two}"
+				"{atm9e.quest.ae2.pattern_provider.info_three}"
+				"{atm9e.quest.ae2.pattern_provider.info_four}"
 			]
 			icon: "ae2:pattern_provider"
 			id: "1802295DE50452CB"
@@ -1652,13 +1656,13 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Automate anything"
+			subtitle: "{atm9e.quest.ae2.pattern_provider.sub}"
 			tasks: [{
 				id: "1329BA8E0532A31C"
 				item: "ae2:pattern_provider"
 				type: "item"
 			}]
-			title: "ME Pattern Provider"
+			title: "{atm9e.quest.ae2.pattern_provider.title}"
 			x: 17.0d
 			y: 2.5d
 		}
@@ -1668,11 +1672,10 @@
 				"6F7AA9F60E9AB39B"
 			]
 			description: [
-				"A &epattern&r is a recipe written down for AE2. Make some &bBlank Patterns&r and a &bPattern Encoding Terminal&r."
-				""
-				"Blank Patterns use this pack's own recipe with Quartz Glass and MV circuits, and come four at a time. The terminal is your Crafting Terminal plus an Engineering Processor."
-				""
-				"Encode a simple crafting-table recipe in crafting mode. This screen teaches the recipe; the crafting happens next."
+				"{atm9e.quest.ae2.first_pattern.info}"
+				"{atm9e.quest.ae2.first_pattern.info_two}"
+				"{atm9e.quest.ae2.first_pattern.info_three}"
+				"{atm9e.quest.ae2.first_pattern.info_four}"
 			]
 			id: "6A9BA05BE2A411F3"
 			rewards: [{
@@ -1682,7 +1685,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Write the recipe down"
+			subtitle: "{atm9e.quest.ae2.first_pattern.sub}"
 			tasks: [
 				{
 					id: "58D7D632086244C0"
@@ -1694,17 +1697,23 @@
 					item: "ae2:pattern_encoding_terminal"
 					type: "item"
 				}
+				{
+					id: "2728641C8671A5C8"
+					item: "gtceu:hv_assembler"
+					type: "item"
+				}
 			]
-			title: "Your First Pattern"
+			title: "{atm9e.quest.ae2.first_pattern.title}"
 			x: 15.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["6A9BA05BE2A411F3"]
 			description: [
-				"A &eCrafting CPU&r runs your autocrafting jobs. Make a &bCrafting Unit&r, then combine one with a 1k storage component into &b1k Crafting Storage&r."
-				""
-				"Connect that one block to your network and it's already a complete CPU, good for one job at a time."
+				"{atm9e.quest.ae2.crafting_cpu.info}"
+				"{atm9e.quest.ae2.crafting_cpu.info_two}"
+				"{atm9e.quest.ae2.crafting_cpu.info_three}"
+				"{atm9e.quest.ae2.crafting_cpu.info_four}"
 			]
 			id: "2858DE300DAFF223"
 			rewards: [{
@@ -1714,7 +1723,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "Somebody has to think"
+			subtitle: "{atm9e.quest.ae2.crafting_cpu.sub}"
 			tasks: [
 				{
 					id: "6F9C6898CBC8B9BD"
@@ -1727,7 +1736,7 @@
 					type: "item"
 				}
 			]
-			title: "Crafting CPU"
+			title: "{atm9e.quest.ae2.crafting_cpu.title}"
 			x: 17.0d
 			y: 4.0d
 		}
@@ -1737,11 +1746,9 @@
 				"185A7B070FDD1A22"
 			]
 			description: [
-				"Put a &bMolecular Assembler&r right against your &bPattern Provider&r, and your pattern inside the Provider."
-				""
-				"Keep the ingredients in storage, middle-click the item in your Crafting Terminal and ask for some."
-				""
-				"Your Crafting CPU runs the job from there. Welcome to autocrafting!"
+				"{atm9e.quest.ae2.first_autocraft.info}"
+				"{atm9e.quest.ae2.first_autocraft.info_two}"
+				"{atm9e.quest.ae2.first_autocraft.info_three}"
 			]
 			icon: "ae2:crafting_pattern"
 			id: "18702D1585C34E50"
@@ -1752,23 +1759,22 @@
 			}]
 			shape: "diamond"
 			size: 1.5d
-			subtitle: "Ask, and it shall craft"
+			subtitle: "{atm9e.quest.ae2.first_autocraft.sub}"
 			tasks: [{
 				id: "22D1D4A51F8E7B3A"
 				type: "checkmark"
 			}]
-			title: "Your First Autocraft"
+			title: "{atm9e.quest.ae2.first_autocraft.title}"
 			x: 19.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["18702D1585C34E50"]
 			description: [
-				"GregTech accepts any circuit of a tier, but a pattern remembers the exact one you used. An &bMV Unifier&r fixes that."
-				""
-				"It's a crafting-table recipe from ordinary MV parts. Set it to circuit 2, feed it a spare MV circuit, and use the &bMV Universal Circuit&r in your machine patterns."
-				""
-				"Only unify spares: there's no way back, and quests asking for a specific circuit won't take them."
+				"{atm9e.quest.ae2.universal_circuits.info}"
+				"{atm9e.quest.ae2.universal_circuits.info_two}"
+				"{atm9e.quest.ae2.universal_circuits.info_three}"
+				"{atm9e.quest.ae2.universal_circuits.info_four}"
 			]
 			id: "182C6CD139B832CA"
 			rewards: [{
@@ -1778,7 +1784,7 @@
 			}]
 			shape: "rsquare"
 			size: 1.0d
-			subtitle: "One circuit per tier"
+			subtitle: "{atm9e.quest.ae2.universal_circuits.sub}"
 			tasks: [
 				{
 					id: "0DA887B98F2310FE"
@@ -1791,16 +1797,16 @@
 					type: "item"
 				}
 			]
-			title: "Universal Circuits"
+			title: "{atm9e.quest.ae2.universal_circuits.title}"
 			x: 21.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["182C6CD139B832CA"]
 			description: [
-				"Now point a pattern at a GregTech machine. Encode it in processing mode with the exact inputs and outputs, and put it in a Provider touching the machine's input."
-				""
-				"Bring the results home with an Import Bus, or let them come back into the Provider; the craft waits until they arrive. Turn on blocking mode so the Provider waits while ingredients are still sitting in the machine."
+				"{atm9e.quest.ae2.machine_autocraft.info}"
+				"{atm9e.quest.ae2.machine_autocraft.info_two}"
+				"{atm9e.quest.ae2.machine_autocraft.info_three}"
 			]
 			icon: "ae2:processing_pattern"
 			id: "180F1393392D5319"
@@ -1811,21 +1817,22 @@
 			}]
 			shape: "diamond"
 			size: 1.0d
-			subtitle: "Machines join the party"
+			subtitle: "{atm9e.quest.ae2.machine_autocraft.sub}"
 			tasks: [{
 				id: "1B94B33DD609490F"
 				type: "checkmark"
 			}]
-			title: "Autocraft with a Machine"
+			title: "{atm9e.quest.ae2.machine_autocraft.title}"
 			x: 22.5d
 			y: 5.5d
 		}
 		{
 			dependencies: ["180F1393392D5319"]
 			description: [
-				"Too many Providers to walk between? A &bPattern Access Terminal&r shows every connected Provider's patterns on one screen."
-				""
-				"It's an illuminated panel, an Engineering Processor and a Pattern Provider. Name your Providers after their machines so you can find the right one fast."
+				"{atm9e.quest.ae2.pattern_access.info}"
+				"{atm9e.quest.ae2.pattern_access.info_two}"
+				"{atm9e.quest.ae2.pattern_access.info_three}"
+				"{atm9e.quest.ae2.pattern_access.info_four}"
 			]
 			id: "2E91FE3E9FEE4C6A"
 			optional: true
@@ -1836,25 +1843,28 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "All patterns, one screen"
+			subtitle: "{atm9e.quest.ae2.pattern_access.sub}"
 			tasks: [{
 				id: "538B5AFB13C1F36E"
 				item: "ae2:pattern_access_terminal"
 				type: "item"
 			}]
-			title: "Pattern Access Terminal"
+			title: "{atm9e.quest.ae2.pattern_access.title}"
 			x: 24.0d
 			y: 5.5d
 		}
 		{
-			dependencies: ["18702D1585C34E50"]
-			description: [
-				"Want stock that tops itself up? The &bME Requester&r asks your network to craft items or fluids until you reach a target amount."
-				""
-				"Its recipe uses an Interface and two Crafting Accelerators. Set Amount to Stock and Batch Size, and copy the settings with a Memory Card before you break it, because breaking it loses them."
-				""
-				"The &bRequester Terminal&r manages all your Requesters from one screen."
+			dependencies: [
+				"18702D1585C34E50"
+				"559B69B967730811"
 			]
+			description: [
+				"{atm9e.quest.ae2.requester.info}"
+				"{atm9e.quest.ae2.requester.info_two}"
+				"{atm9e.quest.ae2.requester.info_three}"
+				"{atm9e.quest.ae2.requester.info_four}"
+			]
+			hide_dependency_lines: true
 			id: "06F21B54BDA5EFDE"
 			optional: true
 			rewards: [{
@@ -1864,7 +1874,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Never run out"
+			subtitle: "{atm9e.quest.ae2.requester.sub}"
 			tasks: [
 				{
 					id: "6E406F31BAA49740"
@@ -1877,18 +1887,16 @@
 					type: "item"
 				}
 			]
-			title: "ME Requester"
-			x: 17.5d
-			y: 5.5d
+			title: "{atm9e.quest.ae2.requester.title}"
+			x: 24.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3BB51D5973BFA818"]
 			description: [
-				"Tired of swapping presses? Combine all four meteorite presses with &bSky Steel&r and a slime ball into one &bUniversal Press&r."
-				""
-				"Sky Steel comes from the HV blast furnace, so this is a convenience for later, not a way around finding a meteorite."
-				""
-				"&aTip:&r want processors four at a time? That's the SoC route: see Making an SoC and Bulk Processors, beside the HV gear."
+				"{atm9e.quest.ae2.universal_press.info}"
+				"{atm9e.quest.ae2.universal_press.info_two}"
+				"{atm9e.quest.ae2.universal_press.info_three}"
 			]
 			id: "4BDBAE00A80BBF70"
 			optional: true
@@ -1899,13 +1907,13 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "One press to rule them"
+			subtitle: "{atm9e.quest.ae2.universal_press.sub}"
 			tasks: [{
 				id: "24E753C57AD32A89"
 				item: "kubejs:universal_press"
 				type: "item"
 			}]
-			title: "Universal Press"
+			title: "{atm9e.quest.ae2.universal_press.title}"
 			x: 20.0d
 			y: -0.5d
 		}
@@ -1915,11 +1923,9 @@
 				"559B69B967730811"
 			]
 			description: [
-				"Make the &b4k ME Storage Component&r in an &bMV Circuit Assembler&r from three 1k components and a double &bMagnesium Diboride&r wire."
-				""
-				"The 4k, 16k and 64k storage components all require a Vacuum Freezer for the superconductor wires for MV, HV and EV respectively. For this one, mix Magnesium and Boron dust in a Mixer, blast it with Kanthal coils on HV power, cool the hot ingot in the Vacuum Freezer and wiremill it."
-				""
-				"For Boron, electrolyse Borax dust, a by-product of processing Salt and Rock Salt ore; Lepidolite ore gives Boron as a by-product too. The Salts Vein quest in Getting Started lists all three."
+				"{atm9e.quest.ae2.comp_4k.info}"
+				"{atm9e.quest.ae2.comp_4k.info_two}"
+				"{atm9e.quest.ae2.comp_4k.info_three}"
 			]
 			hide_dependency_lines: true
 			id: "38F000CB2A21890F"
@@ -1930,13 +1936,13 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Up the ladder"
+			subtitle: "{atm9e.quest.ae2.comp_4k.sub}"
 			tasks: [{
 				id: "10C9ED42D523EC64"
 				item: "ae2:cell_component_4k"
 				type: "item"
 			}]
-			title: "4k ME Storage Component"
+			title: "{atm9e.quest.ae2.comp_4k.title}"
 			x: 26.0d
 			y: 3.0d
 		}
@@ -1946,11 +1952,9 @@
 				"559B69B967730811"
 			]
 			description: [
-				"Make the &b16k ME Storage Component&r in an &bHV Circuit Assembler&r from three 4k components, a Calculation Processor, Quartz Glass and a double &bMercury Barium Calcium Cuprate&r wire."
-				""
-				"The wire's dust comes from a Mixer with five ingredients. Blast it with Nichrome coils on HV power, cool the hot ingot in your Vacuum Freezer and wiremill it."
-				""
-				"The Extreme Voltage chapter has quests for this dust, ingot and wire, and says where the barium, mercury and calcium come from."
+				"{atm9e.quest.ae2.comp_16k.info}"
+				"{atm9e.quest.ae2.comp_16k.info_two}"
+				"{atm9e.quest.ae2.comp_16k.info_three}"
 			]
 			id: "36AFC6AF7EA05489"
 			rewards: [{
@@ -1960,13 +1964,13 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Five ingredients, one wire"
+			subtitle: "{atm9e.quest.ae2.comp_16k.sub}"
 			tasks: [{
 				id: "685EAB877F8A75D4"
 				item: "ae2:cell_component_16k"
 				type: "item"
 			}]
-			title: "16k ME Storage Component"
+			title: "{atm9e.quest.ae2.comp_16k.title}"
 			x: 26.0d
 			y: 1.0d
 		}
@@ -1976,11 +1980,9 @@
 				"559B69B967730811"
 			]
 			description: [
-				"Make the &b64k ME Storage Component&r in an &bEV Circuit Assembler&r from three 16k components and a double &bUranium Triplatinum&r wire."
-				""
-				"Mix Uranium dust and Platinum dust in a Mixer on EV power, blast it with RTM Alloy coils, cool the hot ingot in your Vacuum Freezer and wiremill it."
-				""
-				"Platinum is a GregTech ore in the Mining Dimension's End layer; the Sheldonite Vein quest in Getting Started shows it. Uranium is ordinary uranium ore, found in the Overworld and the Mining Dimension. Process both like any other ore."
+				"{atm9e.quest.ae2.comp_64k.info}"
+				"{atm9e.quest.ae2.comp_64k.info_two}"
+				"{atm9e.quest.ae2.comp_64k.info_three}"
 			]
 			id: "5AFDDEAC15B75BE5"
 			rewards: [{
@@ -1990,13 +1992,13 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Still climbing"
+			subtitle: "{atm9e.quest.ae2.comp_64k.sub}"
 			tasks: [{
 				id: "1B1FE874D3382881"
 				item: "ae2:cell_component_64k"
 				type: "item"
 			}]
-			title: "64k ME Storage Component"
+			title: "{atm9e.quest.ae2.comp_64k.title}"
 			x: 26.0d
 			y: -1.0d
 		}
@@ -2006,11 +2008,9 @@
 				"5AFDDEAC15B75BE5"
 			]
 			description: [
-				"The 256k storage components require the LuV superconductor, double &bIndium Tin Barium Titanium Cuprate&r wire. Make the component in an &bIV Circuit Assembler&r from three 64k components, two Vibrant Alloy plates, a Calculation Processor and Quartz Glass."
-				""
-				"The wire's dust is a six-ingredient Mixer recipe on LuV power. Blast it with Naquadah coils, then cool the hot ingot in the Vacuum Freezer, which needs liquid Helium for this one, and wiremill it."
-				""
-				"The Zero Point Module chapter has quests for this dust, ingot and wire."
+				"{atm9e.quest.ae2.comp_256k.info}"
+				"{atm9e.quest.ae2.comp_256k.info_two}"
+				"{atm9e.quest.ae2.comp_256k.info_three}"
 			]
 			id: "29D1EECACEBD0C90"
 			rewards: [{
@@ -2020,22 +2020,23 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "The big one"
+			subtitle: "{atm9e.quest.ae2.comp_256k.sub}"
 			tasks: [{
 				id: "435F31D158380A1D"
 				item: "ae2:cell_component_256k"
 				type: "item"
 			}]
-			title: "256k ME Storage Component"
+			title: "{atm9e.quest.ae2.comp_256k.title}"
 			x: 26.0d
 			y: -3.0d
 		}
 		{
 			dependencies: ["36AFC6AF7EA05489"]
 			description: [
-				"Got 4k or 16k components? Put them in item or fluid housings for bigger cells."
-				""
-				"More bytes means more of the same things, not more kinds: an item cell still stops at 63 different item types."
+				"{atm9e.quest.ae2.cells_mid.info}"
+				"{atm9e.quest.ae2.cells_mid.info_two}"
+				"{atm9e.quest.ae2.cells_mid.info_three}"
+				"{atm9e.quest.ae2.cells_mid.info_four}"
 			]
 			id: "7BF72D4D0ADB1936"
 			optional: true
@@ -2046,7 +2047,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Room to grow"
+			subtitle: "{atm9e.quest.ae2.cells_mid.sub}"
 			tasks: [
 				{
 					id: "69B3A145FCEDF9B6"
@@ -2069,16 +2070,16 @@
 					type: "item"
 				}
 			]
-			title: "Bigger Cells"
+			title: "{atm9e.quest.ae2.cells_mid.title}"
 			x: 27.5d
 			y: 1.0d
 		}
 		{
 			dependencies: ["29D1EECACEBD0C90"]
 			description: [
-				"Your 64k and 256k components make the biggest cells on this page. Put each one in a housing of the matching kind."
-				""
-				"Keep item and fluid housings apart: an item cell won't hold fluids, and a fluid cell won't hold items."
+				"{atm9e.quest.ae2.cells_large.info}"
+				"{atm9e.quest.ae2.cells_large.info_two}"
+				"{atm9e.quest.ae2.cells_large.info_three}"
 			]
 			id: "5E45BD5639FBC17E"
 			optional: true
@@ -2089,7 +2090,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Bottomless boxes"
+			subtitle: "{atm9e.quest.ae2.cells_large.sub}"
 			tasks: [
 				{
 					id: "3530FC8EB3AC7350"
@@ -2112,16 +2113,17 @@
 					type: "item"
 				}
 			]
-			title: "The Biggest Cells"
+			title: "{atm9e.quest.ae2.cells_large.title}"
 			x: 27.5d
 			y: -3.0d
 		}
 		{
 			dependencies: ["36AFC6AF7EA05489"]
 			description: [
-				"Big jobs stalling? Grow your &bCrafting CPU&r: a solid rectangle of crafting blocks with at least one Crafting Storage inside."
-				""
-				"4k and 16k Crafting Storage give it room for bigger jobs, Crafting Accelerators help it send out ingredients in parallel, and a Crafting Monitor shows what it's working on. The Monitor needs a Storage Monitor to craft."
+				"{atm9e.quest.ae2.cpu_growth.info}"
+				"{atm9e.quest.ae2.cpu_growth.info_two}"
+				"{atm9e.quest.ae2.cpu_growth.info_three}"
+				"{atm9e.quest.ae2.cpu_growth.info_four}"
 			]
 			id: "504EB15B4234FBC1"
 			optional: true
@@ -2132,7 +2134,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Think bigger"
+			subtitle: "{atm9e.quest.ae2.cpu_growth.sub}"
 			tasks: [
 				{
 					id: "3CC350C405760FA5"
@@ -2155,18 +2157,17 @@
 					type: "item"
 				}
 			]
-			title: "Bigger Crafting CPUs"
+			title: "{atm9e.quest.ae2.cpu_growth.title}"
 			x: 27.5d
 			y: 2.5d
 		}
 		{
-			dependencies: ["5AFDDEAC15B75BE5"]
+			dependencies: ["74707175481B8EDA"]
 			description: [
-				"Base in another dimension? A &bQuantum Network Bridge&r carries 32 channels across any distance."
-				""
-				"Each end is eight Quantum Rings around a Quantum Link Chamber, with one of a matched pair of entangled Singularities inside. Make a Singularity in a &bMatter Condenser&r with a 64k component in its top slot, set to Singularity mode and fed 256,000 items. Then blow it up with Ender dust to get the pair."
-				""
-				"Keep both ends chunkloaded and powered."
+				"{atm9e.quest.ae2.quantum_bridge.info}"
+				"{atm9e.quest.ae2.quantum_bridge.info_two}"
+				"{atm9e.quest.ae2.quantum_bridge.info_three}"
+				"{atm9e.quest.ae2.quantum_bridge.info_four}"
 			]
 			id: "03D0686E13A21440"
 			optional: true
@@ -2177,7 +2178,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Spooky action, any distance"
+			subtitle: "{atm9e.quest.ae2.quantum_bridge.sub}"
 			tasks: [
 				{
 					id: "19388D40CDDD85D6"
@@ -2194,77 +2195,20 @@
 					item: "ae2:quantum_link"
 					type: "item"
 				}
-				{
-					id: "31F35F3E264848B9"
-					item: "ae2:condenser"
-					type: "item"
-				}
 			]
-			title: "Quantum Bridge"
-			x: 27.5d
-			y: -1.0d
+			title: "{atm9e.quest.ae2.quantum_bridge.title}"
+			x: 26.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["559B69B967730811"]
 			description: [
-				"ExtendedAE's &bCircuit Slicer&r can make circuit prints faster than an Inscriber. Feed it water and the matching material block; it doesn't need presses."
-				""
-				"Its recipe uses an HV emitter, HV sensor, HV circuits, a Network Casing, and Vibrant Alloy and Signalum plates, so you can build it before EV."
+				"{atm9e.quest.ae2.quantum_crafter.info}"
+				"{atm9e.quest.ae2.quantum_crafter.info_two}"
+				"{atm9e.quest.ae2.quantum_crafter.info_three}"
+				"{atm9e.quest.ae2.quantum_crafter.info_four}"
 			]
-			id: "438C87C17AE55707"
-			optional: true
-			rewards: [{
-				id: "17F0525D275B44D1"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "pentagon"
-			size: 1.0d
-			subtitle: "Prints by the block"
-			tasks: [{
-				id: "3CEE6DDCF62CDE3A"
-				item: "expatternprovider:circuit_cutter"
-				type: "item"
-			}]
-			title: "Circuit Slicer"
-			x: 22.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["559B69B967730811"]
-			description: [
-				"Advanced AE's &bReaction Chamber&r is useful for many crafts from AE2 and Advanced AE, including AE2 processors: four matching prints, four Printed Silicon, four redstone and 100 mB water make four at once."
-				""
-				"Its recipe needs EV circuits, an EV emitter and sensor, a Network Casing, and Vibrant Alloy and Lumium plates."
-				""
-				"&aTip:&r it grows certus in bulk too. 32 certus dust, one crystal and water make 32 crystals."
-			]
-			id: "792970D8A1BF8DDC"
-			optional: true
-			rewards: [{
-				id: "028432ACE1192171"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "pentagon"
-			size: 1.0d
-			subtitle: "Bulk chemistry"
-			tasks: [{
-				id: "319A2B2EF06C9DB8"
-				item: "advanced_ae:reaction_chamber"
-				type: "item"
-			}]
-			title: "Reaction Chamber"
-			x: 22.5d
-			y: 2.5d
-		}
-		{
-			dependencies: ["559B69B967730811"]
-			description: [
-				"Advanced AE's &bQuantum Crafter&r can be configured to keep a stock of things. Set its patterns to repeat, with a minimum ingredient stock and an output limit."
-				""
-				"It needs EV circuits and a &bQuantum Unit&r, which takes a Singularity, a Quantum Processor and a Crafting Unit."
-			]
+			hide_dependency_lines: true
 			id: "1F9B3EDD90F298AD"
 			optional: true
 			rewards: [{
@@ -2274,22 +2218,23 @@
 			}]
 			shape: "pentagon"
 			size: 1.0d
-			subtitle: "Stock that keeps itself"
+			subtitle: "{atm9e.quest.ae2.quantum_crafter.sub}"
 			tasks: [{
 				id: "376880E88CC1F95C"
 				item: "advanced_ae:quantum_crafter"
 				type: "item"
 			}]
-			title: "Quantum Crafter"
-			x: 24.0d
-			y: 3.0d
+			title: "{atm9e.quest.ae2.quantum_crafter.title}"
+			x: 28.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["559B69B967730811"]
 			description: [
-				"These GregTech multiblock parts can be configured to import and export items and fluids for your multiblocks automatically."
-				""
-				"The &bME Input Bus&r and Input Hatch fetch supplies from the network; the &bME Output Bus&r and Output Hatch send results straight back. No more chests between your machines and your storage."
+				"{atm9e.quest.ae2.me_parts.info}"
+				"{atm9e.quest.ae2.me_parts.info_two}"
+				"{atm9e.quest.ae2.me_parts.info_three}"
+				"{atm9e.quest.ae2.me_parts.info_four}"
 			]
 			icon: "gtceu:me_input_bus"
 			id: "72719420B1509461"
@@ -2301,7 +2246,7 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Multiblocks, plugged in"
+			subtitle: "{atm9e.quest.ae2.me_parts.sub}"
 			tasks: [
 				{
 					id: "7C6053CB5EA99AD1"
@@ -2324,16 +2269,17 @@
 					type: "item"
 				}
 			]
-			title: "ME Parts for Multiblocks"
-			x: 22.5d
-			y: -0.5d
+			title: "{atm9e.quest.ae2.me_parts.title}"
+			x: 22.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6E988F7FAD1E25EC"]
 			description: [
-				"The &bME Stocking Input Bus&r (items) and &bME Stocking Input Hatch&r (fluids) can pull available items straight from your AE2 network into a GregTech multiblock. They're very useful with a tag storage bus."
-				""
-				"Auto-pull stocks the first 16 entries it sees and refreshes every five seconds, so point it at a tidy network."
+				"{atm9e.quest.ae2.stocking_busses.info}"
+				"{atm9e.quest.ae2.stocking_busses.info_two}"
+				"{atm9e.quest.ae2.stocking_busses.info_three}"
+				"{atm9e.quest.ae2.stocking_busses.info_four}"
 			]
 			id: "78442151E9986845"
 			optional: true
@@ -2344,7 +2290,7 @@
 			}]
 			shape: "square"
 			size: 1.0d
-			subtitle: "Help yourself"
+			subtitle: "{atm9e.quest.ae2.stocking_busses.sub}"
 			tasks: [
 				{
 					id: "5D73832203B53122"
@@ -2357,16 +2303,17 @@
 					type: "item"
 				}
 			]
-			title: "ME Stocking Busses"
-			x: 22.5d
-			y: -3.5d
+			title: "{atm9e.quest.ae2.stocking_busses.title}"
+			x: 22.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["6E988F7FAD1E25EC"]
+			dependencies: ["44D2273DB33097CA"]
 			description: [
-				"The &bWireless Receiver&r needs IV circuits, an IV emitter and an IV sensor. Build it into a &bWireless Access Point&r and a wireless terminal, which also takes a Dense Energy Cell."
-				""
-				"Link the terminal in the Access Point, charge it in a Charger, and stay within the Access Point's range."
+				"{atm9e.quest.ae2.wireless.info}"
+				"{atm9e.quest.ae2.wireless.info_two}"
+				"{atm9e.quest.ae2.wireless.info_three}"
+				"{atm9e.quest.ae2.wireless.info_four}"
 			]
 			id: "5843DF0694C84602"
 			optional: true
@@ -2377,7 +2324,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Take it with you"
+			subtitle: "{atm9e.quest.ae2.wireless.sub}"
 			tasks: [
 				{
 					id: "4B98E41F41D50777"
@@ -2400,9 +2347,9 @@
 					type: "item"
 				}
 			]
-			title: "Wireless Terminal"
-			x: 22.0d
-			y: -2.0d
+			title: "{atm9e.quest.ae2.wireless.title}"
+			x: 22.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -2410,9 +2357,10 @@
 				"6F17FA543C36A520"
 			]
 			description: [
-				"Automating big GregTech multiblocks? The &bME Pattern Buffer&r holds patterns for a multiblock directly, and the &bPattern Buffer Proxy&r links more machines to one Buffer."
-				""
-				"Both open at &6LuV&r."
+				"{atm9e.quest.ae2.pattern_buffers.info}"
+				"{atm9e.quest.ae2.pattern_buffers.info_two}"
+				"{atm9e.quest.ae2.pattern_buffers.info_three}"
+				"{atm9e.quest.ae2.pattern_buffers.info_four}"
 			]
 			id: "45854C803654D9B2"
 			optional: true
@@ -2423,7 +2371,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Patterns, Greg style"
+			subtitle: "{atm9e.quest.ae2.pattern_buffers.sub}"
 			tasks: [
 				{
 					id: "685289C34500E9DB"
@@ -2436,18 +2384,17 @@
 					type: "item"
 				}
 			]
-			title: "Pattern Buffers"
+			title: "{atm9e.quest.ae2.pattern_buffers.title}"
 			x: 22.0d
 			y: -5.0d
 		}
 		{
 			dependencies: ["3BB51D5973BFA818"]
 			description: [
-				"Batch processors start with an &bSoC&r (System on Chip). It's all &6HV&r work, but three of the four steps need a &bCleanroom&r."
-				""
-				"Your Electric Blast Furnace, on Kanthal coils, makes a &bPhosphorus-doped Monocrystalline Silicon Boule&r. In the Cleanroom, a Cutter slices it into 32 wafers, a Laser Engraver with a Glass Lens (Yellow) turns each into one SoC Wafer, and the Cutter splits that into six SoC."
-				""
-				"&aTip:&r the High Voltage chapter has a Cleanroom quest; the Insane Voltage chapter walks the rest, ending at its System on Chip quest."
+				"{atm9e.quest.ae2.soc.info}"
+				"{atm9e.quest.ae2.soc.info_two}"
+				"{atm9e.quest.ae2.soc.info_three}"
+				"{atm9e.quest.ae2.soc.info_four}"
 			]
 			id: "4299E8A0FABB7543"
 			optional: true
@@ -2458,24 +2405,23 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Six chips per wafer"
+			subtitle: "{atm9e.quest.ae2.soc.sub}"
 			tasks: [{
 				id: "393B60E794B41389"
 				item: "gtceu:soc"
 				type: "item"
 			}]
-			title: "Making an SoC"
+			title: "{atm9e.quest.ae2.soc.title}"
 			x: 18.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["4299E8A0FABB7543"]
 			description: [
-				"Now the payoff. In an &bHV Circuit Assembler&r, one SoC, one print and 72 mB of &bSoldering Alloy&r make four processors of that print's kind. No redstone, no Printed Silicon, and no Cleanroom this time."
-				""
-				"So one SoC Wafer, cut into six SoC, ends up as 24 processors."
-				""
-				"&aTip:&r at &6IV&r, an SoC, a print, two Tungsten Carbide screws and 144 mB of Polyimide (Kapron) make eight processors per craft."
+				"{atm9e.quest.ae2.soc_processors.info}"
+				"{atm9e.quest.ae2.soc_processors.info_two}"
+				"{atm9e.quest.ae2.soc_processors.info_three}"
+				"{atm9e.quest.ae2.soc_processors.info_four}"
 			]
 			id: "303E9C4F06359CF6"
 			optional: true
@@ -2486,16 +2432,530 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Four brains per chip"
+			subtitle: "{atm9e.quest.ae2.soc_processors.sub}"
 			tasks: [{
 				id: "137A84B57163B6BA"
 				item: "gtceu:hv_circuit_assembler"
 				type: "item"
 			}]
-			title: "Bulk Processors"
+			title: "{atm9e.quest.ae2.soc_processors.title}"
 			x: 18.5d
 			y: -3.0d
 		}
+		{
+			dependencies: ["559B69B967730811"]
+			description: [
+				"{atm9e.quest.ae2.singularity.info}"
+				"{atm9e.quest.ae2.singularity.info_two}"
+				"{atm9e.quest.ae2.singularity.info_three}"
+				"{atm9e.quest.ae2.singularity.info_four}"
+			]
+			id: "455D3B09D637544E"
+			optional: true
+			rewards: [{
+				id: "536AAD212CACCD39"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.singularity.sub}"
+			tasks: [
+				{
+					id: "4C0D6EE3C42C8D2E"
+					item: "ae2:matter_ball"
+					type: "item"
+				}
+				{
+					id: "2562DA2A35FF8525"
+					item: "ae2:singularity"
+					type: "item"
+				}
+				{
+					id: "5AD7A3E6B7A95EC5"
+					item: "gtceu:implosion_compressor"
+					type: "item"
+				}
+			]
+			title: "{atm9e.quest.ae2.singularity.title}"
+			x: 22.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["74707175481B8EDA"]
+			description: [
+				"{atm9e.quest.ae2.gate_zpm.info}"
+				"{atm9e.quest.ae2.gate_zpm.info_two}"
+				"{atm9e.quest.ae2.gate_zpm.info_three}"
+			]
+			icon: "gtceu:quantum_processor_mainframe"
+			id: "44D2273DB33097CA"
+			optional: true
+			rewards: [{
+				id: "7C726B2FCA3F0318"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "{atm9e.quest.ae2.gate_zpm.sub}"
+			tasks: [{
+				id: "0970201F03167E0D"
+				item: "gtceu:quantum_processor_mainframe"
+				type: "item"
+			}]
+			title: "{atm9e.quest.ae2.gate_zpm.title}"
+			x: 24.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["44D2273DB33097CA"]
+			description: [
+				"{atm9e.quest.ae2.gate_uhv.info}"
+				"{atm9e.quest.ae2.gate_uhv.info_two}"
+				"{atm9e.quest.ae2.gate_uhv.info_three}"
+			]
+			icon: "gtceu:wetware_processor_mainframe"
+			id: "4DD3123C35B49109"
+			optional: true
+			rewards: [{
+				id: "2C5D3FAE528C7DAF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "{atm9e.quest.ae2.gate_uhv.sub}"
+			tasks: [{
+				id: "0B4408BCEA5171F2"
+				item: "gtceu:wetware_processor_mainframe"
+				type: "item"
+			}]
+			title: "{atm9e.quest.ae2.gate_uhv.title}"
+			x: 28.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"74707175481B8EDA"
+				"3C9AF9ADF6C0F3A9"
+			]
+			description: [
+				"{atm9e.quest.ae2.amd.info}"
+				"{atm9e.quest.ae2.amd.info_two}"
+				"{atm9e.quest.ae2.amd.info_three}"
+				"{atm9e.quest.ae2.amd.info_four}"
+			]
+			icon: "gtceu:processor_foundry"
+			id: "567256AFA3611B37"
+			optional: true
+			rewards: [{
+				id: "6D6DDC5BA445533A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.amd.sub}"
+			tasks: [
+				{
+					id: "10D82965D1662206"
+					item: "gtceu:processor_foundry"
+					type: "item"
+				}
+				{
+					count: 153L
+					id: "4762A63D06718C78"
+					item: { Count: 153, id: "gtceu:network_casing" }
+					type: "item"
+				}
+				{
+					count: 173L
+					id: "6CE1CEB4BC390C6B"
+					item: { Count: 173, id: "gtceu:robust_machine_casing" }
+					type: "item"
+				}
+				{
+					count: 65L
+					id: "7B5E896E1B3D7D7D"
+					item: { Count: 65, id: "gtceu:laminated_glass" }
+					type: "item"
+				}
+				{
+					count: 78L
+					id: "47079A7AC410F413"
+					item: { Count: 78, id: "gtceu:assembly_line_grating" }
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "4D6E1F1FD6C61496"
+					item: { Count: 13, id: "gtceu:assembly_line_unit" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2D59F7F185248057"
+					item: { Count: 4, id: "ae2:fluix_block" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1B0D7E622C9C116E"
+					item: { Count: 3, id: "gtceu:luv_hermetic_casing" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "4FC3BEEC3E8DB100"
+					item: { Count: 6, id: "gtceu:computer_casing" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "003C852D2A19E206"
+					item: { Count: 6, id: "minecraft:sea_lantern" }
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "1A8FC00784843E40"
+					item: { Count: 12, id: "gtceu:tungstensteel_pipe_casing" }
+					type: "item"
+				}
+				{
+					count: 70L
+					id: "3BD486B95D7E0B1C"
+					item: { Count: 70, id: "gtceu:clean_machine_casing" }
+					type: "item"
+				}
+				{
+					id: "247648E5215ED7F4"
+					item: "gtceu:maintenance_hatch"
+					type: "item"
+				}
+				{
+					id: "52F0C7ED0F91167B"
+					item: "gtceu:luv_energy_input_hatch"
+					type: "item"
+				}
+				{
+					id: "611DD34DD2B91C7E"
+					item: "gtceu:luv_input_bus"
+					type: "item"
+				}
+				{
+					id: "24964D72EB3E4DB1"
+					item: "gtceu:luv_output_bus"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3B6AC791C0CF8462"
+					item: { Count: 2, id: "gtceu:luv_input_hatch" }
+					type: "item"
+				}
+			]
+			title: "{atm9e.quest.ae2.amd.title}"
+			x: 26.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"44D2273DB33097CA"
+				"3C9AF9ADF6C0F3A9"
+			]
+			description: [
+				"{atm9e.quest.ae2.me_fabricator.info}"
+				"{atm9e.quest.ae2.me_fabricator.info_two}"
+				"{atm9e.quest.ae2.me_fabricator.info_three}"
+			]
+			icon: "gtceu:me_fabricator"
+			id: "35B976B16CE76B29"
+			optional: true
+			rewards: [{
+				id: "27039A0E82E194CB"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.me_fabricator.sub}"
+			tasks: [
+				{
+					id: "4D564654C08BAAF5"
+					item: "gtceu:me_fabricator"
+					type: "item"
+				}
+				{
+					count: 142L
+					id: "74624A376735B0F0"
+					item: { Count: 142, id: "gtceu:network_casing" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "601EFC7AD9EF645A"
+					item: { Count: 16, id: "gtceu:naquadah_alloy_frame" }
+					type: "item"
+				}
+				{
+					count: 141L
+					id: "1E0658704AE9DC38"
+					item: { Count: 141, id: "gtceu:zpm_hermetic_casing" }
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "214927DBBFC1BAE3"
+					item: { Count: 30, id: "gtceu:fusion_glass" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7E0E59B7BAB3D93B"
+					item: { Count: 8, id: "ae2:fluix_block" }
+					type: "item"
+				}
+				{
+					count: 25L
+					id: "4DCAFAD8F32AD13A"
+					item: { Count: 25, id: "gtceu:gadolinium_casing" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "041E25F7BEB85E64"
+					item: { Count: 10, id: "gtceu:superconducting_coil" }
+					type: "item"
+				}
+				{
+					count: 19L
+					id: "3064ED673B773AB9"
+					item: { Count: 19, id: "gtceu:dimensional_casing" }
+					type: "item"
+				}
+				{
+					count: 22L
+					id: "3536CF4A1D92DB8A"
+					item: { Count: 22, id: "gtceu:ptfe_pipe_casing" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2F5AB96C10CF87DA"
+					item: { Count: 4, id: "minecraft:sea_lantern" }
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "776072A240942ED3"
+					item: { Count: 21, id: "gtceu:laminated_glass" }
+					type: "item"
+				}
+				{
+					id: "1D8F0FE186B5F124"
+					item: "gtceu:maintenance_hatch"
+					type: "item"
+				}
+				{
+					id: "7F574BBC49984860"
+					item: "gtceu:zpm_energy_input_hatch"
+					type: "item"
+				}
+				{
+					id: "4315E700779DFBDF"
+					item: "gtceu:zpm_input_bus"
+					type: "item"
+				}
+				{
+					id: "00E40D150EE7A1FA"
+					item: "gtceu:zpm_output_bus"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "52714984E79505EB"
+					item: { Count: 2, id: "gtceu:zpm_input_hatch" }
+					type: "item"
+				}
+			]
+			title: "{atm9e.quest.ae2.me_fabricator.title}"
+			x: 22.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5DA43982BEF25D59"]
+			description: [
+				"{atm9e.quest.ae2.growing_certus.info}"
+				"{atm9e.quest.ae2.growing_certus.info_two}"
+				"{atm9e.quest.ae2.growing_certus.info_three}"
+				"{atm9e.quest.ae2.growing_certus.info_four}"
+			]
+			icon: "ae2:growth_accelerator"
+			id: "731A726187D918DB"
+			optional: true
+			rewards: [{
+				id: "6A645D1CBC63636A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.growing_certus.sub}"
+			tasks: [{
+				id: "5E230BF2ADE28057"
+				item: "ae2:growth_accelerator"
+				type: "item"
+			}]
+			title: "{atm9e.quest.ae2.growing_certus.title}"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["73FF87CD67E05EA1"]
+			description: [
+				"{atm9e.quest.ae2.priority.info}"
+				"{atm9e.quest.ae2.priority.info_two}"
+				"{atm9e.quest.ae2.priority.info_three}"
+			]
+			icon: "ae2:cell_workbench"
+			id: "794BEFF03F16F537"
+			optional: true
+			rewards: [{
+				id: "125CC4EF2FBF93DE"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.priority.sub}"
+			tasks: [{
+				id: "1EB78F49770077A9"
+				type: "checkmark"
+			}]
+			title: "{atm9e.quest.ae2.priority.title}"
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7B66C59B30774AB7"]
+			description: [
+				"{atm9e.quest.ae2.toggle_bus.info}"
+				"{atm9e.quest.ae2.toggle_bus.info_two}"
+				"{atm9e.quest.ae2.toggle_bus.info_three}"
+				"{atm9e.quest.ae2.toggle_bus.info_four}"
+			]
+			icon: "ae2:toggle_bus"
+			id: "409A4F2A57343A10"
+			optional: true
+			rewards: [{
+				id: "43FACD395349511C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.toggle_bus.sub}"
+			tasks: [{
+				id: "2313C538D0FFF78E"
+				item: "ae2:toggle_bus"
+				type: "item"
+			}]
+			title: "{atm9e.quest.ae2.toggle_bus.title}"
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F7AA9F60E9AB39B"]
+			description: [
+				"{atm9e.quest.ae2.level_emitter.info}"
+				"{atm9e.quest.ae2.level_emitter.info_two}"
+				"{atm9e.quest.ae2.level_emitter.info_three}"
+				"{atm9e.quest.ae2.level_emitter.info_four}"
+			]
+			icon: "ae2:level_emitter"
+			id: "64F79E25B4295428"
+			optional: true
+			rewards: [{
+				id: "1BE6A65973EA6BE2"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.level_emitter.sub}"
+			tasks: [{
+				id: "4F3F9A87790BC8F8"
+				item: "ae2:level_emitter"
+				type: "item"
+			}]
+			title: "{atm9e.quest.ae2.level_emitter.title}"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["486170A635C73AA6"]
+			description: [
+				"{atm9e.quest.ae2.planes.info}"
+				"{atm9e.quest.ae2.planes.info_two}"
+				"{atm9e.quest.ae2.planes.info_three}"
+				"{atm9e.quest.ae2.planes.info_four}"
+			]
+			icon: "ae2:formation_plane"
+			id: "292B4CB8B2AF6DF0"
+			optional: true
+			rewards: [{
+				id: "688D4F352CE6B56B"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.planes.sub}"
+			tasks: [
+				{
+					id: "58699EB793C01F58"
+					item: "ae2:formation_plane"
+					type: "item"
+				}
+				{
+					id: "1149AADBA8B86C20"
+					item: "ae2:annihilation_plane"
+					type: "item"
+				}
+			]
+			title: "{atm9e.quest.ae2.planes.title}"
+			x: 17.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["486170A635C73AA6"]
+			description: [
+				"{atm9e.quest.ae2.subnetworks.info}"
+				"{atm9e.quest.ae2.subnetworks.info_two}"
+				"{atm9e.quest.ae2.subnetworks.info_three}"
+				"{atm9e.quest.ae2.subnetworks.info_four}"
+			]
+			icon: "ae2:quartz_fiber"
+			id: "21A7F88894304A02"
+			optional: true
+			rewards: [{
+				id: "460110CA7B191804"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{atm9e.quest.ae2.subnetworks.sub}"
+			tasks: [{
+				id: "2ED5FA87BABE0CC0"
+				type: "checkmark"
+			}]
+			title: "{atm9e.quest.ae2.subnetworks.title}"
+			x: 15.5d
+			y: -5.5d
+		}
 	]
-	title: "Applied Energistics 2"
+	title: "{atm9e.quest.ae2.chapter}"
 }
