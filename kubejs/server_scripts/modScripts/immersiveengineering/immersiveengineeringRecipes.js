@@ -275,6 +275,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:rods/wooden'
         ])
         .itemOutputs('4x immersiveengineering:wirecoil_redstone')
+        .circuit(1)
         .duration(lvDuration)
         .EUt(LV);
 
@@ -586,7 +587,7 @@ ServerEvents.recipes(allthemods => {
             '3x immersiveengineering:conveyor_basic',
             '3x #forge:plates/iron'
         ])
-        .circuit(2)
+        .circuit(8)
         .itemOutputs('3x immersiveengineering:conveyor_vertical')
         .duration(lvDuration)
         .EUt(LV);
@@ -1195,7 +1196,7 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:rings/rubber'
         ])
         .inputFluids('#forge:soldering_alloy 144')
-        .circuit(2)
+        .circuit(8)
         .itemOutputs('immersiveengineering:toolupgrade_drill_waterproof')
         .duration(lvDuration)
         .EUt(LV);

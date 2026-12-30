@@ -12,10 +12,10 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
 
 GTCEuStartupEvents.registry('gtceu:machine', event => {  
     event.create('oil_processing_plant', 'multiblock')        
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('oil_processing_plant')
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
-        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, (machine, recipe) => GTRecipeModifiers.ebfOverclock(machine, recipe)])
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, RecipeModifier])
         .appearanceBlock(GTBlocks.CASING_STAINLESS_CLEAN)
         .pattern(definition => FactoryBlockPattern.start()                                    
             .aisle('CCCCCCCCCCCCCCCCCCCCCCCCC', 'CGGGGGGGGGGCGGGGGGGGGCGGC', 'CGGGGGGGGGGCGGGGGGGGGCGGC', 'CGGGGGGGGGGCGGGGGGGGGCGGC', 'CGGGGGGGGGGCGGGGGGGGGCGGC', 'CGGGGGGGGGGCGGGGGGGGGCGGC', 'CGGGGGGGGGGCCCCCCCCCCCCCC', 'CGGGGGGGGGGCGGGGGGGGGGGGC', 'CGGGGGGGGGGCGGGGGGGGGGGGC', 'CGGGGGGGGGGCGGGGGGGGGGGGC', 'CGGGGGGGGGGCGGGGGGGGGGGGC', 'CGGGGGGGGGGCGGGGGGGGGGGGC', 'CCCCCCCCCCCCCCCCCCCCCCCCC')

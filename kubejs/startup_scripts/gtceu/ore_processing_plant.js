@@ -20,7 +20,7 @@ Java.loadClass('com.gtextras.api.GTX').oreRoutes('ore_processing_plant')
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('ore_processing_plant', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('ore_processing_plant')
         .appearanceBlock(GCYMBlocks.CASING_SECURE_MACERATION)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT_SUBTICK, GTRecipeModifiers.BATCH_MODE])

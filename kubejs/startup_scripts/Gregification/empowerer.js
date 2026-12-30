@@ -12,7 +12,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {    
     allthemods.create('empowerer', 'multiblock')        
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('empowerer', 'reconstructor')
         .appearanceBlock(GTBlocks.CASING_PTFE_INERT)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])

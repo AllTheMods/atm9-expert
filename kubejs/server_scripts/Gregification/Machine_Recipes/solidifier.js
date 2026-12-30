@@ -26,6 +26,14 @@ ServerEvents.recipes(allthemods => {
         .EUt(LV)
         .circuit(1);
 
+    allthemods.recipes.gtceu.fluid_solidifier('gregification:solidify_plastic_to_ingot')
+        .notConsumable('gtceu:ingot_casting_mold')
+        .inputFluids('#forge:plastic 144')
+        .itemOutputs('industrialforegoing:plastic')
+        .duration(20)
+        .EUt(GTValues.VA[GTValues.ULV])
+        .circuit(4);
+
     allthemods.recipes.gtceu.fluid_solidifier('gregification:honey_solidification')
         .notConsumable('gtceu:block_casting_mold')
         .inputFluids('#forge:honey 1000')

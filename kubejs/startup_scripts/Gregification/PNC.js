@@ -28,7 +28,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('industrial_pressure_chamber', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('industrial_pressure_chamber') 
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
@@ -62,7 +62,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         )				
 		
 	allthemods.create('pneumatic_assembler', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('pneumatic_assembler') 
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])

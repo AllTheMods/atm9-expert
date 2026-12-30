@@ -1,0 +1,53 @@
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
+
+GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
+    allthemods.create('philosophers_crucible')
+        .category('philosophers_crucible')
+        .setEUIO('in')
+        .setMaxIOSize(6, 2, 2, 1)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
+        .setSound(GTSoundEntries.ASSEMBLER)
+})
+
+GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
+    allthemods.create('philosophers_crucible', 'multiblock')
+        .rotationState(RotationState.ALL)
+        .recipeType('philosophers_crucible')
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK, GTRecipeModifiers.BATCH_MODE])
+        .appearanceBlock(() => Block.getBlock('gtceu:deep_space_casing'))
+        .pattern(definition => FactoryBlockPattern.start()
+            .aisle('       C       ', '       C       ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ')
+            .aisle('      CCC      ', '      CCC      ', '       C       ', '               ', '               ', '               ', '      CCC      ', '     CCCCC     ', '     CCCCC     ', '      CCC      ', '               ', '               ', '     CCCCC     ', '               ', '               ', '               ')
+            .aisle('               ', '       C       ', '       C       ', '       C       ', '       C       ', '     CCCCC     ', '    CCCCCCC    ', '    CC   CC    ', '    CC   CC    ', '    CCCCCCC    ', '     CCCCC     ', '      CCC      ', '   CCCCCCCCC   ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '       C       ', '     CCCCC     ', '    CC   CC    ', '   CC     CC   ', '   C       C   ', '   C       C   ', '   CC     CC   ', '   CCCRRRCCC   ', '    CCCCCCC    ', '  CCCC   CCCC  ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '       C       ', '    CCCCCCC    ', '   C       C   ', '  CC       CC  ', '  C         C  ', '  C         C  ', '  CC       CC  ', '   CRRRRRRRC   ', '   CC     CC   ', '  CC       CC  ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '     CCCCC     ', '   CCCCCCCCC   ', '  CC       CC  ', '  C         C  ', ' CC         CC ', ' CC         CC ', '  C         C  ', '  CCRRRRRRRCC  ', '   C       C   ', ' CCC       CCC ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '     CCCCC     ', '   CCCCCCCCC   ', '  C         C  ', ' CC         CC ', ' C           C ', ' C           C ', ' CC         CC ', '  CRRRRRRRRRC  ', '  CC       CC  ', ' CC         CC ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '    CCCCCCC    ', '   CCCCCCCCC   ', '  C         C  ', ' CC         CC ', ' C           C ', ' C           C ', ' CC         CC ', '  CRRRRRRRRRC  ', '  CC       CC  ', ' CC         CC ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '     CCCCC     ', '   CCCCCCCCC   ', '  C         C  ', ' CC         CC ', ' C           C ', ' C           C ', ' CC         CC ', '  CRRRRRRRRRC  ', '  CC       CC  ', ' CC         CC ', '               ', '               ', '               ')
+            .aisle('               ', '  C         C  ', '  CC       CC  ', '   CCCCCCCCC   ', '   CCCCCCCCC   ', '  CC       CC  ', '  C         C  ', ' CC         CC ', ' CC         CC ', '  C         C  ', '  CCRRRRRRRCC  ', '   C       C   ', ' CCC       CCC ', '               ', '               ', '               ')
+            .aisle(' CC         CC ', ' CC         CC ', '  CC       CC  ', '   C   C   C   ', '   CCCCCCCCC   ', '   C       C   ', '  CC       CC  ', '  C         C  ', '  C         C  ', '  CC       CC  ', '   CRRRRRRRC   ', '   CC     CC   ', '  CC       CC  ', '               ', '               ', '               ')
+            .aisle('  C         C  ', '  C         C  ', '               ', '               ', '     CCCCC     ', '    CC   CC    ', '   CC     CC   ', '   C       C   ', '   C       C   ', '   CC     CC   ', '   CCCRRRCCC   ', '    CCCCCCC    ', '  CCCC   CCCC  ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '               ', '               ', '     CCCCC     ', '    CCCCCCC    ', '    CC   CC    ', '    CC   CC    ', '    CCCCCCC    ', '     CCCCC     ', '      CCC      ', '   CCCCCCCCC   ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '               ', '               ', '               ', '      CCC      ', '     CCKCC     ', '     CCCCC     ', '      CCC      ', '               ', '               ', '     CCCCC     ', '               ', '               ', '               ')
+            .aisle('               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ', '               ')
+            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where(' ', Predicates.any())
+            .where('C', Predicates.blocks('gtceu:deep_space_casing').setMinGlobalLimited(506)
+                .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
+                .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
+            )
+            .where('R', Predicates.blocks('projecte:red_matter_block'))
+            .build()
+        )
+        .workableCasingModel('gtceu:block/casings/deep_space_casing/deep_space_casing', 'gtceu:block/multiblock/fusion_reactor')
+})
+
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.

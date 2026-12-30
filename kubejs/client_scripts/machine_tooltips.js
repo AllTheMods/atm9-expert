@@ -2,6 +2,11 @@ ItemEvents.tooltip(allthemods => {
     const tierNames = '(ulv|lv|mv|hv|ev|iv|luv|zpm|uv|uhv|uev|uiv|uxv|opv|max)';
     const modes = 'gtceu.machine_tooltip.modes';
     const coils = 'gtceu.machine_tooltip.coils';
+    const coilBonus = 'gtceu.machine_tooltip.coil_bonus';
+    const coilAny = 'gtceu.machine_tooltip.coil_any';
+    const percents = {};
+    percents[coilBonus] = String(Math.round(global.COIL_DISCOUNT.perTier * 1000) / 10);
+    percents[coilAny] = percents[coilBonus];
     const feeder = 'gtceu.machine_tooltip.feeder';
     const perfect = 'gtceu.machine_tooltip.perfect';
     const parallel = 'gtceu.machine_tooltip.parallel';
@@ -9,7 +14,7 @@ ItemEvents.tooltip(allthemods => {
     const insertLines = (target, keys) => {
         allthemods.addAdvanced(target, (item, advanced, text) => {
             keys.forEach((key, index) => {
-                text.add(index + 1, Text.translate(key));
+                text.add(index + 1, percents[key] ? Text.translate(key, percents[key]) : Text.translate(key));
             });
         });
     };
@@ -42,6 +47,7 @@ ItemEvents.tooltip(allthemods => {
     multi('comb_processor', 1, [parallel]);
     multi('sanguine_synthesizer', 1, [modes, parallel]);
     multi('sanguine_ritual', 1, [parallel]);
+    multi('will_harvester', 2, [perfect, parallel]);
     multi('sanguine_feeder', 1, [feeder]);
     multi('will_feeder', 1, [feeder]);
     multi('botanical_factory', 1, [modes, parallel]);
@@ -53,17 +59,14 @@ ItemEvents.tooltip(allthemods => {
     multi('mana_feeder', 1, [feeder]);
     multi('arcane_atelier', 1, [modes, parallel]);
     multi('source_feeder', 1, [feeder]);
-    multi('draconic_infuser_draconium', 1, [perfect, parallel]);
-    multi('draconic_infuser_wyvern', 1, [perfect, parallel]);
-    multi('draconic_infuser_draconic', 1, [perfect, parallel]);
-    multi('draconic_infuser_chaotic', 1, [perfect, parallel]);
+    multi('draconic_infuser', 1, [perfect, parallel]);
     multi('destination_encoder', 1, [modes, perfect, parallel]);
-    multi('launch_platform', 2, [perfect, parallel]);
+    multi('launch_platform', 2, [perfect]);
     multi('payload_opener', 1, [modes, perfect, parallel]);
     multi('research_compiler', 1, [perfect, parallel]);
     multi('drone_station', 2, [parallel]);
     multi('digital_generator', 1, [parallel]);
-    multi('alu', 1, [perfect, parallel]);
+    multi('alu', 1, [coilAny, perfect, parallel]);
     multi('numeric_compressor', 1, [parallel]);
     multi('deep_thought', 1, []);
     multi('component_assembler', 4, [modes, perfect, parallel]);
@@ -72,13 +75,13 @@ ItemEvents.tooltip(allthemods => {
     multi('me_fabricator', 2, [perfect, parallel]);
     multi('free_electron_engraver', 1, [perfect, parallel]);
     multi('neural_node', 2, [parallel]);
-    multi('black_hole_compressor', 2, [perfect, parallel]);
+    multi('black_hole_compressor', 3, [perfect, parallel]);
     multi('black_hole', 2, []);
     multi('white_hole', 1, []);
-    multi('star_forge', 1, [parallel]);
+    multi('star_forge', 1, [coilBonus, parallel]);
     multi('star_assembler', 1, [parallel]);
-    multi('mega_fusion_reactor', 1, [parallel]);
-    multi('micro_universe_orb', 2, [modes, parallel]);
+    multi('mega_fusion_reactor', 1, [coilBonus, parallel]);
+    multi('micro_universe_orb', 1, []);
     multi('mob_synthesizer', 2, [perfect]);
     multi('neuro_interface', 1, [perfect]);
     multi('psycho_fraculator', 2, [perfect]);
@@ -91,7 +94,7 @@ ItemEvents.tooltip(allthemods => {
     multi('seed_fabricator', 1, [parallel]);
     multi('awakening_altar', 1, [parallel]);
     multi('bio_electrical_infuser', 1, [parallel]);
-    multi('atmospheric_collector', 2, [parallel]);
+    multi('atmospheric_collector', 2, [coilBonus, parallel]);
     multi('advanced_large_chemical_reactor', 1, [perfect, parallel]);
     multi('advanced_cracking_unit', 2, [perfect, parallel]);
     multi('superheated_pyrolyzing_oven', 2, [perfect, parallel]);
@@ -106,6 +109,27 @@ ItemEvents.tooltip(allthemods => {
     multi('magnetic_containment_chamber', 1, [parallel]);
     multi('crystal_growth_chamber', 1, [coils, perfect, parallel]);
     multi('water_jet_cutter', 1, [modes, perfect, parallel]);
+    multi('industrial_boom_machine', 2, [perfect, parallel]);
+    multi('essence_bloom', 2, [coilAny, parallel]);
+    multi('star_harpoon', 2, [perfect, parallel]);
+    multi('gravity_press', 2, [perfect, parallel]);
+    multi('klein_bottle', 2, [perfect, parallel]);
+    multi('philosophers_crucible', 2, [perfect, parallel]);
+    multi('drop_tower', 3, [perfect, parallel]);
+    multi('light_squeezer', 2, [perfect, parallel]);
+    multi('negative_energy_generator', 2, []);
+    multi('rift_cutter', 2, [perfect, parallel]);
+    multi('primordial_furnace', 1, [perfect, parallel]);
+    multi('eon_kiln', 3, [perfect, parallel]);
+    multi('stellar_crucible', 3, [perfect, parallel]);
+    multi('hawking_reactor', 2, []);
+    multi('nucleus_forge', 2, [perfect, parallel]);
+    multi('nanite_foundry', 2, [perfect, parallel]);
+    multi('universe_nursery', 2, [perfect, parallel]);
+    multi('resonance_twins', 3, [perfect, parallel]);
+    multi('orbital_weaver', 3, [perfect, parallel]);
+    multi('wormhole_engine', 2, []);
+    multi('materializer', 4, [perfect, parallel]);
     multi('printer', 1, [parallel]);
     multi('neocube', 1, [perfect]);
     multi('thorium_reactor', 1, []);
@@ -114,6 +138,13 @@ ItemEvents.tooltip(allthemods => {
     multi('large_hadron_collider', 3, [perfect, parallel]);
     multi('peat_generator', 2, []);
     multi('geothermal_generator', 4, []);
+    multi('hemodynamic_generator', 3, []);
+    multi('pellet_press', 1, [parallel]);
+    multi('mirror_sun', 1, [perfect, parallel]);
+    multi('positronium_laser', 1, [perfect, parallel]);
+    multi('pulse_engine', 2, []);
+    multi('phase_exchanger', 3, [perfect, parallel]);
+    multi('mox_reactor', 4, []);
     multi('industrial_spirit_infuser', 1, [parallel]);
     multi('industrial_ritual_machine', 1, [parallel]);
     multi('hephaestus_forge', 1, [parallel]);

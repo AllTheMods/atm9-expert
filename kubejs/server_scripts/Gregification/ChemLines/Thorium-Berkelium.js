@@ -45,7 +45,7 @@ ServerEvents.recipes(allthemods => {
     // Final Precursor Synthesis: Potassium Thorium Hexafluoride
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:potassium_thorium_hexafluoride_precursor')
         .itemInputs('#forge:gems/thorium_doped_calcium_fluoride', '4x #forge:dusts/potassium_fluoride')
-        .inputFluids('#forge:nitric_acid 2000, #forge:fluorine 4000')
+        .inputFluids('#forge:nitric_acid 2000', '#forge:fluorine 4000')
         .itemOutputs('gtceu:potassium_thorium_hexafluoride_dust', 'gtceu:calcium_nitrate_dust', '2x gtceu:potassium_fluoride_dust')
         .outputFluids('gtceu:hydrofluoric_acid 2000')
         .duration(300)

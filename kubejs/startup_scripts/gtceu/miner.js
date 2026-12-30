@@ -13,7 +13,7 @@ GTCEuStartupEvents.registry("gtceu:machine", allthemods => {
         )
 
     allthemods.create("void_miner", "multiblock")
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType("void_miner")
         .recipeModifier(GTRecipeModifiers.OC_NON_PERFECT)
         .appearanceBlock(GTBlocks.CASING_TUNGSTENSTEEL_ROBUST)

@@ -24,12 +24,14 @@ ServerEvents.recipes(allthemods => {
         const totalEU = energyFE * 4;        
         const duration = Math.max(1, Math.floor(totalEU / 32));
         
-        allthemods.recipes.gtceu.industrial_energizer(`gregification:energizer/${outputID}`)
+        const recipe = allthemods.recipes.gtceu.industrial_energizer(`gregification:energizer/${outputID}`)
             .itemInputs(inputs)
             .itemOutputs(output)
             .EUt(voltages[tier])
             .duration(duration)
             .addData('ebf_temp', tempTiers[tier]);
+
+        if (tier >= 4) recipe.notConsumable('forbidden_arcanus:smelter_prism');
     };
 
     
@@ -62,7 +64,7 @@ ServerEvents.recipes(allthemods => {
         [
             'twilightforest:twilight_portal_miniature_structure',
             'projecte:aeternalis_fuel',
-            '4x #forge:plates/insanite',
+            '4x #forge:plates/einsteinium',
             '#forge:storage_blocks/tyrian_steel',
             '4x powah:capacitor_nitro',
             '4x #forge:frames/strontium_aluminate',

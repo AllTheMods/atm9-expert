@@ -104,7 +104,7 @@ ServerEvents.recipes(allthemods => {
             '2x gtceu:quantum_eye',
             '4x #gtceu:circuits/luv',
             'gtceu:luv_field_generator',
-            '4x gtceu:luv_conveyor_module',
+            '4x gtceu:luv_electric_pump',
             '4x #forge:plates/alfsteel',
             '4x #forge:plastic',
             '2x industrialforegoing:advanced_black_hole_tank'
@@ -184,7 +184,7 @@ ServerEvents.recipes(allthemods => {
             'minecraft:ender_eye',
             '2x #gtceu:circuits/ev',
             'gtceu:ev_field_generator',
-            '2x gtceu:ev_conveyor_module',
+            '2x gtceu:ev_electric_pump',
             '2x #forge:plates/elementium',
             '4x #forge:plastic',
             '2x industrialforegoing:pity_black_hole_tank'
@@ -292,7 +292,6 @@ ServerEvents.recipes(allthemods => {
         { name: 'industrialforegoing:dye_mixer', components: ['4x small_gear', '2x piston', '2x conveyor'], tier: 'hv', circuit: 1 },
         { name: 'industrialforegoing:spores_recreator', components: ['frame', '4x gear', '2x conveyor'], other: ['gtceu:steel_crate', 'reliquary:fertile_lily_pad'], tier: 'hv' },
         { name: 'industrialforegoing:bioreactor', components: ['frame', '2x gear', '2x pump'], other:['4x #forge:plates/diamond', 'gtceu:steel_drum'], tier: 'hv' },
-        { name: 'industrialforegoing:biofuel_generator', components: ['frame', '2x gear', '2x conveyor'], other:['4x #forge:plates/diamond', 'gtceu:steel_crate'], tier: 'hv' },
 
         // --- Simple -> EV ---
         { name: 'industrialforegoing:plant_fertilizer', components: ['2x small_gear', '2x plastic', 'generator', '2x motor', 'pump'], other: ['gtceu:aluminium_drum'], tier: 'ev' },
@@ -312,12 +311,12 @@ ServerEvents.recipes(allthemods => {
         { name: 'industrialforegoing:enchantment_sorter', components: ['frame', '2x sensor', '4x gear', 'conveyor', 'piston'], other:['gtceu:stainless_steel_crate'], tier: 'iv' },
         { name: 'industrialforegoing:enchantment_applicator', components: ['frame', '2x emitter', '4x gear', 'conveyor', 'piston'], other:['irons_spellbooks:arcane_anvil'], tier: 'iv' },
         { name: 'industrialforegoing:enchantment_extractor', components: ['frame', '2x robot', '4x gear', 'conveyor', 'piston'], other:['gtceu:stainless_steel_crate'], tier: 'iv' },
-        { name: 'industrialforegoing:enchantment_factory', components: ['frame', '2x robot', '4x gear', '2x piston'], other: ['2x #forge:gears/allthemodium'], tier: 'iv' },
+        { name: 'industrialforegoing:enchantment_factory', components: ['frame', '2x robot', '4x gear', '2x piston'], other: ['2x #forge:gears/iridium'], tier: 'iv' },
         { name: 'industrialforegoing:infinity_charger', components: ['robot', '2x gear', '2x piston'], other: ['4x #gtceu:batteries/iv'], tier: 'iv' },
-        { name: 'industrialforegoing:simulated_hydroponic_bed', components: ['2x gear', '2x small_gear', 'generator', '2x motor', '2x pump'], other: ['industrialforegoing:hydroponic_simulation_processor'], tier: 'iv' },
+        { name: 'industrialforegoing:simulated_hydroponic_bed', components: ['2x gear', '2x small_gear', 'generator', '2x motor', '2x pump'], other: ['industrialforegoing:hydroponic_simulation_processor'], tier: 'luv' },
 
         // --- Supreme -> LuV ---
-        { name: 'industrialforegoing:wither_builder', components: ['frame','5x emitter', 'generator', '2x conveyor', '2x motor'], other: ['2x #forge:gears/vibranium'], tier: 'luv' },
+        { name: 'industrialforegoing:wither_builder', components: ['frame','5x emitter', 'generator', '2x conveyor', '2x motor'], other: ['2x #forge:gears/naquadah_alloy'], tier: 'luv' },
         { name: 'industrialforegoing:black_hole_controller', components: ['frame', '2x generator', '4x conveyor', '4x motor', '4x piston'], tier: 'luv' },
         //{ name: 'industrialforegoing:ore_laser_base', components: ['frame', '4x gear', '2x motor', 'piston'], other: ['2x #forge:gears/allthemodium','gtceu:titanium_crate'], tier: 'luv' },
         //{ name: 'industrialforegoing:fluid_laser_base', components: ['frame', '4x gear', '2x pump'], other: ['2x #forge:gears/allthemodium','gtceu:titanium_drum'], tier: 'luv' },
@@ -328,7 +327,7 @@ ServerEvents.recipes(allthemods => {
         hv:  { base: 'industrialforegoing:machine_frame_pity', metal: 'stainless_steel', metal2: 'compressed_iron', magical: 'manasteel', polymer: '#forge:polyethylene', duration: 200, eu: HV },
         ev:  { base: 'industrialforegoing:machine_frame_simple', metal: 'titanium', metal2: 'graphite', magical: 'hellforged', polymer: '#forge:polyvinyl_chloride', duration: 300, eu: EV },
         iv:  { base: 'industrialforegoing:machine_frame_advanced', metal: 'tungsten_steel', metal2: 'draconium', magical: 'terrasteel', polymer: '#forge:polytetrafluoroethylene', duration: 400, eu: IV },
-        luv: { base: 'industrialforegoing:machine_frame_supreme', metal: 'rhodium_plated_palladium', metal2: 'draconium_awakened', magical: 'ferrognetic', polymer: '#forge:polybenzimidazole', duration: 500, eu: LuV },
+        luv: { base: 'industrialforegoing:machine_frame_supreme', metal: 'rhodium_plated_palladium', metal2: 'draconium', magical: 'ferrognetic', polymer: '#forge:polybenzimidazole', duration: 500, eu: LuV },
     };
 
     const generateIfRecipe = (allthemods, machine) => {

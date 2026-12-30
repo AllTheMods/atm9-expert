@@ -2,14 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    // machine controller
-    allthemods.shaped('gtceu:neural_node', ['AWA', 'ASA', 'WAW'],
-        {
-            A: 'gtceu:iv_field_generator',
-            W: 'gtceu:samarium_iron_arsenic_oxide_hex_wire',
-            S: 'gtceu:iv_machine_hull'
-        }).id('gtceu:shaped/neural_node')
-
     // neural node recipes
     function neural_node(model, inputs, outputs, duration, power) {
 

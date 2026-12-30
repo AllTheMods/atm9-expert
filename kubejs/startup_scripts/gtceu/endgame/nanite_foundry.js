@@ -1,0 +1,52 @@
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
+
+GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
+    allthemods.create('nanite_foundry')
+        .category('nanite_foundry')
+        .setEUIO('in')
+        .setMaxIOSize(4, 2, 1, 0)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
+        .setSound(GTSoundEntries.ASSEMBLER)
+})
+
+GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
+    allthemods.create('nanite_foundry', 'multiblock')
+        .rotationState(RotationState.ALL)
+        .recipeType('nanite_foundry')
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK, GTRecipeModifiers.BATCH_MODE])
+        .appearanceBlock(() => Block.getBlock('gtceu:event_horizon_casing'))
+        .pattern(definition => FactoryBlockPattern.start()
+            .aisle('   CCCCC   ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '   CCCCC   ')
+            .aisle(' CCCVVVCCC ', ' C  CCC  C ', ' C       C ', ' C       C ', ' G       G ', ' G       G ', ' G       G ', ' C       C ', ' C       C ', ' C  CCC  C ', ' CCCVVVCCC ')
+            .aisle(' CCVVVVVCC ', '  CCVVVCC  ', '   SSSSS   ', '   WWWWW   ', '   WWWWW   ', '   WWWWW   ', '   WWWWW   ', '   WWWWW   ', '   SSSSS   ', '  CCVVVCC  ', ' CCVVVVVCC ')
+            .aisle('CCVVVVVVVCC', '  CVVVVVC  ', '  S     S  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  S     S  ', '  CVVVVVC  ', 'CCVVVVVVVCC')
+            .aisle('CVVVGGGVVVC', ' CVVVVVVVC ', '  S     S  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  S     S  ', ' CVVVVVVVC ', 'CVVVGGGVVVC')
+            .aisle('CVVVGGGVVVC', ' CVVVVVVVC ', '  S     S  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  S     S  ', ' CVVVVVVVC ', 'CVVVGGGVVVC')
+            .aisle('CVVVGGGVVVC', ' CVVVVVVVC ', '  S     S  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  S     S  ', ' CVVVVVVVC ', 'CVVVGGGVVVC')
+            .aisle('CCVVVVVVVCC', '  CVVVVVC  ', '  S     S  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  W     W  ', '  S     S  ', '  CVVVVVC  ', 'CCVVVVVVVCC')
+            .aisle(' CCVVVVVCC ', '  CCVVVCC  ', '   SSSSS   ', '   WWWWW   ', '   WWWWW   ', '   WWWWW   ', '   WWWWW   ', '   WWWWW   ', '   SSSSS   ', '  CCVVVCC  ', ' CCVVVVVCC ')
+            .aisle(' CCCVVVCCC ', ' C  CCC  C ', ' C       C ', ' C       C ', ' G       G ', ' G       G ', ' G       G ', ' C       C ', ' C       C ', ' C  CCC  C ', ' CCCVVVCCC ')
+            .aisle('   CCKCC   ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '           ', '   CCCCC   ')
+            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where(' ', Predicates.any())
+            .where('C', Predicates.blocks('gtceu:event_horizon_casing').setMinGlobalLimited(144)
+                .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.INPUT_LASER).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
+                .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
+            )
+            .where('V', Predicates.blocks('gtceu:vacuum_casing'))
+            .where('G', Predicates.blocks('gtceu:gadolinium_casing'))
+            .where('W', Predicates.blocks('gtceu:fusion_glass_mk2'))
+            .where('S', Predicates.blocks('gtceu:superconducting_coil_mk2'))
+            .build()
+        )
+        .workableCasingModel('gtceu:block/casings/event_horizon_casing/event_horizon_casing', 'gtceu:block/multiblock/fusion_reactor')
+})
+
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.

@@ -37,6 +37,8 @@ ServerEvents.recipes(allthemods => {
 
     const forgeDuration = 100;
     const forgeVoltage = HV;
+    const willPerCrystal = 50;
+    const fluidPerCrystal = 144;
 
     const arrayDuration = 200;
     const arrayVoltage = HV;
@@ -208,7 +210,7 @@ ServerEvents.recipes(allthemods => {
                 }
             }
 
-            let totalWill = Math.round((recipe.drain || 0) * forgeDuration);
+            let totalWill = Math.round((recipe.drain || 0) * fluidPerCrystal / willPerCrystal);
 
             let builder = allthemods.recipes.gtceu.sanguine_forge('gregification:sanguine_forge/' + safeID)
                 .itemInputs(inputItems)

@@ -228,6 +228,123 @@ StartupEvents.registry('item', allthemods => {
     allthemods.create('gtceu:neutron')
         .displayName('Neutron')
 
+    allthemods.create('gtceu:stellar_harpoon')
+        .displayName('Stellar Harpoon')
+
+    allthemods.create('gtceu:void_sample')
+        .displayName('Void Sample')
+
+    allthemods.create('gtceu:bottled_nothing')
+        .displayName('Bottled Nothing')
+
+    allthemods.create('gtceu:white_dwarf_crust')
+        .displayName('White Dwarf Crust')
+
+    allthemods.create('gtceu:amorphous_nullsteel_ingot')
+        .displayName('Amorphous Nullsteel Ingot')
+
+    allthemods.create('gtceu:nether_star_singularity')
+        .displayName('Collapsed Nether Star Singularity')
+
+    allthemods.create('gtceu:quark_star_singularity')
+        .displayName('Quark Star Singularity')
+
+    allthemods.create('gtceu:superheavy_singularity')
+        .displayName('Superheavy Singularity')
+
+    allthemods.create('gtceu:stable_singularity')
+        .displayName('Stable Singularity')
+
+    allthemods.create('gtceu:raw_ergolith_slab')
+        .displayName('Raw Ergolith Slab')
+
+    allthemods.create('gtceu:fired_ergolith_slab')
+        .displayName('Fired Ergolith Slab')
+
+    allthemods.create('gtceu:burning_ergolith_slab')
+        .displayName('Burning Ergolith Slab')
+
+    allthemods.create('gtceu:neutron_star_fragment')
+        .displayName('Neutron Star Fragment')
+
+    allthemods.create('gtceu:bare_unbinilium_nucleus')
+        .displayName('Bare Unbinilium Nucleus')
+
+    allthemods.create('gtceu:bare_unbihexium_nucleus')
+        .displayName('Bare Unbihexium Nucleus')
+
+    allthemods.create('gtceu:bare_unhexquadium_nucleus')
+        .displayName('Bare Unhexquadium Nucleus')
+
+    allthemods.create('gtceu:foreign_shard')
+        .displayName('Foreign Shard')
+
+    allthemods.create('gtceu:muon_neutrino')
+        .displayName('Muon Neutrino')
+
+    allthemods.create('gtceu:tau_neutrino')
+        .displayName('Tau Neutrino')
+
+    allthemods.create('gtceu:quark_knot')
+        .displayName('Quark Knot')
+
+    allthemods.create('gtceu:lepton_knot')
+        .displayName('Lepton Knot')
+
+    allthemods.create('gtceu:force_knot')
+        .displayName('Force Knot')
+
+    allthemods.create('gtceu:cosmic_seed')
+        .displayName('Cosmic Seed')
+
+    allthemods.create('gtceu:newborn_universe')
+        .displayName('Newborn Universe')
+
+    allthemods.create('gtceu:everglass_boule')
+        .displayName('Everglass Boule')
+
+    allthemods.create('gtceu:dysprosium_titanate_boule')
+        .displayName('Dysprosium Titanate Boule')
+
+    allthemods.create('gtceu:monopole_crystal')
+        .displayName('Monopole Crystal')
+
+    allthemods.create('gtceu:worn_nanites')
+        .displayName('Worn Nanites')
+
+    allthemods.create('gtceu:will_assembly')
+        .displayName('Will Assembly')
+
+    allthemods.create('gtceu:ascended_star')
+        .displayName('Ascended Star')
+
+    allthemods.create('gtceu:ascended_star_singularity')
+        .displayName('Ascended Star Singularity')
+
+    allthemods.create('gtceu:neutron_drip')
+        .displayName('Neutron Drip')
+
+    allthemods.create('gtceu:neutron_filament')
+        .displayName('Neutron Filament')
+
+    allthemods.create('gtceu:neutron_sheet')
+        .displayName('Neutron Sheet')
+
+    allthemods.create('gtceu:strangelet')
+        .displayName('Strangelet')
+
+    allthemods.create('gtceu:superheavy_ash')
+        .displayName('Superheavy Ash')
+
+    allthemods.create('gtceu:infinity_shard')
+        .displayName('Infinity Shard')
+
+    allthemods.create('gtceu:finite_infinity')
+        .displayName('Finite Infinity')
+
+    allthemods.create('gtceu:star_gate_assembly')
+        .displayName('Star Gate Assembly')
+
     allthemods.create('gtceu:antiproton')
         .displayName('Antiproton')
 
@@ -332,6 +449,27 @@ StartupEvents.registry('item', allthemods => {
     allthemods.create('gtceu:depleted_quad_thorium_berkelium')
         .displayName('Quad Depleted Thorium Berkelium Fuel Cell')
         //.rarity('RARE')
+
+    allthemods.create('gtceu:mox_fuel_rod')
+        .displayName('MOX Fuel Rod')
+
+    allthemods.create('gtceu:depleted_mox_fuel_rod')
+        .displayName('Depleted MOX Fuel Rod')
+
+    allthemods.create('gtceu:promethium_mox_fuel_rod')
+        .displayName('Promethium MOX Fuel Rod')
+
+    allthemods.create('gtceu:carbon_14_diamond')
+        .displayName('Carbon-14 Diamond')
+
+    allthemods.create('gtceu:superalloy_boule')
+        .displayName('Single-Crystal Superalloy Boule')
+
+    allthemods.create('gtceu:single_crystal_blade')
+        .displayName('Single-Crystal Blade')
+
+    allthemods.create('gtceu:barium_titanate_capacitor')
+        .displayName('Barium Titanate Capacitor')
 
 })
 

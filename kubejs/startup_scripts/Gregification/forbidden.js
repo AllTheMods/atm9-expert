@@ -44,7 +44,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('hephaestus_forge', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('hephaestus_forge')
         .appearanceBlock(() => Block.getBlock('gtceu:hephaestus_plating_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])
@@ -79,7 +79,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         );
 
     allthemods.create('soul_extractor', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('soul_extractor')
         .appearanceBlock(() => Block.getBlock('gtceu:soulstone_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])

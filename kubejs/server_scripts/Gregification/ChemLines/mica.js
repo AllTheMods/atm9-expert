@@ -27,7 +27,7 @@ ServerEvents.recipes(allthemods => {
         { id: 'trinium',             wire: 'trinium',             foil: 'enriched_naquadah',  extra: null,                  micaFoils: 4,  fluid: 'naquadah',       fluidAmount: 144, duration: 800, eut: ZPM },
         { id: 'tritanium',           wire: 'tritanium',           foil: 'naquadria',          extra: null,                  micaFoils: 4,  fluid: 'trinium',        fluidAmount: 144, duration: 900, eut: UV  },
         { id: 'draconium',           wire: 'draconium',           foil: 'gaia',               extra: 'holmium',             micaFoils: 16, fluid: 'nobelium',       fluidAmount: 288, duration: 600, eut: UHV },
-        { id: 'draconium_awakened',  wire: 'draconium_awakened',  foil: 'insanite',           extra: 'thulium',             micaFoils: 32, fluid: 'lawrencium',     fluidAmount: 288, duration: 600, eut: UEV },
+        { id: 'draconium_awakened',  wire: 'draconium_awakened',  foil: 'einsteinium',        extra: 'thulium',             micaFoils: 32, fluid: 'lawrencium',     fluidAmount: 288, duration: 600, eut: UEV },
         { id: 'etrium',              wire: 'etrium',              foil: 'organic_polymer',    extra: 'ytterbium',           micaFoils: 48, fluid: 'mendelevium',    fluidAmount: 288, duration: 600, eut: UIV },
         { id: 'infinity',            wire: 'infinity',            foil: 'chaos_plastic',      extra: 'erbium',              micaFoils: 64, fluid: 'roentgenium',    fluidAmount: 288, duration: 600, eut: UXV }
     ];

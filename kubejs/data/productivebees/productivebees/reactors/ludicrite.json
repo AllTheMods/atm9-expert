@@ -1,0 +1,8 @@
+{
+  "primaryColor": "#808080",
+  "conditions": [
+    {
+      "type": "forge:false"
+    }
+  ]
+}

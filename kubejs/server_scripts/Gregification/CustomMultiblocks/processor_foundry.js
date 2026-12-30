@@ -756,6 +756,118 @@ ServerEvents.recipes(allthemods => {
         .duration(120)
         .EUt(UHV);
 
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_1m')
+        .itemInputs([
+            '3x #gtceu:wires/double/uranium_rhodium_dinaquadide',
+            '6x #forge:plates/rhodium_plated_palladium',
+            '12x ae2:cell_component_256k',
+            '16x bloodmagic:infusedslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_1m')
+        .duration(120)
+        .EUt(LuV);
+
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_4m')
+        .itemInputs([
+            '3x #gtceu:wires/double/enriched_naquadah_trinium_europium_duranide',
+            '6x #forge:plates/naquadah_alloy',
+            '12x bmaddon:life_essence_cell_component_1m',
+            '16x bloodmagic:infusedslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_vibrant_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_4m')
+        .duration(120)
+        .EUt(ZPM);
+
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_16m')
+        .itemInputs([
+            '3x #gtceu:wires/double/ruthenium_trinium_americium_neutronate',
+            '6x #forge:plates/darmstadtium',
+            '12x bmaddon:life_essence_cell_component_4m',
+            '16x bloodmagic:demonslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_vibrant_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_16m')
+        .duration(120)
+        .EUt(UV);
+
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_64m')
+        .itemInputs([
+            '3x #gtceu:wires/double/copernicium_dysprosium_alloy',
+            '6x #forge:plates/neutronium',
+            '12x bmaddon:life_essence_cell_component_16m',
+            '16x bloodmagic:demonslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_vibrant_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_64m')
+        .duration(120)
+        .EUt(UHV);
+
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_128m')
+        .itemInputs([
+            '3x #gtceu:wires/double/copernicium_dysprosium_alloy',
+            '6x #forge:plates/neutronium',
+            '8x bmaddon:life_essence_cell_component_64m',
+            '24x bloodmagic:etherealslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_vibrant_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_128m')
+        .duration(120)
+        .EUt(UHV);
+
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_256m')
+        .itemInputs([
+            '3x #gtceu:wires/double/nihonium_bismuth_alloy',
+            '6x #forge:plates/corrosive_etrium_alloy',
+            '8x bmaddon:life_essence_cell_component_128m',
+            '24x bloodmagic:etherealslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_vibrant_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_256m')
+        .duration(120)
+        .EUt(UEV);
+
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_1024m')
+        .itemInputs([
+            '3x #gtceu:wires/double/flerovium_terbium_alloy',
+            '6x #forge:plates/destructive_scandozirconium',
+            '12x bmaddon:life_essence_cell_component_256m',
+            '16x bloodmagic:etherealslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_vibrant_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_1024m')
+        .duration(120)
+        .EUt(UIV);
+
+    allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/bmaddon/cells/life_essence_cell_component_2048m')
+        .itemInputs([
+            '3x #gtceu:wires/double/flerovium_terbium_alloy',
+            '6x #forge:plates/destructive_scandozirconium',
+            '8x bmaddon:life_essence_cell_component_1024m',
+            '24x bloodmagic:etherealslate',
+            '3x megacells:accumulation_processor',
+            '4x ae2:quartz_vibrant_glass'
+        ])
+        .inputFluids('#forge:soldering_alloy 432')
+        .itemOutputs('4x bmaddon:life_essence_cell_component_2048m')
+        .duration(120)
+        .EUt(UIV);
+
     allthemods.recipes.gtceu.processor_foundry('gregification:processor_foundry/components/megacells/crafting/bulk_cell_component')
         .itemInputs([
             '4x ae2:spatial_cell_component_2',

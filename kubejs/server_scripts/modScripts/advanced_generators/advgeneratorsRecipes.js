@@ -17,7 +17,7 @@ ServerEvents.recipes(allthemods => {
             'gtceu:mv_machine_hull',
             '2x gtceu:heatproof_machine_casing',
             '2x #gtceu:circuits/mv',
-            '2x gtceu:kanthal_coil_block',
+            '2x gtceu:cupronickel_coil_block',
             '8x #forge:plates/aluminum'
         ])
         .inputFluids('#forge:soldering_alloy 144')
@@ -178,7 +178,7 @@ ServerEvents.recipes(allthemods => {
             'gtceu:mv_machine_hull',
             '2x gtceu:mv_electric_pump',
             '2x gtceu:aluminium_drum',
-            '8x #gtceu:wires/double/kanthal'
+            '8x #gtceu:wires/double/cupronickel'
         ])
         .inputFluids('#forge:soldering_alloy 288')
         .itemOutputs('advgenerators:heat_exchanger')
@@ -458,14 +458,6 @@ ServerEvents.recipes(allthemods => {
         .EUt(EV);
 
     allthemods.custom({
-        "type": "advgenerators:liquid_fuel",
-        "fuel": {
-            "fluid": "mekanism:ethene"
-        },
-        "fePerMb": 12288
-    }).id('gregification:advgenerators/fuel/mekanism_ethene')
-
-    allthemods.custom({
         "type": "advgenerators:exchanger_cooling",
         "input": {
             "fluids": {
@@ -515,19 +507,219 @@ ServerEvents.recipes(allthemods => {
         }).id(entry.id);
     });
 
-    const advgeneratorsLiquidFuel = [
-        { id: 'gregification:advgenerators/fuel/imeng_biodiesel', fluidTag: 'forge:bio_diesel', fePerMb: 1024 },
-        { id: 'gregification:liquid_fuel/benzene', fluidTag: 'forge:benzene', fePerMb: 1500 },
-        { id: 'gregification:liquid_fuel/nitrobenzene', fluidTag: 'forge:nitrobenzene', fePerMb: 5200 },
-        { id: 'gregification:liquid_fuel/kerosene', fluidTag: 'forge:kerosene', fePerMb: 2560 }
-    ];
-    advgeneratorsLiquidFuel.forEach(function (entry) {
-        allthemods.custom({
-            type: 'advgenerators:liquid_fuel',
-            fuel: {
-                fluidTag: entry.fluidTag
-            },
-            fePerMb: entry.fePerMb
-        }).id(entry.id);
-    });
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:oil_light' },
+        fePerMb: 12.5
+    }).id('gregification:advgenerators/fuel/oil_light')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:oil_medium' },
+        fePerMb: 18.75
+    }).id('gregification:advgenerators/fuel/oil_medium')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:natural_gas' },
+        fePerMb: 50
+    }).id('gregification:advgenerators/fuel/natural_gas')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:wood_gas' },
+        fePerMb: 60
+    }).id('gregification:advgenerators/fuel/wood_gas')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:sulfuric_gas' },
+        fePerMb: 62.5
+    }).id('gregification:advgenerators/fuel/sulfuric_gas')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:sulfuric_light_fuel' },
+        fePerMb: 100
+    }).id('gregification:advgenerators/fuel/sulfuric_light_fuel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:sulfuric_naphtha' },
+        fePerMb: 100
+    }).id('gregification:advgenerators/fuel/sulfuric_naphtha')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:methanol' },
+        fePerMb: 160
+    }).id('gregification:advgenerators/fuel/methanol')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:octane' },
+        fePerMb: 200
+    }).id('gregification:advgenerators/fuel/octane')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:coal_gas' },
+        fePerMb: 240
+    }).id('gregification:advgenerators/fuel/coal_gas')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:methane' },
+        fePerMb: 280
+    }).id('gregification:advgenerators/fuel/methane')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:ethylene' },
+        fePerMb: 320
+    }).id('gregification:advgenerators/fuel/ethylene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:refinery_gas' },
+        fePerMb: 400
+    }).id('gregification:advgenerators/fuel/refinery_gas')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:ethane' },
+        fePerMb: 420
+    }).id('gregification:advgenerators/fuel/ethane')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:ethanol' },
+        fePerMb: 480
+    }).id('gregification:advgenerators/fuel/ethanol')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:propene' },
+        fePerMb: 480
+    }).id('gregification:advgenerators/fuel/propene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:butadiene' },
+        fePerMb: 510
+    }).id('gregification:advgenerators/fuel/butadiene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:propane' },
+        fePerMb: 580
+    }).id('gregification:advgenerators/fuel/propane')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:rocket_fuel' },
+        fePerMb: 625
+    }).id('gregification:advgenerators/fuel/rocket_fuel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:butene' },
+        fePerMb: 640
+    }).id('gregification:advgenerators/fuel/butene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:bio_diesel' },
+        fePerMb: 640
+    }).id('gregification:advgenerators/fuel/bio_diesel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:phenol' },
+        fePerMb: 720
+    }).id('gregification:advgenerators/fuel/phenol')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:butane' },
+        fePerMb: 740
+    }).id('gregification:advgenerators/fuel/butane')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:naphtha' },
+        fePerMb: 800
+    }).id('gregification:advgenerators/fuel/naphtha')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:light_fuel' },
+        fePerMb: 800
+    }).id('gregification:advgenerators/fuel/light_fuel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:toluene' },
+        fePerMb: 800
+    }).id('gregification:advgenerators/fuel/toluene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:lpg' },
+        fePerMb: 800
+    }).id('gregification:advgenerators/fuel/lpg')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:benzene' },
+        fePerMb: 880
+    }).id('gregification:advgenerators/fuel/benzene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluid: 'gtceu:diesel' },
+        fePerMb: 1200
+    }).id('gregification:advgenerators/fuel/gtceu_diesel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluid: 'pneumaticcraft:diesel' },
+        fePerMb: 1200
+    }).id('gregification:advgenerators/fuel/pneumaticcraft_diesel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluid: 'immersivepetroleum:diesel' },
+        fePerMb: 1200
+    }).id('gregification:advgenerators/fuel/immersivepetroleum_diesel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluid: 'thermal_extra:diesel' },
+        fePerMb: 1200
+    }).id('gregification:advgenerators/fuel/thermal_extra_diesel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:cetane_boosted_diesel' },
+        fePerMb: 1800
+    }).id('gregification:advgenerators/fuel/cetane_boosted_diesel')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:kerosene' },
+        fePerMb: 2560
+    }).id('gregification:advgenerators/fuel/kerosene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:nitrobenzene' },
+        fePerMb: 3200
+    }).id('gregification:advgenerators/fuel/nitrobenzene')
+
+    allthemods.custom({
+        type: 'advgenerators:liquid_fuel',
+        fuel: { fluidTag: 'forge:gasoline' },
+        fePerMb: 4000
+    }).id('gregification:advgenerators/fuel/gasoline')
 })

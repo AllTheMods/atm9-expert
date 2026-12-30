@@ -22,6 +22,22 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('gtceu:sanguine_synthesizer')
         .duration(300)
         .EUt(HV);
+
+    allthemods.recipes.gtceu.assembler('gregification:craft_will_harvester')
+        .itemInputs(
+            'gtceu:iv_machine_hull',
+            '4x #gtceu:circuits/iv',
+            '2x gtceu:iv_robot_arm',
+            '2x gtceu:iv_electric_pump',
+            '4x gtceu:will_assembly',
+            '4x gtceu:sanguine_vessel_casing',
+            '2x bloodmagic:etherealslate',
+            '4x #forge:gears/tungsten_steel'
+        )
+        .inputFluids('#forge:blood 16000')
+        .itemOutputs('gtceu:will_harvester')
+        .duration(600)
+        .EUt(IV);
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

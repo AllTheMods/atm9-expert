@@ -458,6 +458,15 @@
     ],
     "subtitle": "gtceu.imbument_chamber"
   },
+  "machine.industrial_boom_machine": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/industrial_boom_machine",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.industrial_boom_machine"
+  },
   "machine.industrial_apiary": {
     "sounds": [
       {
@@ -1267,5 +1276,257 @@
       }
     ],
     "subtitle": "gtceu.world_data_scanner"
+  },
+  "machine.drop_tower": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/drop_tower",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.drop_tower"
+  },
+  "machine.eon_kiln": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/eon_kiln",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.eon_kiln"
+  },
+  "machine.gravity_press": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/gravity_press",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.gravity_press"
+  },
+  "machine.hawking_reactor": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/hawking_reactor",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.hawking_reactor"
+  },
+  "machine.klein_bottle": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/klein_bottle",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.klein_bottle"
+  },
+  "machine.light_squeezer": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/light_squeezer",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.light_squeezer"
+  },
+  "machine.materializer": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/materializer",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.materializer"
+  },
+  "machine.negative_energy_generator": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/negative_energy_generator",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.negative_energy_generator"
+  },
+  "machine.nucleus_forge": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/nucleus_forge",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.nucleus_forge"
+  },
+  "machine.orbital_weaver": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/orbital_weaver",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.orbital_weaver"
+  },
+  "machine.philosophers_crucible": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/philosophers_crucible",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.philosophers_crucible"
+  },
+  "machine.resonance_twins": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/resonance_twins",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.resonance_twins"
+  },
+  "machine.rift_cutter": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/rift_cutter",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.rift_cutter"
+  },
+  "machine.stellar_crucible": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/stellar_crucible",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.stellar_crucible"
+  },
+  "machine.universe_nursery": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/universe_nursery",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.universe_nursery"
+  },
+  "machine.wormhole_engine": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/wormhole_engine",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.wormhole_engine"
+  },
+  "machine.large_mana_converter": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/large_mana_converter",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.large_mana_converter"
+  },
+  "machine.star_harpoon": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/star_harpoon",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.star_harpoon"
+  },
+  "machine.primordial_furnace": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/primordial_furnace",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.primordial_furnace"
+  },
+  "machine.hemodynamic_generator": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/hemodynamic_generator",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.hemodynamic_generator"
+  },
+  "machine.pellet_press": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/pellet_press",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.pellet_press"
+  },
+  "machine.mirror_sun": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/mirror_sun",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.mirror_sun"
+  },
+  "machine.positronium_laser": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/positronium_laser",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.positronium_laser"
+  },
+  "machine.pulse_engine": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/pulse_engine",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.pulse_engine"
+  },
+  "machine.phase_exchanger": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/phase_exchanger",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.phase_exchanger"
+  },
+  "machine.mox_reactor": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/mox_reactor",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.mox_reactor"
+  },
+  "machine.will_harvester": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/will_harvester",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.will_harvester"
+  },
+  "machine.nanite_foundry": {
+    "sounds": [
+      {
+        "name": "gtceu:machine/nanite_foundry",
+        "attenuation_distance": 24
+      }
+    ],
+    "subtitle": "block.gtceu.nanite_foundry"
   }
 }

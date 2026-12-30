@@ -3,7 +3,7 @@
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('water_jet_cutter', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('cutter', 'lathe')
         .appearanceBlock(() => Block.getBlock('gtceu:uv_machine_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK, GTRecipeModifiers.BATCH_MODE])

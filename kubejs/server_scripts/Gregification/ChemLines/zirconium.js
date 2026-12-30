@@ -22,7 +22,7 @@ ServerEvents.recipes(allthemods => {
     // Recipe 2: Acid Digestion (Mass Balanced)    
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:acid_digestion')
         .itemInputs('2x #forge:dusts/calcium_zirconate')
-        .itemOutputs('2x #forge:dusts/quicklime')
+        .itemOutputs('2x gtceu:quicklime_dust')
         .inputFluids('#forge:hydrofluoric_acid 4000', '#forge:fluorine 8000')
         .outputFluids('gtceu:hexafluorozirconic_acid 2000', 'gtceu:oxygen 4000')
         .duration(400)

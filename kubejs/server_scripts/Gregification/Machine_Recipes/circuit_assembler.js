@@ -32,6 +32,20 @@ ServerEvents.recipes(allthemods => {
         240,
         CleanroomType.CLEANROOM
     )
+
+    addCircuitAssembler(
+        [
+            'gtceu:advanced_soc_wafer',
+            'gtceu:carbon_14_diamond',
+            '8x #forge:foils/draconium',
+            '8x #gtceu:wires/single/indium_tin_barium_titanium_cuprate'
+        ],
+        '#forge:polyimide 288',
+        '16x gtceu:betavoltaic_microcell',
+        IV,
+        240,
+        CleanroomType.CLEANROOM
+    )
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

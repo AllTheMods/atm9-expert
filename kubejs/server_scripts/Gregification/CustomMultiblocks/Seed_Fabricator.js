@@ -2,39 +2,6 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    // MACHINE CONTROLLER
-    allthemods.recipes.gtceu.assembler(`gregification:seed_fabricator`)
-        .itemInputs([
-            'mysticalagriculture:infusion_altar',
-            'gtceu:iv_machine_hull',
-            '4x #forge:plates/hafnium',
-            '2x #gtceu:circuits/iv',
-            '4x gtceu:iv_electric_pump',
-            '4x #forge:rods/swift_alloy',
-            '16x #gtceu:wires/hex/cadmium_copper'
-        ])
-        .itemOutputs('gtceu:seed_fabricator')        
-        .inputFluids('#forge:selenium 1440')
-        .duration(600)
-        .EUt(IV)
-        .circuit(1);
-
-    allthemods.recipes.gtceu.assembler(`gregification:awakening_altar`)
-        .itemInputs([
-            'mysticalagriculture:awakening_altar',
-            'gtceu:iv_machine_hull',
-            '4x #forge:plates/hafnium',
-            '2x #gtceu:circuits/iv',
-            '4x gtceu:iv_electric_pump',
-            '4x #forge:rods/swift_alloy',
-            '16x #gtceu:wires/hex/cadmium_copper'            
-        ])
-        .itemOutputs('gtceu:awakening_altar')        
-        .inputFluids('#forge:selenium 1440')
-        .duration(600)
-        .EUt(IV)
-        .circuit(2);
-
     // DATA MAPS & FUNCTION
     const TIER = {
         1: { eu: HV, dur: 100, item: 'mysticalagriculture:inferium_essence' },
@@ -229,6 +196,9 @@ ServerEvents.recipes(allthemods => {
     gregifySeed('end', 'r', 4, 'minecraft:end_stone');
     gregifySeed('experience', 'r', 4, 'minecraft:experience_bottle');
     gregifySeed('fluix', 'r', 4, 'ae2:fluix_block');
+    gregifySeed('mithril', 'r', 4, '#forge:storage_blocks/mithril');
+    gregifySeed('titanium', 'r', 4, '#forge:storage_blocks/titanium');
+    gregifySeed('tungsten', 'r', 4, '#forge:storage_blocks/tungsten');
     gregifySeed('certus_quartz', 'r', 4, '#forge:storage_blocks/certus_quartz');
     gregifySeed('pulsating_alloy', 'r', 4, '#forge:storage_blocks/pulsating_alloy');
     gregifySeed('rose_gold', 'r', 4, '#forge:storage_blocks/rose_gold');
@@ -265,7 +235,6 @@ ServerEvents.recipes(allthemods => {
     gregifySeed('spirited_crystal', 'r', 5, 'powah:spirited_crystal_block');
     gregifySeed('vibrant_alloy', 'r', 5, '#forge:storage_blocks/vibrant_alloy');
     gregifySeed('end_steel', 'r', 5, '#forge:storage_blocks/end_steel');
-    gregifySeed('cyanite', 'r', 5, 'bigreactors:cyanite_block');
     gregifySeed('enderium', 'r', 5, '#forge:storage_blocks/enderium');
     gregifySeed('draconium', 'r', 5, '#forge:storage_blocks/draconium');
     gregifySeed('lumium', 'r', 5, '#forge:storage_blocks/lumium');

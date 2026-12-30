@@ -85,7 +85,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         );
 
     allthemods.create('hyper_neuron_cultivator', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('hyper_neuron_cultivator')
         .appearanceBlock(() => Block.getBlock('gtceu:hyperneural_casing'))
         .recipeModifiers([GTRecipeModifiers.OC_NON_PERFECT])

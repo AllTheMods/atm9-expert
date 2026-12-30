@@ -379,7 +379,8 @@ ServerEvents.recipes(allthemods => {
         'mekanismtools:lapis_lazuli/tools/pickaxe',
         'mekanismtools:lapis_lazuli/shield',
         'mekanismtools:lapis_lazuli/tools/shovel',
-        'mekanismtools:lapis_lazuli/tools/sword'
+        'mekanismtools:lapis_lazuli/tools/sword',
+        'mekanism:processing/lategame/antimatter_pellet/from_gas'
     ];
 
     const removalObjects = mekanismRemovals.map(recipeId => ({ id: recipeId }));

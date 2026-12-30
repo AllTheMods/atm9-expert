@@ -28,6 +28,7 @@ ServerEvents.recipes(allthemods => {
         boule: 'crystal_growth_chamber',
         wafer_cut: 'cutter',
         engrave: 'laser_engraver',
+        wire: 'nanite_foundry',
         cut: 'cutter',
         circuit_assemble: 'circuit_assembler',
         print: 'pcb_factory'
@@ -42,7 +43,8 @@ ServerEvents.recipes(allthemods => {
         pcb_factory: { items: 6, fluids: 3, outputs: 2 },
         cutter: { items: 1, fluids: 1 },
         laser_engraver: { items: 2, fluids: 1 },
-        crystal_growth_chamber: { items: 9, fluids: 4 }
+        crystal_growth_chamber: { items: 9, fluids: 4 },
+        nanite_foundry: { items: 4, fluids: 1, outputs: 2 }
     }
 
     const nsId = id => (id.indexOf(':') === -1 ? 'gtceu:' + id : id)
@@ -100,7 +102,7 @@ ServerEvents.recipes(allthemods => {
     }
 
     // returns true when the recipe was registered
-    const register = (type, recipeId, ins, outId, outAmount, eut, duration, sterile, extra) => {
+    const register = (type, recipeId, ins, outId, outAmount, eut, duration, sterile, extra, byproduct) => {
         const itemCount = ins.items.length + ins.notConsumable.length
         const lim = LIMITS[type]
         if (lim && (itemCount > lim.items || ins.fluids.length > lim.fluids)) {
@@ -117,11 +119,12 @@ ServerEvents.recipes(allthemods => {
             }
         }
         outStacks.push(withCount(nsId(outId), outLeft))
+        if (byproduct) outStacks.push(withCount(nsId(byproduct.item), byproduct.amount))
         if (lim && lim.outputs && outStacks.length > lim.outputs) {
             console.error('[circuits] ' + recipeId + ' skipped: ' + type + ' takes ' + lim.outputs + ' outputs, recipe has ' + outStacks.length)
             return false
         }
-        const missing = missingIds(ins.items).concat(missingIds(ins.notConsumable)).concat(missingIds([withCount(nsId(outId), outAmount)]))
+        const missing = missingIds(ins.items).concat(missingIds(ins.notConsumable)).concat(missingIds([withCount(nsId(outId), outAmount)])).concat(missingIds(byproduct ? [nsId(byproduct.item)] : []))
         if (missing.length > 0) {
             console.error('[circuits] ' + recipeId + ' skipped: item does not exist: ' + missing.join(', '))
             return false
@@ -246,14 +249,14 @@ ServerEvents.recipes(allthemods => {
                 return
             }
             const recipeId = 'gregification:circuits/' + step + '/' + idSafe(def.output.item)
-            const ins = resolveComponents(def.components, recipeId, type !== 'pcb_factory')
+            const ins = resolveComponents(def.components, recipeId, type !== 'pcb_factory' && type !== 'nanite_foundry')
             if (!ins) return
             if (type === 'crystal_growth_chamber') {
                 stepCount += registerBoule(recipeId, ins, def.output.item, def.machine.eut, def.machine.duration)
                 return
             }
             if (register(type, recipeId, ins, def.output.item, def.output.amount,
-                def.machine.eut, def.machine.duration, isSterile(def.machine))) stepCount++
+                def.machine.eut, def.machine.duration, isSterile(def.machine), null, def.output.byproduct)) stepCount++
         })
     })
 

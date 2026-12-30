@@ -185,6 +185,9 @@
 		"constantan",
 		"electrum",
 		"invar",
+		"mithril",
+		"tungsten",
+		"titanium",
 		"uranium",
 		"ruby",
 		"sapphire",
@@ -226,7 +229,6 @@
 		"end_steel",
 		"terrasteel",
 		"draconium",
-		"cyanite",
 		"niotic_crystal",
 		"spirited_crystal",
 		"uraninite",
@@ -241,12 +243,10 @@
 		"basalt",
 		"aquamarine",
 		"quartz_enriched_iron",
-		"mithril",
-		"tungsten",
-		"titanium",
 		"chrome",
 		"starmetal",
 		"rock_crystal",
-		"yellorium"
+		"yellorium",
+		"cyanite"
 	]
 }

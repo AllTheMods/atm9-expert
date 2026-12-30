@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "gtceu:block/casings/crystallized_will_casing/crystallized_will_casing_top",
+    "side": "gtceu:block/casings/crystallized_will_casing/crystallized_will_casing"
+  }
+}

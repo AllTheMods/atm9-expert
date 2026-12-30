@@ -158,7 +158,7 @@ ServerEvents.recipes(allthemods => {
     //adipic acid
     addChemical(
         null,
-        ['#forge:cyclohexanone  1000', '#forge:nitric_acid 2000'],
+        ['#forge:cyclohexanone 1000', '#forge:nitric_acid 2000'],
         '3x gtceu:adipic_acid_dust',
         null,
         HV,
@@ -425,6 +425,13 @@ ServerEvents.recipes(allthemods => {
         .outputFluids('irons_spellbooks:legendary_ink 1000')
         .duration(1000)
         .EUt(IV);
+
+    allthemods.recipes.gtceu.chemical_reactor('gregification:ethylene_glycol_from_glycerol')
+        .notConsumable('#forge:dusts/nickel')
+        .inputFluids('#forge:glycerol 1000', '#forge:hydrogen 2000')
+        .outputFluids('gtceu:ethylene_glycol 1000', 'gtceu:methanol 1000')
+        .duration(200)
+        .EUt(MV);
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:honey_treat')
         .itemInputs('#forge:dusts/picolinic_acid', '#forge:dusts/thorn_rose', '#forge:gems/glycerol')

@@ -80,7 +80,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         );
 
     allthemods.create('arcane_atelier', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('imbument_chamber', 'enchanting_apparatus', 'scribes_table')
         .appearanceBlock(() => Block.getBlock('gtceu:sourcestone_plating_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])

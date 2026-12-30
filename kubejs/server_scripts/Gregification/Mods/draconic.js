@@ -22,16 +22,6 @@ ServerEvents.recipes(allthemods => {
         D: '#forge:plates/draconium_awakened',
         E: '#forge:plates/ender_pearl'
     }).id('gregification:dislocator');
-
-    allthemods.shaped('projecte:relay_mk1', [
-        'OGO',
-        'OAO',
-        'OOO'
-    ], {
-        O: 'minecraft:obsidian',
-        G: 'gtceu:laminated_glass',
-        A: 'mekanism:pellet_antimatter'
-    }).id('gregification:relay_mk1');
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

@@ -674,7 +674,7 @@ ServerEvents.recipes(allthemods => {
         180
     );    
     addRitual(
-        ['allthetweaks:atm_star', 'bloodmagic:etherealslate', '#forge:frames/terrasteel', 'occultism:chalk_void'],
+        ['gtceu:ascended_star', 'bloodmagic:etherealslate', '#forge:frames/terrasteel', 'occultism:chalk_void'],
         'occultism:chalk_rainbow',
         'ronazas_contract',
         180

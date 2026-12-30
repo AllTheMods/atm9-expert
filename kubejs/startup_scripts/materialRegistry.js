@@ -81,6 +81,7 @@ function MaterialDef(name) {
 }
 
 MaterialDef.ALL_ORE_PREFIXES = ['ore', 'oreDeepslate', 'oreNetherrack', 'oreEndstone', 'oreSand', 'oreRedSand', 'oreGravel', 'oreTuff', 'oreBasalt', 'oreBlackstone', 'oreGranite', 'oreDiorite', 'oreAndesite', 'oreRedGranite', 'oreMarble'];
+MaterialDef.PLANET_ORE_PREFIXES = ['moon', 'mars', 'mercury', 'venus', 'glacio'];
 
 // ---- internal helpers ----
 MaterialDef.prototype.getVoltage = function (v) {
@@ -174,6 +175,7 @@ MaterialDef.prototype.ignoreAllOrePrefixes = function () {
             this.traits.keepOrePrefixes.push(String(a));
         }
     }
+    if (this.traits.keepOrePrefixes.length === 0) this.traits.keepOrePrefixes.push('ore');
     return this;
 };
 
@@ -321,7 +323,7 @@ MaterialDef.prototype.register = function (event) {
 };
 
 // ================= phase 2: StartupEvents.postInit =================
-MaterialDef.prototype.applyUnification = function () {
+MaterialDef.prototype.applyUnification = function (blocksReady) {
     let mat = GTMaterials.get(this.name);
     if (!mat) return;
 
@@ -333,6 +335,11 @@ MaterialDef.prototype.applyUnification = function () {
             try { prefixObj = TagPrefix[prefixStr]; } catch (e) { return; }
             if (prefixObj) prefixObj.setIgnored(mat);
         });
+        MaterialDef.PLANET_ORE_PREFIXES.forEach(planet => {
+            if (keep.indexOf(planet) !== -1) return;
+            let planetPrefix = TagPrefix.get(planet);
+            if (planetPrefix) planetPrefix.setIgnored(mat);
+        });
     }
 
     if (!this.unifyMap) return;
@@ -342,6 +349,8 @@ MaterialDef.prototype.applyUnification = function () {
         let val = this.unifyMap[prefixName];
         if (val === true) {
             TagPrefix[prefixName].setIgnored(mat);
+        } else if (blocksReady && prefixName === 'block' && this.traits.gem) {
+            TagPrefix.block.setIgnoredBlock(mat, Block.getBlock(val));
         } else {
             TagPrefix[prefixName].setIgnored(mat, val);
         }
@@ -468,34 +477,6 @@ MaterialDef.prototype.applyDecomposition = function () {
 
 const materials = [
     new MaterialDef('antimony_telluride').dust().color(0xB8A8C8).formula('Sb2Te3').components('2x antimony, 3x tellurium'),
-
-    new MaterialDef('blutonium')
-        .color(0x14147b).iconSet('RADIOACTIVE').ingot().dust().materialsBasic()
-        .unify({ ingot: 'bigreactors:blutonium_ingot', dust: 'bigreactors:blutonium_dust', block: 'bigreactors:blutonium_block' }),
-
-    new MaterialDef('cyanite')
-        .color(0x456e83).iconSet('RADIOACTIVE').ingot().dust().materialsBasic()
-        .unify({ ingot: 'bigreactors:cyanite_ingot', dust: 'bigreactors:cyanite_dust', block: 'bigreactors:cyanite_block' }),
-
-    new MaterialDef('magentite')
-        .color(0xed29ed).iconSet('RADIOACTIVE').ingot().dust().materialsBasic()
-        .unify({ ingot: 'bigreactors:magentite_ingot', dust: 'bigreactors:magentite_dust', block: 'bigreactors:magentite_block' }),
-
-    new MaterialDef('ludicrite')
-        .color(0xaa47dd).iconSet('RADIOACTIVE').ingot().dust().materialsBasic()
-        .unify({ ingot: 'bigreactors:ludicrite_ingot', dust: 'bigreactors:ludicrite_dust', block: 'bigreactors:ludicrite_block' }),
-
-    new MaterialDef('ridiculite')
-        .color(0xe5c1ea).iconSet('RADIOACTIVE').ingot().dust().materialsBasic()
-        .unify({ ingot: 'bigreactors:ridiculite_ingot', dust: 'bigreactors:ridiculite_dust', block: 'bigreactors:ridiculite_block' }),
-
-    new MaterialDef('inanite')
-        .color(0xf12664).iconSet('RADIOACTIVE').ingot().dust().materialsBasic()
-        .unify({ ingot: 'bigreactors:inanite_ingot', dust: 'bigreactors:inanite_dust', block: 'bigreactors:inanite_block' }),
-
-    new MaterialDef('insanite')
-        .color(0x38d58d).iconSet('RADIOACTIVE').ingot().dust().materialsBasic()
-        .unify({ ingot: 'bigreactors:insanite_ingot', dust: 'bigreactors:insanite_dust', block: 'bigreactors:insanite_block' }),
 
     new MaterialDef('etrium')
         .cable({ voltage: 8388608, loss: 2 })
@@ -1601,13 +1582,20 @@ const materials = [
 
     new MaterialDef('tectonic_petrotheum').dust().gem().fluid().color(0x352821).iconSet('GEM_VERTICAL'),
 
-    new MaterialDef('bedrockium').ingot().ore().dust().color(0xFFFFFF).iconSet('bedrockium').noSmelting().singularity().noDecomp().materialsAll()
-        .byproducts(['debris', 'netherite', 'bedrockium']),
+    new MaterialDef('volatile_slurry').fluid().color(0xC79A2E).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('primed_slurry').fluid().color(0x9E3B24).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('liquid_boom').fluid().color(0xFF6A1E).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('bedrockium').ingot().fluid('customStill').ore().dust().color(0xFFFFFF).iconSet('bedrockium').noSmelting().singularity().noDecomp().materialsAll()
+        .byproducts(['debris', 'netherite', 'bedrockium'])
+        .ignoreAllOrePrefixes(),
 
     new MaterialDef('debris').ore().color(0x6E5A52).iconSet('METALLIC')
         .unify({ rawOre: 'minecraft:ancient_debris' })
         .byproducts(['gold', 'sulfur', 'nether_quartz'])
-        .ignoreAllOrePrefixes(),
+        .ignoreAllOrePrefixes('none'),
 
     
 
@@ -1907,7 +1895,7 @@ const materials = [
     new MaterialDef('osmium').modify().flags(GTMaterialFlags.GENERATE_GEAR)
         .byproducts(['nickel', 'iron'])
         .unify({ gear: 'alltheores:osmium_gear',rawOre: 'alltheores:raw_osmium' })
-        .ignoreAllOrePrefixes(),
+        .ignoreAllOrePrefixes('none'),
     
     new MaterialDef('constantan').color(0xD39A6A).components('1x copper, 1x nickel').iconSet('METALLIC').formula('CuNi').components('1x copper, 1x nickel').ingot().fluid().materialsBasic()
         //.blast({ temp: COIL_TEMPS.CUPRONICKEL, eut: HV, duration: 400 })
@@ -1932,7 +1920,7 @@ const materials = [
 
     new MaterialDef('bismuth').modify().flags(GTMaterialFlags.GENERATE_PLATE),
 
-    new MaterialDef('radium').modify().removeFlags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.FLAMMABLE).fluid().ingot().materialsBasic().blastCoil(COIL_TEMPS.TRITANIUM),
+    new MaterialDef('radium').modify().removeFlags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.FLAMMABLE).fluid().ingot().materialsBasic().blastCoil(COIL_TEMPS.HSS_G),
 
     new MaterialDef('gadolinium').modify().removeFlags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.FLAMMABLE).fluid().ingot().materialsBasic(),
 
@@ -1950,7 +1938,7 @@ const materials = [
 
     new MaterialDef('strontium').modify().removeFlags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.FLAMMABLE).fluid().ingot().materialsAll().blastCoil(COIL_TEMPS.NAQUADAH),
 
-    new MaterialDef('tellurium').modify().removeFlags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.FLAMMABLE).fluid().ingot().materialsBasic().blastCoil(COIL_TEMPS.DRACONIUM),
+    new MaterialDef('tellurium').modify().removeFlags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.FLAMMABLE).fluid().ingot().materialsBasic().blastCoil(COIL_TEMPS.NAQUADAH),
 
     new MaterialDef('californium').modify().plasma().removeFlags(GTMaterialFlags.NO_SMELTING, GTMaterialFlags.FLAMMABLE).fluid().ingot().materialsBasic().blastCoil(COIL_TEMPS.DRACONIUM_AWAKENED),
 
@@ -2151,6 +2139,9 @@ const materials = [
     //nuclear materials rework
     new MaterialDef('thorium_waste_solution').fluid().color(0xB89A3C).iconSet('RADIOACTIVE'),
     new MaterialDef('thorium_berkelium_waste_solution').fluid().color(0x8A4FB5).iconSet('RADIOACTIVE'),
+    new MaterialDef('mox_fuel').fluid().color(0x6F9A3A).iconSet('RADIOACTIVE').noDecomp().formula('U2Pu').components('2x uranium, 1x plutonium'),
+    new MaterialDef('mox_raffinate').fluid().color(0xA8B84A).iconSet('RADIOACTIVE').noDecomp().formula('PuU²³⁵LaYSmLu(HNO3)2').components('1x plutonium, 1x uranium_235, 1x lanthanum, 1x yttrium, 1x samarium, 1x lutetium, 2x nitric_acid'),
+    new MaterialDef('hot_sodium_potassium').fluid().color(0xFF7A2A).iconSet('FLUID').noDecomp().formula('NaK').components('1x sodium, 1x potassium'),
     new MaterialDef('nuclear_waste').fluid().color(0xB8D13A).iconSet('RADIOACTIVE'),
 
     new MaterialDef('dissolved_nuclear_waste').fluid().color(0x8FAE2E).iconSet('RADIOACTIVE'),
@@ -2160,6 +2151,12 @@ const materials = [
     new MaterialDef('digested_fission_products').fluid().color(0x4FA89A).iconSet('RADIOACTIVE'),
     new MaterialDef('digested_fertile_actinides').fluid().color(0xD08A3E).iconSet('RADIOACTIVE'),
     new MaterialDef('digested_transuranics').fluid().color(0xA23B6E).iconSet('RADIOACTIVE'),
+
+    new MaterialDef('irradiated_californium_target').dust().color(0xC8743C).iconSet('RADIOACTIVE').noDecomp().formula('CfU²³⁵').components('1x californium, 1x uranium_235'),
+    new MaterialDef('irradiated_einsteinium_target').dust().color(0x3FA7C4).iconSet('RADIOACTIVE').noDecomp().formula('EsLaYSmLu').components('1x einsteinium, 1x lanthanum, 1x yttrium, 1x samarium, 1x lutetium'),
+    new MaterialDef('fissile_residue').fluid().color(0x7DC242).iconSet('RADIOACTIVE').noDecomp().formula('U²³⁵(HNO3)').components('1x uranium_235, 1x nitric_acid'),
+    new MaterialDef('lanthanide_raffinate').fluid().color(0xD79BC0).iconSet('RADIOACTIVE').noDecomp().formula('LaYSmLu(HNO3)').components('1x lanthanum, 1x yttrium, 1x samarium, 1x lutetium, 1x nitric_acid'),
+    new MaterialDef('mixed_actinide_liquor').fluid().color(0x8C6A2F).iconSet('RADIOACTIVE').noDecomp().formula('U²³⁵LaYSmLu(HNO3)2').components('1x uranium_235, 1x lanthanum, 1x yttrium, 1x samarium, 1x lutetium, 2x nitric_acid'),
 
     new MaterialDef('molybdenum_99').dust().color(0x5E7FA8).iconSet('RADIOACTIVE').components('1x molybdenum').formula('Mo⁹⁹'),
     new MaterialDef('radium_227').dust().color(0x7FC9A0).iconSet('RADIOACTIVE').components('1x radium').formula('Ra²²⁷'),
@@ -2219,10 +2216,19 @@ const materials = [
         .blast({ temp: COIL_TEMPS.NAQUADAH, eut: LuV, duration: 1200 })
         .rotor({ speed: 1100, power: 500, efficiency: 12.0, durability: 262144 }),
 
+    new MaterialDef('rhenium_superalloy').components('8x nickel, 2x rhenium, 1x ruthenium, 1x hafnium')
+        .color(0x9FB0B8).iconSet('METALLIC').formula('Ni8Re2RuHf').ingot().fluid().materialsAll()
+        .blast({ temp: COIL_TEMPS.TRINIUM, eut: ZPM, duration: 1200 })
+        .rotor({ speed: 1150, power: 550, efficiency: 12.5, durability: 393216 }),
+
     new MaterialDef('corrosive_etrium_alloy').pipe().components('4x etrium, 3x eternal, 2x corrosive, 1x bohrium')
         .color(0x0B5CFE).iconSet('METALLIC').formula('Et7⚝C2Bh').ingot().fluid().materialsAll()
         .blast({ temp: COIL_TEMPS.TRITANIUM, eut: UHV, duration: 1200 })
         .rotor({ speed: 1200, power: 600, efficiency: 13.0, durability: 524288 }),
+
+    new MaterialDef('etrilinium').components('2x etrium, 1x gadolinium')
+        .color(0x8FD6C4).iconSet('SHINY').formula('Et2Gd').dust().ingot().fluid().magnetic().materialsBasic()
+        .blast({ temp: COIL_TEMPS.DRACONIUM, eut: UEV, duration: 1200 }),
 
     new MaterialDef('destructive_scandozirconium').pipe().components('4x zirconium, 3x scandium, 2x destructive, 1x hassium')
         .color(0x914E91).iconSet('METALLIC').formula('Zr4Sc3⚝E2Hs').ingot().fluid().materialsAll()
@@ -2320,6 +2326,34 @@ const materials = [
     new MaterialDef('indium_selenide').dust().color(0x8A3E3A).iconSet('DULL').formula('InSe').components('1x indium, 1x selenium'),
     new MaterialDef('zirconium_dioxide').dust().color(0xE2DCCB).iconSet('DULL').formula('ZrO2').components('1x zirconium, 2x oxygen'),
     new MaterialDef('zirconium_titanate').dust().color(0xCFC7B0).iconSet('DULL').formula('ZrTiO4').components('1x zirconium, 1x titanium, 4x oxygen'),
+    new MaterialDef('boric_acid').dust().color(0xDDE8EC).iconSet('DULL').noDecomp().formula('H3BO3').components('3x hydrogen, 1x boron, 3x oxygen'),
+    new MaterialDef('boron_trioxide').dust().color(0xC4D8DE).iconSet('DULL').noDecomp().formula('B2O3').components('2x boron, 3x oxygen'),
+    new MaterialDef('boron_nitride').dust().color(0xEAE4D2).iconSet('DULL').noDecomp().formula('BN').components('1x boron, 1x nitrogen'),
+    new MaterialDef('trimethyl_borate').fluid().color(0xA9DBA0).iconSet('FLUID').noDecomp().formula('B(OCH3)3').components('1x boron, 3x carbon, 9x hydrogen, 3x oxygen'),
+    new MaterialDef('sodium_hydride').dust().color(0xAEB4BF).iconSet('DULL').noDecomp().formula('NaH').components('1x sodium, 1x hydrogen'),
+    new MaterialDef('sodium_borohydride').dust().color(0xE4DCC0).iconSet('DULL').noDecomp().formula('NaBH4').components('1x sodium, 1x boron, 4x hydrogen'),
+    new MaterialDef('sodium_methoxide').dust().color(0xEBD9B8).iconSet('DULL').noDecomp().formula('NaOCH3').components('1x sodium, 1x oxygen, 1x carbon, 3x hydrogen'),
+    new MaterialDef('ammonia_borane').dust().color(0xC6DDF2).iconSet('DULL').noDecomp().formula('NH3BH3').components('1x nitrogen, 1x boron, 6x hydrogen'),
+    new MaterialDef('lanthanum_hydride').dust().color(0x3C4150).iconSet('METALLIC').noDecomp().formula('LaH3').components('1x lanthanum, 3x hydrogen'),
+    new MaterialDef('lanthanum_superhydride').dust().color(0x4C95A0).iconSet('SHINY').noDecomp().formula('LaH10').components('1x lanthanum, 10x hydrogen'),
+    new MaterialDef('boron_carbide').dust().color(0x2C2F36).iconSet('DULL').noDecomp().formula('B4C').components('4x boron, 1x carbon'),
+    new MaterialDef('hafnium_dioxide').dust().color(0xD3CDE0).iconSet('DULL').noDecomp().formula('HfO2').components('1x hafnium, 2x oxygen'),
+    new MaterialDef('hafnium_diboride').dust().color(0x76828F).iconSet('METALLIC').noDecomp().formula('HfB2').components('1x hafnium, 2x boron'),
+    new MaterialDef('raw_carbon_nanotube').dust().color(0x34302E).iconSet('DULL').noDecomp().formula('C12Fe').components('12x carbon, 1x iron'),
+    new MaterialDef('carbon_nanotube').dust().color(0x4A5058).iconSet('SHINY').noDecomp().formula('C').components('1x carbon'),
+    new MaterialDef('semiconducting_carbon_nanotube').dust().color(0x4C6E9E).iconSet('SHINY').noDecomp().formula('C').components('1x carbon'),
+    new MaterialDef('metallic_carbon_nanotube').dust().color(0x9C7A50).iconSet('SHINY').noDecomp().formula('C').components('1x carbon'),
+    new MaterialDef('broken_carbon_nanotube').dust().color(0x6B6660).iconSet('ROUGH').noDecomp().formula('C').components('1x carbon'),
+    new MaterialDef('boron_10').dust().color(0x9A8F6E).iconSet('DULL').noDecomp().formula('B¹⁰').components('1x boron'),
+    new MaterialDef('boron_11').dust().color(0x5F7350).iconSet('DULL').noDecomp().formula('B¹¹').components('1x boron'),
+    new MaterialDef('boron_triiodide').dust().color(0xA86E8C).iconSet('SHINY').noDecomp().formula('BI3').components('1x boron, 3x iodine'),
+    new MaterialDef('cubic_boron_arsenide').dust().color(0x8C3A30).iconSet('SHINY').noDecomp().formula('BAs').components('1x boron, 1x arsenic'),
+    new MaterialDef('monolayer_graphene').dust().color(0x56707C).iconSet('METALLIC').noDecomp().formula('C').components('1x carbon'),
+    new MaterialDef('twisted_bilayer_graphene').dust().color(0x3E6E74).iconSet('METALLIC').noDecomp().formula('C2').components('2x carbon'),
+    new MaterialDef('twisted_graphene').dust().color(0x2F9A94).iconSet('SHINY').noDecomp().formula('C2·BN').components('2x carbon, 1x boron_nitride'),
+    new MaterialDef('carbon_14').dust().color(0x3F6B5A).iconSet('RADIOACTIVE').noDecomp().formula('C¹⁴').components('1x carbon'),
+    new MaterialDef('supercritical_carbon_dioxide').fluid().color(0x8FB7C9).iconSet('FLUID').noDecomp().formula('CO2').components('1x carbon, 2x oxygen'),
+    new MaterialDef('dysprosium_titanate').dust().color(0xE0A050).iconSet('SHINY').formula('Dy2Ti2O7').components('2x dysprosium, 2x titanium_dioxide, 3x oxygen'),
     new MaterialDef('gadolinium_zirconate').dust().color(0xC8D2D8).iconSet('DULL').formula('Gd2Zr2O7').components('2x gadolinium, 2x zirconium, 7x oxygen'),
     new MaterialDef('barium_titanate').dust().color(0xB9B4A4).iconSet('DULL').formula('BaTiO3').components('1x barium, 1x titanium, 3x oxygen'),
     new MaterialDef('cadmium_zinc_telluride').dust().color(0x6A5F52).iconSet('METALLIC').formula('CdZnTe2').components('1x cadmium, 1x zinc, 2x tellurium'),
@@ -2527,10 +2561,42 @@ const materials = [
         .unify({ ingot: 'mysticalagriculture:inferium_ingot', nugget: 'mysticalagriculture:inferium_nugget', block: 'mysticalagriculture:inferium_ingot_block' }),
 
     new MaterialDef('inferium_essence')
-        .dust().ore(2).color(0x6E8400).iconSet('SHINY').noSmelting()
+        .dust().fluid().ore(2).color(0x6E8400).iconSet('SHINY').noSmelting()
         .byproducts(['inferium_essence', 'apatite', 'prosperity'])
-        .unify({ dust: 'mysticalagriculture:inferium_essence', ore: 'mysticalagriculture:inferium_ore', oreDeepslate: 'mysticalagriculture:deepslate_inferium_ore', oreNetherrack: 'mysticalagradditions:nether_inferium_ore', oreEndstone: 'mysticalagradditions:end_inferium_ore' }),
+        .unify({ dust: 'mysticalagriculture:inferium_essence', ore: 'mysticalagriculture:inferium_ore', oreDeepslate: 'mysticalagriculture:deepslate_inferium_ore', oreNetherrack: 'mysticalagradditions:nether_inferium_ore', oreEndstone: 'mysticalagradditions:end_inferium_ore', block: 'mysticalagriculture:inferium_block' }),
 
+
+    new MaterialDef('prudentium_essence')
+        .dust().fluid().color(0x007C14).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalagriculture:prudentium_essence', block: 'mysticalagriculture:prudentium_block' }),
+
+    new MaterialDef('tertium_essence')
+        .dust().fluid().color(0xA63900).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalagriculture:tertium_essence', block: 'mysticalagriculture:tertium_block' }),
+
+    new MaterialDef('imperium_essence')
+        .dust().fluid().color(0x0068B1).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalagriculture:imperium_essence', block: 'mysticalagriculture:imperium_block' }),
+
+    new MaterialDef('supremium_essence')
+        .dust().fluid().color(0xAE0000).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalagriculture:supremium_essence', block: 'mysticalagriculture:supremium_block' }),
+
+    new MaterialDef('insanium_essence')
+        .dust().fluid().color(0x5D0190).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalagradditions:insanium_essence', block: 'mysticalagradditions:insanium_block' }),
+
+    new MaterialDef('extremium_essence')
+        .dust().fluid().color(0x7A3010).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalexpansion:extremium_essence', block: 'mysticalexpansion:extremium_block' }),
+
+    new MaterialDef('etherium_essence')
+        .dust().fluid().color(0x00B8A8).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalexpansion:etherium_essence', block: 'mysticalexpansion:etherium_block' }),
+
+    new MaterialDef('divinium_essence')
+        .dust().fluid().color(0xBFBB00).iconSet('SHINY').noSmelting()
+        .unify({ dust: 'mysticalexpansion:divinium_essence', block: 'mysticalexpansion:divinium_block' }),
 
     new MaterialDef('tertium')
         .color(0xA63900).iconSet('SHINY').ingot().dust().materialsBasic()
@@ -2578,6 +2644,76 @@ const materials = [
     
     new MaterialDef('alginic_acid').dust().color(0xC9A84A).iconSet('DULL').noDecomp().formula('C6H8O6').components('6x carbon, 8x hydrogen, 6x oxygen'),
     
+    new MaterialDef('cosmic_neutronium').ingot().dust().color(0xFFFFFF).iconSet('cosmic_neutronium').materialsAll().noDecomp(),
+
+    new MaterialDef('nullsteel').ingot().dust().color(0xFFFFFF).iconSet('nullsteel').materialsAll().noDecomp(),
+
+    new MaterialDef('ergolith').ingot().dust().color(0xFFFFFF).iconSet('ergolith').materialsAll().noDecomp(),
+
+    new MaterialDef('everglass').dust().color(0xFFFFFF).iconSet('everglass').flags(GTMaterialFlags.GENERATE_PLATE).noDecomp(),
+
+    new MaterialDef('klein').dust().color(0xFFFFFF).iconSet('klein').noDecomp(),
+
+    new MaterialDef('degenerate_carbon').dust().color(0xFFFFFF).iconSet('degenerate_carbon').noDecomp(),
+
+    new MaterialDef('horizon').dust().color(0xFFFFFF).iconSet('horizon').noDecomp(),
+
+    new MaterialDef('splinter').dust().color(0xFFFFFF).iconSet('splinter').noDecomp(),
+
+    new MaterialDef('dead_universe').dust().color(0xFFFFFF).iconSet('dead_universe').noDecomp(),
+
+    new MaterialDef('unbinilium').dust().color(0xFFFFFF).iconSet('unbinilium').noDecomp(),
+
+    new MaterialDef('unbihexium').dust().color(0xFFFFFF).iconSet('unbihexium').noDecomp(),
+
+    new MaterialDef('unhexquadium').dust().color(0xFFFFFF).iconSet('unhexquadium').noDecomp(),
+
+    new MaterialDef('liquid_light').fluid('customStill').color(0xF4FBFF).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('molten_spacetime').fluid('customStill').color(0x3D4C8C).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('negative_energy').fluid('customStill').color(0x2FB7D8).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('prima_materia').fluid('customStill').color(0xC22A4A).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('primordial_plasma').fluid('customStill').color(0xFF7A1F).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('raw_nullsteel').fluid('customStill').color(0x6A727C).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('raw_star_plasma').fluid('customStill').color(0xF2622A).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('squeezed_light').fluid('customStill').color(0xCDEBFF).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('stellar_core_plasma').fluid('customStill').color(0x8FC4FF).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('stellar_corona_plasma').fluid('customStill').color(0xFFB48A).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('stellar_mantle_plasma').fluid('customStill').color(0xE2461C).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('neutron_superfluid').fluid().color(0x7FB8E8).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('antihydrogen').gas().element('antihydrogen').color(0xC98BFF).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('antihelium').gas().element('antihelium').color(0x48D6E8).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('anticarbon').dust().element('anticarbon').color(0x3FBFD0).iconSet('SHINY').noDecomp(),
+
+    new MaterialDef('mirror_diamond').gem().dust().color(0x9FF2FF).iconSet('DIAMOND').flags(GTMaterialFlags.GENERATE_PLATE).noDecomp().formula('C̄').components('1x anticarbon'),
+
+    new MaterialDef('dark_superfluid').fluid().color(0x4A3A9A).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('crude_infinity').fluid().color(0x6A4A8A).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('positive_infinity').fluid().color(0xF0A0E8).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('infinite_residue').fluid().color(0x5A5068).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('finite_plasma').fluid().color(0xA8F0E0).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('essence_nutrient').fluid().color(0x6AD88A).iconSet('FLUID').noDecomp(),
+
+    new MaterialDef('spent_nutrient').fluid().color(0x7A6A4A).iconSet('FLUID').noDecomp(),
+
     new MaterialDef('sodium_alginate').dust().color(0xE3D3A0).iconSet('DULL').noDecomp().formula('NaC6H7O6').components('1x sodium, 6x carbon, 7x hydrogen, 6x oxygen'),
 
 ];
@@ -2588,7 +2724,7 @@ GTCEuStartupEvents.registry('gtceu:material', allthemods => {
 });
 
 StartupEvents.postInit(allthemods => {
-    materials.forEach(m => m.applyUnification());
+    materials.forEach(m => m.applyUnification(true));
 });
 
 GTCEuStartupEvents.materialModification(event => {

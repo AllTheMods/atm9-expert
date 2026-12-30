@@ -5,6 +5,12 @@ ServerEvents.recipes(allthemods => {
     const chainA = IV;
     const chainB = LuV;
     const chainC = ZPM;
+    const targetDuration = 400;
+    const targetEU = ZPM;
+    const liquorMixDuration = 200;
+    const liquorMixEU = ZPM;
+    const liquorSplitDuration = 600;
+    const liquorSplitEU = ZPM;
     const durationA = 400;
     const durationB = 600;
     const durationC = 800;
@@ -29,13 +35,6 @@ ServerEvents.recipes(allthemods => {
         .inputFluids('#forge:californium 4608', '#forge:argon 8000')
         .itemOutputs('gtceu:californium_neutron_source')
         .duration(8000)
-        .EUt(nuclearPhysicsEU);
-
-    allthemods.recipes.gtceu.large_chemical_reactor('gregification:nuclear_waste/cyanite')
-        .itemInputs('1x #forge:dusts/cyanite')
-        .inputFluids('#forge:nitric_acid 250', '#forge:hydrofluoric_acid 576')
-        .outputFluids('gtceu:nuclear_waste 250')
-        .duration(400)
         .EUt(nuclearPhysicsEU);
 
     allthemods.recipes.gtceu.large_chemical_reactor('gregification:pellet/polonium')
@@ -172,6 +171,40 @@ ServerEvents.recipes(allthemods => {
         .chancedOutput('gtceu:fermium_dust', 30, 100)
         .duration(durationC)
         .EUt(chainC);
+
+    allthemods.recipes.gtceu.chemical_reactor('gregification:irradiated_target/californium')
+        .itemInputs('#forge:dusts/irradiated_californium_target')
+        .inputFluids('#forge:nitric_acid 1000')
+        .itemOutputs('gtceu:californium_dust')
+        .outputFluids('gtceu:fissile_residue 1000')
+        .duration(targetDuration)
+        .EUt(targetEU);
+
+    allthemods.recipes.gtceu.chemical_reactor('gregification:irradiated_target/einsteinium')
+        .itemInputs('#forge:dusts/irradiated_einsteinium_target')
+        .inputFluids('#forge:nitric_acid 1000')
+        .itemOutputs('gtceu:einsteinium_dust')
+        .outputFluids('gtceu:lanthanide_raffinate 1000')
+        .duration(targetDuration)
+        .EUt(targetEU);
+
+    allthemods.recipes.gtceu.mixer('gregification:irradiated_target/mixed_actinide_liquor')
+        .inputFluids('#forge:fissile_residue 1000', '#forge:lanthanide_raffinate 1000')
+        .outputFluids('gtceu:mixed_actinide_liquor 1000')
+        .duration(liquorMixDuration)
+        .EUt(liquorMixEU);
+
+    allthemods.recipes.gtceu.centrifuge('gregification:irradiated_target/liquor_split')
+        .inputFluids('#forge:mixed_actinide_liquor 1000')
+        .chancedOutput('gtceu:uranium_235_dust', 7500, 250)
+        .chancedOutput('2x gtceu:rare_earth_dust', 7500, 250)
+        .chancedOutput('gtceu:lanthanum_dust', 5000, 250)
+        .chancedOutput('gtceu:yttrium_dust', 5000, 250)
+        .chancedOutput('gtceu:samarium_dust', 5000, 250)
+        .chancedOutput('gtceu:lutetium_dust', 4000, 250)
+        .outputFluids('gtceu:spent_nuclear_waste 500')
+        .duration(liquorSplitDuration)
+        .EUt(liquorSplitEU);
 
     [['single', 1], ['double', 2], ['quad', 4]].forEach(([size, n]) => {
         allthemods.recipes.gtceu.large_chemical_reactor(`gregification:cell_reprocess/thorium_${size}`)

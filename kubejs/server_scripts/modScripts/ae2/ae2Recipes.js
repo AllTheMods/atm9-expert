@@ -1772,19 +1772,6 @@ ServerEvents.recipes(allthemods => {
         .duration(200)
         .EUt(EV);
 
-    allthemods.shaped('xnet:controller', [
-        'PHP',
-        'LNL',
-        'SRS'
-    ], {
-        P: '#forge:plates/aluminum',
-        H: 'gtceu:mv_emitter',
-        R: 'gtceu:mv_sensor',
-        L: '#gtceu:circuits/mv',
-        N: 'gtceu:network_casing',
-        S: 'minecraft:redstone'
-    }).id('gregification:xnet/controller')
-
     allthemods.recipes.gtceu.assembler('gregification:integrateddynamics/assembler/variablestore')
         .itemInputs([
             'gtceu:network_casing',

@@ -1,0 +1,130 @@
+{
+  "title": "gtceu.guide.bronze_age",
+  "order": 1,
+  "parts": [
+    {
+      "text": "gtceu.guide.bronze_age.1"
+    },
+    {
+      "heading": "gtceu.guide.bronze_age.2"
+    },
+    {
+      "point": "gtceu.guide.bronze_age.3"
+    },
+    {
+      "point": "gtceu.guide.bronze_age.4"
+    },
+    {
+      "point": "gtceu.guide.bronze_age.5"
+    },
+    {
+      "point": "gtceu.guide.bronze_age.6"
+    },
+    {
+      "heading": "gtceu.guide.bronze_age.7"
+    },
+    {
+      "item": "gtceu:bronze_large_boiler",
+      "text": "gtceu.guide.bronze_age.8"
+    },
+    {
+      "heading": "gtceu.guide.bronze_age.9"
+    },
+    {
+      "item": "gtceu:steam_input_hatch",
+      "text": "gtceu.guide.bronze_age.10"
+    },
+    {
+      "item": "gtceu:steam_input_bus",
+      "text": "gtceu.guide.bronze_age.11"
+    },
+    {
+      "point": "gtceu.guide.bronze_age.12"
+    },
+    {
+      "point": "gtceu.guide.bronze_age.13"
+    },
+    {
+      "heading": "gtceu.guide.bronze_age.14"
+    },
+    {
+      "item": "gtceu:large_bronze_blender",
+      "text": "gtceu.guide.bronze_age.15"
+    },
+    {
+      "text": "gtceu.guide.bronze_age.16"
+    },
+    {
+      "item": "gtceu:hydraulic_fluid_bucket",
+      "text": "gtceu.guide.bronze_age.17"
+    },
+    {
+      "item": "gtceu:hydraulic_casing",
+      "text": "gtceu.guide.bronze_age.18"
+    },
+    {
+      "heading": "gtceu.guide.bronze_age.19"
+    },
+    {
+      "text": "gtceu.guide.bronze_age.20"
+    },
+    {
+      "item": "gtceu:large_bronze_hydraulic_press",
+      "text": "gtceu.guide.bronze_age.21"
+    },
+    {
+      "item": "gtceu:large_bronze_stamp_mill",
+      "text": "gtceu.guide.bronze_age.22"
+    },
+    {
+      "item": "gtceu:large_bronze_rolling_mill",
+      "text": "gtceu.guide.bronze_age.23"
+    },
+    {
+      "heading": "gtceu.guide.bronze_age.24"
+    },
+    {
+      "item": "gtceu:large_bronze_crucible",
+      "text": "gtceu.guide.bronze_age.25"
+    },
+    {
+      "item": "gtceu:large_bronze_separator",
+      "text": "gtceu.guide.bronze_age.26"
+    },
+    {
+      "item": "gtceu:large_bronze_sluice",
+      "text": "gtceu.guide.bronze_age.27"
+    },
+    {
+      "item": "gtceu:large_bronze_alembic",
+      "text": "gtceu.guide.bronze_age.28"
+    },
+    {
+      "item": "gtceu:large_bronze_drawing_bench",
+      "text": "gtceu.guide.bronze_age.29"
+    },
+    {
+      "item": "gtceu:large_bronze_turning_mill",
+      "text": "gtceu.guide.bronze_age.30"
+    },
+    {
+      "heading": "gtceu.guide.bronze_age.31"
+    },
+    {
+      "item": "create:industrial_iron_block",
+      "text": "gtceu.guide.bronze_age.32"
+    },
+    {
+      "item": "create:copper_shingles",
+      "text": "gtceu.guide.bronze_age.33"
+    },
+    {
+      "item": "create:flywheel",
+      "text": "gtceu.guide.bronze_age.34"
+    },
+    {
+      "item": "create:large_cogwheel",
+      "text": "gtceu.guide.bronze_age.35"
+    }
+  ]
+}

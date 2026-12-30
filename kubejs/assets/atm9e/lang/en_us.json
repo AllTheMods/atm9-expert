@@ -935,5 +935,8 @@
     "tooltip.atm9e.teleport_pad.2": "Sneak Right Click with both hands empty to teleport",
     "tooltip.atm9e.teleport_pad.3": "§aOverworld TO Mining Dimension",
     "tooltip.atm9e.teleport_pad.4": "§cThe Nether TO The Other",
-    "tooltip.atm9e.teleport_pad.5": "§bThe End TO The Beyond"
+    "tooltip.atm9e.teleport_pad.5": "§bThe End TO The Beyond",
+    "atm9e.space.destination.bootes_void": "Boötes Void",
+    "atm9e.space.destination.sagittarius_a_star": "Sagittarius A*",
+    "atm9e.space.destination.cmb_cold_spot": "CMB Cold Spot"
 }

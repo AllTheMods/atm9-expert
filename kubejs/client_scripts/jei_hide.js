@@ -6,12 +6,14 @@ JEIEvents.hideItems(allthemods => {
 
     modsToHide.forEach(mod => {
         allthemods.hide({ mod: mod, custom: (stack) => {
+            if (stack.id.endsWith('_borderless_lamp')) return stack.nbt == null || !stack.nbt.getBoolean('inverted') || !stack.nbt.getBoolean('bloom') || !stack.nbt.getBoolean('lit');
             return stack.nbt != null || stack.id.includes('bucket');
         }});
     });
 
     const hiddenItems = [
         'gendustry:mutagen_producer',
+        'gtceu:star_gate_assembly',
         'sophisticatedstorage:feeding_upgrade',
         'sophisticatedstorage:advanced_feeding_upgrade',
         'sophisticatedstorage:smelting_upgrade',

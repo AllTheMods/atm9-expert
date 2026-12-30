@@ -97,19 +97,6 @@ ServerEvents.recipes(allthemods => {
         500
     )
 
-    //demonic_antimatter_alloy (blast OpV)
-    addMixer(
-        [
-            '4x #forge:dusts/antimatter',
-            '3x #forge:dusts/dubnium',
-            '2x #forge:dusts/demon',
-            '#forge:dusts/fermium'
-        ],
-        '10x gtceu:demonic_antimatter_alloy_dust',
-        UIV,
-        500
-    )
-
     // ---- component ----
     //infused_star (blast UHV)
     addMixer(

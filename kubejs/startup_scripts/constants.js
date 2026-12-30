@@ -18,6 +18,11 @@ global.COIL_TEMPS = {
 }
 const COIL_TEMPS = global.COIL_TEMPS
 
+global.COIL_DISCOUNT = {
+    perTier: 0.02
+}
+const COIL_DISCOUNT = global.COIL_DISCOUNT
+
 const CoilWorkableElectricMultiblockMachine = Java.loadClass("com.gregtechceu.gtceu.api.machine.multiblock.CoilWorkableElectricMultiblockMachine")
 
 const RecipeModifier = (machine, recipe) => {
@@ -29,6 +34,27 @@ const RecipeModifier = (machine, recipe) => {
         if (!recipe.data.contains('ebf_temp') || recipeTemp > furnaceTemp) return stock
         let steps = recipeTemp < 900 ? 0 : Math.max(0, Math.floor((furnaceTemp - recipeTemp) / 900))
         return ModifierFunction.builder().eutMultiplier(Math.pow(0.95, steps)).build()
+    } catch (e) {
+        return stock
+    }
+}
+
+const CrackerModifier = (machine, recipe) => {
+    let stock = GTRecipeModifiers.crackerOverclock(machine, recipe)
+    try {
+        if (stock.apply(recipe) != null) return stock
+        return ModifierFunction.builder().eutMultiplier(1 - machine.getCoilTier() * 0.1).build()
+    } catch (e) {
+        return stock
+    }
+}
+
+const PyrolyseModifier = (machine, recipe) => {
+    let stock = GTRecipeModifiers.pyrolyseOvenOverclock(machine, recipe)
+    try {
+        if (stock.apply(recipe) != null) return stock
+        let tier = machine.getCoilTier()
+        return ModifierFunction.builder().durationMultiplier(tier == 0 ? 4 / 3 : 2 / (tier + 1)).build()
     } catch (e) {
         return stock
     }

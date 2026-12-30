@@ -16,6 +16,21 @@ ServerEvents.recipes(allthemods => {
         .duration(300)
         .EUt(MV);
 
+    allthemods.recipes.gtceu.assembler('gregification:craft_hemodynamic_generator')
+        .itemInputs(
+            'gtceu:ev_machine_hull',
+            '4x #gtceu:circuits/ev',
+            '2x gtceu:ev_electric_pump',
+            '2x #forge:gears/titanium',
+            '4x gtceu:sanguine_vessel_casing',
+            '2x bloodmagic:demonslate',
+            'reliquary:zombie_heart'
+        )
+        .inputFluids('#forge:blood 16000')
+        .itemOutputs('gtceu:hemodynamic_generator')
+        .duration(600)
+        .EUt(EV);
+
     allthemods.recipes.gtceu.assembler('gregification:craft_mana_feeder')
         .itemInputs(
             'gtceu:mv_machine_hull',
@@ -377,6 +392,24 @@ ServerEvents.recipes(allthemods => {
         .duration(1200)
         .EUt(UV);
 
+    allthemods.recipes.gtceu.assembly_line('gregification:craft_industrial_boom_machine')
+        .itemInputs(
+            'gtceu:implosion_compressor',
+            'gtceu:uv_machine_hull',
+            '2x #gtceu:circuits/uv',
+            '4x gtceu:uv_electric_piston',
+            '2x gtceu:uv_electric_pump',
+            '4x #forge:plates/darmstadtium',
+            '4x gtceu:adamantium_casing',
+            '4x gtceu:stress_proof_casing',
+            '2x ad_astra:calorite_engine',
+            '4x botania:mana_bomb'
+        )
+        .inputFluids('#forge:soldering_alloy 1152')
+        .itemOutputs('gtceu:industrial_boom_machine')
+        .duration(1200)
+        .EUt(UV);
+
     allthemods.recipes.gtceu.assembly_line('gregification:craft_free_electron_engraver')
         .itemInputs(
             'gtceu:large_engraving_laser',
@@ -413,6 +446,94 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('gtceu:annihilation_reactor')
         .duration(1200)
         .EUt(UHV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:craft_mox_reactor')
+        .itemInputs(
+            'gtceu:uv_machine_hull',
+            '4x #gtceu:circuits/uv',
+            '8x gtceu:fission_casing',
+            '4x bigreactors:reinforced_reactorcontrolrod',
+            '4x gtceu:uv_electric_pump',
+            '2x gtceu:uv_field_generator',
+            '4x gtceu:uv_sensor',
+            'gtceu:americium_beryllium_neutron_source'
+        )
+        .inputFluids('#forge:soldering_alloy 2304', '#forge:polybenzimidazole 2304')
+        .itemOutputs('gtceu:mox_reactor')
+        .duration(1200)
+        .EUt(UV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:craft_pellet_press')
+        .itemInputs(
+            'gtceu:uv_machine_hull',
+            '4x #gtceu:circuits/uv',
+            'gtceu:implosion_compressor',
+            '4x gtceu:uv_field_generator',
+            '4x gtceu:uv_emitter',
+            '2x gtceu:uv_electric_pump',
+            '4x #forge:plates/darmstadtium',
+            '8x mekanism:supercharged_coil',
+            '8x mekanism:sps_casing',
+            '16x gtceu:superconducting_coil'
+        )
+        .inputFluids('#forge:soldering_alloy 2304', '#forge:super_coolant 16000')
+        .itemOutputs('gtceu:pellet_press')
+        .duration(1200)
+        .EUt(UV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:craft_mirror_sun')
+        .itemInputs(
+            'gtceu:uhv_machine_hull',
+            '4x #gtceu:circuits/uhv',
+            'gtceu:magnetic_containment_chamber',
+            '4x gtceu:uhv_field_generator',
+            '4x gtceu:uhv_emitter',
+            '2x gtceu:uhv_sensor',
+            '4x #forge:dense_plates/neutronium',
+            '16x gtceu:lattice_casing',
+            '32x gtceu:superconducting_coil',
+            '4x #forge:gems/antimatter'
+        )
+        .inputFluids('#forge:soldering_alloy 4608', '#forge:super_coolant 16000')
+        .itemOutputs('gtceu:mirror_sun')
+        .duration(1200)
+        .EUt(UHV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:craft_positronium_laser')
+        .itemInputs(
+            'gtceu:uev_machine_hull',
+            '8x #gtceu:circuits/uev',
+            '8x gtceu:uev_emitter',
+            '4x gtceu:uev_sensor',
+            '8x #forge:dense_plates/corrosive_etrium_alloy',
+            '16x gtceu:excimer_laser_casing',
+            '16x gtceu:photomultiplier_casing',
+            '32x gtceu:superconducting_coil',
+            '16x gtceu:nanites',
+            '4x #forge:gems/antimatter'
+        )
+        .inputFluids('#forge:soldering_alloy 9216', '#forge:naquadria 4608')
+        .itemOutputs('gtceu:positronium_laser')
+        .duration(3000)
+        .EUt(UEV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:craft_pulse_engine')
+        .itemInputs(
+            'gtceu:uev_machine_hull',
+            '8x #gtceu:circuits/uev',
+            'gtceu:annihilation_reactor',
+            '8x gtceu:uev_field_generator',
+            '4x gtceu:uev_electric_pump',
+            '8x #forge:dense_plates/neutronium',
+            '8x gtceu:energy_cluster',
+            '32x gtceu:vacuum_casing',
+            '32x gtceu:superconducting_coil',
+            '8x #forge:gems/antimatter'
+        )
+        .inputFluids('#forge:soldering_alloy 9216', '#forge:super_coolant 64000')
+        .itemOutputs('gtceu:pulse_engine')
+        .duration(3000)
+        .EUt(UEV);
 
     allthemods.recipes.gtceu.assembly_line('gregification:craft_processor_foundry')
         .itemInputs(
@@ -583,6 +704,19 @@ ServerEvents.recipes(allthemods => {
         T: 'gtceu:steel_normal_fluid_pipe',
         R: '#forge:rotors/steel'
     }).id('gregification:craft_geothermal_generator');
+
+    allthemods.shaped('gtceu:phase_exchanger', [
+        'PRP',
+        'CHC',
+        'STS'
+    ], {
+        P: 'gtceu:hv_electric_pump',
+        R: 'mekanism:rotary_condensentrator',
+        C: '#gtceu:circuits/hv',
+        H: 'gtceu:hv_machine_hull',
+        S: '#forge:plates/stainless_steel',
+        T: 'mekanism:advanced_pressurized_tube'
+    }).id('gregification:craft_phase_exchanger');
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

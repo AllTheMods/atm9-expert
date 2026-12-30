@@ -1,0 +1,68 @@
+{
+  "Enabled": true,
+  "ReactorReactantSources": {
+    "WipeExistingValuesBeforeAdding": false,
+    "Add": [
+      {
+        "SourceTagId": "forge:dusts/plutonium",
+        "ProductName": "cyanite",
+        "ProductQuantity": 2000
+      },
+      {
+        "SourceTagId": "forge:dusts/neptunium",
+        "ProductName": "blutonium",
+        "ProductQuantity": 1000
+      },
+      {
+        "SourceTagId": "forge:dusts/americium",
+        "ProductName": "magentite",
+        "ProductQuantity": 2000
+      }
+    ],
+    "Remove": [
+      "forge:ingots/cyanite",
+      "forge:storage_blocks/cyanite",
+      "forge:ingots/blutonium",
+      "forge:storage_blocks/blutonium",
+      "forge:ingots/plutonium",
+      "forge:storage_blocks/plutonium",
+      "forge:ingots/magentite",
+      "forge:storage_blocks/magentite"
+    ]
+  },
+  "TurbineCoils": {
+    "WipeExistingValuesBeforeAdding": false,
+    "Add": [
+      {
+        "BlockTagId": "forge:storage_blocks/neptunium",
+        "Efficiency": 5.23,
+        "Bonus": 1.03939,
+        "ExtractionRate": 3.45
+      },
+      {
+        "BlockTagId": "forge:storage_blocks/americium",
+        "Efficiency": 7.47,
+        "Bonus": 1.2055,
+        "ExtractionRate": 3.46
+      },
+      {
+        "BlockTagId": "forge:storage_blocks/berkelium",
+        "Efficiency": 9.76,
+        "Bonus": 1.3,
+        "ExtractionRate": 6.9328
+      },
+      {
+        "BlockTagId": "forge:storage_blocks/einsteinium",
+        "Efficiency": 13.74,
+        "Bonus": 1.41,
+        "ExtractionRate": 6.9328
+      }
+    ],
+    "Remove": [
+      "forge:storage_blocks/ludicrite",
+      "forge:storage_blocks/ridiculite",
+      "forge:storage_blocks/inanite",
+      "forge:storage_blocks/insanite"
+    ]
+  }
+}

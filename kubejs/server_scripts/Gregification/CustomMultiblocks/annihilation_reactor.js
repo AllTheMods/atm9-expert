@@ -2,29 +2,39 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    const uhvVoltage = GTValues.V[GTValues.UHV];
+    const bedrockiumFuelDuration = 400
+    const bedrockiumFuelAmps = 1
 
-    const hydrogenDuration = 100;
-    const hydrogenAmps = 4;
+    allthemods.recipes.gtceu.annihilation_reactor('gregification:annihilation_reactor/bedrockium')
+        .inputFluids('#forge:antimatter_plasma 1', '#forge:bedrockium 10')
+        .chancedOutput('gtceu:photon', 200, 0)
+        .chancedOutput('gtceu:muon', 200, 0)
+        .circuit(1)
+        .duration(bedrockiumFuelDuration)
+        .EUt(-GTValues.V[GTValues.UHV], bedrockiumFuelAmps);
 
-    const neutroniumDuration = 60;
-    const neutroniumAmps = 8;
+    const neutronSuperfluidFuelDuration = 200
+    const neutronSuperfluidFuelAmps = 4
 
-    const darkMatterDuration = 60;
-    const darkMatterAmps = 16;
+    allthemods.recipes.gtceu.annihilation_reactor('gregification:annihilation_reactor/neutron_superfluid')
+        .inputFluids('#forge:antimatter_plasma 1', '#forge:neutron_superfluid 10')
+        .chancedOutput('gtceu:photon', 500, 0)
+        .chancedOutput('gtceu:muon', 500, 0)
+        .circuit(2)
+        .duration(neutronSuperfluidFuelDuration)
+        .EUt(-GTValues.V[GTValues.UHV], neutronSuperfluidFuelAmps);
 
-    allthemods.recipes.gtceu.annihilation_reactor('gregification:annihilation_reactor/hydrogen')
-        .inputFluids('#forge:antimatter_plasma 1', '#forge:hydrogen 10')
-        .duration(hydrogenDuration)
-        .EUt(-uhvVoltage, hydrogenAmps);
+    const darkSuperfluidFuelDuration = 160
+    const darkSuperfluidFuelAmps = 16
 
-    allthemods.recipes.gtceu.annihilation_reactor('gregification:annihilation_reactor/neutronium')
-        .inputFluids('#forge:antimatter_plasma 1', '#forge:neutronium 1')
-        .duration(neutroniumDuration)
-        .EUt(-uhvVoltage, neutroniumAmps);
+    allthemods.recipes.gtceu.annihilation_reactor('gregification:annihilation_reactor/dark_superfluid')
+        .inputFluids('#forge:antimatter_plasma 1', '#forge:dark_superfluid 10')
+        .chancedOutput('gtceu:photon', 1000, 0)
+        .chancedOutput('gtceu:muon', 1000, 0)
+        .circuit(3)
+        .duration(darkSuperfluidFuelDuration)
+        .EUt(-GTValues.V[GTValues.UHV], darkSuperfluidFuelAmps);
+})
 
-    allthemods.recipes.gtceu.annihilation_reactor('gregification:annihilation_reactor/concentrated_dark_matter')
-        .inputFluids('#forge:antimatter_plasma 1', '#forge:concentrated_dark_matter 1')
-        .duration(darkMatterDuration)
-        .EUt(-uhvVoltage, darkMatterAmps);
-});
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.

@@ -1,19 +1,19 @@
 {
-    "type": "bigreactors:fluidizersolidmixing",
-    "ingredient1": {
-      "count": 2,
-      "ingredient": {
-        "item": "alltheores:uranium_block"
-      }
-    },
-    "ingredient2": {
-      "count": 1,
-      "ingredient": {
-        "item": "bigreactors:blutonium_block"
-      }
-    },
-    "result": {
-      "count": 18000,
-      "fluid": "bigreactors:verderium"
+  "type": "bigreactors:fluidizersolidmixing",
+  "ingredient1": {
+    "count": 2,
+    "ingredient": {
+      "item": "alltheores:uranium_block"
     }
+  },
+  "ingredient2": {
+    "count": 1,
+    "ingredient": {
+      "tag": "forge:storage_blocks/plutonium"
+    }
+  },
+  "result": {
+    "count": 18000,
+    "fluid": "gtceu:mox_fuel"
   }
+}
