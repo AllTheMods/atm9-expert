@@ -13,6 +13,37 @@ StartupEvents.registry('block', allthemods => {
         .soundType('metal')
         .tagBlock('gtceu:casings');
         
+    allthemods.create('gtceu:klein_glass')
+        .displayName('Klein Glass')
+        .defaultTranslucent()
+        .hardness(1.0)
+        .resistance(10.0)
+        .soundType('glass')
+        .tagBlock('gtceu:casings');
+
+    allthemods.create('gtceu:fusion_glass_mk2')
+        .displayName('Fusion Glass MK II')
+        .defaultTranslucent()
+        .hardness(1.0)
+        .resistance(10.0)
+        .soundType('glass')
+        .tagBlock('gtceu:casings');
+
+    allthemods.create('gtceu:lead_glass')
+        .displayName('Lead Glass')
+        .defaultTranslucent()
+        .hardness(1.0)
+        .resistance(10.0)
+        .soundType('glass')
+        .tagBlock('gtceu:casings');
+
+    allthemods.create('gtceu:sealed_universe')
+        .displayName('Sealed Universe')
+        .hardness(1.0)
+        .resistance(1200.0)
+        .soundType('glass')
+        .lightLevel(0.6);
+
     allthemods.create('gtceu:structural_casing')
         .displayName('Structural Casing')
         .hardness(1.0)
@@ -37,11 +68,13 @@ StartupEvents.registry('block', allthemods => {
         { id: 'rune_casing', name: 'Rune Casing' },
         { id: 'reinforced_rune_casing', name: 'Reinforced Rune Casing' },
         { id: 'ritual_casing', name: 'Ritual Casing'},
+        { id: 'crystallized_will_casing', name: 'Crystallized Will Casing' },
         { id: 'hexagonal_bio_composite', name: 'Hexagonal Bio-Composite'},
         { id: 'magical_bio_composite', name: 'Magical Bio-Composite'},
 
         { id: 'alchemical_casing', name: 'Alchemical Casing'},
         { id: 'fission_casing', name: 'Fission Casing'},
+        { id: 'beryllium_reflector_casing', name: 'Beryllium Reflector Casing' },
         { id: 'galalith_panel_casing', name: 'Galalith Panel Casing'},
         { id: 'gantry_control_casing', name: 'Gantry Control Casing'},
         { id: 'lithography_hull_casing', name: 'Lithography Hull Casing' },
@@ -51,6 +84,13 @@ StartupEvents.registry('block', allthemods => {
         { id: 'console_key_casing', name: 'Console Key Casing' },
         { id: 'tape_reel_casing', name: 'Tape Reel Casing' },
         { id: 'void_anchor_casing', name: 'Void Anchor Casing' },
+        { id: 'deep_space_casing', name: 'Deep Space Casing' },
+        { id: 'stellar_shell_casing', name: 'Stellar Shell Casing' },
+        { id: 'vacuum_casing', name: 'Vacuum Casing' },
+        { id: 'event_horizon_casing', name: 'Event Horizon Casing' },
+        { id: 'exotic_matter_casing', name: 'Exotic Matter Casing' },
+        { id: 'superconducting_coil_mk2', name: 'Superconducting Coil MK II' },
+        { id: 'superconducting_coil_mk3', name: 'Superconducting Coil MK III' },
         { id: 'quantum_tunnel_casing', name: 'Quantum Tunnel Casing' },
         { id: 'photomultiplier_casing', name: 'Photomultiplier Casing' },
         { id: 'steel_basin_lining', name: 'Steel Basin Lining' },
@@ -268,6 +308,18 @@ GTCEuStartupEvents.registry("gtceu:material_icon_set", allthemods => {
     allthemods.create("kevlar").parent(GTMaterialIconSet.DULL)
     allthemods.create("bedrockium").parent(GTMaterialIconSet.DULL)
     allthemods.create("hell_essence").parent(GTMaterialIconSet.DULL)
+    allthemods.create("cosmic_neutronium").parent(GTMaterialIconSet.DULL)
+    allthemods.create("nullsteel").parent(GTMaterialIconSet.DULL)
+    allthemods.create("ergolith").parent(GTMaterialIconSet.DULL)
+    allthemods.create("everglass").parent(GTMaterialIconSet.DULL)
+    allthemods.create("klein").parent(GTMaterialIconSet.DULL)
+    allthemods.create("degenerate_carbon").parent(GTMaterialIconSet.DULL)
+    allthemods.create("horizon").parent(GTMaterialIconSet.DULL)
+    allthemods.create("splinter").parent(GTMaterialIconSet.DULL)
+    allthemods.create("dead_universe").parent(GTMaterialIconSet.DULL)
+    allthemods.create("unbinilium").parent(GTMaterialIconSet.DULL)
+    allthemods.create("unbihexium").parent(GTMaterialIconSet.DULL)
+    allthemods.create("unhexquadium").parent(GTMaterialIconSet.DULL)
 
 })
 
@@ -305,8 +357,12 @@ function pipePaths(kind, size) {
 }
 
 function sizedPaths(root, size) {
-    return [root + '/' + size + '/%s', root + '/' + size, root, root + '/%s'];
+    const paths = [root + '/' + size + '/%s', root + '/' + size, root];
+    if (size === 'single') paths.push(root + '/%s');
+    return paths;
 }
+
+TagPrefix.plateDense.maxStackSize(64);
 
 addGtAliases(TagPrefix.pipeTinyFluid, pipePaths('fluid', 'tiny'));
 addGtAliases(TagPrefix.pipeSmallFluid, pipePaths('fluid', 'small'));

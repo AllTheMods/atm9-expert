@@ -239,11 +239,11 @@ ServerEvents.recipes(allthemods => {
         .EUt(LUV);
 
     allthemods.recipes.gtceu.assembler(`gregification:sequencer/mutation`)
-        .itemInputs('gtceu:treated_wood_pressure_plate', 'allthetweaks:atm_star')
+        .itemInputs('gtceu:treated_wood_pressure_plate', 'gtceu:ascended_star')
         .inputFluids('#forge:dna_mutation 100')
         .itemOutputs(Item.of('forestry:frame_creative', '{force_mutations:1b}').strongNBT())
         .duration(DUR)
-        .EUt(LUV);
+        .EUt(UV);
 
     allthemods.recipes.gtceu.chemical_reactor(`gregification:chemical_reactor/bio_organic_nanocomposite`)
         .itemInputs('#forge:dusts/potassium_calcium_orthosilicate', colonyIn('Rhizobacterium'))

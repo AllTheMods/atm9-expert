@@ -21,6 +21,13 @@ ServerEvents.recipes(allthemods => {
         .duration(150)
         .EUt(MV);
 
+    allthemods.recipes.gtceu.extractor('gregification:gt_plastic_extraction')
+        .itemInputs('#forge:plastic')
+        .outputFluids('gtceu:plastic 144')
+        .circuit(1)
+        .duration(150)
+        .EUt(LV);
+
     ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black'].forEach(color => {
         allthemods.recipes.gtceu.extractor(`gregification:petal_from_${color}_flower`)
             .itemInputs(`botania:${color}_mystical_flower`)

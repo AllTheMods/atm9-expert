@@ -12,7 +12,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('neural_node', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('neural_node')
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])
@@ -39,6 +39,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where('G', Predicates.blocks("hostilenetworks:sim_chamber"))
             .where('H', Predicates.blocks(GCYMBlocks.CASING_WATERTIGHT.get())
                 .or(Predicates.abilities(PartAbility.IMPORT_ITEMS, PartAbility.EXPORT_ITEMS))
+                .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(1).setPreviewCount(1))
             )
             .where(' ', Predicates.any())
             .build()

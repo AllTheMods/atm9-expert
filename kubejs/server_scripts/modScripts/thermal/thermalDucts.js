@@ -2,13 +2,14 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
-    allthemods.shaped('16x thermal:energy_duct', [
+    allthemods.shaped('8x thermal:energy_duct', [
         'PPP',
-        'C C',
+        'CFC',
         'PPP'
     ], {
-        P: '#forge:plates/electrum',
-        C: 'gtceu:lv_voltage_coil'
+        P: '#forge:plates/darmstadtium',
+        C: 'gtceu:uv_voltage_coil',
+        F: 'fluxnetworks:flux_core'
     }).id('gregification:thermal/energy_duct')
 
     allthemods.shaped('16x thermal:fluid_duct', [

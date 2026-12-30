@@ -1,0 +1,53 @@
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
+
+GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
+    allthemods.create('positronium_laser')
+        .category('positronium_laser')
+        .setEUIO('in')
+        .setMaxIOSize(2, 1, 0, 0)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_FUSION, FillDirection.LEFT_TO_RIGHT)
+        .setSound(GTSoundEntries.SCIENCE)
+})
+
+GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
+    allthemods.create('positronium_laser', 'multiblock')
+        .rotationState(RotationState.ALL)
+        .recipeType('positronium_laser')
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK, GTRecipeModifiers.BATCH_MODE])
+        .appearanceBlock(() => Block.getBlock('gtceu:emitter_coil_casing'))
+        .pattern(definition => FactoryBlockPattern.start()
+            .aisle('                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ')
+            .aisle('                             ', '                             ', '                             ', '                             ', '                             ', '     GGG                     ', '     GGG                     ', '     GGG                     ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ')
+            .aisle(' CCCCCCCCCCCCCCCCCCCCCCCCCCC ', '                             ', '                             ', '      G                      ', '    GGGGG O   O   O    OCCCC ', '    GGGGG O   O   O    OCCCC ', '   GGG GGGO   O   O    OCCCC ', '    GGGGG O   O   O    OCCCC ', '    GGGGG O   O   O    OCCCC ', '      G                      ', '                             ', '                             ', '                             ', '                             ', '                             ')
+            .aisle(' CCCCCCCCCCCCCCCCCCCCCCCCCCC ', '                             ', '                             ', '    GGGGG O   O   O    OCCCC ', '   GG   GGO   O   O    OC HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', '   GG   GGO   O   O    OC HC ', '    GGGGG O   O   O    OCCCC ', '                             ', '                             ', '                             ', '     CCC                     ', '                             ')
+            .aisle(' CCCCCCCCCCCCCCCCCCCCCCCCCCC ', ' F  F   F     F   F    F  F  ', ' F  FGGGF     F   F    F  F  ', ' F  GGGGG O   O   O    OCCCC ', 'CF G     GOGGGOGGGOGGGGOC HC ', 'CSEG      G               HC ', 'CSEG      G               HC ', 'CSEG      G               HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', '    GGGGG O   O   O    OCCCC ', '     EEE                     ', '     SSS                     ', '     EEE                     ', '    CCCCC                    ', '                             ')
+            .aisle(' CCCCCCCCCCCCCCCCCCCCCCCCCCC ', ' F                           ', ' F   GGG                     ', ' F GGG GGGO   O   O    OCCCC ', 'CF G     GOGGGOGGGOGGGGOC HC ', 'CSEG      G               HC ', 'C         G               HC ', 'CSEG      G               HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', '   GGG GGGO   O   O    OCCCC ', '     E E                     ', '     S S                     ', '     E E                     ', '    CCCCC                    ', '                             ')
+            .aisle(' CCCCCCCCCCCCCCCCCCCCCCCCCCC ', ' F  F   F     F   F    F  F  ', ' F  FGGGF     F   F    F  F  ', ' F  GGGGG O   O   O    OCCCC ', 'CF G     GOGGGOGGGOGGGGOC HC ', 'CSEG      G               HC ', 'CSEG      G               HC ', 'CSEG      G               HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', '    GGGGG O   O   O    OCCCC ', '     EEE                     ', '     SSS                     ', '     EEE                     ', '    CCCCC                    ', '                             ')
+            .aisle(' CCCCCCCCCCCCCCCCCCCCCCCCCCC ', '                             ', '                             ', '    GGGGG O   O   O    OCCCC ', '   GG   GGO   O   O    OC HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', 'C  G     GOGGGOGGGOGGGGOC HC ', '   GG   GGO   O   O    OC HC ', '    GGGGG O   O   O    OCCCC ', '                             ', '                             ', '                             ', '     CCC                     ', '                             ')
+            .aisle(' CCCCCCCCCCCCCCCCCCCCCCCCCCC ', '           CCCKCCC           ', '                             ', '      G                      ', '    GGGGG O   O   O    OCCCC ', '    GGGGG O   O   O    OCCCC ', '   GGG GGGO   O   O    OCCCC ', '    GGGGG O   O   O    OCCCC ', '    GGGGG O   O   O    OCCCC ', '      G                      ', '                             ', '                             ', '                             ', '                             ', '                             ')
+            .aisle('                             ', '                             ', '                             ', '                             ', '                             ', '     GGG                     ', '     GGG                     ', '     GGG                     ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ')
+            .aisle('                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ', '                             ')
+            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where(' ', Predicates.any())
+            .where('C', Predicates.blocks('gtceu:emitter_coil_casing').setMinGlobalLimited(343)
+                .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.INPUT_LASER).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
+                .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
+            )
+            .where('S', Predicates.blocks('gtceu:superconducting_coil_mk2'))
+            .where('G', Predicates.blocks('gtceu:fusion_glass_mk2'))
+            .where('O', Predicates.blocks('gtceu:quantum_tunnel_casing'))
+            .where('E', Predicates.blocks('gtceu:emitter_head_casing'))
+            .where('H', Predicates.blocks('gtceu:high_power_casing'))
+            .where('F', Predicates.blocks('gtceu:darmstadtium_frame'))
+            .build()
+        )
+        .workableCasingModel('gtceu:block/casings/emitter_coil_casing/emitter_coil_casing', 'gtceu:block/multiblock/fusion_reactor')
+})
+
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.

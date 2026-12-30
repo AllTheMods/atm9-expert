@@ -85,7 +85,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:wires/copper',
             '2x #forge:plates/lapis'
         ],
-        '#forge:rubber 144',
+        '#forge:soldering_alloy 144',
         '2x solarflux:photovoltaic_cell_1',
         LV,
         cellDuration,
@@ -141,7 +141,7 @@ ServerEvents.recipes(allthemods => {
             '2x #gtceu:wires/end_steel',
             '2x #forge:plates/fiery',
             '2x #forge:plates/steeleaf',
-            '2x #forge:ingots/ironwood'
+            '2x #forge:plates/knightmetal'
         ],
         '#forge:polytetrafluoroethylene 144',
         '2x solarflux:twilightforest/twilight_cell_1',
@@ -169,7 +169,7 @@ ServerEvents.recipes(allthemods => {
         [
             '2x solarflux:ender_glass',
             'solarflux:twilightforest/twilight_cell_2',
-            '2x #gtceu:wires/end_steel',
+            '2x #gtceu:wires/double/yttrium_barium_cuprate',
             '4x #forge:plates/diamond',
             '2x #forge:plates/draconium'
         ],
@@ -184,7 +184,7 @@ ServerEvents.recipes(allthemods => {
         [
             '2x solarflux:blazing_coating',
             'solarflux:photovoltaic_cell_5',
-            '2x #gtceu:wires/end_steel',
+            '2x #gtceu:wires/double/bismuth_strontium_calcium_copper_oxide',
             '8x #forge:foils/cadmium_telluride'
         ],
         '#forge:polybenzimidazole 144',
@@ -382,7 +382,8 @@ ServerEvents.recipes(allthemods => {
             '2x solarflux:blazing_coating',
             'draconicevolution:wyvern_core',
             'draconicevolution:wyvern_energy_core',
-            '16x #forge:foils/cadmium_telluride'
+            '16x #forge:foils/cadmium_telluride',
+            '4x #gtceu:wires/quadruple/bismuth_strontium_calcium_copper_oxide'
         ],
         '#forge:soldering_alloy 144',
         'solarflux:sp_de.wyvern',
@@ -399,7 +400,8 @@ ServerEvents.recipes(allthemods => {
             '2x solarflux:blazing_coating',
             'draconicevolution:awakened_core',
             'draconicevolution:draconic_energy_core',
-            '32x #forge:foils/cadmium_telluride'
+            '32x #forge:foils/cadmium_telluride',
+            '4x #gtceu:wires/quadruple/enriched_naquadah_trinium_europium_duranide'
         ],
         '#forge:soldering_alloy 144',
         'solarflux:sp_de.draconic',
@@ -416,7 +418,8 @@ ServerEvents.recipes(allthemods => {
             '2x solarflux:blazing_coating',
             'draconicevolution:chaotic_core',
             'draconicevolution:chaotic_energy_core',
-            '64x #forge:foils/cadmium_telluride'
+            '64x #forge:foils/cadmium_telluride',
+            '4x #gtceu:wires/quadruple/ruthenium_trinium_americium_neutronate'
         ],
         '#forge:soldering_alloy 144',
         'solarflux:sp_de.chaotic',
@@ -440,14 +443,18 @@ ServerEvents.recipes(allthemods => {
     // Efficiency
     addAssembler(
         [
-            'solarflux:blank_upgrade',
-            '#gtceu:circuits/iv',
-            '2x #forge:plates/hafnium',
-            '4x #forge:dusts/redstone'
+            '4x solarflux:blank_upgrade',
+            'solarflux:photovoltaic_cell_6',
+            'gtceu:perovskite_photovoltaic_cell',
+            'draconicevolution:medium_chaos_frag',
+            '#gtceu:circuits/uv',
+            '4x #gtceu:wires/quadruple/bismuth_strontium_calcium_copper_oxide',
+            '4x #forge:plates/draconium_awakened',
+            '8x #forge:foils/cadmium_telluride'
         ],
-        '#forge:polytetrafluoroethylene 288',
-        'solarflux:efficiency_upgrade',        
-        IV,
+        '#forge:polybenzimidazole 288',
+        '4x solarflux:efficiency_upgrade',
+        UV,
         upgradeDuration
     );
 
@@ -457,7 +464,7 @@ ServerEvents.recipes(allthemods => {
             'solarflux:blank_upgrade',
             '#gtceu:circuits/hv',
             '2x #forge:plates/electrum',
-            '4x #forge:dusts/redstone'
+            '4x #forge:plates/redstone'
         ],
         '#forge:polyethylene 288',
         'solarflux:transfer_rate_upgrade',
@@ -471,7 +478,7 @@ ServerEvents.recipes(allthemods => {
             'solarflux:blank_upgrade',
             '#gtceu:circuits/ev',
             '2x #forge:plates/diamond',
-            '4x #forge:dusts/redstone'
+            '4x #forge:plates/redstone'
         ],
         '#forge:polyethylene 288',
         'solarflux:capacity_upgrade',
@@ -485,7 +492,7 @@ ServerEvents.recipes(allthemods => {
             'solarflux:blank_upgrade',
             '#gtceu:circuits/ev',
             '2x gtceu:ev_field_generator',
-            '4x #forge:dusts/ender'
+            '4x #forge:plates/ender_pearl'
         ],
         '#forge:polyethylene 288',
         'solarflux:traversal_upgrade',
@@ -500,7 +507,7 @@ ServerEvents.recipes(allthemods => {
             'solarflux:blank_upgrade',
             '#gtceu:circuits/ev',
             '2x gtceu:ev_field_generator',
-            '4x #forge:dusts/ender'
+            '4x #forge:plates/ender_pearl'
         ],
         '#forge:polyethylene 288',
         'solarflux:dispersive_upgrade',
@@ -514,7 +521,7 @@ ServerEvents.recipes(allthemods => {
             'solarflux:blank_upgrade',
             '#gtceu:circuits/ev',
             '2x gtceu:ev_field_generator',
-            '4x #forge:dusts/ender'
+            '4x #forge:plates/ender_pearl'
         ],
         '#forge:polyethylene 288',
         'solarflux:block_charging_upgrade',
@@ -554,10 +561,10 @@ ServerEvents.recipes(allthemods => {
     // Twilight
     addAssembler(
         [
-            'solarflux:efficiency_upgrade',
+            'solarflux:blank_upgrade',
             '#gtceu:circuits/iv',
-            '2x #forge:gems/carminite',
-            '2x #forge:ingots/ironwood'
+            '2x #forge:plates/carminite',
+            '2x #forge:plates/knightmetal'
         ],
         '#forge:polytetrafluoroethylene 288',
         'solarflux:twilightforest/twilight_upgrade',

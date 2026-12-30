@@ -15,7 +15,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.antiproton_decelerator('gregification:antiproton_decelerator/antimatter')
         .chancedInput('#forge:rods/iridium', 500, 0)
         .itemInputs('gtceu:positron')
-        .inputFluids('#forge:hydrogen 100', '#forge:liquid_helium 100')
+        .inputFluids('#forge:hydrogen 100', '#forge:dark_superfluid 10')
         .outputFluids('gtceu:antimatter 10')
         .circuit(1)
         .duration(antimatterDuration)
@@ -23,7 +23,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.antiproton_decelerator('gregification:antiproton_decelerator/positron')
         .chancedInput('#forge:rods/tungsten', 500, 0)
-        .inputFluids('#forge:liquid_helium 100')
+        .inputFluids('#forge:neutron_superfluid 10')
         .itemOutputs('10x gtceu:positron')
         .circuit(2)
         .duration(positronDuration)
@@ -48,7 +48,7 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:storage_blocks/iridium',
             '16x #gtceu:wires/hex/etrium'
         )
-        .inputFluids('#forge:soldering_alloy 9216', '#forge:naquadria 9216', '#forge:super_coolant 64000', '#forge:liquid_helium 64000')
+        .inputFluids('#forge:soldering_alloy 9216', '#forge:naquadria 9216', '#forge:super_coolant 64000', '#forge:neutron_superfluid 8000')
         .itemOutputs('gtceu:antiproton_decelerator')
         .stationResearch(b => b.researchStack('gtceu:magnetic_containment_chamber').EUt(deceleratorEut / 4).CWUt(deceleratorCwut))
         .duration(deceleratorDuration)

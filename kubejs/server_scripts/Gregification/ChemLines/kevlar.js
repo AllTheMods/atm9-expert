@@ -193,14 +193,6 @@ ServerEvents.recipes(allthemods => {
         .EUt(HV); // HV
 
 
-    allthemods.recipes.gtceu.chemical_reactor('gregification:kevlar/butyraldehyde')
-        .inputFluids('#forge:propene 1000', '#forge:carbon_monoxide 1000', '#forge:hydrogen 2000')
-        .outputFluids('gtceu:butyraldehyde 1000')
-        .duration(200)
-        .circuit(4)
-        .EUt(HV); // HV
-
-
     allthemods.recipes.gtceu.chemical_reactor('gregification:kevlar/butanol')
         .inputFluids('#forge:butyraldehyde 1000', '#forge:hydrogen 2000')
         .outputFluids('gtceu:butanol 1000')

@@ -1,0 +1,106 @@
+{
+  "title": "gtceu.guide.crystal_seeds",
+  "order": 2,
+  "parts": [
+    {
+      "text": "gtceu.guide.crystal_seeds.1"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.2"
+    },
+    {
+      "item": "gtceu:crystal_growth_chamber",
+      "text": "gtceu.guide.crystal_seeds.3"
+    },
+    {
+      "point": "gtceu.guide.crystal_seeds.4"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.5"
+    },
+    {
+      "item": "gtceu:cubic_zirconia_gem",
+      "text": "gtceu.guide.crystal_seeds.6"
+    },
+    {
+      "item": "gtceu:exquisite_cubic_zirconia_gem",
+      "text": "gtceu.guide.crystal_seeds.7"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.8"
+    },
+    {
+      "item": "gtceu:cubic_zirconia_boule",
+      "text": "gtceu.guide.crystal_seeds.9"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.10"
+    },
+    {
+      "item": "gtceu:cubic_zirconia_wafer",
+      "text": "gtceu.guide.crystal_seeds.11"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.12"
+    },
+    {
+      "item": "gtceu:cubic_zirconia_wafer",
+      "text": "gtceu.guide.crystal_seeds.13"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.14"
+    },
+    {
+      "item": "gtceu:cubic_zirconia_wafer",
+      "text": "gtceu.guide.crystal_seeds.15"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.16"
+    },
+    {
+      "item": "gtceu:bismuth_telluride_boule",
+      "text": "gtceu.guide.crystal_seeds.17"
+    },
+    {
+      "item": "gtceu:oscillator_boule",
+      "text": "gtceu.guide.crystal_seeds.18"
+    },
+    {
+      "item": "gtceu:cpu_core_boule",
+      "text": "gtceu.guide.crystal_seeds.19"
+    },
+    {
+      "item": "gtceu:central_processing_unit_boule",
+      "text": "gtceu.guide.crystal_seeds.20"
+    },
+    {
+      "item": "gtceu:logic_gate_boule",
+      "text": "gtceu.guide.crystal_seeds.21"
+    },
+    {
+      "item": "gtceu:qbit_memory_boule",
+      "text": "gtceu.guide.crystal_seeds.22"
+    },
+    {
+      "item": "gtceu:photonic_soc_boule",
+      "text": "gtceu.guide.crystal_seeds.23"
+    },
+    {
+      "text": "gtceu.guide.crystal_seeds.24"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.25"
+    },
+    {
+      "item": "gtceu:dysprosium_titanate_boule",
+      "text": "gtceu.guide.crystal_seeds.26"
+    },
+    {
+      "heading": "gtceu.guide.crystal_seeds.27"
+    },
+    {
+      "item": "elementalcraft:pristine_fire_gem",
+      "text": "gtceu.guide.crystal_seeds.28"
+    }
+  ]
+}

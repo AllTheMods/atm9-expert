@@ -1,0 +1,51 @@
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
+
+GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
+    allthemods.create('rift_cutter')
+        .category('rift_cutter')
+        .setEUIO('in')
+        .setMaxIOSize(3, 2, 2, 1)
+        .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
+        .setSound(GTSoundEntries.ASSEMBLER)
+})
+
+GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
+    allthemods.create('rift_cutter', 'multiblock')
+        .rotationState(RotationState.ALL)
+        .recipeType('rift_cutter')
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK, GTRecipeModifiers.BATCH_MODE])
+        .appearanceBlock(() => Block.getBlock('gtceu:vacuum_casing'))
+        .pattern(definition => FactoryBlockPattern.start()
+            .aisle('                       ', '                       ', '                       ', '                       ', '                       ', '                       ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', 'C  C  C  C  C  C  C  C ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle(' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle(' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle('                       ', '                       ', '                       ', '                       ', '                       ', '                       ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle('                       ', '                       ', '                       ', '                       ', '                       ', '                       ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '          CCC          ', '         CCCCC         ', '         CCCCC         ', '         CCCCC         ', '          CCC          ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle('                       ', '        EE EE  E       ', '        ECCCCC EE      ', '    EEECCCCCCCCC  E    ', '     ECCCCSSSCCCCEE    ', '   E CCCSSCCCSSCCCE    ', 'CCEECCCSCCCCCCCSCCCCCCC', '    CCSCCCCCCCCCSCCEE  ', '   CCCSCCCCCCCCCSCCCE  ', '  ECCSCCCCPPPCCCCSCC   ', '  ECCSCCCCPPPCCCCSCCE  ', '   CCSCCCCPPPCCCCSCCE  ', '  ECCCSCCCCCCCCCSCCC   ', '  EECCSCCCCCCCCCSCC    ', '    CCCSCCCCCCCSCCCEE  ', '    ECCCSSCCCSSCCC E   ', '    EECCCCSSSCCCCE     ', '    E  CCCCCCCCCEEE    ', '      EE CCCCCE        ', '       E  EE EE        ', '                       ')
+            .aisle('                       ', '                       ', '                       ', '                       ', '                       ', '                       ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '          CCC          ', '         CCCCC         ', '         CCCCC         ', '         CCCCC         ', '          CCC          ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle('                       ', '                       ', '                       ', '                       ', '                       ', '                       ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle(' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle(' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', ' CC                 CC ', 'CCCCCCCCCCCCCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .aisle('                       ', '                       ', '                       ', '                       ', '                       ', '                       ', 'CCCCCCCCCCCKCCCCCCCCCCC', 'CCCCCCCCCCCCCCCCCCCCCCC', 'C  C  C  C  C  C  C  C ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ', '                       ')
+            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where(' ', Predicates.any())
+            .where('C', Predicates.blocks('gtceu:vacuum_casing').setMinGlobalLimited(784)
+                .or(Predicates.abilities(PartAbility.IMPORT_FLUIDS).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.IMPORT_ITEMS).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.EXPORT_FLUIDS).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.EXPORT_ITEMS).setMaxGlobalLimited(1))
+                .or(Predicates.abilities(PartAbility.INPUT_ENERGY).setMaxGlobalLimited(2))
+                .or(Predicates.abilities(PartAbility.MAINTENANCE).setExactLimit(1))
+                .or(Predicates.abilities(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
+            )
+            .where('S', Predicates.blocks('gtceu:superconducting_coil_mk2'))
+            .where('E', Predicates.blocks('gtceu:klein_glass'))
+            .where('P', Predicates.blocks('gtceu:stellar_shell_casing'))
+            .build()
+        )
+        .workableCasingModel('gtceu:block/casings/vacuum_casing/vacuum_casing', 'gtceu:block/multiblock/fusion_reactor')
+})
+
+// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.
+// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.

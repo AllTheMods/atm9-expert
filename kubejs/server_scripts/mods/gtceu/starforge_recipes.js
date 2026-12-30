@@ -21,7 +21,7 @@ ServerEvents.recipes(allthemods => {
 	
 	// star compression module
 	allthemods.recipes.gtceu.star_forge('star_compression_module')
-		.itemInputs(['allthetweaks:atm_star', '16x gtceu:energy_cluster', '4x gtceu:uv_transformer_16a', '64x gtceu:photonic_processor_mainframe', '16x thermal:rf_coil_creative_augment', 'advanced_ae:quantum_core'])
+		.itemInputs(['allthetweaks:atm_star', '16x gtceu:energy_cluster', '4x gtceu:uv_transformer_16a', '64x gtceu:photonic_processor_mainframe', '64x thermal_extra:abyssal_rf_coil_augment', 'advanced_ae:quantum_core'])
 		.itemOutputs('kubejs:star_compression_module')
 		.duration(1000)
 		.EUt(ZPM)
@@ -71,6 +71,7 @@ ServerEvents.recipes(allthemods => {
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:sulfuric_acid', eu: UIV, duration: 10000 },
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:hydrogen', eu: UIV, duration: 10000 },
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:oxygen', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:nitrogen', eu: UIV, duration: 10000 },
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:styrene_butadiene_rubber', eu: UIV, duration: 10000 },
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'minecraft:lava', eu: UIV, duration: 10000 },
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:lubricant', eu: UIV, duration: 10000 },
@@ -108,14 +109,18 @@ ServerEvents.recipes(allthemods => {
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:demon', eu: UIV, duration: 10000 },
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:steadfast', eu: UIV, duration: 10000 },
 		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:aureal', eu: UIV, duration: 10000 },
-		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:oil', eu: UIV, duration: 10000 }
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:oil', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:polyvinyl_butyral', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:polyvinyl_chloride', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:steam', eu: UIV, duration: 10000 },
+		{ catalyst: ['megacells:radioactive_cell_component', 'megacells:cell_component_256m'], output: 'gtceu:methane', eu: UIV, duration: 10000 }
 	]
 
 	creativeFluids.forEach(fluid => {
 		allthemods.recipes.gtceu.star_forge(`infinite_${fluid.output}`)
 			.inputFluids('#forge:'+ fluid.output.split(':').pop() + ' 1024000')
 			.itemInputs(fluid.catalyst)
-			.itemInputs([starInput])
+			.itemInputs([starInput, 'gtceu:ascended_star'])
 			.itemOutputs(Item.of('expatternprovider:infinity_cell', `{record: {"#c": "ae2:f", id: "${fluid.output}"}}`))
 			.duration(fluid.duration)
 			.EUt(fluid.eu)

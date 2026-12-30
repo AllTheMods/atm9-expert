@@ -9,7 +9,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('rock_crusher', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('rock_crusher')
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK])

@@ -54,7 +54,7 @@ global.circuitLadder = [
         bolt: circuitMaterials[0].component,
         foil: 'polyimide',
         polymer: 'polyimide',
-        pump: 'uhv', sensor: 'uv',
+        pump: 'uhv', sensor: 'zpm',
         smd_capacitor: smdMaterials[1].capacitor,
         smd_resistor: smdMaterials[1].resistor,
         smd_diode: smdMaterials[1].diode,
@@ -81,7 +81,7 @@ global.circuitLadder = [
         bolt: circuitMaterials[1].component,
         foil: 'organic_polymer',
         polymer: 'organic_polymer',
-        pump: 'uev', sensor: 'uhv',
+        pump: 'uev', sensor: 'uv',
         smd_capacitor: smdMaterials[1].capacitor,
         smd_resistor: smdMaterials[1].resistor,
         smd_diode: smdMaterials[1].diode,
@@ -108,7 +108,7 @@ global.circuitLadder = [
         bolt: circuitMaterials[2].component,
         foil: 'chaos_plastic',
         polymer: 'chaos_plastic',
-        pump: 'uiv', sensor: 'uev',
+        pump: 'uiv', sensor: 'uhv',
         smd_capacitor: smdMaterials[1].capacitor,
         smd_resistor: smdMaterials[1].resistor,
         smd_diode: smdMaterials[1].diode,
@@ -135,7 +135,7 @@ global.circuitLadder = [
         bolt: circuitMaterials[3].component,
         foil: 'naquadria_awakened',
         polymer: 'naquadria_awakened',
-        pump: 'uxv', sensor: 'uiv',
+        pump: 'uxv', sensor: 'uev',
         smd_capacitor: smdMaterials[2].capacitor,
         smd_resistor: smdMaterials[2].resistor,
         smd_diode: smdMaterials[2].diode,
@@ -162,7 +162,7 @@ global.circuitLadder = [
         bolt: circuitMaterials[4].component,
         foil: 'fifth_element',
         polymer: 'fifth_element',
-        pump: 'opv', sensor: 'uxv',
+        pump: 'opv', sensor: 'uiv',
         smd_capacitor: smdMaterials[2].capacitor,
         smd_resistor: smdMaterials[2].resistor,
         smd_diode: smdMaterials[2].diode,
@@ -192,10 +192,11 @@ const circuitDurations = {
     substrate: { eut: UHV, duration: 600 },
     neuroprocessor: { eut: UHV, duration: 800, cleanroom: 'sterile' },
     pcb: { photonic: { eut: UHV, duration: 400 }, bioengineered: { eut: UEV, duration: 600 }, chaotic: { eut: UIV, duration: 800 }, naquadric: { eut: UXV, duration: 1000 }, antimatter: { eut: OpV, duration: 1200 } },
-    soc_boule: { photonic: { eut: UXV, duration: 2400 }, bioengineered: { eut: OpV, duration: 3000 }, chaotic: { eut: MAX, duration: 3600 } },
-    soc_boule_cut: { photonic: { eut: UXV, duration: 1200 }, bioengineered: { eut: OpV, duration: 1500 }, chaotic: { eut: MAX, duration: 1800 } },
-    soc_engrave: { photonic: { eut: UXV, duration: 800, cleanroom: 'sterile' }, bioengineered: { eut: OpV, duration: 1000, cleanroom: 'sterile' }, chaotic: { eut: MAX, duration: 1200, cleanroom: 'sterile' } },
-    soc_cut: { photonic: { eut: UXV, duration: 800, cleanroom: 'sterile' }, bioengineered: { eut: OpV, duration: 1000, cleanroom: 'sterile' }, chaotic: { eut: MAX, duration: 1200, cleanroom: 'sterile' } }
+    soc_boule: { photonic: { eut: UXV, duration: 2400 }, bioengineered: { eut: OpV, duration: 3000 }, chaotic: { eut: MAX, duration: 3600 }, naquadric: { eut: MAX, duration: 4200 }, antimatter: { eut: MAX, duration: 4800 } },
+    soc_boule_cut: { photonic: { eut: UXV, duration: 1200 }, bioengineered: { eut: OpV, duration: 1500 }, chaotic: { eut: MAX, duration: 1800 }, naquadric: { eut: MAX, duration: 2100 }, antimatter: { eut: MAX, duration: 2400 } },
+    soc_engrave: { photonic: { eut: UXV, duration: 800, cleanroom: 'sterile' }, bioengineered: { eut: OpV, duration: 1000, cleanroom: 'sterile' }, chaotic: { eut: MAX, duration: 1200, cleanroom: 'sterile' }, naquadric: { eut: MAX, duration: 1400, cleanroom: 'sterile' }, antimatter: { eut: MAX, duration: 1600, cleanroom: 'sterile' } },
+    soc_wire: { photonic: { eut: UXV, duration: 800 }, bioengineered: { eut: OpV, duration: 1000 }, chaotic: { eut: MAX, duration: 1200 }, naquadric: { eut: MAX, duration: 1400 }, antimatter: { eut: MAX, duration: 1600 } },
+    soc_cut: { photonic: { eut: UXV, duration: 800, cleanroom: 'sterile' }, bioengineered: { eut: OpV, duration: 1000, cleanroom: 'sterile' }, chaotic: { eut: MAX, duration: 1200, cleanroom: 'sterile' }, naquadric: { eut: MAX, duration: 1400, cleanroom: 'sterile' }, antimatter: { eut: MAX, duration: 1600, cleanroom: 'sterile' } }
 };
 
 global.circuitParts = {
@@ -870,7 +871,7 @@ global.circuitBoards = {
             components: [
                 { item: 'substrate_board', amount: 4 },
                 { item: 'uhv_electric_pump', amount: 4 },
-                { item: 'uv_sensor', amount: 4 },
+                { item: 'zpm_sensor', amount: 4 },
                 { item: 'etrium_foil', amount: 256 },
                 { fluid: 'polyimide', amount: 4608 }
             ],
@@ -885,7 +886,7 @@ global.circuitBoards = {
             components: [
                 { item: 'substrate_board', amount: 4 },
                 { item: 'uev_electric_pump', amount: 4 },
-                { item: 'uhv_sensor', amount: 4 },
+                { item: 'uv_sensor', amount: 4 },
                 { item: 'tenebrium_foil', amount: 384 },
                 { fluid: 'organic_polymer', amount: 4608 }
             ],
@@ -900,7 +901,7 @@ global.circuitBoards = {
             components: [
                 { item: 'substrate_board', amount: 4 },
                 { item: 'uiv_electric_pump', amount: 4 },
-                { item: 'uev_sensor', amount: 4 },
+                { item: 'uhv_sensor', amount: 4 },
                 { item: 'infinity_foil', amount: 512 },
                 { fluid: 'chaos_plastic', amount: 4608 }
             ],
@@ -915,7 +916,7 @@ global.circuitBoards = {
             components: [
                 { item: 'substrate_board', amount: 4 },
                 { item: 'uxv_electric_pump', amount: 4 },
-                { item: 'uiv_sensor', amount: 4 },
+                { item: 'uev_sensor', amount: 4 },
                 { item: 'dark_matter_foil', amount: 768 },
                 { fluid: 'naquadria_awakened', amount: 9216 }
             ],
@@ -930,9 +931,10 @@ global.circuitBoards = {
             components: [
                 { item: 'substrate_board', amount: 4 },
                 { item: 'opv_electric_pump', amount: 4 },
-                { item: 'uxv_sensor', amount: 4 },
+                { item: 'uiv_sensor', amount: 4 },
                 { item: 'red_matter_foil', amount: 1024 },
-                { fluid: 'fifth_element', amount: 9216 }
+                { fluid: 'fifth_element', amount: 9216 },
+                { fluid: 'antihelium', amount: 1000 }
             ],
             output: { item: 'antimatter_printed_circuit_board', amount: 4 }
         }
@@ -953,6 +955,7 @@ global.socParts = {
                 { dust: 'europium', amount: 64 },
                 { dust: 'silicon', amount: 32 },
                 { dust: 'zinc', amount: 32 },
+                { dust: 'etrilinium', amount: 64 },
                 { fluid: 'argon', amount: 30000 }
             ],
             output: { item: 'photonic_soc_boule', amount: 1 }
@@ -972,10 +975,21 @@ global.socParts = {
             ],
             output: { item: 'engraved_photonic_soc_wafer', amount: 1 }
         },
+        wire: {
+            machine: circuitDurations.soc_wire.photonic,
+            components: [
+                { item: 'engraved_photonic_soc_wafer', amount: 1 },
+                { item: 'nanites', amount: 4 },
+                { item: 'empowered_palis_foil', amount: 80 },
+                { item: 'empowered_emeradic_foil', amount: 80 },
+                { fluid: 'squeezed_light', amount: 144 }
+            ],
+            output: { item: 'wired_photonic_soc_wafer', amount: 1, byproduct: { item: 'worn_nanites', amount: 4 } }
+        },
         cut: {
             machine: circuitDurations.soc_cut.photonic,
             components: [
-                { item: 'engraved_photonic_soc_wafer', amount: 1 }
+                { item: 'wired_photonic_soc_wafer', amount: 1 }
             ],
             output: { item: 'photonic_soc', amount: 4 }
         }
@@ -992,6 +1006,7 @@ global.socParts = {
                 { dust: 'terbium', amount: 64 },
                 { dust: 'beryllium', amount: 32 },
                 { dust: 'silicon', amount: 32 },
+                { dust: 'lanthanum_superhydride', amount: 32 },
                 { fluid: 'krypton', amount: 40000 }
             ],
             output: { item: 'bioengineered_soc_boule', amount: 1 }
@@ -1011,10 +1026,21 @@ global.socParts = {
             ],
             output: { item: 'engraved_bioengineered_soc_wafer', amount: 1 }
         },
+        wire: {
+            machine: circuitDurations.soc_wire.bioengineered,
+            components: [
+                { item: 'engraved_bioengineered_soc_wafer', amount: 1 },
+                { item: 'nanites', amount: 4 },
+                { item: 'empowered_palis_foil', amount: 80 },
+                { item: 'empowered_emeradic_foil', amount: 80 },
+                { fluid: 'stable_life_essence', amount: 144 }
+            ],
+            output: { item: 'wired_bioengineered_soc_wafer', amount: 1, byproduct: { item: 'worn_nanites', amount: 4 } }
+        },
         cut: {
             machine: circuitDurations.soc_cut.bioengineered,
             components: [
-                { item: 'engraved_bioengineered_soc_wafer', amount: 1 }
+                { item: 'wired_bioengineered_soc_wafer', amount: 1 }
             ],
             output: { item: 'bioengineered_soc', amount: 4 }
         }
@@ -1031,6 +1057,7 @@ global.socParts = {
                 { dust: 'gadolinium', amount: 64 },
                 { dust: 'silicon', amount: 32 },
                 { dust: 'magnesium', amount: 32 },
+                { item: 'monopole_crystal', amount: 16 },
                 { fluid: 'xenon', amount: 50000 },
                 { fluid: 'ammonia', amount: 10000 }
             ],
@@ -1051,12 +1078,128 @@ global.socParts = {
             ],
             output: { item: 'engraved_chaotic_soc_wafer', amount: 1 }
         },
+        wire: {
+            machine: circuitDurations.soc_wire.chaotic,
+            components: [
+                { item: 'engraved_chaotic_soc_wafer', amount: 1 },
+                { item: 'nanites', amount: 4 },
+                { item: 'empowered_palis_foil', amount: 160 },
+                { item: 'empowered_emeradic_foil', amount: 160 },
+                { fluid: 'liquid_chaos', amount: 144 }
+            ],
+            output: { item: 'wired_chaotic_soc_wafer', amount: 1, byproduct: { item: 'worn_nanites', amount: 4 } }
+        },
         cut: {
             machine: circuitDurations.soc_cut.chaotic,
             components: [
-                { item: 'engraved_chaotic_soc_wafer', amount: 1 }
+                { item: 'wired_chaotic_soc_wafer', amount: 1 }
             ],
             output: { item: 'chaotic_soc', amount: 4 }
+        }
+    },
+    naquadric: {
+        name: 'Naquadric SoC',
+        id: 'naquadric_soc',
+        stage: 'processor',
+        boule: {
+            machine: circuitDurations.soc_boule.naquadric,
+            components: [
+                { dust: 'cubic_boron_arsenide', amount: 64 },
+                { dust: 'semiconducting_carbon_nanotube', amount: 64 },
+                { dust: 'actinium', amount: 64 },
+                { dust: 'neptunium', amount: 64 },
+                { dust: 'protactinium', amount: 64 },
+                { dust: 'lawrencium', amount: 64 },
+                { dust: 'unbinilium', amount: 1 },
+                { fluid: 'ether_gas', amount: 60000 }
+            ],
+            output: { item: 'naquadric_soc_boule', amount: 1 }
+        },
+        wafer_cut: {
+            machine: circuitDurations.soc_boule_cut.naquadric,
+            components: [
+                { item: 'naquadric_soc_boule', amount: 1 }
+            ],
+            output: { item: 'naquadric_soc_wafer', amount: 4 }
+        },
+        engrave: {
+            machine: circuitDurations.soc_engrave.naquadric,
+            components: [
+                { item: 'naquadric_soc_wafer', amount: 1 },
+                { lens: 'steadfast' }
+            ],
+            output: { item: 'engraved_naquadric_soc_wafer', amount: 1 }
+        },
+        wire: {
+            machine: circuitDurations.soc_wire.naquadric,
+            components: [
+                { item: 'engraved_naquadric_soc_wafer', amount: 1 },
+                { item: 'nanites', amount: 4 },
+                { item: 'empowered_palis_foil', amount: 80 },
+                { item: 'empowered_emeradic_foil', amount: 80 },
+                { fluid: 'naquadria_awakened', amount: 144 }
+            ],
+            output: { item: 'wired_naquadric_soc_wafer', amount: 1, byproduct: { item: 'worn_nanites', amount: 4 } }
+        },
+        cut: {
+            machine: circuitDurations.soc_cut.naquadric,
+            components: [
+                { item: 'wired_naquadric_soc_wafer', amount: 1 }
+            ],
+            output: { item: 'naquadric_soc', amount: 4 }
+        }
+    },
+    antimatter: {
+        name: 'Antimatter SoC',
+        id: 'antimatter_soc',
+        stage: 'processor',
+        boule: {
+            machine: circuitDurations.soc_boule.antimatter,
+            components: [
+                { dust: 'twisted_graphene', amount: 64 },
+                { dust: 'semiconducting_carbon_nanotube', amount: 64 },
+                { dust: 'actinium', amount: 64 },
+                { dust: 'neptunium', amount: 64 },
+                { dust: 'protactinium', amount: 64 },
+                { dust: 'lawrencium', amount: 64 },
+                { dust: 'unbihexium', amount: 1 },
+                { fluid: 'ether_gas', amount: 70000 },
+                { fluid: 'oganesson', amount: 1440 },
+                { fluid: 'fifth_element', amount: 144 }
+            ],
+            output: { item: 'antimatter_soc_boule', amount: 1 }
+        },
+        wafer_cut: {
+            machine: circuitDurations.soc_boule_cut.antimatter,
+            components: [
+                { item: 'antimatter_soc_boule', amount: 1 }
+            ],
+            output: { item: 'antimatter_soc_wafer', amount: 4 }
+        },
+        engrave: {
+            machine: circuitDurations.soc_engrave.antimatter,
+            components: [
+                { item: 'antimatter_soc_wafer', amount: 1 },
+                { lens: 'demon' }
+            ],
+            output: { item: 'engraved_antimatter_soc_wafer', amount: 1 }
+        },
+        wire: {
+            machine: circuitDurations.soc_wire.antimatter,
+            components: [
+                { item: 'engraved_antimatter_soc_wafer', amount: 1 },
+                { item: 'nanites', amount: 4 },
+                { item: 'empowered_palis_foil', amount: 32 },
+                { item: 'empowered_emeradic_foil', amount: 32 }
+            ],
+            output: { item: 'wired_antimatter_soc_wafer', amount: 1, byproduct: { item: 'worn_nanites', amount: 4 } }
+        },
+        cut: {
+            machine: circuitDurations.soc_cut.antimatter,
+            components: [
+                { item: 'wired_antimatter_soc_wafer', amount: 1 }
+            ],
+            output: { item: 'antimatter_soc', amount: 4 }
         }
     }
 };
@@ -1077,7 +1220,7 @@ global.circuitRecipes = {
             { slot: 'smd_transistor', amount: 8 },
             { slot: 'fineWire', amount: 8 }
         ],
-        // SoC alternate (photonic, bioengineered, chaotic only): drops cpu_1, cpu_2 and the capacitor + transistor SMDs
+        // SoC alternate (every family has its own SoC): drops cpu_1, cpu_2 and the capacitor + transistor SMDs
         soc: {
             duration: 100, output: 4,
             slots: [
@@ -1153,7 +1296,9 @@ StartupEvents.registry('item', allthemods => {
         { id: 'advanced_oscillator_boule', name: 'Advanced Oscillator Boule', tooltip: 'Thorium Doped Calcium Fluoride Crystal Boule' },
         { id: 'photonic_soc_boule', name: 'Photonic SoC Boule', tooltip: 'Gallium Arsenide Crystal Boule' },
         { id: 'bioengineered_soc_boule', name: 'Bioengineered SoC Boule', tooltip: 'Indium Gallium Arsenide Crystal Boule' },
-        { id: 'chaotic_soc_boule', name: 'Chaotic SoC Boule', tooltip: 'Aluminium Gallium Nitride Crystal Boule' }
+        { id: 'chaotic_soc_boule', name: 'Chaotic SoC Boule', tooltip: 'Aluminium Gallium Nitride Crystal Boule' },
+        { id: 'naquadric_soc_boule', name: 'Naquadric SoC Boule', tooltip: 'Cubic Boron Arsenide Crystal Boule' },
+        { id: 'antimatter_soc_boule', name: 'Antimatter SoC Boule', tooltip: 'Twisted Graphene Crystal Boule' }
     ];
 
     const blankWafers = [
@@ -1169,7 +1314,9 @@ StartupEvents.registry('item', allthemods => {
         { id: 'advanced_oscillator_wafer', name: 'Blank Advanced Oscillator Wafer', tooltip: 'Unengraved Thorium Doped Calcium Fluoride Wafer', texture: 'gtceu:item/advanced_blank_wafer' },
         { id: 'photonic_soc_wafer', name: 'Blank Photonic SoC Wafer', tooltip: 'Unengraved Gallium Arsenide Wafer' },
         { id: 'bioengineered_soc_wafer', name: 'Blank Bioengineered SoC Wafer', tooltip: 'Unengraved Indium Gallium Arsenide Wafer' },
-        { id: 'chaotic_soc_wafer', name: 'Blank Chaotic SoC Wafer', tooltip: 'Unengraved Aluminium Gallium Nitride Wafer' }
+        { id: 'chaotic_soc_wafer', name: 'Blank Chaotic SoC Wafer', tooltip: 'Unengraved Aluminium Gallium Nitride Wafer' },
+        { id: 'naquadric_soc_wafer', name: 'Blank Naquadric SoC Wafer', tooltip: 'Unengraved Cubic Boron Arsenide Wafer', texture: 'gtceu:item/blank_naquadric_soc_wafer' },
+        { id: 'antimatter_soc_wafer', name: 'Blank Antimatter SoC Wafer', tooltip: 'Unengraved Twisted Graphene Wafer', texture: 'gtceu:item/blank_antimatter_soc_wafer' }
     ];
 
     const engravedWafers = [
@@ -1183,9 +1330,19 @@ StartupEvents.registry('item', allthemods => {
         { id: 'engraved_advanced_qbit_memory_wafer', name: 'Engraved Advanced Qbit Memory Wafer', tooltip: 'Cuts into Advanced Qbit Memory chips' },
         { id: 'engraved_oscillator_wafer', name: 'Engraved Oscillator Wafer', tooltip: 'Used to assemble Oscillators' },
         { id: 'engraved_advanced_oscillator_wafer', name: 'Engraved Advanced Oscillator Wafer', tooltip: 'Used to assemble Advanced Oscillators' },
-        { id: 'engraved_photonic_soc_wafer', name: 'Engraved Photonic SoC Wafer', tooltip: 'Cuts into Photonic SoCs' },
-        { id: 'engraved_bioengineered_soc_wafer', name: 'Engraved Bioengineered SoC Wafer', tooltip: 'Cuts into Bioengineered SoCs' },
-        { id: 'engraved_chaotic_soc_wafer', name: 'Engraved Chaotic SoC Wafer', tooltip: 'Cuts into Chaotic SoCs' }
+        { id: 'engraved_photonic_soc_wafer', name: 'Engraved Photonic SoC Wafer', tooltip: 'Wired by nanites in the Nanite Foundry' },
+        { id: 'engraved_bioengineered_soc_wafer', name: 'Engraved Bioengineered SoC Wafer', tooltip: 'Wired by nanites in the Nanite Foundry' },
+        { id: 'engraved_chaotic_soc_wafer', name: 'Engraved Chaotic SoC Wafer', tooltip: 'Wired by nanites in the Nanite Foundry' },
+        { id: 'engraved_naquadric_soc_wafer', name: 'Engraved Naquadric SoC Wafer', tooltip: 'Wired by nanites in the Nanite Foundry', texture: 'gtceu:item/naquadric_soc_wafer' },
+        { id: 'engraved_antimatter_soc_wafer', name: 'Engraved Antimatter SoC Wafer', tooltip: 'Wired by nanites in the Nanite Foundry', texture: 'gtceu:item/antimatter_soc_wafer' }
+    ];
+
+    const wiredWafers = [
+        { id: 'wired_photonic_soc_wafer', name: 'Wired Photonic SoC Wafer', tooltip: 'Cuts into Photonic SoCs' },
+        { id: 'wired_bioengineered_soc_wafer', name: 'Wired Bioengineered SoC Wafer', tooltip: 'Cuts into Bioengineered SoCs' },
+        { id: 'wired_chaotic_soc_wafer', name: 'Wired Chaotic SoC Wafer', tooltip: 'Cuts into Chaotic SoCs' },
+        { id: 'wired_naquadric_soc_wafer', name: 'Wired Naquadric SoC Wafer', tooltip: 'Cuts into Naquadric SoCs' },
+        { id: 'wired_antimatter_soc_wafer', name: 'Wired Antimatter SoC Wafer', tooltip: 'Cuts into Antimatter SoCs' }
     ];
 
     const chips = [
@@ -1202,7 +1359,9 @@ StartupEvents.registry('item', allthemods => {
     const socs = [
         { id: 'photonic_soc', name: 'Photonic SoC', tooltip: 'UEV-Tier System on Chip, replaces the processor chips and SMDs' },
         { id: 'bioengineered_soc', name: 'Bioengineered SoC', tooltip: 'UIV-Tier System on Chip, replaces the processor chips and SMDs' },
-        { id: 'chaotic_soc', name: 'Chaotic SoC', tooltip: 'UXV-Tier System on Chip, replaces the processor chips and SMDs' }
+        { id: 'chaotic_soc', name: 'Chaotic SoC', tooltip: 'UXV-Tier System on Chip, replaces the processor chips and SMDs' },
+        { id: 'naquadric_soc', name: 'Naquadric SoC', tooltip: 'OpV-Tier System on Chip, replaces the processor chips and SMDs' },
+        { id: 'antimatter_soc', name: 'Antimatter SoC', tooltip: 'MAX-Tier System on Chip, replaces the processor chips and SMDs' }
     ];
 
     const smds = [
@@ -1250,6 +1409,7 @@ StartupEvents.registry('item', allthemods => {
     registerItems(boules)
     registerItems(blankWafers)
     registerItems(engravedWafers)
+    registerItems(wiredWafers)
     registerItems(chips)
     registerItems(socs)
     registerItems(smds)

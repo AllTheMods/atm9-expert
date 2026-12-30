@@ -107,7 +107,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         );
 
     allthemods.create('sanguine_synthesizer', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes([GTRecipeTypes.get('sanguine_synthesis'), GTRecipeTypes.get('sanguine_alchemy'), GTRecipeTypes.get('sanguine_forge'), GTRecipeTypes.get('sanguine_array'), GTRecipeTypes.get('sanguine_arc')])
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])
         .appearanceBlock(() => Block.getBlock('gtceu:sanguine_vessel_casing'))
@@ -143,7 +143,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
 
     
     allthemods.create('sanguine_ritual', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('sanguine_ritual')
         .appearanceBlock(GTBlocks.CASING_STAINLESS_CLEAN)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])

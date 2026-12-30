@@ -3,7 +3,7 @@
 
 const $MysticalAgricultureAPI = Java.loadClass('com.blakebr0.mysticalagriculture.api.MysticalAgricultureAPI')
 
-const CropManualDisableList = ["mithril", "tungsten", "titanium", "chrome", "yellorium"]
+const CropManualDisableList = ["chrome", "yellorium", "cyanite"]
 const CropManualEnableList = []
 
 StartupEvents.postInit(allthemods => {

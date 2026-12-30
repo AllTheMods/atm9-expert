@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "gtceu:block/casings/fusion_glass_mk2/fusion_glass_mk2"
+  }
+}

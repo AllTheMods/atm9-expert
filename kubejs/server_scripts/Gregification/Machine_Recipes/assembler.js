@@ -24,6 +24,18 @@ ServerEvents.recipes(allthemods => {
 
     addAssembler(
         [
+            '#forge:chests/wooden',
+            '5x #forge:plates/iron'
+        ],
+        null,
+        'minecraft:hopper',
+        2,
+        800,
+        5
+    )
+
+    addAssembler(
+        [
             'forestry:royal_jelly',
             'forestry:pollen_cluster_normal',
             '#forge:wax',
@@ -200,42 +212,6 @@ ServerEvents.recipes(allthemods => {
         3
     );
 
-    // Xenomorphic Data Frame
-    // Tier: HV (Late MV/Early HV transition)
-    addAssembler(
-        [
-            'gtceu:hv_machine_casing',
-            '4x #forge:plates/dark_steel',
-            '2x #forge:rods/soularium',
-            '4x #forge:screws/manasteel',
-            'gtceu:data_stick',
-            '#forge:frames/compressed_iron'
-        ],
-        '#forge:blood 1000',
-        'gtceu:xenomorphic_data_frame',
-        HV,
-        600
-    );
-
-    // 1. Simulation Chamber
-    // Tier: HV (Standard Stainless/Dark Steel Tech)
-    addAssembler(
-        [
-            'gtceu:xenomorphic_data_frame',
-            '4x #forge:plates/stainless_steel',
-            '2x #gtceu:circuits/hv',
-            '4x #forge:plates/elementium',
-            '8x #forge:screws/soularium',
-            '#forge:frames/hellforged',
-            '4x #gtceu:wires/octal/bismuth_strontium_calcium_copper_oxide'
-
-        ],
-        '#forge:polyethylene 144',
-        'hostilenetworks:sim_chamber',
-        EV,
-        600
-    );
-
     //sanguine hostile network
     addAssembler(
         [
@@ -266,15 +242,15 @@ ServerEvents.recipes(allthemods => {
         [
             '4x #forge:plastic',
             '2x minecraft:echo_shard',
-            '2x gtceu:iv_electric_piston',
-            '2x gtceu:iv_electric_pump',
-            '2x #gtceu:circuits/iv',
+            '2x gtceu:luv_electric_piston',
+            '2x gtceu:luv_electric_pump',
+            '2x #gtceu:circuits/luv',
             '2x #forge:gears/selenium',
             '#forge:frames/hafnium',
         ],
         '#forge:polyethylene 144',
         'industrialforegoingsouls:soul_surge',
-        IV,                                        // IV Voltage
+        LuV,                                        // LuV Voltage
         600
     );
 
@@ -288,7 +264,7 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:polyethylene 144',
         '8x industrialforegoingsouls:soul_network_pipe',
-        IV,
+        LuV,
         60
     );
 
@@ -298,36 +274,18 @@ ServerEvents.recipes(allthemods => {
             '4x #forge:plastic',
             'minecraft:sculk_shrieker',
             '#industrialforegoing:machine_frame/advanced',
-            '2x #forge:gears/unobtainium',
+            '2x #forge:gears/trinium',
             '2x #forge:gears/selenium',
             '#forge:frames/hafnium',
             'minecraft:sculk_catalyst',
-            '4x #gtceu:circuits/iv'
+            '4x #gtceu:circuits/luv'
         ],
         '#forge:polytetrafluoroethylene 288',
         'industrialforegoingsouls:soul_laser_base',
-        IV,
+        LuV,
         600
     );
 
-
-    // 2. Loot Fabricator
-    // Tier: HV (Matter Fabrication Logic)
-    addAssembler(
-        [
-            'gtceu:xenomorphic_data_frame',
-            '4x #forge:plates/dark_steel',
-            '2x gtceu:hv_robot_arm',
-            '2x #gtceu:circuits/hv',
-            '8x #forge:screws/compressed_iron',
-            '#forge:frames/iesnium'
-
-        ],
-        '#forge:polyethylene 288',
-        'hostilenetworks:loot_fabricator',
-        HV,
-        600
-    );
 
     //dielectric casing
     addAssembler(
@@ -349,7 +307,7 @@ ServerEvents.recipes(allthemods => {
         [
             'powah:dielectric_casing',
             '#forge:frames/stainless_steel',
-            'forbidden_arcanus:smelter_prism',
+            '#forge:storage_blocks/arcane_crystal',
             '#forge:lenses/diamond',
             '2x gtceu:quantum_eye',
             '2x #gtceu:circuits/hv'
@@ -695,7 +653,10 @@ ServerEvents.recipes(allthemods => {
     );
 
     addAssembler(
-        ['3x minecraft:glass'], ['minecraft:water 1000'], '16x croptopia:water_bottle', LV, 360);
+        ['3x minecraft:glass'], ['minecraft:water 1000'], '16x croptopia:water_bottle', LV, 360, 1);
+
+    addAssembler(
+        ['gtceu:lv_emitter', '#forge:plates/steel'], ['#forge:soldering_alloy 72'], 'gtceu:maintenance_detector_cover', 16, 100, 1);
 
 
     //thermal machine frame
@@ -828,12 +789,12 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:gears/diamond',
             '4x #forge:plates/gadolinium',
             '4x #forge:plastic',
-            '2x #gtceu:circuits/iv'
+            '2x #gtceu:circuits/luv'
 
         ],
         '#forge:polytetrafluoroethylene 288',
         'industrialforegoing:hydroponic_simulation_processor',
-        IV, 200);
+        LuV, 200);
 
     addAssembler(
         [

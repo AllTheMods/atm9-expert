@@ -3,7 +3,9 @@
 
 ServerEvents.recipes(allthemods => {
     const bloodmagicRemovals = [
+        'bloodmagic:alchemy_table',
         'bloodmagic:altar/slate',
+        'bloodmagic:arc',
         'bloodmagic:blood_altar',
         'bloodmagic:blood_rune_acceleration',
         'bloodmagic:blood_rune_acceleration_2',
@@ -24,8 +26,18 @@ ServerEvents.recipes(allthemods => {
         'bloodmagic:blood_rune_self_sacrifice',
         'bloodmagic:blood_rune_speed',
         'bloodmagic:blood_rune_speed_2',
+        'bloodmagic:experience_tome',
+        'bloodmagic:incense_altar',
+        'bloodmagic:lava_crystal',
+        'bloodmagic:primitive_furnace_cell',
+        'bloodmagic:primitive_hydration_cell',
+        'bloodmagic:ritual_diviner_0',
+        'bloodmagic:ritual_reader',
         'bloodmagic:ritual_stone_blank',
-        'bloodmagic:sacrificial_dagger'
+        'bloodmagic:ritual_stone_master',
+        'bloodmagic:sacrificial_dagger',
+        'bloodmagic:soul_forge',
+        'bloodmagic:teleposer'
     ];
 
     allthemods.remove(bloodmagicRemovals.map(recipeId => ({ id: recipeId })));

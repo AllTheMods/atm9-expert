@@ -430,19 +430,21 @@ ServerEvents.recipes(allthemods => {
     addDissolution(
         [
             'industrialforegoing:machine_frame_supreme',
-            '4x #forge:plates/netherite',
-            '4x #forge:gears/vibrant_alloy',
-            '4x #forge:plastic',
-            '2x gtceu:iv_field_generator',
-            '#gtceu:circuits/iv'
+            '2x gtceu:zpm_field_generator',
+            '2x #gtceu:circuits/zpm',
+            '2x gtceu:apex_matrix',
+            'gtceu:betavoltaic_microcell',
+            '4x #gtceu:wires/quadruple/bismuth_strontium_calcium_copper_oxide',
+            '4x #forge:plates/draconium_awakened',
+            '4x #forge:gears/vibrant_alloy'
         ],
         'industrialforegoing:mycelial_reactor',
         [
-            '#forge:ether_gas 1000',
-            '#forge:polyethylene 2000' // High Plastic Cost
+            '#forge:ether_gas 4000',
+            '#forge:polybenzimidazole 1152'
         ],
         null,
-        IV,
+        ZPM,
         1200
     );
 

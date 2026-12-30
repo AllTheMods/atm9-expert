@@ -1133,10 +1133,10 @@ ServerEvents.recipes(allthemods => {
         'G G',
         'PAP'
     ], {
-        P: '#forge:plates/rhodium_plated_palladium',
+        P: '#forge:plates/stainless_steel',
         R: 'pneumaticcraft:pressure_gauge',
         G: 'gtceu:tempered_glass',
-        A: '#forge:plates/alloy_infused'
+        A: 'mekanism:advanced_pressurized_tube'
     }).id('gregification:mekanism/chemical_tank/advanced')
 
     allthemods.shaped('mekanism:elite_chemical_tank', [
@@ -1144,10 +1144,10 @@ ServerEvents.recipes(allthemods => {
         'G G',
         'PAP'
     ], {
-        P: '#forge:plates/naquadah_alloy',
+        P: '#forge:plates/tungsten_steel',
         R: 'pneumaticcraft:pressure_gauge',
-        G: 'gtceu:tempered_glass',
-        A: '#forge:plates/alloy_reinforced'
+        G: 'gtceu:laminated_glass',
+        A: 'mekanism:elite_pressurized_tube'
     }).id('gregification:mekanism/chemical_tank/elite')
 
     allthemods.shaped('mekanism:ultimate_chemical_tank', [
@@ -1155,10 +1155,10 @@ ServerEvents.recipes(allthemods => {
         'G G',
         'PAP'
     ], {
-        P: '#forge:plates/darmstadtium',
+        P: '#forge:plates/naquadah_alloy',
         R: 'pneumaticcraft:pressure_gauge',
-        G: 'gtceu:tempered_glass',
-        A: '#forge:plates/alloy_atomic'
+        G: 'gtceu:fusion_glass',
+        A: 'mekanism:ultimate_pressurized_tube'
     }).id('gregification:mekanism/chemical_tank/ultimate')
 
     allthemods.shaped('mekanism:basic_fluid_tank', [
@@ -1176,7 +1176,7 @@ ServerEvents.recipes(allthemods => {
         'G G',
         'PPP'
     ], {
-        P: '#forge:plates/steel',
+        P: '#forge:plates/stainless_steel',
         V: '#create:valve_handles',
         G: 'gtceu:tempered_glass'
     }).id('gregification:mekanism/fluid_tank/advanced')
@@ -1186,7 +1186,7 @@ ServerEvents.recipes(allthemods => {
         'G G',
         'PPP'
     ], {
-        P: '#forge:plates/titanium',
+        P: '#forge:plates/tungsten_steel',
         V: '#create:valve_handles',
         G: 'gtceu:laminated_glass'
     }).id('gregification:mekanism/fluid_tank/elite')
@@ -1196,7 +1196,7 @@ ServerEvents.recipes(allthemods => {
         'G G',
         'PPP'
     ], {
-        P: '#forge:plates/osmiridium',
+        P: '#forge:plates/naquadah_alloy',
         V: '#create:valve_handles',
         G: 'gtceu:fusion_glass'
     }).id('gregification:mekanism/fluid_tank/ultimate')
@@ -1784,7 +1784,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.assembly_line('gregification:mekanismgenerators/fission_reactor/fuel_assembly')
         .itemInputs([
             'mekanismgenerators:fission_reactor_casing',
-            'mekanism:ultimate_chemical_tank',
+            'mekanism:elite_chemical_tank',
             '4x #forge:plates/alloy_infused',
             '4x #forge:plates/lead',
             '4x #forge:rods/graphite'
@@ -2695,40 +2695,17 @@ ServerEvents.recipes(allthemods => {
     });
 
 
-    const mekanismRotary = [
-        { fluid: 'gtceu:saturated_tau', gas: 'kubejs:saturated_tau_gas' },
-        { fluid: 'gtceu:compressed_air', gas: 'kubejs:compressed_air_gas' },
-        { fluid: 'gtceu:polonium', gas: 'mekanism:polonium' },
-        { fluid: 'gtceu:plutonium', gas: 'mekanism:plutonium' },
-        { fluid: 'gtceu:nuclear_waste', gas: 'mekanism:nuclear_waste' },
-        { fluid: 'gtceu:hydrofluoric_acid', gas: 'mekanism:hydrofluoric_acid' },
-        { fluid: 'gtceu:spent_nuclear_waste', gas: 'mekanism:spent_nuclear_waste' }
-    ];
-    mekanismRotary.forEach(function (entry) {
-        const name = entry.gas.split(':')[1];
-        allthemods.custom({
-            type: 'mekanism:rotary',
-            fluidInput: {
-                amount: 10,
-                fluid: entry.fluid
-            },
-            gasOutput: {
-                amount: 10,
-                gas: entry.gas
-            }
-        }).id('gregification:rotary/decondensing/' + name);
-        allthemods.custom({
-            type: 'mekanism:rotary',
-            gasInput: {
-                amount: 10,
-                gas: entry.gas
-            },
-            fluidOutput: {
-                amount: 10,
-                fluid: entry.fluid
-            }
-        }).id('gregification:rotary/condensing/' + name);
-    });
+    allthemods.custom({
+        type: 'mekanism:rotary',
+        fluidInput: {
+            amount: 144,
+            tag: 'forge:antimatter'
+        },
+        gasOutput: {
+            amount: 1000,
+            gas: 'mekanism:antimatter'
+        }
+    }).id('gregification:rotary/decondensing/antimatter');
 
 
 

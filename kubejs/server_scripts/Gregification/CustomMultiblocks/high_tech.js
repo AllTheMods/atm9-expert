@@ -11,6 +11,7 @@ const TIME = {
 
 
 const $ResearchManager = Java.loadClass('com.gregtechceu.gtceu.utils.ResearchManager');
+const $NBTPredicateIngredient = Java.loadClass('com.gregtechceu.gtceu.api.recipe.ingredient.NBTPredicateIngredient');
 
 ServerEvents.recipes(allthemods => {
     let t = GTRecipeTypes.get('prototype_assembler');
@@ -404,14 +405,16 @@ ServerEvents.recipes(allthemods => {
             }
             //datastick from scanning the certificate
             const creatureText = Text.translate(`atm9e.hnn.creature.${creature}`);
-            const modelCertificate = Item.of('gtceu:stem_cells', `{certificate:{id:"hostilenetworks:${creature}"}}`)
+            const modelNeurons = Item.of('gtceu:stem_cells', `{certificate:{id:"hostilenetworks:${creature}"}}`)
                 .withName(Text.translate('atm9e.hnn.neurons.name', creatureText).red())
                 .withLore([
                     Text.translate('atm9e.hnn.neurons.lore.1', creatureText).gold(),
                     Text.translate('atm9e.hnn.neurons.lore.2').white(),
                     Text.translate('atm9e.hnn.neurons.lore.3').white(),
                     Text.translate('atm9e.hnn.neurons.lore.4').white(),
-                ]).strongNBT();
+                ]);
+            const modelCertificate = modelNeurons.strongNBT();
+            const certifiedNeurons = new $NBTPredicateIngredient(modelNeurons, NBTPredicates.eqString('certificate.id', `hostilenetworks:${creature}`));
 
             //datastick from scanner
 
@@ -428,7 +431,7 @@ ServerEvents.recipes(allthemods => {
             //datastick + blank blueprint for item blueprint
             allthemods.recipes.gtceu.psycho_fraculator(`${generatedId}_fraculation`)
                 .itemInputs('gtceu:blueprint_blank')
-                .notConsumable(modelCertificate)
+                .notConsumable(certifiedNeurons)
                 .chancedOutput(creativeBlueprint, 500, 500)
                 .inputFluids('#forge:mind_control_serum 100')
                 .duration(fraculatorDuration)
@@ -551,11 +554,11 @@ ServerEvents.recipes(allthemods => {
             'gtceu:element_air',
             'gtceu:element_water',
             'gtceu:element_earth',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         null,
         6000,
-        ZPM,
+        UV,
         32, null, 0
     );
 
@@ -612,7 +615,7 @@ ServerEvents.recipes(allthemods => {
             'industrialforegoing:machine_frame_supreme',
             '2x #gtceu:circuits/luv',
             '4x #forge:gears/ferrognetic',
-            '4x #forge:small_gears/vibranium',
+            '4x #forge:small_gears/osmiridium',
             '6x #forge:double_plates/cadmium_selenide',
             '16x #gtceu:wires/quadruple/cadmium_copper',
             'laserio:laser_connector_advanced',
@@ -628,11 +631,11 @@ ServerEvents.recipes(allthemods => {
             'industrialforegoing:machine_frame_supreme',
             'gtceu:titanium_crate',
             '2x #gtceu:circuits/luv',
-            '#forge:frames/draconium_awakened',
+            '#forge:frames/draconium',
             '4x gtceu:luv_electric_motor',
             'gtceu:luv_electric_piston',
             '4x #forge:gears/ferrognetic',
-            '4x #forge:small_gears/vibranium',
+            '4x #forge:small_gears/osmiridium',
             '6x #forge:double_plates/cadmium_selenide'
         ],
         ['#forge:polybenzimidazole 1000', '#forge:ether_gas 1000'],
@@ -645,11 +648,11 @@ ServerEvents.recipes(allthemods => {
             'industrialforegoing:machine_frame_supreme',
             'gtceu:titanium_drum',
             '2x #gtceu:circuits/luv',
-            '#forge:frames/draconium_awakened',
+            '#forge:frames/draconium',
             '4x gtceu:luv_electric_motor',
             'gtceu:luv_electric_pump',
             '4x #forge:gears/ferrognetic',
-            '4x #forge:small_gears/vibranium',
+            '4x #forge:small_gears/osmiridium',
             '6x #forge:double_plates/cadmium_selenide'
         ],
         ['#forge:polybenzimidazole 1000'],
@@ -707,22 +710,22 @@ ServerEvents.recipes(allthemods => {
             jUnobtainium,
             $SizedIngredient.create(jThruster, 2),
             jCapacitor,
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         null,
         6000,
-        LuV, 16, 'creative_jetpack', 0
+        UV, 16, 'creative_jetpack', 0
     );
 
     createModelBlueprints('prototype_assembler', 'blaze', 'cake', 'create:creative_blaze_cake',
         [
             'create:blaze_cake',
             'mysticalexpansion:divinium_coal_block',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:chocolate 1024000',
         6000,
-        LuV, 16, 'creative_blaze_cake', 0
+        UV, 16, 'creative_blaze_cake', 0
     );
 
     createModelBlueprints('prototype_assembler', '~death_tome', 'font', 'botania:creative_pool',
@@ -735,11 +738,11 @@ ServerEvents.recipes(allthemods => {
             '64x botania:rune_lust',
             '64x botania:rune_sloth',
             '64x botania:rune_greed',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:mana 1024000',
         6000,
-        LuV, 16, null, 0
+        UV, 16, null, 0
     );
 
     const fullTablet = Item.of('botania:mana_tablet', '{mana:500000}').strongNBT();
@@ -754,11 +757,11 @@ ServerEvents.recipes(allthemods => {
             '64x botania:rune_lust',
             '64x botania:rune_sloth',
             '64x botania:rune_greed',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:mana 1024000',
         6000,
-        LuV, 16, 'creative_mana_tablet', 1
+        UV, 16, 'creative_mana_tablet', 1
     );
 
 
@@ -767,11 +770,11 @@ ServerEvents.recipes(allthemods => {
             'botania:creative_pool',
             '#forge:singularities/mana_essence',
             'ae2additions:super_cell_component_65m',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:mana 1024000',
         6000,
-        LuV, 16, null, 1
+        UV, 16, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '~death_tome', 'font', 'bloodmagic:activationcrystalcreative',
@@ -784,30 +787,30 @@ ServerEvents.recipes(allthemods => {
             '64x #forge:exquisite_gems/destructive',
             '64x #forge:exquisite_gems/steadfast',
             '64x #forge:exquisite_gems/vengeful',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:saturated_tau 1024000',
         6000,
-        LuV, 16, null, 1
+        UV, 16, null, 1
     );
 
     createModelBlueprints('prototype_assembler', 'iron_golem', 'crux', 'pneumaticcraft:creative_compressed_iron_block',
         [
             '2x #forge:singularities/compressed_iron',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:plastic 1024000',
         6000,
-        LuV, 16, null, 0
+        UV, 16, null, 0
     );
     createModelBlueprints('prototype_assembler', 'iron_golem', 'crux', 'pneumaticcraft:creative_compressor',
         [
             '4x pneumaticcraft:creative_compressed_iron_block',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:plastic 1024000',
         6000,
-        LuV, 16, null, 1
+        UV, 16, null, 1
     );
 
     const creativeSpellBook = Item.of('ars_nouveau:creative_spell_book', '{mode:0.0d,spells:"intangible,ignite,flare,strength,craft,cold_snap,rune,snare,slowfall,freeze,split,crush,smelt,summon_steed,accelerate,summon_vex,lightning,grow,dampen,touch,invisibility,extract,delay,light,duration_down,exchange,place_block,summon_wolves,shield,conjure_water,cut,harm,interact,blink,amplify,phantom_block,fell,extend_time,heal,leap,redstone_signal,pierce,harvest,fortune,break,pickup,launch,dispel,haste,ender_inventory,pull,explosion,fangs,aoe,gravity,self,aquatic,projectile,wither,gust"}')
@@ -815,11 +818,11 @@ ServerEvents.recipes(allthemods => {
         [
             '#forge:singularities/source',
             '64x #forge:exquisite_gems/source',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:source 1024000',
         6000,
-        LuV, 16, null, 1
+        UV, 16, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '~death_tome', 'font', creativeSpellBook,
@@ -827,11 +830,11 @@ ServerEvents.recipes(allthemods => {
             'ars_nouveau:creative_source_jar',
             '#forge:singularities/source',
             'ars_nouveau:archmage_spell_book',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:source 1024000',
         6000,
-        LuV, 16, 'creative_spell_book', 1
+        UV, 16, 'creative_spell_book', 1
     );
 
     createModelBlueprints('prototype_assembler', '~death_tome', 'font', 'arseng:creative_source_cell',
@@ -839,34 +842,40 @@ ServerEvents.recipes(allthemods => {
             'ars_nouveau:creative_source_jar',
             '#forge:singularities/source',
             'ae2additions:super_cell_component_65m',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:source 1024000',
         6000,
-        LuV, 16, null, 1
+        UV, 16, null, 1
     );
 
 
     createModelBlueprints('prototype_assembler', 'witch', 'thermal', 'thermal:rf_coil_creative_augment',
         [
+            'allthetweaks:greg_star',
+            'gtceu:ascended_star',
             '16x thermal_extra:abyssal_rf_coil_augment',
-            '64x #forge:plates/unobtainium',
-            'allthetweaks:atm_star'
+            '4x #forge:singularities/lapotron',
+            '16x #forge:plates/strontium_aluminate',
+            '16x gtceu:selenium_rectifier',
+            '64x gtceu:germanium_diode',
+            '64x gtceu:bioengineered_processor_mainframe',
+            '64x #gtceu:wires/hex/nihonium_bismuth_alloy'
         ],
-        '#forge:lubricant 1024000',
+        '#forge:etrium 1024000',
         6000,
-        LuV, 8, null, 0
+        OpV, 32, null, 0
     );
 
     createModelBlueprints('prototype_assembler', 'witch', 'thermal', 'thermal:machine_efficiency_creative_augment',
         [
             '16x thermal_extra:abyssal_machine_efficiency_augment',
             '64x #forge:plates/unobtainium',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:lubricant 1024000',
         6000,
-        LuV, 8, null, 1
+        UV, 8, null, 1
     );
 
     /*
@@ -885,21 +894,21 @@ ServerEvents.recipes(allthemods => {
         [
             '16x thermal_extra:abyssal_machine_catalyst_augment',
             '64x #forge:plates/unobtainium',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:lubricant 1024000',
         6000,
-        LuV, 8, null, 1
+        UV, 8, null, 1
     );
 
     createModelBlueprints('prototype_assembler', 'spider', 'blood', 'evilcraft:creative_blood_drop',
         [
             '#forge:singularities/garmonbozia',
-            'allthetweaks:atm_star'
+            'gtceu:ascended_star'
         ],
         '#forge:blood 1024000',
         6000,
-        LuV, 8, null, 0
+        UV, 8, null, 0
     );
 
 
@@ -907,7 +916,8 @@ ServerEvents.recipes(allthemods => {
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', cube,
         [
-            'allthetweaks:atm_star',
+            'allthetweaks:greg_star',
+            'gtceu:ascended_star',
             Ingredient.of('mekanism:ultimate_energy_cube', 1),
             '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
@@ -918,12 +928,13 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:etrium 1024000',
         6000,
-        UIV, 32, 'mekanism_cube', 0
+        OpV, 32, 'mekanism_cube', 0
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'createaddition:creative_energy',
         [
-            'allthetweaks:atm_star',
+            'allthetweaks:greg_star',
+            'gtceu:ascended_star',
             'createaddition:alternator',
             '4x #forge:singularities/lapotron',
             '16x #forge:plates/strontium_aluminate',
@@ -934,12 +945,13 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:etrium 1024000',
         6000,
-        UIV, 32, null, 1
+        OpV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'ae2:creative_energy_cell',
         [
-            'allthetweaks:atm_star',
+            'allthetweaks:greg_star',
+            'gtceu:ascended_star',
             'ae2:energy_acceptor',
             '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
@@ -950,12 +962,13 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:etrium 1024000',
         6000,
-        UIV, 32, null, 1
+        OpV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'integrateddynamics:energy_battery_creative',
         [
-            'allthetweaks:atm_star',
+            'allthetweaks:greg_star',
+            'gtceu:ascended_star',
             'integrateddynamics:crystalized_menril_block',
             '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
@@ -966,12 +979,13 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:etrium 1024000',
         6000,
-        UIV, 32, null, 1
+        OpV, 32, null, 1
     );
 
     createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'powah:energy_cell_creative',
         [
-            'allthetweaks:atm_star',
+            'allthetweaks:greg_star',
+            'gtceu:ascended_star',
             'powah:energy_cell_nitro',
             '4x #forge:singularities/lapotron',            
             '16x #forge:plates/strontium_aluminate',
@@ -982,7 +996,19 @@ ServerEvents.recipes(allthemods => {
         ],
         '#forge:etrium 1024000',
         6000,
-        UIV, 32, null, 1
+        OpV, 32, null, 1
+    );
+
+    createModelBlueprints('prototype_assembler', '-piglich', 'energy_core', 'gtceu:creative_energy',
+        [
+            'allthetweaks:greg_star_block',
+            'gtceu:ascended_star',
+            '32x gtceu:uhv_16a_energy_converter',
+            '16x kubejs:micro_universe_catalyst'
+        ],
+        '#forge:nether_star 1574640',
+        38400,
+        OpV, 32, 'gregification:gregtech_creative_energy', 1
     );
 
     createModelBlueprints('prototype_assembler', 'ender_dragon', 'outworld', null,

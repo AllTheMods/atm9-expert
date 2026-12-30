@@ -23,6 +23,8 @@ ServerEvents.tags('item', allthemods => {
   allthemods.add('minecraft:boats', /byg:\w+?_boat/)
   allthemods.add('minecraft:chest_boats', /byg:.+?_chest_boat/)
   allthemods.add('forge:plastic', 'pneumaticcraft:plastic')
+  allthemods.remove('forge:dyes/red', 'productivetrees:haematoxylin')
+  allthemods.remove('forge:dyes/blue', 'productivetrees:haematoxylin')
   allthemods.add('forge:wax', 'forestry:beeswax')
   allthemods.add('forge:foils/polyethylene', 'mekanism:hdpe_pellet')
 

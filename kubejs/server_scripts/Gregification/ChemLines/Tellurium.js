@@ -17,12 +17,11 @@ ServerEvents.recipes(allthemods => {
         .duration(200)
         .EUt(TelluriumEUComplex);
 
-    allthemods.recipes.gtceu.electric_blast_furnace('gregification:kurilite_roasting')
+    allthemods.recipes.gtceu.large_chemical_reactor('gregification:kurilite_roasting')
         .itemInputs('#forge:dusts/kurilite', '3x #forge:dusts/soda_ash')
         .inputFluids('#forge:sulfuric_acid 4000')
         .itemOutputs('3x gtceu:sodium_tellurite_dust', '4x gtceu:silver_sulfate_dust')
-        .outputFluids('gtceu:hydrogen_selenide 1000, gtceu:propene 1000')
-        .blastFurnaceTemp(7200)
+        .outputFluids('gtceu:hydrogen_selenide 1000', 'gtceu:propene 1000')
         .duration(200)
         .EUt(TelluriumEUComplex);
 
@@ -60,7 +59,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.electric_blast_furnace('gregification:telluride_roasting')
         .itemInputs('2x #forge:dusts/telluride', '2x #forge:dusts/soda_ash')
         .inputFluids('#forge:oxygen 4000')
-        .itemOutputs('2x gtceu:sodium_tellurite_dust', '2x #forge:ingots/silver')
+        .itemOutputs('2x gtceu:sodium_tellurite_dust', '2x gtceu:silver_ingot')
         .outputFluids('gtceu:carbon_dioxide 2000') // Matches your Calaverite gas output convention
         .blastFurnaceTemp(7200)
         .duration(200)

@@ -550,5 +550,8 @@
     "tooltip.atm9e.space.requires_ship": "Requer uma nave Mk%s",
     "tooltip.atm9e.space.returned_from": "Retornou de: %s",
     "tooltip.atm9e.teleport_pad.1": "Coloque a plataforma na dimensão indicada",
-    "tooltip.atm9e.teleport_pad.2": "Agache e clique com o botão direito com as duas mãos vazias para se teleportar"
+    "tooltip.atm9e.teleport_pad.2": "Agache e clique com o botão direito com as duas mãos vazias para se teleportar",
+    "atm9e.space.destination.bootes_void": "Vazio de Boötes",
+    "atm9e.space.destination.sagittarius_a_star": "Sagittarius A*",
+    "atm9e.space.destination.cmb_cold_spot": "Ponto Frio da CMB"
 }

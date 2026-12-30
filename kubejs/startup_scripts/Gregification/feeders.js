@@ -34,7 +34,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('sanguine_feeder', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes([GTRecipeTypes.get('sanguine_feeder')])
         .appearanceBlock(() => Block.getBlock('gtceu:sanguine_vessel_casing'))
         .pattern(definition => FactoryBlockPattern.start()
@@ -58,7 +58,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             'gtceu:block/multiblock/sanguine_synthesizer'
         );
     allthemods.create('mana_feeder', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes([GTRecipeTypes.get('mana_feeder')])
         .appearanceBlock(() => Block.getBlock('gtceu:overgrown_plating_casing'))
         .pattern(definition => FactoryBlockPattern.start()
@@ -87,7 +87,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         );
 
     allthemods.create('will_feeder', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes([GTRecipeTypes.get('will_feeder')])
         .appearanceBlock(() => Block.getBlock('gtceu:will_orb_casing'))
         .pattern(definition => FactoryBlockPattern.start()
@@ -111,7 +111,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         );
 
     allthemods.create('source_feeder', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes([GTRecipeTypes.get('source_feeder')])
         .appearanceBlock(() => Block.getBlock('gtceu:sourcestone_plating_casing'))
         .pattern(definition => FactoryBlockPattern.start()

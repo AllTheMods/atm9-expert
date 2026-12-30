@@ -269,7 +269,8 @@ ServerEvents.recipes(allthemods => {
         if (t >= 4) {
             engineInputs.push(t === 4 ? '1x gtceu:luv_field_generator' : '1x gtceu:beryllium_sphere', S.PART_CIRCUITS_PER_SHIP + 'x ' + circ);
         }
-        addPart('engine_mk' + t, t, engineInputs, 'gtceu:ship_engine_mk' + t, rProp);
+        var enginePart = addPart('engine_mk' + t, t, engineInputs, 'gtceu:ship_engine_mk' + t, rProp);
+        if (t == 1) enginePart.circuit(1);
 
         var avInputs = [frame, '4x #forge:plates/' + p.avionics, '2x #forge:rods/long/' + p.avionics, '1x gtceu:' + TIER_NAMES[t] + '_sensor', '1x gtceu:' + TIER_NAMES[t] + '_emitter'];
         var planetMats = [];

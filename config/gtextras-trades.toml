@@ -1,3 +1,11 @@
-ignoreItems = ["productivebees:advanced_oak_beehive"]
+#Items that villager and wandering trader trades must not involve. A trade is dropped when the item it sells or either item it asks for matches an entry.
+#Each entry is an item id (modid:name) or an item tag written with a leading # (#minecraft:beds). Applies to trades generated after the change; villagers that already rolled their trades keep them.
+ignoreItems = ["#productivebees:advanced_beehives", "#productivebees:expansion_boxes", "productivebees:honey_treat", "#pneumaticcraft:basic_drones", "pneumaticcraft:printed_circuit_board", "pneumaticcraft:turbine_blade", "pneumaticcraft:transistor", "pneumaticcraft:capacitor", "forestry:frame_proven", "minecraft:ender_eye"]
+#Villager professions that get no trades at all, as profession ids (minecraft:librarian, productivebees:beekeeper).
 ignoreProfessions = []
+#Also apply ignoreItems to the wandering trader.
 applyToWanderingTrader = true
+#Which version of the mod's own list this file has. New entries are added to ignoreItems once, and ones you take out after that stay out. Set it to 0 to get the whole list again.
+#Range: > 0
+listVersion = 1
+

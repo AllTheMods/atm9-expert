@@ -1,3 +1,4 @@
+
 [TurbineFuel]
 	#Required modules for the machine to function
 	Required = ["Turbine:1"]
@@ -152,7 +153,7 @@
 		[Modules.Turbines.Tier3]
 			#Maximum FE generated per tick
 			#Range: > 1
-			MaxFEPerTick = 750
+			MaxFEPerTick = 1000
 			#Maximum FE generated per tick
 			#Range: 0.0 ~ 100.0
 			Inertia = 1.2
@@ -161,7 +162,7 @@
 		[Modules.Turbines.Tier4]
 			#Maximum FE generated per tick
 			#Range: > 1
-			MaxFEPerTick = 1000
+			MaxFEPerTick = 2000
 			#Maximum FE generated per tick
 			#Range: 0.0 ~ 100.0
 			Inertia = 1.25
@@ -170,7 +171,7 @@
 		[Modules.Turbines.Tier5]
 			#Maximum FE generated per tick
 			#Range: > 1
-			MaxFEPerTick = 1500
+			MaxFEPerTick = 4000
 			#Maximum FE generated per tick
 			#Range: 0.0 ~ 100.0
 			Inertia = 1.4
@@ -195,3 +196,4 @@
 			#Capacity (FE)
 			#Range: > 1
 			Capacity = 25000000
+

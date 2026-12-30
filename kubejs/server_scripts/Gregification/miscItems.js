@@ -541,7 +541,7 @@ ServerEvents.recipes(allthemods => {
             .inputFluids(`${furnace.fluid} 576`)
             .itemOutputs(`ironfurnaces:upgrade_${furnace.material}`)
             .duration(600)
-            .circuit(2)
+            .circuit(8)
             .EUt(furnace.eu);
     });
 

@@ -113,7 +113,7 @@ ServerEvents.recipes(allthemods => {
 		}
 	};
 	
-	const crucibleMelt = (input, fluidOut, fAmount, energy, tier, addToExtractor) => {
+	const crucibleMelt = (input, fluidOut, fAmount, energy, tier, addToExtractor, circuit) => {
 		// Generate ID based on the output fluid name
 		let idName = "melting_" + fluidOut.split(':')[1];
 
@@ -131,11 +131,14 @@ ServerEvents.recipes(allthemods => {
 			const tiers = { 'ulv': ULV, 'lv': LV, 'mv': MV, 'hv': HV, 'ev': EV, 'iv': IV, 'luv': LuV };
 			let voltage = tiers[tier.toLowerCase()] || 32;
 
-			allthemods.recipes.gtceu.extractor(`allthemods:extractor/${idName}`)
+			const extractorRecipe = allthemods.recipes.gtceu.extractor(`allthemods:extractor/${idName}`)
 				.itemInputs(input)
 				.outputFluids(`${fluidOut} ${fAmount}`)				
 				.duration(Math.max(20, Math.floor(energy / voltage)))
 				.EUt(voltage);
+			if (circuit) {
+				extractorRecipe.circuit(circuit);
+			}
 		}
 	};
 		
@@ -253,7 +256,7 @@ ServerEvents.recipes(allthemods => {
 	
 	
 	//						 Item/Tag                       	Fluid Output                        Amount  Energy      Tier    GT?
-    crucibleMelt('#forge:plastic',              	'pneumaticcraft:plastic',           144,   20000,      'mv',   true);
+    crucibleMelt('#forge:plastic',              	'pneumaticcraft:plastic',           144,   20000,      'mv',   true,   2);
     crucibleMelt('evilcraft:vengeance_essence',		'gtceu:liquid_vengeance',          1000,   25000,      'mv',   true);
     crucibleMelt('bloodmagic:strong_tau',    		'gtceu:saturated_tau',             100,    20000,      'mv',   true);	
 	

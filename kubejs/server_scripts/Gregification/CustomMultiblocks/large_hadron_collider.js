@@ -39,10 +39,7 @@ ServerEvents.recipes(allthemods => {
     allthemods.recipes.gtceu.large_hadron_collider('gregification:large_hadron_collider/heavy_quarks')
         .itemInputs('2x gtceu:proton')
         .inputFluids('#forge:liquid_helium 100')
-        .chancedOutput('gtceu:strange_quark', 5000, 0)
-        .chancedOutput('gtceu:charm_quark', 4000, 0)
-        .chancedOutput('gtceu:bottom_quark', 2500, 0)
-        .chancedOutput('gtceu:top_quark', 1000, 0)
+        .itemOutputs('4x gtceu:strange_quark', '4x gtceu:charm_quark', '4x gtceu:bottom_quark', '4x gtceu:top_quark')
         .circuit(4)
         .duration(collisionDuration)
         .EUt(collisionEut);
@@ -58,7 +55,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.large_hadron_collider('gregification:large_hadron_collider/lead_collision')
         .itemInputs('#forge:dusts/lead')
-        .inputFluids('#forge:liquid_helium 100')
+        .inputFluids('#forge:dark_superfluid 10')
         .itemOutputs('64x gtceu:neutron', '62x gtceu:neutron', '64x gtceu:proton', '18x gtceu:proton', '8x gtceu:gluon')
         .circuit(6)
         .duration(collisionDuration)
@@ -66,7 +63,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.large_hadron_collider('gregification:large_hadron_collider/w_and_z_bosons')
         .itemInputs('4x gtceu:proton')
-        .inputFluids('#forge:liquid_helium 100')
+        .inputFluids('#forge:dark_superfluid 10')
         .chancedOutput('gtceu:w_boson', 2000, 0)
         .chancedOutput('gtceu:z_boson', 1000, 0)
         .circuit(7)
@@ -75,7 +72,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.large_hadron_collider('gregification:large_hadron_collider/higgs_boson')
         .itemInputs('8x gtceu:proton')
-        .inputFluids('#forge:liquid_helium 100')
+        .inputFluids('#forge:dark_superfluid 10')
         .itemOutputs('2x gtceu:photon')
         .chancedOutput('gtceu:higgs_boson', 100, 0)
         .circuit(8)
@@ -84,7 +81,7 @@ ServerEvents.recipes(allthemods => {
 
     allthemods.recipes.gtceu.large_hadron_collider('gregification:large_hadron_collider/graviton')
         .itemInputs('16x gtceu:proton')
-        .inputFluids('#forge:liquid_helium 100', '#forge:concentrated_dark_matter 10')
+        .inputFluids('#forge:dark_superfluid 10', '#forge:concentrated_dark_matter 10')
         .chancedOutput('gtceu:graviton', 50, 0)
         .circuit(9)
         .duration(collisionDuration)

@@ -3,10 +3,9 @@
 ServerEvents.recipes(allthemods => {
     const GTX = Java.loadClass('com.gtextras.api.GTX');
 
-    const feedEBCDuration = 100;
+    const feedEBCDuration = 60;
 
-    const releaseEBCDuration = feedEBCDuration / 2;
-    const ebcEU = UV;
+    const releaseEBCDuration = feedEBCDuration;
 
 
 
@@ -46,16 +45,14 @@ ServerEvents.recipes(allthemods => {
             .itemOutputs(loop.in)
             .output(GTX.BRIDGE, `einstein_rosen data resonance ${loop.resonance}`)
             .circuit(loop.packet1.circuit)
-            .duration(releaseEBCDuration)
-            .EUt(ebcEU);
+            .duration(releaseEBCDuration);
 
         let w2 = allthemods.recipes.gtceu.white_hole(`gregification:test/white_hole_release_${loop.in.replace(':', '_')}_2`)
             .input(GTX.BRIDGE, `einstein_rosen item ${loop.in} ${loop.packet2.Out}`)            
             .itemOutputs(loop.final)
             .output(GTX.BRIDGE, `einstein_rosen data resonance ${loop.resonance}`)
             .circuit(loop.packet2.circuit)
-            .duration(releaseEBCDuration)
-            .EUt(ebcEU);
+            .duration(releaseEBCDuration);
             if (loop.additional) {
                 w2.itemInputs(loop.additional)                
             }

@@ -72,7 +72,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('digital_generator', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('digit_generator')
         .appearanceBlock(() => Block.getBlock('gtceu:segment_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])
@@ -97,11 +97,12 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         )
 
     allthemods.create('alu', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('alu')
         .appearanceBlock(() => Block.getBlock('gtceu:advanced_computer_casing'))
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
-        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT])
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, Java.loadClass('com.gtextras.api.GTX').coilBonus(COIL_DISCOUNT.perTier, 0)])
+        .additionalDisplay(Java.loadClass('com.gtextras.api.GTX').coilBonusLine(COIL_DISCOUNT.perTier, 0))
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('AAAAA', 'ACCCA', 'ACCCA', 'ACCCA', 'AAAAA')
             .aisle('ACCCA', 'CLLLC', 'C   C', 'CLLLC', 'ACCCA')
@@ -127,7 +128,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         )
 
     allthemods.create('numeric_compressor', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('numeric_compressor')
         .appearanceBlock(() => Block.getBlock('gtceu:computer_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])
@@ -153,7 +154,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         )
 
     allthemods.create('deep_thought', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('deep_thought')
         .appearanceBlock(() => Block.getBlock('gtceu:advanced_computer_casing'))
         .recipeModifiers([GTRecipeModifiers.OC_NON_PERFECT])

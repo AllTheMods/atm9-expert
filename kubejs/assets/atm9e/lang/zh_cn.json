@@ -751,5 +751,8 @@
     "tooltip.atm9e.teleport_pad.2": "空手潜行右键即可传送",
     "tooltip.atm9e.teleport_pad.3": "§a主世界 → 采矿维度",
     "tooltip.atm9e.teleport_pad.4": "§c下界 → 异界",
-    "tooltip.atm9e.teleport_pad.5": "§b末地 → 彼境"
+    "tooltip.atm9e.teleport_pad.5": "§b末地 → 彼境",
+    "atm9e.space.destination.bootes_void": "牧夫座空洞",
+    "atm9e.space.destination.sagittarius_a_star": "人马座A*",
+    "atm9e.space.destination.cmb_cold_spot": "宇宙微波背景冷斑"
 }

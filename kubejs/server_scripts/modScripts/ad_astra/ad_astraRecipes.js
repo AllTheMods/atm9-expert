@@ -48,7 +48,7 @@ ServerEvents.recipes(allthemods => {
             '2x #forge:rods/iron'
         ])
         .itemOutputs('ad_astra:wrench')
-        .circuit(6)
+        .circuit(8)
         .duration(lvDuration)
         .EUt(LV)
 
@@ -63,6 +63,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('#forge:soldering_alloy 144')
         .itemOutputs('ad_astra:radio')
+        .circuit(4)
         .duration(lvDuration)
         .EUt(LV)
 

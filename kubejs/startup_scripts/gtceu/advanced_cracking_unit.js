@@ -3,10 +3,10 @@
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create("advanced_cracking_unit", "multiblock")
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .machine((holder) => new CoilWorkableElectricMultiblockMachine(holder))
         .recipeTypes('cracker')
-        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, GTRecipeModifiers.BATCH_MODE, (machine, recipe) => GTRecipeModifiers.crackerOverclock(machine, recipe)])
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT, GTRecipeModifiers.BATCH_MODE, CrackerModifier])
         .appearanceBlock(GTBlocks.CASING_STAINLESS_CLEAN)
         .pattern(definition => FactoryBlockPattern.start()
             .aisle(" BBBBBBBBBBB ", "         H   ", "         D   ", "         D   ", "         D   ", "         D   ", "             ", "             ", "             ", "             ", "             ", "             ", "             ", "             ")

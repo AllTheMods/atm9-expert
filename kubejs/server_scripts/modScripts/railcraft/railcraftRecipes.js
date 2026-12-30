@@ -323,6 +323,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('minecraft:water 1000')
         .itemOutputs('6x railcraft:white_strengthened_glass')
+        .circuit(8)
         .duration(railcraftDuration)
         .EUt(railcraftEut)
 
@@ -334,6 +335,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('minecraft:water 1000')
         .itemOutputs('6x railcraft:white_strengthened_glass')
+        .circuit(2)
         .duration(railcraftDuration)
         .EUt(railcraftEut)
 
@@ -345,6 +347,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('minecraft:water 1000')
         .itemOutputs('6x railcraft:white_strengthened_glass')
+        .circuit(2)
         .duration(railcraftDuration)
         .EUt(railcraftEut)
 
@@ -356,6 +359,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('minecraft:water 1000')
         .itemOutputs('6x railcraft:white_strengthened_glass')
+        .circuit(2)
         .duration(railcraftDuration)
         .EUt(railcraftEut)
 
@@ -367,6 +371,7 @@ ServerEvents.recipes(allthemods => {
         ])
         .inputFluids('minecraft:water 1000')
         .itemOutputs('6x railcraft:white_strengthened_glass')
+        .circuit(2)
         .duration(railcraftDuration)
         .EUt(railcraftEut)
 

@@ -21,9 +21,10 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('mega_fusion_reactor', 'multiblock').machine((holder) => new $FusionReactorMachine(holder, GTValues.UIV))
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes(GTRecipeTypes.get('mega_fusion_reactor'))
-        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT])
+        .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT, Java.loadClass('com.gtextras.api.GTX').coilBonus(COIL_DISCOUNT.perTier, 7)])
+        .additionalDisplay(Java.loadClass('com.gtextras.api.GTX').coilBonusLine(COIL_DISCOUNT.perTier, 7))
         .appearanceBlock(GCYMBlocks.CASING_ATOMIC)
         .pattern(definition => FactoryBlockPattern.start()
             .aisle("                                 ", "                                 ", "C  N C                     C N  C", "C  N C                     C N  C", "C  N C                     C N  C", "C  N C                     C N  C", "                                 ", "                                 ")
@@ -36,7 +37,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .aisle("                                 ", "                                 ", "C  N C                     C N  C", "C  N C                     C N  C", "C  N C                     C N  C", "C  N C                     C N  C", "                                 ", "                                 ")
             .where('M', Predicates.controller(Predicates.blocks(definition.get())))
             .where('H', Predicates.blocks("gtceu:fusion_coil"))
-            .where('T', Predicates.blocks(GTBlocks.COIL_TRITANIUM.get()))
+            .where('T', Java.loadClass('com.gtextras.api.GTX').heatingCoils(7))
             .where('N', Predicates.blocks("gtceu:heatproof_machine_casing"))
             .where('C', Predicates.blocks("gtceu:fusion_casing_mk3"))
             .where('G', Predicates.blocks("gtceu:fusion_glass"))

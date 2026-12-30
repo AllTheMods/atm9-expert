@@ -84,6 +84,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:sheetmetals/iron'
         ])
         .inputFluids('#forge:soldering_alloy 144')
+        .circuit(1)
         .itemOutputs('immersivetechnology:trash_item')
         .duration(lvDuration)
         .EUt(LV);

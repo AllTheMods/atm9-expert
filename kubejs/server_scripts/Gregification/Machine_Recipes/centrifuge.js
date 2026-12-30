@@ -12,17 +12,6 @@ ServerEvents.recipes(allthemods => {
         .duration(600)
         .EUt(EV);
 
-    allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/insanite_dust')
-        .itemInputs('#forge:dusts/insanite')        
-        .chancedOutput('#forge:dusts/rare_earth', 1000, 250)
-        .chancedOutput('#forge:dusts/uranium_235', 1000, 250)
-        .chancedOutput('#forge:dusts/lanthanum', 250, 250)
-        .chancedOutput('#forge:dusts/lutetium', 250, 250)
-        .chancedOutput('#forge:dusts/yttrium', 250, 250)
-        .chancedOutput('#forge:dusts/samarium', 250, 250)
-        .duration(600)
-        .EUt(ZPM);
-
     allthemods.recipes.gtceu.centrifuge('gregification:centrifuge/phosphor')
         .itemInputs('forestry:phosphor')
         .chancedOutput('gtceu:sulfur_dust', 2000, 500)

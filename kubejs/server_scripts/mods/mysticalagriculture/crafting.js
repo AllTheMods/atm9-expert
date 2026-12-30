@@ -24,7 +24,6 @@ let cropAdjust = [
   {crop:"refined_glowstone", tier:"imperium", block:"mekanism:block_refined_glowstone"},
   {crop:"refined_obsidian", tier:"imperium", block:"mekanism:block_refined_obsidian"},
   {crop:"constantan", tier:"imperium"},
-  {crop:"cyanite", tier:"supremium", block:"bigreactors:cyanite_block"},
   {crop:"graphite", tier:"tertium", block:"bigreactors:graphite_block"},
 ]
 

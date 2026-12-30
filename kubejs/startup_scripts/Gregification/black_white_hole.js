@@ -43,7 +43,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('black_hole', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('black_hole')
         .appearanceBlock(() => Block.getBlock('gtceu:black_hole_casing'))
         .recipeModifiers([GTX.bridgeYield('einstein_rosen', 'resonance', 0.5)])
@@ -79,8 +79,9 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
         )
 
     allthemods.create('white_hole', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeTypes('white_hole')
+        .recipeModifiers([(machine, recipe) => recipe.getOutputEUt().isEmpty() ? GTRecipeModifiers.OC_NON_PERFECT.getModifier(machine, recipe) : ModifierFunction.IDENTITY])
         .appearanceBlock(() => Block.getBlock('gtceu:white_hole_casing'))
         .pattern(definition => FactoryBlockPattern.start()
             .aisle('         ', '         ', '         ', '   WWW   ', '   WWW   ', '   WWW   ', '         ', '         ', '         ')

@@ -22,19 +22,19 @@ allthemods.recipes.gtceu.macerator('gregification:recycle_steel_boiler')
 
 allthemods.recipes.gtceu.macerator('gregification:macerate_thermal_sulfur')
         .itemInputs('thermal:sulfur')
-        .itemOutputs('2x gtceu:sulfur_dust')
+        .itemOutputs('gtceu:sulfur_dust')
         .duration(80)
         .EUt(LV);
 
 allthemods.recipes.gtceu.macerator('gregification:macerate_apatite')
         .itemInputs('thermal:apatite')
-        .itemOutputs('2x gtceu:apatite_dust')
+        .itemOutputs('gtceu:apatite_dust')
         .duration(80)
         .EUt(LV);
 
 allthemods.recipes.gtceu.macerator('gregification:macerate_niter')
         .itemInputs('thermal:niter')
-        .itemOutputs('2x thermal:niter_dust')
+        .itemOutputs('thermal:niter_dust')
         .duration(80)
         .EUt(LV);
 

@@ -49,7 +49,7 @@ ServerEvents.recipes(allthemods => {
             'minecraft:bucket',
             '#forge:dyes/red'
         ])
-        .circuit(2)
+        .circuit(8)
         .itemOutputs('immersivepetroleum:oil_can')
         .duration(lvDuration)
         .EUt(LV);

@@ -281,5 +281,8 @@
     "tooltip.atm9e.space.requires_ship": "Mk%s gemisi gerekir",
     "tooltip.atm9e.space.returned_from": "Dönüş noktası: %s",
     "tooltip.atm9e.teleport_pad.1": "Platformu belirtilen boyuta yerleştir",
-    "tooltip.atm9e.teleport_pad.2": "Işınlanmak için iki elin de boşken eğilip sağ tıkla"
+    "tooltip.atm9e.teleport_pad.2": "Işınlanmak için iki elin de boşken eğilip sağ tıkla",
+    "atm9e.space.destination.bootes_void": "Boötes Boşluğu",
+    "atm9e.space.destination.sagittarius_a_star": "Sagittarius A*",
+    "atm9e.space.destination.cmb_cold_spot": "CMB Soğuk Noktası"
 }

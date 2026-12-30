@@ -23,7 +23,8 @@
   "excludedCategories": [
     "gtceu:electric_blast_furnace",
     "gtceu:cracker",
-    "gtceu:pyrolyse_oven"
+    "gtceu:pyrolyse_oven",
+    "gtceu:alloy_blast_smelter"
   ],
   "showResearchIcon": true,
   "researchExcludedCategories": [
@@ -40,5 +41,32 @@
   "copyRecipeId": true,
   "showText": true,
   "textX": 4,
-  "textY": 4
+  "textY": 4,
+  "showCircuitBadge": true,
+  "stressRecipeTypes": [
+    "gtceu:extras_test"
+  ],
+  "hideGrindstoneTab": true,
+  "hideCreateCraftingCopies": true,
+  "jeiCraftableSortLimit": 500,
+  "modOreRecipes": true,
+  "oreTagMaterials": {
+    "quartz": "nether_quartz",
+    "aluminum": "aluminium",
+    "niter": "saltpeter",
+    "peridot": "olivine"
+  },
+  "oreYields": {
+    "powah:uraninite_ore": 2,
+    "powah:deepslate_uraninite_ore_dense": 4,
+    "powah:deepslate_uraninite_ore": 2,
+    "powah:uraninite_ore_dense": 4
+  },
+  "machineEffects": true,
+  "machineEffectsDistance": 64,
+  "steamMultiSpeed": 1.5,
+  "packUpdates": true,
+  "hiddenPackVersion": "",
+  "interfaceWait": true,
+  "interfaceMaxWaitTicks": 120
 }

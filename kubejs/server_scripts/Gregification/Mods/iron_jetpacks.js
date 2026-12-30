@@ -55,7 +55,7 @@ ServerEvents.recipes(allthemods => {
             .duration(400)
             .EUt(tier.volts);
 
-        allthemods.recipes.gtceu.assembler(`gregification:creative_jetpacks/${tier.tier}_cell`)
+        const cellRecipe = allthemods.recipes.gtceu.assembler(`gregification:creative_jetpacks/${tier.tier}_cell`)
             .itemInputs(
                 `6x #forge:rods/${tier.tier}`,
                 `#gtceu:circuits/${tier.prefix}`,
@@ -66,6 +66,9 @@ ServerEvents.recipes(allthemods => {
             .inputFluids('#forge:sodium_potassium 2000')
             .duration(100)
             .EUt(tier.volts);
+        if (tier.tier === 'wood') {
+            cellRecipe.circuit(2);
+        }
 
         allthemods.recipes.gtceu.assembler(`gregification:creative_jetpacks/${tier.tier}_jetpack`)
             .itemInputs(

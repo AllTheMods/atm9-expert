@@ -27,7 +27,7 @@ ServerEvents.recipes(allthemods => {
 
     //const supremiumBee = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:supremium"}}').strongNBT();
     //const awakenedSupremiumBee = Item.of('productivebees:spawn_egg_configurable_bee', '{EntityTag:{type:"productivebees:awakened_supremium"}}').strongNBT();
-    const sItems = ['scythe', 'axe', 'boots', 'chestplate', 'bow', 'furnace', 'sword', 'shovel', 'sickle', 'leggings', 'hoe', 'shears', 'fishing_rod', 'crossbow', 'helmet', 'pickaxe', 'upgrade'];
+    const sItems = ['scythe', 'axe', 'boots', 'chestplate', 'bow', 'furnace', 'sword', 'shovel', 'sickle', 'leggings', 'hoe', 'shears', 'fishing_rod', 'crossbow', 'helmet', 'pickaxe', 'upgrade', 'watering_can'];
 
 
     let quantity = 32000;
@@ -153,7 +153,7 @@ ServerEvents.recipes(allthemods => {
             '#forge:earth_essence 28800'
         ],
         'mysticalagradditions:creative_essence',
-        LuV,
+        ZPM,
         2000
     );
 
@@ -376,6 +376,149 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('mysticalagriculture:soulium_seed_base')
         .duration(seedBaseDuration)
         .EUt(seedBaseEut);
+
+    allthemods.shaped('mysticalagriculture:infusion_altar', [
+        'GCG',
+        ' S ',
+        'SSS'
+    ], {
+        S: '#forge:plates/manasteel',
+        C: 'minecraft:red_wool',
+        G: '#forge:plates/gold'
+    }).id('gregification:mysticalagriculture/infusion_altar');
+
+    allthemods.shaped('mysticalagriculture:infusion_pedestal', [
+        'GCG',
+        ' S ',
+        ' S '
+    ], {
+        S: '#forge:plates/manasteel',
+        C: 'minecraft:red_wool',
+        G: '#forge:plates/gold'
+    }).id('gregification:mysticalagriculture/infusion_pedestal');
+
+    allthemods.shaped('mysticalagriculture:awakening_altar', [
+        'GCG',
+        ' S ',
+        'SSS'
+    ], {
+        S: '#forge:plates/hellforged',
+        C: 'minecraft:orange_wool',
+        G: '#forge:plates/gold'
+    }).id('gregification:mysticalagriculture/awakening_altar');
+
+    allthemods.shaped('mysticalagriculture:awakening_pedestal', [
+        'GCG',
+        ' S ',
+        ' S '
+    ], {
+        S: '#forge:plates/hellforged',
+        C: 'minecraft:orange_wool',
+        G: '#forge:plates/gold'
+    }).id('gregification:mysticalagriculture/awakening_pedestal');
+
+    allthemods.shaped('mysticalagriculture:machine_frame', [
+        'IRI',
+        'RSR',
+        'IRI'
+    ], {
+        I: '#forge:plates/steel',
+        R: '#forge:plates/redstone',
+        S: 'gtceu:lv_machine_casing'
+    }).id('gregification:mysticalagriculture/machine_frame');
+
+    allthemods.shaped('mysticalagriculture:harvester', [
+        'ISI',
+        'HBH',
+        'ISI'
+    ], {
+        I: '#forge:plates/aluminum',
+        S: '#forge:plates/soulium',
+        H: '#mysticalagriculture:diamond_scythes',
+        B: 'mysticalagriculture:machine_frame'
+    }).id('gregification:mysticalagriculture/harvester');
+
+    allthemods.shaped('mysticalagriculture:soulium_spawner', [
+        'ISI',
+        'WBW',
+        'ISI'
+    ], {
+        I: '#forge:plates/aluminum',
+        S: '#forge:plates/soulium',
+        W: 'minecraft:wither_skeleton_skull',
+        B: 'mysticalagriculture:machine_frame'
+    }).id('gregification:mysticalagriculture/soulium_spawner');
+
+    allthemods.shaped('mysticalagriculture:seed_reprocessor', [
+        'ISI',
+        'HBH',
+        'ISI'
+    ], {
+        I: '#forge:plates/aluminum',
+        S: '#forge:plates/soulium',
+        H: 'gtceu:diamond_grinding_head',
+        B: 'mysticalagriculture:machine_frame'
+    }).id('gregification:mysticalagriculture/seed_reprocessor');
+
+    allthemods.shaped('mysticalagriculture:enchanter', [
+        ' E ',
+        ' I ',
+        'SSS'
+    ], {
+        E: 'minecraft:enchanting_table',
+        S: '#forge:plates/soularium',
+        I: '#forge:plates/soulium'
+    }).id('gregification:mysticalagriculture/enchanter');
+
+    allthemods.shaped('3x mysticalagriculture:inferium_growth_accelerator', [
+        'ESE',
+        'SDS',
+        'ESE'
+    ], {
+        E: 'mysticalagriculture:inferium_essence',
+        S: '#forge:plates/aluminum',
+        D: 'mysticalagriculture:inferium_gemstone'
+    }).id('gregification:mysticalagriculture/inferium_growth_accelerator');
+
+    allthemods.shaped('3x mysticalagriculture:prudentium_growth_accelerator', [
+        'ESE',
+        'SDS',
+        'ESE'
+    ], {
+        E: 'mysticalagriculture:prudentium_essence',
+        S: '#forge:plates/stainless_steel',
+        D: 'mysticalagriculture:prudentium_gemstone'
+    }).id('gregification:mysticalagriculture/prudentium_growth_accelerator');
+
+    allthemods.shaped('3x mysticalagriculture:tertium_growth_accelerator', [
+        'ESE',
+        'SDS',
+        'ESE'
+    ], {
+        E: 'mysticalagriculture:tertium_essence',
+        S: '#forge:plates/titanium',
+        D: 'mysticalagriculture:tertium_gemstone'
+    }).id('gregification:mysticalagriculture/tertium_growth_accelerator');
+
+    allthemods.shaped('3x mysticalagriculture:imperium_growth_accelerator', [
+        'ESE',
+        'SDS',
+        'ESE'
+    ], {
+        E: 'mysticalagriculture:imperium_essence',
+        S: '#forge:plates/tungsten_steel',
+        D: 'mysticalagriculture:imperium_gemstone'
+    }).id('gregification:mysticalagriculture/imperium_growth_accelerator');
+
+    allthemods.shaped('3x mysticalagriculture:supremium_growth_accelerator', [
+        'ESE',
+        'SDS',
+        'ESE'
+    ], {
+        E: 'mysticalagriculture:supremium_essence',
+        S: '#forge:plates/rhodium_plated_palladium',
+        D: 'mysticalagriculture:supremium_gemstone'
+    }).id('gregification:mysticalagriculture/supremium_growth_accelerator');
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

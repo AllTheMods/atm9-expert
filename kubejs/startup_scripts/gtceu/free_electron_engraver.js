@@ -3,7 +3,7 @@
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('free_electron_engraver', 'multiblock')
-        .rotationState(RotationState.NON_Y_AXIS)
+        .rotationState(RotationState.ALL)
         .recipeType('laser_engraver')
         .appearanceBlock(() => Block.getBlock('gtceu:uhv_machine_casing'))
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK, GTRecipeModifiers.BATCH_MODE])

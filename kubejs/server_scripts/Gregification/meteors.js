@@ -79,7 +79,7 @@ const METEOR_FAMILIES = [
     { id: 'p_venus_germanium', name: 'Venus germanium meteor', home: 'venus', tier: 6, core: 'gtceu:venus_argyrodite_ore', filler: 'ad_astra:venus_stone' },
     { id: 'p_venus_ruthenium', name: 'Venus calorite ruthenium meteor', home: 'venus', tier: 6, core: 'ad_astra:venus_calorite_ore', filler: 'ad_astra:venus_stone' },
     { id: 'p_venus_tellurium', name: 'Venus tellurium meteor', home: 'venus', tier: 6, core: 'gtceu:venus_calaverite_ore', filler: 'ad_astra:venus_stone' },
-    { id: 'p_glacio_1', name: 'Glacio meteor 1', home: 'glacio', tier: 6, core: 'gtceu:glacio_bedrockium_ore', filler: 'ad_astra:glacio_stone' },
+    { id: 'p_glacio_1', name: 'Glacio meteor 1', home: 'glacio', tier: 6, core: 'gtceu:bedrockium_ore', filler: 'ad_astra:glacio_stone' },
     { id: 'p_glacio_2', name: 'Glacio meteor 2', home: 'glacio', tier: 6, core: 'gtceu:glacio_chaotic_ore', filler: 'ad_astra:glacio_stone' },
     { id: 'p_glacio_3', name: 'Glacio meteor 3', home: 'glacio', tier: 6, core: 'gtceu:glacio_rhodizite_ore', filler: 'ad_astra:glacio_stone' },
     { id: 'p_meteor', name: 'ATM meteor catalyst', home: 'meteor', tier: 5, core: 'allthemodium:allthemodium_ore', filler: 'allthemodium:ancient_stone' }
@@ -181,7 +181,8 @@ const meteorOreBlock = (row, fam) => {
     if (place === 'nether') return 'gtceu:netherrack_' + row.n + '_ore';
     if (place === 'end') return 'gtceu:endstone_' + row.n + '_ore';
     if (place === 'moon' || place === 'mars' || place === 'mercury' || place === 'venus' || place === 'glacio') {
-        return 'gtceu:' + place + '_' + row.n + '_ore';
+        const planetOre = 'gtceu:' + place + '_' + row.n + '_ore';
+        return Item.exists(planetOre) ? planetOre : 'gtceu:' + row.n + '_ore';
     }
     return 'gtceu:' + row.n + '_ore';
 };

@@ -9,7 +9,7 @@ ServerEvents.recipes(allthemods => {
         .itemInputs('2x #forge:dusts/sodium_bisulfate')
         .inputFluids('#forge:carbon_tetroxide 1000')
         .itemOutputs('gtceu:soda_ash_dust')
-        .outputFluids('gtceu:peroxodisulfuric_acid 1000, gtceu:oxygen 1000')
+        .outputFluids('gtceu:peroxodisulfuric_acid 1000', 'gtceu:oxygen 1000')
         .duration(200)
         .EUt(GermaniumEUSimple);
 

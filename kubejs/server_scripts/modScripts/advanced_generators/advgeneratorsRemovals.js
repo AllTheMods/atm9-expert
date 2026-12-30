@@ -70,6 +70,9 @@ ServerEvents.recipes(allthemods => {
         'advgenerators:carbon/planks',
         'advgenerators:fuel/imeng_biodiesel',
         'advgenerators:fuel/mekanism_ethene',
+        'advgenerators:fuel/pnc_biodiesel',
+        'advgenerators:fuel/pnc_diesel',
+        'advgenerators:fuel/pnc_gasoline',
         'advgenerators:exchanger/lava_to_obsidian',
         'advgenerators:exchanger/water_to_steam',
         'advgenerators:crafting/advanced_pressure_valve_thermal'

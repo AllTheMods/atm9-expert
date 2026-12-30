@@ -191,6 +191,21 @@ GTCEuStartupEvents.registry('gtceu:element', event => {
         .protons(-139)
         .neutrons(458)
     
+    event.create('antihydrogen')
+        .symbol('H̄')
+        .protons(-1)
+        .neutrons(2)
+
+    event.create('antihelium')
+        .symbol('H̄e')
+        .protons(-2)
+        .neutrons(6)
+
+    event.create('anticarbon')
+        .symbol('C̄')
+        .protons(-6)
+        .neutrons(18)
+
     event.create('tenebrium')
         .symbol ('T-/+')
         .protons(-153)

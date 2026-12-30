@@ -218,21 +218,14 @@ const hatcheryBees = [
     { bee: 'refined_obsidian', tier: 'IV', parents: ['osmium', 'obsidian'], items: ['#forge:storage_blocks/refined_obsidian'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
     { bee: 'rune', tier: 'IV', parents: ['arcane_crystal', 'ender'], items: ['forbidden_arcanus:rune_block'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
     { bee: 'soulium', tier: 'IV', parents: ['ghostly', 'steel'], items: ['mysticalagriculture:soulium_block'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
-    { bee: 'cyanite', tier: 'LuV', parents: ['radioactive', 'steel'], items: ['#forge:storage_blocks/cyanite'], fluids: ['#forge:eternal 2000', '#forge:mutation_fluid 4000'], consumedCatalysts: [], keptCatalysts: [], dna: 1 },
     { bee: 'desh', tier: 'LuV', parents: ['steel', 'ender'], items: ['#forge:storage_blocks/desh'], fluids: ['#forge:eternal 2000', '#forge:mutation_fluid 4000'], consumedCatalysts: [], keptCatalysts: [], dna: 1 },
     { bee: 'soul_lava', tier: 'LuV', parents: ['ghostly', 'magmatic'], items: [], fluids: ['#forge:soul_lava 9000', '#forge:eternal 2000', '#forge:mutation_fluid 4000'], consumedCatalysts: [], keptCatalysts: [], dna: 1 },
     { bee: 'allthemodium', tier: 'ZPM', parents: ['withered', 'desh'], items: ['#forge:storage_blocks/allthemodium'], fluids: ['#forge:eternal 2000', '#forge:mutation_fluid 8000'], consumedCatalysts: [], keptCatalysts: ['#forge:storage_blocks/atm_trio'], dna: 1 },
-    { bee: 'blutonium', tier: 'ZPM', parents: ['cyanite', 'plutonium'], items: ['#forge:storage_blocks/blutonium'], fluids: ['#forge:eternal 2000', '#forge:mutation_fluid 8000'], consumedCatalysts: [], keptCatalysts: [], dna: 1 },
-    { bee: 'magentite', tier: 'ZPM', parents: ['cyanite', 'uraninite'], items: ['#forge:storage_blocks/magentite'], fluids: ['#forge:eternal 2000', '#forge:mutation_fluid 8000'], consumedCatalysts: [], keptCatalysts: [], dna: 1 },
     { bee: 'ostrum', tier: 'ZPM', parents: ['desh', 'platinum'], items: ['#forge:storage_blocks/ostrum'], fluids: ['#forge:eternal 2000', '#forge:mutation_fluid 8000'], consumedCatalysts: [], keptCatalysts: [], dna: 1 },
     { bee: 'calorite', tier: 'UV', parents: ['ostrum', 'tungsten'], items: ['#forge:storage_blocks/calorite'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 16000'], consumedCatalysts: [], keptCatalysts: [], dna: 2 },
-    { bee: 'inanite', tier: 'UV', parents: ['cyanite', 'magentite'], items: ['#forge:storage_blocks/inanite'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 16000'], consumedCatalysts: [], keptCatalysts: [], dna: 2 },
-    { bee: 'ludicrite', tier: 'UV', parents: ['blutonium', 'magentite'], items: ['#forge:storage_blocks/ludicrite'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 16000'], consumedCatalysts: [], keptCatalysts: [], dna: 2 },
     { bee: 'starry', tier: 'UV', parents: ['ostrum', 'allthemodium'], items: ['allthetweaks:atm_star_block'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 16000'], consumedCatalysts: [], keptCatalysts: [], dna: 2 },
     { bee: 'vibranium', tier: 'UV', parents: ['draconic', 'ostrum'], items: ['#forge:storage_blocks/vibranium'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 16000'], consumedCatalysts: [], keptCatalysts: ['#forge:storage_blocks/atm_trio'], dna: 2 },
-    { bee: 'ridiculite', tier: 'UHV', parents: ['ludicrite', 'blutonium'], items: ['#forge:storage_blocks/ridiculite'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 32000'], consumedCatalysts: ['allthetweaks:atm_star'], keptCatalysts: [], dna: 3 },
     { bee: 'unobtainium', tier: 'UHV', parents: ['allthemodium', 'vibranium'], items: ['#forge:storage_blocks/unobtainium'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 32000'], consumedCatalysts: ['allthetweaks:atm_star'], keptCatalysts: ['#forge:storage_blocks/atm_trio'], dna: 3 },
-    { bee: 'insanite', tier: 'UEV', parents: ['ridiculite', 'inanite'], items: ['#forge:storage_blocks/insanite'], fluids: ['#forge:eternal 8000', '#forge:mutation_fluid 64000'], consumedCatalysts: ['allthetweaks:atm_star'], keptCatalysts: [], dna: 4 },
     { bee: 'etrium', tier: 'UXV', parents: ['calorite', 'unobtainium'], items: ['ad_astra:etrium_block'], fluids: ['#forge:eternal 16000', '#forge:mutation_fluid 256000'], consumedCatalysts: ['allthetweaks:atm_star'], keptCatalysts: [], dna: 6 },
     { bee: 'gregstar', tier: 'UXV', parents: ['adamantium', 'chaos'], items: ['allthetweaks:greg_star_block'], fluids: ['#forge:naquadria_awakened 32000', '#forge:eternal 16000', '#forge:mutation_fluid 256000'], consumedCatalysts: ['allthetweaks:atm_star'], keptCatalysts: [], dna: 6 },
     { bee: 'sky_slime', tier: 'MV', parents: ['slimy', 'water'], items: ['#forge:slimeball/sky'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
@@ -297,7 +290,7 @@ const hatcheryBees = [
     { bee: 'insanium', tier: 'UHV', parents: ['awakened_supremium', 'thallium'], items: ['mysticalagradditions:insanium_block'], fluids: ['#forge:eternal 4000', '#forge:mutation_fluid 32000'], consumedCatalysts: ['allthetweaks:atm_star'], keptCatalysts: [], dna: 3 },
     { bee: 'patrick', tier: 'UEV', parents: ['neutronium', 'adamantium'], items: ['allthetweaks:atm_star_block'], fluids: ['#forge:eternal 8000', '#forge:mutation_fluid 64000'], consumedCatalysts: ['allthetweaks:atm_star'], keptCatalysts: [], dna: 4 },
     { bee: 'cheese', tier: 'ZPM', parents: ['rancher', 'desh'], items: ['ad_astra:cheese_block'], fluids: ['#forge:eternal 2000', '#forge:mutation_fluid 8000'], consumedCatalysts: [], keptCatalysts: [], dna: 1 },
-    { bee: 'flux', tier: 'HV', parents: ['redstone', 'obsidian'], items: ['fluxnetworks:flux_block'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
+    { bee: 'flux', tier: 'ZPM', parents: ['redstone', 'obsidian'], items: ['fluxnetworks:flux_block'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
     { bee: 'infinity', tier: 'EV', parents: ['obsidian', 'blazing'], items: ['enderio:reinforced_obsidian_block'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
     { bee: 'energized_steel', tier: 'EV', parents: ['iron', 'gold'], items: ['powah:energized_steel_block'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
     { bee: 'blazing_crystal', tier: 'IV', parents: ['energized_steel', 'blazing'], items: ['powah:blazing_crystal_block'], fluids: [], consumedCatalysts: [], keptCatalysts: [], dna: 0 },
@@ -321,6 +314,7 @@ ServerEvents.recipes(allthemods => {
 
     const hatcheryBaseDuration = 200;
     const hatcheryTierScale = 1.2;
+    const hatcheryNectar = { LV: 1000, MV: 2000, HV: 3000, EV: 4000, IV: 5000 };
 
     const fixedBees = ['ashy_mining', 'blue_banded', 'bumble', 'chocolate_mining', 'collector', 'creeper', 'cupid', 'digger', 'dye', 'farmer', 'green_carpenter', 'hoarder', 'leafcutter', 'lumber', 'mason', 'neon_cuckoo', 'nomad', 'quarry', 'rancher', 'reed', 'resin', 'sweat', 'yellow_black_carpenter'];
     const beeNameOverrides = { cheese: "CheezyB", flux: "Flux Dust Bee", infinity: "Bee of Infinity", basalz: "BazBee", blitz: "BitzBee", blizz: "BizBee", soul_shard: "Soul Bee", hop_graphite: "HOP Graphite Bee", sky_ingot: "Bee of the Sky", infinite: "Infinity Bee", adamantium: "Adamantium Bee", etrium: "Etrium Bee", aluminum: "Aluminium Bee", chocolate: "Choco Bee", amber_gem: "Amber Bee", brown_shroom: "Brown Shroombee", crimson: "Crimson Shroombee", red_shroom: "Red Shroombee", warped: "Warped Shroombee", grave: "Grave's Bee", pepto_bismol: "Pepto Beesmol", prosperity: "ProsperiBee", ruby: "RuBee", spacial: "Spatial Bee", arcane_crystal: "Arcanus Bee", netherite: "Ancient Bee" };
@@ -360,6 +354,9 @@ ServerEvents.recipes(allthemods => {
         bee.keptCatalysts.forEach(function (item) {
             recipe.notConsumable(item);
         });
+        if (hatcheryNectar[bee.tier]) {
+            recipe.inputFluids('#forge:nectar ' + hatcheryNectar[bee.tier]);
+        }
         bee.fluids.forEach(function (fluid) {
             recipe.inputFluids(fluid);
         });

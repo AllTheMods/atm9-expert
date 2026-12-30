@@ -5,6 +5,9 @@ ServerEvents.recipes(allthemods => {
     const partDuration = 200;
     const portDuration = 100;
     const controllerDuration = 400;
+    const energizerDuration = 1200;
+    const benitoiteDuration = 600;
+    const benitoiteTemp = 3600;
 
     // --- BASIC REACTOR ---
 
@@ -777,83 +780,182 @@ ServerEvents.recipes(allthemods => {
 
     // --- ENERGIZER ---
 
-    allthemods.recipes.gtceu.assembler('gregification:extremereactors/energizer_casing')
-        .itemInputs([
-            '#forge:frames/enderium',
-            '4x #forge:double_plates/graphite',
-            '8x #forge:plates/tungsten_steel',
-            '4x #forge:plates/hafnium',
-            '4x pneumaticcraft:reinforced_stone'
-        ])
-        .inputFluids('#forge:polytetrafluoroethylene 288')
-        .circuit(3)
-        .itemOutputs('4x bigreactors:energizercasing')
-        .duration(partDuration)
+    allthemods.recipes.gtceu.electric_blast_furnace('gregification:extremereactors/benitoite_decomposition')
+        .itemInputs('14x bigreactors:benitoite_crystal')
+        .itemOutputs('5x gtceu:barium_titanate_dust', '9x gtceu:silicon_dioxide_dust')
+        .blastFurnaceTemp(benitoiteTemp)
+        .duration(benitoiteDuration)
         .EUt(IV);
 
-    allthemods.recipes.gtceu.assembler('gregification:extremereactors/energizer_controller')
+    allthemods.recipes.gtceu.assembler('gregification:extremereactors/barium_titanate_capacitor')
         .itemInputs([
-            'gtceu:iv_machine_hull',
-            '4x bigreactors:energizercasing',
-            '4x #gtceu:circuits/iv',
-            '2x gtceu:iv_field_generator',
-            '4x #forge:gears/enderium'
+            '4x #forge:dusts/barium_titanate',
+            '4x #forge:foils/palladium',
+            '2x #forge:foils/ruthenium'
         ])
-        .inputFluids('#forge:polytetrafluoroethylene 576')
+        .inputFluids('#forge:polybenzimidazole 144')
+        .itemOutputs('4x gtceu:barium_titanate_capacitor')
+        .duration(partDuration)
+        .EUt(UV);
+
+    allthemods.recipes.gtceu.assembler('gregification:extremereactors/energizer_casing')
+        .itemInputs([
+            '#forge:frames/neutronium',
+            '4x #forge:double_plates/darmstadtium',
+            '4x #forge:plates/draconium_awakened',
+            '4x #forge:plates/adamantium'
+        ])
+        .inputFluids('#forge:polybenzimidazole 576')
+        .itemOutputs('4x bigreactors:energizercasing')
+        .duration(partDuration)
+        .EUt(UHV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:extremereactors/energizer_controller')
+        .itemInputs([
+            'gtceu:uhv_machine_hull',
+            '4x bigreactors:energizercasing',
+            '4x #gtceu:circuits/uhv',
+            '2x gtceu:uhv_field_generator',
+            '2x gtceu:uhv_sensor',
+            '4x #forge:gears/darmstadtium'
+        ])
+        .inputFluids(['#forge:soldering_alloy 2304', '#forge:polybenzimidazole 2304'])
         .itemOutputs('bigreactors:energizercontroller')
-        .duration(controllerDuration)
-        .EUt(IV);
+        .duration(energizerDuration)
+        .EUt(UHV);
 
     allthemods.recipes.gtceu.assembler('gregification:extremereactors/energizer_power_port_passive')
         .itemInputs([
             'bigreactors:energizercasing',
-            '2x gtceu:hpic_chip',
-            '2x gtceu:iv_voltage_coil',
+            '2x gtceu:uhv_pic_chip',
+            '2x gtceu:uhv_voltage_coil',
             'gtceu:advanced_energy_detector_cover'
         ])
-        .inputFluids('#forge:polytetrafluoroethylene 144')
+        .inputFluids('#forge:polybenzimidazole 144')
         .circuit(1)
         .itemOutputs('bigreactors:energizerpowerport_fe')
         .duration(portDuration)
-        .EUt(IV);
+        .EUt(UHV);
 
     allthemods.recipes.gtceu.assembler('gregification:extremereactors/energizer_power_port_active')
         .itemInputs([
             'bigreactors:energizercasing',
-            '2x gtceu:hpic_chip',
-            '2x gtceu:iv_voltage_coil',
+            '2x gtceu:uhv_pic_chip',
+            '2x gtceu:uhv_voltage_coil',
             'gtceu:advanced_energy_detector_cover'
         ])
-        .inputFluids('#forge:polytetrafluoroethylene 144')
+        .inputFluids('#forge:polybenzimidazole 144')
         .circuit(2)
         .itemOutputs('bigreactors:energizerpowerport_fe_active')
         .duration(portDuration)
-        .EUt(IV);
+        .EUt(UHV);
 
     allthemods.recipes.gtceu.assembler('gregification:extremereactors/energizer_charging_port')
         .itemInputs([
             'bigreactors:energizercasing',
-            'gtceu:hpic_chip',
-            'gtceu:iv_voltage_coil',
+            'gtceu:uhv_pic_chip',
+            'gtceu:uhv_voltage_coil',
             'gtceu:advanced_energy_detector_cover'
         ])
-        .inputFluids('#forge:polytetrafluoroethylene 144')
+        .inputFluids('#forge:polybenzimidazole 144')
         .circuit(3)
         .itemOutputs('bigreactors:energizerchargingport_fe')
         .duration(portDuration)
-        .EUt(IV);
+        .EUt(UHV);
 
     allthemods.recipes.gtceu.assembler('gregification:extremereactors/energizer_computer_port')
         .itemInputs([
             'bigreactors:energizercasing',
-            '#gtceu:circuits/iv',
-            'gtceu:cpu_chip',
+            '#gtceu:circuits/uhv',
+            'gtceu:highly_advanced_soc',
             'gtceu:computer_monitor_cover'
         ])
-        .inputFluids('#forge:polytetrafluoroethylene 144')
+        .inputFluids('#forge:polybenzimidazole 144')
         .itemOutputs('bigreactors:energizercomputerport')
         .duration(portDuration)
-        .EUt(IV);
+        .EUt(UHV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:extremereactors/energy_core')
+        .itemInputs([
+            '4x #forge:double_plates/americium',
+            '8x gtceu:barium_titanate_capacitor',
+            '2x gtceu:lapotronic_energy_orb_cluster',
+            'gtceu:uhv_field_generator',
+            '2x #gtceu:circuits/uhv'
+        ])
+        .inputFluids(['#forge:soldering_alloy 2304', '#forge:super_coolant 8000'])
+        .itemOutputs('bigreactors:energycore')
+        .duration(energizerDuration)
+        .EUt(UHV);
+
+    allthemods.recipes.gtceu.assembly_line('gregification:extremereactors/energizer_cell')
+        .itemInputs([
+            'bigreactors:energycore',
+            '16x gtceu:barium_titanate_capacitor',
+            '4x #forge:double_plates/neutronium',
+            '8x gtceu:lead_glass'
+        ])
+        .inputFluids(['#forge:soldering_alloy 2304', '#forge:polybenzimidazole 2304'])
+        .itemOutputs('bigreactors:energizercell')
+        .duration(energizerDuration)
+        .EUt(UHV);
+
+    allthemods.custom({
+        type: 'bigreactors:reprocessor',
+        waste: { count: 2, ingredient: { tag: 'forge:dusts/plutonium' } },
+        fluid: { fluid: { fluid: 'minecraft:water', count: 1000 } },
+        result: { item: 'gtceu:neptunium_dust' }
+    }).id('gregification:extremereactors/reprocessor/neptunium');
+
+    allthemods.custom({
+        type: 'bigreactors:reprocessor',
+        waste: { count: 2, ingredient: { tag: 'forge:dusts/americium' } },
+        fluid: { tag: 'forge:nuclear_waste', count: 1000 },
+        result: { item: 'gtceu:curium_dust' }
+    }).id('gregification:extremereactors/reprocessor/curium');
+
+    allthemods.custom({
+        type: 'bigreactors:reprocessor',
+        waste: { count: 1, ingredient: { tag: 'forge:dusts/curium' } },
+        fluid: { tag: 'forge:digested_transuranics', count: 250 },
+        result: { item: 'gtceu:berkelium_dust' }
+    }).id('gregification:extremereactors/reprocessor/berkelium');
+
+    allthemods.custom({
+        type: 'bigreactors:reprocessor',
+        waste: { count: 1, ingredient: { tag: 'forge:dusts/berkelium' } },
+        fluid: { tag: 'forge:digested_transuranics', count: 250 },
+        result: { item: 'gtceu:irradiated_californium_target_dust' }
+    }).id('gregification:extremereactors/reprocessor/irradiated_californium_target');
+
+    allthemods.custom({
+        type: 'bigreactors:reprocessor',
+        waste: { count: 1, ingredient: { tag: 'forge:dusts/californium' } },
+        fluid: { tag: 'forge:digested_transuranics', count: 250 },
+        result: { item: 'gtceu:irradiated_einsteinium_target_dust' }
+    }).id('gregification:extremereactors/reprocessor/irradiated_einsteinium_target');
+
+    allthemods.shapeless('gtceu:plutonium_dust', [['bigreactors:cyanite_ingot', 'bigreactors:cyanite_dust']]).id('gregification:extremereactors/cyanite_to_plutonium');
+
+    allthemods.shapeless('gtceu:neptunium_dust', [['bigreactors:blutonium_ingot', 'bigreactors:blutonium_dust']]).id('gregification:extremereactors/blutonium_to_neptunium');
+
+    allthemods.shapeless('gtceu:americium_dust', [['bigreactors:magentite_ingot', 'bigreactors:magentite_dust']]).id('gregification:extremereactors/magentite_to_americium');
+
+    allthemods.shapeless('gtceu:curium_dust', [['bigreactors:ludicrite_ingot', 'bigreactors:ludicrite_dust']]).id('gregification:extremereactors/ludicrite_to_curium');
+
+    allthemods.shapeless('gtceu:berkelium_dust', [['bigreactors:ridiculite_ingot', 'bigreactors:ridiculite_dust']]).id('gregification:extremereactors/ridiculite_to_berkelium');
+
+    allthemods.shapeless('gtceu:californium_dust', [['bigreactors:inanite_ingot', 'bigreactors:inanite_dust']]).id('gregification:extremereactors/inanite_to_californium');
+
+    allthemods.shapeless('gtceu:einsteinium_dust', [['bigreactors:insanite_ingot', 'bigreactors:insanite_dust']]).id('gregification:extremereactors/insanite_to_einsteinium');
+
+    allthemods.shapeless('9x gtceu:curium_dust', ['bigreactors:ludicrite_block']).id('gregification:extremereactors/ludicrite_block_to_curium');
+
+    allthemods.shapeless('9x gtceu:berkelium_dust', ['bigreactors:ridiculite_block']).id('gregification:extremereactors/ridiculite_block_to_berkelium');
+
+    allthemods.shapeless('9x gtceu:californium_dust', ['bigreactors:inanite_block']).id('gregification:extremereactors/inanite_block_to_californium');
+
+    allthemods.shapeless('9x gtceu:einsteinium_dust', ['bigreactors:insanite_block']).id('gregification:extremereactors/insanite_block_to_einsteinium');
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9 Expert.

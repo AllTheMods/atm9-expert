@@ -2,6 +2,8 @@
 // As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 
 ServerEvents.recipes(allthemods => {
+    const GTExtras = Java.loadClass('com.gtextras.api.GTX');
+
     const TIER = {
         draconium: LuV,
         wyvern: ZPM,
@@ -38,31 +40,24 @@ ServerEvents.recipes(allthemods => {
         }
 
 
-        let tierOrder = Object.keys(coils);
-        let index = tierOrder.indexOf(tier);
-        let sameOrHigherTiers = tierOrder.slice(index);
+        let recipe = allthemods.recipes.gtceu.draconic_infuser(id)
+            .itemInputs(inputs)
+            .itemOutputs(outputs)
+            .duration(duration)
+            .EUt(eu)
+            .addCondition(GTExtras.casingTier('draconic_infuser', tier));
 
-        
-        sameOrHigherTiers.forEach(t => {
-            let recipe = allthemods.recipes.gtceu[`draconic_infuser_${t}`](id)            
-                .itemInputs(inputs)
-                .itemOutputs(outputs)
-                .duration(duration)
-                .EUt(eu);
+        if (tier == coils.chaotic) {
+            recipe.notConsumable('gtceu:blueprint_outworld');
+        }
 
-            if (tier == coils.chaotic){
-                recipe.notConsumable('gtceu:blueprint_outworld');
-            }
+        if (fluidIn && fluidIn.length > 0) {
+            recipe.inputFluids(fluidIn);
+        }
 
-            if (fluidIn && fluidIn.length > 0) {
-                recipe.inputFluids(fluidIn);
-            }
-
-            // 4. FLUID OUTPUTS (Added this!)
-            if (fluidOut && fluidOut.length > 0) {
-                recipe.outputFluids(fluidOut);
-            }
-        });
+        if (fluidOut && fluidOut.length > 0) {
+            recipe.outputFluids(fluidOut);
+        }
     };
 
     const addAssemblyLine = (output, inputs, fluids, duration, eu, researchItem, CWUt) => {
@@ -113,9 +108,9 @@ ServerEvents.recipes(allthemods => {
     );
 
 
-    //draconium controller
+    //infuser controller
     addAssemblyLine(
-        'gtceu:draconic_infuser_draconium',
+        'gtceu:draconic_infuser',
         [
             `4x #forge:gears/${ad_ters[1]}`,
             '4x #gtceu:circuits/luv',
@@ -129,69 +124,6 @@ ServerEvents.recipes(allthemods => {
         TIME.medium,
         LuV,
         'draconicevolution:crafting_core');
-
-    //wyvern controller
-    addAssemblyLine(
-        'gtceu:draconic_infuser_wyvern',
-        [
-            `4x #forge:gears/${ad_ters[2]}`,
-            'gtceu:draconic_infuser_draconium',
-            '4x #gtceu:circuits/zpm',
-            '#forge:frames/draconium',
-            '4x #forge:small_gears/hop_graphite',
-            '6x #forge:plates/alloy_infused',
-            '2x draconicevolution:draconium_core'
-        ],
-        [
-            '#forge:alfsteel 576',
-            '#forge:selenium 576',
-            '#forge:liquid_dragon_breath 2000'
-        ],
-        TIME.medium,
-        TIER.wyvern,
-        'gtceu:draconic_infuser_draconium');
-
-    //draconic controller
-    addAssemblyLine(
-        'gtceu:draconic_infuser_draconic',
-        [
-            `4x #forge:gears/${ad_ters[3]}`,
-            'gtceu:draconic_infuser_wyvern',
-            '4x #gtceu:circuits/uv',
-            '#forge:frames/draconium_awakened',
-            '4x #forge:small_gears/hop_graphite',
-            '6x #forge:plates/alloy_reinforced',
-            '2x draconicevolution:wyvern_core'
-        ],
-        [
-            '#forge:alfsteel 576',
-            '#forge:selenium 576',
-            '#forge:liquid_dragon_breath 2000'
-        ],
-        TIME.medium,
-        TIER.draconic,
-        'gtceu:draconic_infuser_wyvern');
-
-    //chaotic controller
-    addAssemblyLine(
-        'gtceu:draconic_infuser_chaotic',
-        [
-            `4x #forge:gears/${ad_ters[4]}`,
-            'gtceu:draconic_infuser_draconic',
-            '4x #gtceu:circuits/uhv',
-            '#forge:frames/draconium_awakened',
-            '4x #forge:small_gears/hop_graphite',
-            '6x #forge:plates/alloy_atomic',
-            '2x draconicevolution:awakened_core'
-        ],
-        [
-            '#forge:alfsteel 576',
-            '#forge:selenium 576',
-            '#forge:liquid_dragon_breath 2000'
-        ],
-        TIME.medium,
-        TIER.chaotic,
-        'gtceu:draconic_infuser_draconic');
 
 
     //draconium casing
@@ -518,7 +450,8 @@ ServerEvents.recipes(allthemods => {
 
     const dragonModel = Item.of('hostilenetworks:data_model', '{data_model:{data:1254,id:"hostilenetworks:ender_dragon"}}').strongNBT();
 
-    allthemods.recipes.gtceu.draconic_infuser_draconic('gregification:draconic_infuser/dragon_soul')
+    allthemods.recipes.gtceu.draconic_infuser('gregification:draconic_infuser/dragon_soul')
+        .addCondition(GTExtras.casingTier('draconic_infuser', coils.draconic))
         .itemInputs([
             'draconicevolution:chaotic_core',
             '8x draconicevolution:dragon_heart',
@@ -595,7 +528,7 @@ ServerEvents.recipes(allthemods => {
 
         ],
         [],
-        ['4x #forge:storage_blocks/draconium_awakened'],
+        ['4x draconicevolution:awakened_draconium_block'],
         [],
         TIER.wyvern,
         TIME.medium,

@@ -1,0 +1,190 @@
+{
+  "title": "gtceu.guide.will_crystals",
+  "order": 3,
+  "parts": [
+    {
+      "text": "gtceu.guide.will_crystals.1"
+    },
+    {
+      "heading": "gtceu.guide.will_crystals.2"
+    },
+    {
+      "item": "gtceu:ritual_casing",
+      "text": "gtceu.guide.will_crystals.3"
+    },
+    {
+      "item": "bloodmagic:masterritualstone",
+      "text": "gtceu.guide.will_crystals.4"
+    },
+    {
+      "item": "bloodmagic:activationcrystalweak",
+      "text": "gtceu.guide.will_crystals.5"
+    },
+    {
+      "item": "bloodmagic:ritualdivinerdusk",
+      "text": "gtceu.guide.will_crystals.6"
+    },
+    {
+      "item": "bloodmagic:demoncrucible",
+      "text": "gtceu.guide.will_crystals.7"
+    },
+    {
+      "item": "bloodmagic:demoncrystallizer",
+      "text": "gtceu.guide.will_crystals.8"
+    },
+    {
+      "item": "bloodmagic:demonwillgauge",
+      "text": "gtceu.guide.will_crystals.9"
+    },
+    {
+      "heading": "gtceu.guide.will_crystals.10"
+    },
+    {
+      "step": "gtceu.guide.will_crystals.11"
+    },
+    {
+      "step": "gtceu.guide.will_crystals.12"
+    },
+    {
+      "step": "gtceu.guide.will_crystals.13"
+    },
+    {
+      "step": "gtceu.guide.will_crystals.14"
+    },
+    {
+      "step": "gtceu.guide.will_crystals.15"
+    },
+    {
+      "heading": "gtceu.guide.will_crystals.16"
+    },
+    {
+      "ritual": "crystal_split"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.17"
+    },
+    {
+      "step": "gtceu.guide.will_crystals.18"
+    },
+    {
+      "step": "gtceu.guide.will_crystals.19"
+    },
+    {
+      "item": "bloodmagic:vengefulcrystal",
+      "text": "gtceu.guide.will_crystals.20"
+    },
+    {
+      "item": "bloodmagic:corrosivecrystal",
+      "text": "gtceu.guide.will_crystals.21"
+    },
+    {
+      "item": "bloodmagic:steadfastcrystal",
+      "text": "gtceu.guide.will_crystals.22"
+    },
+    {
+      "item": "bloodmagic:destructivecrystal",
+      "text": "gtceu.guide.will_crystals.23"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.24"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.25"
+    },
+    {
+      "heading": "gtceu.guide.will_crystals.26"
+    },
+    {
+      "item": "bloodmagic:rawdemoncrystal",
+      "text": "gtceu.guide.will_crystals.27"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.28"
+    },
+    {
+      "heading": "gtceu.guide.will_crystals.29"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.30"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.31"
+    },
+    {
+      "item": "bloodmagic:rawcatalyst",
+      "text": "gtceu.guide.will_crystals.32"
+    },
+    {
+      "item": "bloodmagic:corrosivecatalyst",
+      "text": "gtceu.guide.will_crystals.33"
+    },
+    {
+      "item": "bloodmagic:destructivecatalyst",
+      "text": "gtceu.guide.will_crystals.34"
+    },
+    {
+      "item": "bloodmagic:vengefulcatalyst",
+      "text": "gtceu.guide.will_crystals.35"
+    },
+    {
+      "item": "bloodmagic:steadfastcatalyst",
+      "text": "gtceu.guide.will_crystals.36"
+    },
+    {
+      "item": "bloodmagic:tauoil",
+      "text": "gtceu.guide.will_crystals.37"
+    },
+    {
+      "item": "bloodmagic:weak_tau",
+      "text": "gtceu.guide.will_crystals.38"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.39"
+    },
+    {
+      "heading": "gtceu.guide.will_crystals.40"
+    },
+    {
+      "ritual": "forsaken_soul"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.41"
+    },
+    {
+      "ritual": "crystal_harvest"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.42"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.43"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.44"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.45"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.46"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.47"
+    },
+    {
+      "text": "gtceu.guide.will_crystals.48"
+    },
+    {
+      "heading": "gtceu.guide.will_crystals.49"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.50"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.51"
+    },
+    {
+      "point": "gtceu.guide.will_crystals.52"
+    }
+  ]
+}
